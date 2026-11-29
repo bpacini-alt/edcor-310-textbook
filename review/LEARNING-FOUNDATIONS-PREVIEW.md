@@ -15,3 +15,9 @@ Status: preview delivery for Benjamin, November 29, 2026.
 - **Direct preview:** use this pull request's Cloudflare deployment origin followed by `/learning-foundations-demo.html`; the final response will include the verified URL.
 
 To refresh this snapshot, rebuild the canonical pilot in practice-engines, copy the generated HTML to `etb-live/learning-foundations-demo.html`, add the noindex/nofollow meta tag, and rebuild this book. Do not maintain another renderer here.
+
+## Validation
+
+- `python3 build/build_site.py`: passed (4 units, 26 chapters, 2 supplements; aphorism check clean).
+- The source and generated demo HTML match byte for byte. Removing only the noindex/nofollow meta tag reproduces the canonical pilot snapshot exactly.
+- The build changed only its standalone-demo copy list and added the new source/generated page.
