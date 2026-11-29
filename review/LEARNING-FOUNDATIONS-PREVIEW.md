@@ -12,7 +12,7 @@ Status: preview delivery for Benjamin, November 29, 2026.
 - **Build:** add the page to the existing standalone demo copy list, run `python3 build/build_site.py`, and commit its generated `site/` copy.
 - **Approval boundary:** this review page does not add practice panels to Chapter 19 or change Canvas. It remains an interaction/content pilot.
 - **Review check:** open the deployed page, complete a rule judgment and a fresh case, then switch to Clarify the distinction and check an answer. Feedback and Next must work in both formats.
-- **Direct preview:** use this pull request's Cloudflare deployment origin followed by `/learning-foundations-demo.html`; the final response will include the verified URL.
+- **Direct preview:** [https://preview-learning-foundations-cloud-20261129-science-of-learning.bpacini.workers.dev/learning-foundations-demo](https://preview-learning-foundations-cloud-20261129-science-of-learning.bpacini.workers.dev/learning-foundations-demo).
 
 To refresh this snapshot, rebuild the canonical pilot in practice-engines, copy the generated HTML to `etb-live/learning-foundations-demo.html`, add the noindex/nofollow meta tag, and rebuild this book. Do not maintain another renderer here.
 
@@ -21,3 +21,7 @@ To refresh this snapshot, rebuild the canonical pilot in practice-engines, copy 
 - `python3 build/build_site.py`: passed (4 units, 26 chapters, 2 supplements; aphorism check clean).
 - The source and generated demo HTML match byte for byte. Removing only the noindex/nofollow meta tag reproduces the canonical pilot snapshot exactly.
 - The build changed only its standalone-demo copy list and added the new source/generated page.
+
+## Deployed browser check
+
+The Cloudflare build for `50c219751d1fce9d1ccc5ce7a2645e434bccb199` completed successfully. Opened the direct preview in Cloud Browser and verified a rule judgment, a fresh yes/no case, switching styles, clarifier scoring, explanatory feedback, and manual Next. The live tab was retained for Benjamin to use.
