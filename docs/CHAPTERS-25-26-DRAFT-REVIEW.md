@@ -90,6 +90,6 @@ Still open: caption styling across chapters (options given to Benjamin; not chan
 
 ## Promoted (Nov 29, 2026)
 
-Benjamin approved both drafts ("Let's put them in the real chapter 25 and 26"). The draft text replaced `etb-live/chapter25.html` and `etb-live/chapter26.html`, the `DRAFTS` entries were removed, and the concept title/eyebrow tracker now lists the new concepts (Ch 25: six; Ch 26: four). `etb-live/chapter25a.html` and `chapter26a.html` (and their old `site/` copies) are left in place until Benjamin okays deleting them.
+Benjamin approved both drafts ("Let's put them in the real chapter 25 and 26"). The draft text replaced `etb-live/chapter25.html` and `etb-live/chapter26.html`, the `DRAFTS` entries were removed, and the concept title/eyebrow tracker now lists the new concepts (Ch 25: six; Ch 26: four). Benjamin then okayed deleting `etb-live/chapter25a.html`, `chapter26a.html`, and their `site/` copies; they were removed in a follow-up PR. Course-material follow-ups are recorded in `PROJECT-PRIORITIES.md`.
 
 Follow-ups outside this repository's pages: EDCOR 310 item-bank concept labels, Top Hat quizzes, and class slides for Chapters 25–26 should be checked against the new concept lists; Ch 26 narration (if any) needs regenerating.

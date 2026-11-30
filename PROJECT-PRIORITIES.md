@@ -440,6 +440,15 @@ Quizzes pair Chapters 21 and 22, so the moves between the two chapters don't cha
 - **Practice sort** (intrinsic vs. extraneous load) for Chapter 21, Concept 3, during the practice-items work.
 - **References:** the material that came from the old Chapter 22 (memory, cognitive load, encoding, desirable difficulties, metacognition) still has no reference entries in either chapter (see the references workstream above).
 
+### EDCOR 310: Chapters 25–26 revision follow-ups (recorded November 29, 2026)
+
+Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replaced Chapters 25 and 26 (PRs #199 and #201). The review notes and research log are in `docs/CHAPTERS-25-26-DRAFT-REVIEW.md` and `docs/CHAPTERS-25-26-RESEARCH-LOG.md`. Chapter 25 now has six concepts and Chapter 26 has four, so course materials built on the old concept lists need checking. Benjamin will handle these himself; they're recorded here because two of them live in repositories:
+
+- **Exam item banks.** Items and concept labels for Chapters 25–26 need checking against the new concepts. The bank tracker is in the private `practice-engines` repository.
+- **Top Hat reading-check quizzes.** Check any Chapter 25–26 quizzes against the new text (process: `docs/READING-CHECK-QUIZ-QTI-WORKFLOW.md`; tools in `quizzes/top-hat/`).
+- **Class slides.** Benjamin's Google Slides, outside the repositories.
+- **Still open in the chapters:** the doctrine checks flagged in the review notes (James 1:22, D&C 88:118, Elder Maxwell's "hyphenated words" quote, *Teaching in the Savior's Way*, Luke 22:32, D&C 88:78 and 50:22), the Learn More videos (Chapter 25's are all Hattie; one Chapter 26 video is about teacher expectations), and the references marked "confirm" in the review notes.
+
 ### EDCOR 310: Chapter 16 rewrite (recorded October 30, 2026)
 
 Benjamin and Claude rewrote Chapter 16 as **Agency and Self-Belief · What Actually Builds It?** (rev. 4, October 30), opening with the self-esteem movement, around six concepts: Self-Esteem, Determinism, Learned Helplessness, Attribution (which now includes feedback and praise), Efficacy Engineering, and Autonomy Support. It replaced the old Chapter 16 ("Agency vs. Determinism") on October 30, after Mayleigh's review.
