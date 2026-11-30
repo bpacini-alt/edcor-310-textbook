@@ -80,3 +80,10 @@ Benjamin's Chapter 25 notes, applied:
 - Synthesis adds a short Semmelweis walk-through, one sentence per concept.
 
 Still open: caption styling across chapters (options given to Benjamin; not changed here).
+
+## Revision 5 (Nov 29, 2026, evening): Chapter 26 notes
+
+- Big picture states the point directly, with no chapter references.
+- Concept 1 describes the per-student effects as modest (1 SD better teacher for one year: a little under 1 percentage point more college attendance; about 1.3% higher earnings at 28, about $39,000 over a lifetime per Chetty et al.), then compounds them over a career: about 25 students × 30 years ≈ 750 students → ≈ $29 million in added lifetime earnings and about 6 more students in college. The $250,000 card is explained as a related but different comparison (bottom-5% teacher replaced by an average one). The $39,000 figure is Chetty et al.'s undiscounted cumulative estimate.
+- Habituation and Bildung merged into one concept ("Habituation and Bildung," eyebrow "The labors change the one who does them"); the chapter now has four concepts. Easy to split again if Benjamin prefers.
+- Vocation eyebrow shortened to "Why you, in this room?"

@@ -20,11 +20,9 @@ So the question Hercules asks is the question this chapter asks you. Did the lab
 
 ## ▸ The big picture (etb-bigidea)
 
-This course began, in Chapter 1, with a `teleological` {tip: "Having to do with purpose: what something is for."} question: what is education for? Its answer: the grand adventure is becoming what you were intended to become, and for teachers, helping others do the same.
+This course began with a question: what is education for? This book's answer is that education is about becoming who you were meant to become, and for teachers, helping others do the same.
 
-Chapter 25 argued that knowing the research isn't enough to change how teachers teach. This chapter makes the same point about character. Knowing what's right doesn't make anyone good, whether they're students or teachers. People become patient, honest, and brave the way teachers become skilled: by practicing, among people who expect it of them. So this last chapter asks you to apply what you've learned, to let the work change you, and to help change others.
-
-That's also what it means to be a scholar-practitioner over a whole career. The findings will keep changing, and the person you're becoming is what carries them into a classroom. What you do there matters more than it will ever feel like it does.
+Knowing what's right doesn't make anyone good, whether they're students or teachers. People become patient, honest, and brave the way teachers become skilled: by practicing, among people who expect it of them. So this chapter asks three things of you. Apply what you've learned. Let the work of teaching change you. Then help change others. What you do in a classroom matters far more than it will ever feel like it does, and the person you're becoming is what you'll carry into that room.
 
 ---
 
@@ -78,7 +76,11 @@ How did they decide which teachers were highly effective? Picture two fifth-grad
 
 Here's how it works. Every student walks in with a predicted path, based on things like last year's scores. Statistical models use those facts to forecast how much each student is likely to grow. Value-added asks whether a teacher's students ended up above or below that forecast. The goal is to isolate the part of the growth that came from the teacher.
 
-Students who had a teacher with high value-added for one year were more likely to go to college, earned more as adults, lived in better neighborhoods, saved more for retirement, and were less likely to become teenage parents. The $250,000 figure shows what that adds up to for a single class: one year with one teacher, across a whole room of students and all their working lives. Now picture that repeated with every class across a thirty-year career.
+Students who had a teacher with high value-added for one year were more likely to go to college, earned more as adults, lived in better neighborhoods, saved more for retirement, and were less likely to become teenage parents.
+
+For any one student, these effects are modest. Having a teacher one `standard deviation` {tip: "A measure of how spread out a set of numbers is around their average."} above average in value-added for a single year (roughly the difference between a typical teacher and one in the top sixth) raised a student's chance of attending college by a little under one percentage point and raised earnings at age 28 by about 1.3%. Chetty and his colleagues estimated that if that 1.3% held across a working life, each student would earn about $39,000 more in total.
+
+Now add it up across a career. A teacher with classes of about 25 students teaches roughly 750 students over thirty years. At $39,000 each, that's close to $29 million in added lifetime earnings, and about six more of those students going to college than would have otherwise. Small effects, repeated for every student in every class, become enormous. The $250,000 on the card above comes from a related comparison: replacing one of the weakest teachers with an average teacher, for one year, adds about that much to a single class's combined lifetime earnings. And Jackson's research, below, suggests that test-score measures miss part of what teachers do, so the true impact is probably larger still.
 
 The children in Chetty's study are adults now. Some of them went to college, earned more, and live where they chose to live partly because of one year in one classroom. Their teachers weren't figures from an inspirational movie. They were ordinary teachers doing their jobs on ordinary days.
 
@@ -102,18 +104,18 @@ But numbers like these only show the outside of what changed. They can't show ho
 
 ▸ Retrieval practice
 
-**Q:** What does a teacher's value-added measure? What did Chetty and his colleagues find about students who had a teacher with high value-added for one year, and why does the $250,000 figure understate a teacher's impact over a career?
+**Q:** What does a teacher's value-added measure? What did Chetty and his colleagues find about students who had a teacher with high value-added for one year, and why does the $250,000 figure understate a teacher's impact over a whole career?
 
 **A:** *Value-added* measures how much a teacher's students grew compared with how much similar students were predicted to grow. It tries to separate the teacher's contribution from what students brought with them.
 
 *What they found:* One year with a highly effective teacher changed students' adult lives. Those students were more likely to attend college, earned more, lived in better neighborhoods, saved more for retirement, and were less likely to become teenage parents.
 
-*Why $250,000 understates it:* That figure is for one class in one year. A teacher teaches a new class every year, often for thirty years or more, so the effect repeats with every group of students. Jackson's research adds that test-score measures miss part of what teachers do, so the true impact is likely larger still.
+*Why $250,000 understates it:* That figure is for one class in one year. A teacher teaches a new class every year, often for thirty years or more, so the effect repeats with every group of students. For a teacher one standard deviation above average, about $39,000 per student across roughly 750 students comes to close to $29 million over a career. Jackson's research adds that test-score measures miss part of what teachers do, so the true impact is likely larger still.
 
 ---
 
-## ▸ Major concept 2 · Studying the Hydra never defeated it
-## Habituation
+## ▸ Major concept 2 · The labors change the one who does them
+## Habituation and Bildung
 
 Hercules' second labor was the Hydra, a many-headed serpent in the marshes of Lerna. It's easy to imagine a version of the story where he studies it first: how many heads, how fast they grow back, where it hides. All of that would have been useful. None of it would have killed the Hydra. Sooner or later, he had to walk into the marsh.
 
@@ -142,16 +144,9 @@ This is what a Herculean effort actually looks like. Hercules didn't have one gr
 
 The Church's guide for gospel teachers says something similar about discipleship. *Teaching in the Savior's Way* teaches that learning about Jesus Christ inspires us to become more like Him, but that "becoming like Him happens only as we act in faith, both in and out of class, making intentional choices to follow His example and receive His grace" (The Church of Jesus Christ of Latter-day Saints, 2022). The manual is about following Christ, not about professional growth. But it describes the same pattern: becoming happens through chosen actions, repeated, and not through learning alone. [DOCTRINE CHECK? *Teaching in the Savior's Way* on becoming through action, alongside Lickona and habituation.]
 
-▸ Retrieval practice
+### Hercules came home wearing the lion
 
-**Q:** Using Lickona's three dimensions and Aristotle's idea of habituation, explain why finishing this course won't, by itself, make someone a better teacher. What would?
-
-**A:** This course mostly builds *moral knowing* (and professional knowing): understanding what works and why. Knowing is necessary but not enough. Without *feeling*, caring about students and about doing it well, there's no reason to act. Even knowing and caring don't produce *action* on their own. Action is built by *habituation*: practicing the right behaviors over and over until they become habits and then part of who you are. In elephant-and-rider terms, the course trains the rider, but only repeated practice trains the elephant. What would make someone a better teacher is choosing specific practices from the course and doing them consistently, especially on the days it's hard.
-
----
-
-## ▸ Major concept 3 · Hercules came home wearing the lion
-## Bildung
+Practice does more than build habits. Over time, it changes the person doing it.
 
 Hercules' first labor was the Nemean lion, a beast whose hide no weapon could pierce. He killed it with his bare hands. Afterward he wore its skin as a cloak for the rest of his life. The thing that nearly destroyed him became his armor. That's why he's wearing it in the picture at the top of this chapter. What he overcame became part of who he was.
 
@@ -178,13 +173,19 @@ There's also a way to get through the labors without being changed by them: the 
 
 ▸ Retrieval practice
 
+**Q:** Using Lickona's three dimensions and Aristotle's idea of habituation, explain why finishing this course won't, by itself, make someone a better teacher. What would?
+
+**A:** This course mostly builds *moral knowing* (and professional knowing): understanding what works and why. Knowing is necessary but not enough. Without *feeling*, caring about students and about doing it well, there's no reason to act. Even knowing and caring don't produce *action* on their own. Action is built by *habituation*: practicing the right behaviors over and over until they become habits and then part of who you are. In elephant-and-rider terms, the course trains the rider, but only repeated practice trains the elephant. What would make someone a better teacher is choosing specific practices from the course and doing them consistently, especially on the days it's hard.
+
+▸ Retrieval practice
+
 **Q:** What is *Bildung*, and why does it apply to teachers and not just students? Connect it to antifragility.
 
 **A:** *Bildung* means self-formation: education as the change of the person, not just gaining knowledge. It applies to teachers because the work of teaching changes the teacher. Preparing hard explanations deepens understanding, working through student confusion builds patience, and revising practice in light of evidence builds honesty. *Antifragility* explains how: some things grow stronger because of stress. The hard early years of teaching, met with effort and support, are what make a strong teacher. A teacher who just survives them, or soft-adjusts, misses the change.
 
 ---
 
-## ▸ Major concept 4 · What students learn from who you are
+## ▸ Major concept 3 · What students learn from who you are
 ## Hidden Curriculum
 
 A teacher who is being changed doesn't keep it to themselves. Students see it, whether or not anyone intends them to.
@@ -247,7 +248,7 @@ This is also where a person in the room matters. A computer program can quiz stu
 
 ---
 
-## ▸ Major concept 5 · Why does it matter that you, specifically, are in this room?
+## ▸ Major concept 4 · Why you, in this room?
 ## Vocation
 
 There's a useful distinction between a job, a career, and a calling. Most people move through all three at different points, sometimes in the same week.
@@ -347,8 +348,8 @@ Hercules came home with something to give. So can you. The course ends here. The
 ## ▸ Learn more *(kept; notes updated)*
 Supplemental videos (click to open on YouTube)
 - **Why Teachers Matter — World Bank Education** · ~4 min · Students from around the world on what they loved about their best teachers · Watch alongside Concept 1 to put human faces on the Chetty data
-- **How Teacher Beliefs and Expectations Shape Student Outcomes** · ~8 min · The research on teacher expectations and student performance · Watch alongside Concept 4's leadership scenario and Concept 5's Pygmalion connection *(see flag)*
-- **Parker J. Palmer: The Courage to Teach Today** · ~60 min · Palmer on teaching from identity and integrity · Watch alongside Concept 5
+- **How Teacher Beliefs and Expectations Shape Student Outcomes** · ~8 min · The research on teacher expectations and student performance · Watch alongside Concept 3's leadership scenario and Concept 4's Pygmalion connection *(see flag)*
+- **Parker J. Palmer: The Courage to Teach Today** · ~60 min · Palmer on teaching from identity and integrity · Watch alongside Concept 4
 
 **End of Course — EDCOR 310** *(kept)*
 
