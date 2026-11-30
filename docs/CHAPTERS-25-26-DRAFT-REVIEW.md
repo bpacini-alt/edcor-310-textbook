@@ -87,3 +87,9 @@ Still open: caption styling across chapters (options given to Benjamin; not chan
 - Concept 1 describes the per-student effects as modest (1 SD better teacher for one year: a little under 1 percentage point more college attendance; about 1.3% higher earnings at 28, about $39,000 over a lifetime per Chetty et al.), then compounds them over a career: about 25 students × 30 years ≈ 750 students → ≈ $29 million in added lifetime earnings and about 6 more students in college. The $250,000 card is explained as a related but different comparison (bottom-5% teacher replaced by an average one). The $39,000 figure is Chetty et al.'s undiscounted cumulative estimate.
 - Habituation and Bildung merged into one concept ("Habituation and Bildung," eyebrow "The labors change the one who does them"); the chapter now has four concepts. Easy to split again if Benjamin prefers.
 - Vocation eyebrow shortened to "Why you, in this room?"
+
+## Promoted (Nov 29, 2026)
+
+Benjamin approved both drafts ("Let's put them in the real chapter 25 and 26"). The draft text replaced `etb-live/chapter25.html` and `etb-live/chapter26.html`, the `DRAFTS` entries were removed, and the concept title/eyebrow tracker now lists the new concepts (Ch 25: six; Ch 26: four). `etb-live/chapter25a.html` and `chapter26a.html` (and their old `site/` copies) are left in place until Benjamin okays deleting them.
+
+Follow-ups outside this repository's pages: EDCOR 310 item-bank concept labels, Top Hat quizzes, and class slides for Chapters 25–26 should be checked against the new concept lists; Ch 26 narration (if any) needs regenerating.
