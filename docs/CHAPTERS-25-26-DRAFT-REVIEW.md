@@ -67,3 +67,16 @@ Chapter 26: the shift of the closing answer from "the expansion of human freedom
 ## At the eventual chapter swap
 
 Replace the numbered chapters, update the Chapter 25 manifest title if it changes, and update the concept title/eyebrow tracker, item-bank concept labels, Top Hat and slides, and any narration for the new concept order.
+
+## Revision 4 (Nov 29, 2026, evening)
+
+Benjamin's Chapter 25 notes, applied:
+- Hook: Semmelweis likely died of the kind of infection his methods could have prevented (one sentence).
+- Big picture: "The key idea of this chapter is simply this..." Students' *understanding* will keep growing and should; even this book will need to improve. Concept 5's identity section and the synthesis now say the same.
+- A pass for AI-sounding phrasing across the chapter ("Go back to Semmelweis," "Now look at the doctors in Vienna," and about two dozen similar spots).
+- "About the aphorism" boxes are now the "Learn more" dropdowns used in Chapters 23–24 (Source / Meaning / Why it matters), in both draft chapters.
+- Concept 3 explains the two hyphenated terms (scholar-practitioner, disciple-scholar) and quotes Elder Maxwell (1994): "Though I have spoken of the disciple-scholar, in the end all the hyphenated words come off." Doctrine check flagged.
+- Concept 5's "voices worth following" box adds Benjamin under "Someone you can actually email." **Needs his email address:** the page shows [EMAIL ADDRESS].
+- Synthesis adds a short Semmelweis walk-through, one sentence per concept.
+
+Still open: caption styling across chapters (options given to Benjamin; not changed here).

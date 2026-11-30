@@ -171,9 +171,10 @@ There's also a way to get through the labors without being changed by them: the 
 - Line: "Teach ye diligently and my grace shall attend you." "Both are edified and rejoice together."
 - Attribution: Doctrine and Covenants 88:78; 50:22. Together, these passages frame teaching as diligent work sustained by grace, with both teacher and learner edified.
 
-▸ About the aphorism *(unchanged)*
-
-Doctrine and Covenants 88:77–78 commands its original audience to teach one another and promises that the teacher may be "instructed more perfectly." Doctrine and Covenants 50:17–22 discusses teaching and receiving by the Spirit of truth; verse 22 describes both participants as edified and rejoicing together. Read side by side, the passages join the duty to teach with reciprocal growth.
+▸ Aphorism learn more
+- **Source:** Doctrine and Covenants 88:77–78 and 50:17–22. In section 88, the Lord commands the Saints to teach one another and promises that they may be "instructed more perfectly." Section 50 describes teaching and receiving by the Spirit of truth, with both teacher and learner edified.
+- **Meaning:** Teaching is diligent work sustained by grace, and the teacher grows along with the learner.
+- **Why it matters:** Expect your teaching to change you, too. That growth is part of what teaching is for.
 
 ▸ Retrieval practice
 
@@ -266,6 +267,11 @@ Parker Palmer, who has written for decades about teacher identity, argues that g
 ▸ Key aphorism *(kept)*
 - Line: We teach who we are.
 - Attribution: Parker Palmer, *The Courage to Teach*, "The Heart of a Teacher" (1998). Palmer's exact phrase summarizes his argument about teaching from identity and integrity.
+
+▸ Aphorism learn more
+- **Source:** Parker J. Palmer, *The Courage to Teach* (1998), chapter 1, "The Heart of a Teacher."
+- **Meaning:** Good teaching grows out of the teacher's identity and integrity; technique alone can't replace them.
+- **Why it matters:** Students learn from who you are as well as from what you plan, so your character is part of your teaching.
 
 ### The return
 
