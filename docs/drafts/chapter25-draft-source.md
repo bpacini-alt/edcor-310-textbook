@@ -306,7 +306,7 @@ Your people don't all have to work in your building. These researchers, teachers
 - researchED: teacher-led conferences that bring researchers and teachers together.
 
 **Someone you can actually email**
-- Benjamin Pacini, one of this book's authors (yes, me): not a famous researcher and far from perfect, but I love this work. Email me your questions about the research at [EMAIL ADDRESS]. I'll answer in three months, three years, or three decades, as long as I'm still kicking.
+- Benjamin Pacini, one of this book's authors (yes, me): not a famous researcher and far from perfect, but I love this work. My email is one quick search away, so send me your questions about the research. I'll answer in three months, three years, or three decades, as long as I'm still kicking.
 
 Follow these voices the way a scholar-practitioner would. They don't always agree with each other, most of them lean toward cognitive science and explicit instruction (as this book does), and any of them can be wrong. Follow them for how they reason, not as authorities, and check their claims against the evidence.
 

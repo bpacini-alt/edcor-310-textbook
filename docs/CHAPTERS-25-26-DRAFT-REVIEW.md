@@ -76,7 +76,7 @@ Benjamin's Chapter 25 notes, applied:
 - A pass for AI-sounding phrasing across the chapter ("Go back to Semmelweis," "Now look at the doctors in Vienna," and about two dozen similar spots).
 - "About the aphorism" boxes are now the "Learn more" dropdowns used in Chapters 23–24 (Source / Meaning / Why it matters), in both draft chapters.
 - Concept 3 explains the two hyphenated terms (scholar-practitioner, disciple-scholar) and quotes Elder Maxwell (1994): "Though I have spoken of the disciple-scholar, in the end all the hyphenated words come off." Doctrine check flagged.
-- Concept 5's "voices worth following" box adds Benjamin under "Someone you can actually email." **Needs his email address:** the page shows [EMAIL ADDRESS].
+- Concept 5's "voices worth following" box adds Benjamin under "Someone you can actually email." Benjamin chose not to list an address; the line tells students his email is one quick search away.
 - Synthesis adds a short Semmelweis walk-through, one sentence per concept.
 
 Still open: caption styling across chapters (options given to Benjamin; not changed here).
