@@ -151,6 +151,12 @@ A good version should:
 **Status:** Record for later; approved in principle. Do not implement until a suitable window opens. Design the first version for EDCOR 310, while keeping the search/index architecture reusable for Econ 150 if it proves valuable.
 
 
+#### Medium-high — Reconcile the EDCOR 310 calendar with the online textbook
+
+Compare the Google Doc “EDCOR 310 calendar” against the online textbook website. Identify every calendar item that still needs to appear in the textbook, add and verify it in the appropriate place, then retire the Google Doc as a source of truth once the website is complete.
+
+**Status:** Planned.
+
 ### Priority 2 companion — AP Psychology as an EDCOR 310 rigor benchmark
 
 **Status:** Research and alignment first; secondary reference, not the EDCOR instructional blueprint.
