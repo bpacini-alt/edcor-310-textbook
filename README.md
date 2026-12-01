@@ -2,6 +2,8 @@
 
 Source files for the EDCOR 310 open textbook by Benjamin Pacini.
 
+The [shared textbook chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) covers both EDCOR 310 and Econ 150, including component checks, quality ratings, Precise Practice review, reading-level review, and human sign-off.
+
 ## Building the website
 
 The live site is the `site/` folder, served by Cloudflare at learning.benjaminpacini.com.
