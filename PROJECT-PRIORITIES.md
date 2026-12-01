@@ -151,6 +151,20 @@ A good version should:
 **Status:** Record for later; approved in principle. Do not implement until a suitable window opens. Design the first version for EDCOR 310, while keeping the search/index architecture reusable for Econ 150 if it proves valuable.
 
 
+#### Medium-high — Reconcile the EDCOR 310 calendar with the online textbook
+
+Compare the Google Doc “EDCOR 310 calendar” against the online textbook website. Give every student-facing item a clear home, verify it there, and then retire the Google Doc as a source of truth.
+
+**Initial scan (December 1, 2026):**
+
+- **Already represented online:** The Joy of Learning menu, including its reading guidance and all 13 weeks; the general textbook study strategies on “How to Get the Most Out of This Book.” After a final cross-check, remove the duplicate Joy of Learning tab from the calendar document.
+- **Reconcile and migrate:** Course-specific reading directions that are not covered by the general study page, and the 13-week Applied Readings schedule (Paper of the Week, 99 Studies, Bluey, and Therapy in a Nutshell), including its timing, instructions, links, and discussion prompts. The current published book source has no parallel weekly Applied Readings schedule.
+- **Open-response questions:** Move the 20 numbered prompts (1.1–4.5) to an appropriate reviewed home; they do not appear in the chapter pages. Item 3.4 has an original and a rough revised version, so choose the canonical prompt before publishing. Keep the four additional topic ideas (cognitive load, moral growth, ADHD Tier 1, and mental health/positive psychology) as candidates, not approved items.
+- **Faculty-facing material:** Find a private home for the course alignment calendar, unit descriptions and outcomes, and chapter study-guide map of major/minor topics and misconceptions. The textbook repository and site are public. The scan found faculty alignment and outcomes material, but no explicitly named accreditation framework; confirm whether that material is in another tab or file.
+- **Review before retiring:** The recorded-lecture list includes Spring 2025 notes and Canvas links; check what is still current before deciding what to archive or omit. Triage the day/image map and the loose planning notes at the end rather than migrating them automatically.
+
+**Status:** Planned; complete after destinations are chosen, migrated material is verified, and the Google Doc is retired.
+
 ### Priority 2 companion — AP Psychology as an EDCOR 310 rigor benchmark
 
 **Status:** Research and alignment first; secondary reference, not the EDCOR instructional blueprint.
