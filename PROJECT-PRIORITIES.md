@@ -151,6 +151,20 @@ A good version should:
 **Status:** Record for later; approved in principle. Do not implement until a suitable window opens. Design the first version for EDCOR 310, while keeping the search/index architecture reusable for Econ 150 if it proves valuable.
 
 
+#### Medium-high — Reconcile the EDCOR 310 calendar with the online textbook
+
+Compare the Google Doc “EDCOR 310 calendar” against the online textbook website. Give every student-facing item a clear home, verify it there, and then retire the Google Doc as a source of truth.
+
+**Initial scan (December 1, 2026):**
+
+- **Already represented online:** The Joy of Learning menu, including its reading guidance and all 13 weeks; the general textbook study strategies on “How to Get the Most Out of This Book.” After a final cross-check, remove the duplicate Joy of Learning tab from the calendar document.
+- **Reconcile and migrate:** Course-specific reading directions that are not covered by the general study page, and the 13-week Applied Readings schedule (Paper of the Week, 99 Studies, Bluey, and Therapy in a Nutshell), including its timing, instructions, links, and discussion prompts. The current published book source has no parallel weekly Applied Readings schedule.
+- **Open-response questions:** Move the 20 numbered prompts (1.1–4.5) to an appropriate reviewed home; they do not appear in the chapter pages. Item 3.4 has an original and a rough revised version, so choose the canonical prompt before publishing. Keep the four additional topic ideas (cognitive load, moral growth, ADHD Tier 1, and mental health/positive psychology) as candidates, not approved items.
+- **Faculty-facing material:** Find a private home for the course alignment calendar, unit descriptions and outcomes, and chapter study-guide map of major/minor topics and misconceptions. The textbook repository and site are public. The scan found faculty alignment and outcomes material, but no explicitly named accreditation framework; confirm whether that material is in another tab or file.
+- **Review before retiring:** The recorded-lecture list includes Spring 2025 notes and Canvas links; check what is still current before deciding what to archive or omit. Triage the day/image map and the loose planning notes at the end rather than migrating them automatically.
+
+**Status:** Planned; complete after destinations are chosen, migrated material is verified, and the Google Doc is retired.
+
 ### Priority 2 companion — AP Psychology as an EDCOR 310 rigor benchmark
 
 **Status:** Research and alignment first; secondary reference, not the EDCOR instructional blueprint.
@@ -423,6 +437,32 @@ Chapter 19 was rebuilt from Benjamin's draft in the Chapter 16–18 component se
 - **Retrieval practice in both chapters waits for the book-wide pass** (see the Chapters 17–18 item above).
 - **Audio skips the inside of collapsed boxes (both books).** The player reads only the title of a click-to-open box, then pauses. That now covers Chapter 19's strategy cards, as well as every Go Deeper and Common Misconception box in the books. Decide whether listeners should hear the inside of these boxes. If so, change the shared player (`audio/player/etb-audio.js`) in matching pull requests, not chapter by chapter.
 
+### EDCOR 310: Chapters 21–22 reorganization follow-ups (updated November 27, 2026)
+
+PR #182 (November 26) split the chapters into attention and executive function, then memory. PR #185 (November 27) reorganized them again, in the order of the learning process, as **How the Brain Learns, Part I** (Chapter 21) and **Part II** (Chapter 22). Executive function opens Part I as the CEO over the process and returns at the end of Part II.
+
+- **Chapter 21, Part I · Clear Their Path, but Make Them Climb:** 1 Executive Function (with the learning map), 2 Perception and Attention, 3 Working Memory and Cognitive Load, 4 Encoding.
+- **Chapter 22, Part II · Lend Them Your Systems:** 1 Long-Term Memory (chunking, fluency, forgetting), 2 Desirable Difficulties (retrieval, spacing, interleaving), 3 Metacognition, 4 Executive Dysfunction and ADHD, 5 Building and Supporting Executive Function (one evidence table for every support).
+
+Quizzes pair Chapters 21 and 22, so the moves between the two chapters don't change which quiz covers what. Still to do:
+
+- **Chapter 22 hook: done November 27, 2026.** Miller stays, now with his idea of chunks and a Rubik’s Cube paragraph that sets up long-term memory. The old “Four slots isn’t much room…” paragraph was cut because cognitive load now lives in Chapter 21.
+- **Course materials keyed to concept numbers:** Canvas item-bank concept labels and slides for both chapters.
+- **Aphorism bank (Econ 150 repository): recorded November 27, 2026 in [Econ #240](https://github.com/bpacini-alt/Econ-150-textbook/pull/240), pending merge.** Chapter 21 now holds "Clear their path, but make them climb." (Concept 3) and "Memory is the residue of thought." (Concept 4). Chapter 22 holds "The brain is not designed for thinking…" (Concept 3), "Kids do well if they can." (Concept 4), and "Lend them your systems until they can run their own." (Concept 5). "Practice until you are perfect…" is in Chapter 21, Concept 3, Principle 2.
+- **Cross-book anchor ledger (Econ 150 repository):** the selective-attention images stay in Chapter 21, Concept 2. Chapter 22's new anchor is the animated Rubik's Cube solve (`ch22-rubiks-cube-solve.gif`, with a still for reduced motion). Its generation prompt still needs to be recorded in `docs/chapter-anchors/ch22-rubiks-cube-solve.md`.
+- **Chapter 22 recorded audio** (`audio/ch22/`, a preview only, not live) was made from the old text. Regenerate it when narration reaches Chapter 22.
+- **Practice sort** (intrinsic vs. extraneous load) for Chapter 21, Concept 3, during the practice-items work.
+- **References:** the material that came from the old Chapter 22 (memory, cognitive load, encoding, desirable difficulties, metacognition) still has no reference entries in either chapter (see the references workstream above).
+
+### EDCOR 310: Chapters 25–26 revision follow-ups (recorded November 29, 2026)
+
+Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replaced Chapters 25 and 26 (PRs #199 and #201). The review notes and research log are in `docs/CHAPTERS-25-26-DRAFT-REVIEW.md` and `docs/CHAPTERS-25-26-RESEARCH-LOG.md`. Chapter 25 now has six concepts and Chapter 26 has four, so course materials built on the old concept lists need checking. Benjamin will handle these himself; they're recorded here because two of them live in repositories:
+
+- **Exam item banks.** Items and concept labels for Chapters 25–26 need checking against the new concepts. The bank tracker is in the private `practice-engines` repository.
+- **Top Hat reading-check quizzes.** Check any Chapter 25–26 quizzes against the new text (process: `docs/READING-CHECK-QUIZ-QTI-WORKFLOW.md`; tools in `quizzes/top-hat/`).
+- **Class slides.** Benjamin's Google Slides, outside the repositories.
+- **Still open in the chapters:** the doctrine checks flagged in the review notes (James 1:22, D&C 88:118, Elder Maxwell's "hyphenated words" quote, *Teaching in the Savior's Way*, Luke 22:32, D&C 88:78 and 50:22), the Learn More videos (Chapter 25's are all Hattie; one Chapter 26 video is about teacher expectations), and the references marked "confirm" in the review notes.
+
 ### EDCOR 310: Chapter 16 rewrite (recorded October 30, 2026)
 
 Benjamin and Claude rewrote Chapter 16 as **Agency and Self-Belief · What Actually Builds It?** (rev. 4, October 30), opening with the self-esteem movement, around six concepts: Self-Esteem, Determinism, Learned Helplessness, Attribution (which now includes feedback and praise), Efficacy Engineering, and Autonomy Support. It replaced the old Chapter 16 ("Agency vs. Determinism") on October 30, after Mayleigh's review.
@@ -587,7 +627,7 @@ A consistent opener image for each unit in both books (8 in all). Benjamin wants
 
 ### Found October 24, 2026
 
-1. **EDCOR 310: Add the forgetting curve (Benjamin asked October 24).** The book doesn't mention Ebbinghaus or the forgetting curve anywhere, though retrieval practice and spacing come up in nearly every chapter. The new course workbook's example Class Notes page is built around it, so students will meet it there first. Add it to Chapter 22 (Attention, Memory, and Cognitive Load): a short explanation, a simple figure showing memory falling quickly without review and the curve flattening with each review, and a sentence tying it to the workbook's warm-up and 48-hour check. Verify the claims against the original research and current replications before writing, since popular versions often overstate the exact percentages.
+1. **EDCOR 310: Add the forgetting curve (Benjamin asked October 24). Done November 22, 2026, in PR #160** (Chapter 22, Concept 4: explanation, figure, and the tie to the warm-up and 48-hour check; since the November 26 reorganization in PR #182 it sits in Concept 3, Retention and Transfer). The book doesn't mention Ebbinghaus or the forgetting curve anywhere, though retrieval practice and spacing come up in nearly every chapter. The new course workbook's example Class Notes page is built around it, so students will meet it there first. Add it to Chapter 22 (Attention, Memory, and Cognitive Load): a short explanation, a simple figure showing memory falling quickly without review and the curve flattening with each review, and a sentence tying it to the workbook's warm-up and 48-hour check. Verify the claims against the original research and current replications before writing, since popular versions often overstate the exact percentages.
 
 ### EDCOR 310: Supplemental essay, "The Intuitionist Approach to Education" (recorded October 24, 2026)
 

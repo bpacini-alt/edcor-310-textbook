@@ -9,6 +9,13 @@ This file is for every collaborator, human or AI (Claude, ChatGPT/Codex). Read i
 
 `PROJECT-PRIORITIES.md` is each book's own list of what it needs. The goal is that each book's file lists everything that book needs, not that the two files match. When an item applies to both books (the shared design and tools, decisions about the series, work planned for both), put it in both files, in matching pull requests. When it applies to only one book, put it only in that book's file. Expect the two files to differ more over time.
 
+
+## Chapter mental-anchor images
+
+For chapter-anchor work, read [the shared workflow](docs/CHAPTER-ANCHOR-WORKFLOW.md), the [current cross-book handoff](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/CHAPTER-ANCHOR-HANDOFF.md), and the [chapter ledger](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/CHAPTER-MENTAL-ANCHOR-TRACKER.md). They record Benjamin's approved visual styles, image-version decisions, GitHub filing direction, build/PR requirements, and the next work. Keep the shared workflow identical in both repositories.
+
+For this workflow, when the available tools cannot promote a draft and Benjamin has requested a mergeable PR, prepare and verify the branch before opening one ready-for-review PR. This is the chapter-anchor exception to early draft-claim timing here and in `REPOSITORY-HOUSEKEEPING.md`; avoid duplicate draft/final PRs.
+
 ## The short version
 
 1. Start from the current `main`. Check open pull requests and the last few merges for the same task.
@@ -66,6 +73,7 @@ The editor changes only page text. It keeps every style, script, and link the pa
   - **The token:** a fine-grained GitHub token limited to `textbook-feedback`, with Issues: Read and write. It expires yearly. To renew, regenerate it on GitHub and click **Rotate** on the secret in both Workers. If the button says "That didn't send," a missing or expired token is the first thing to check (the function answers `not_configured` when it has none).
 - **Joy reading menus:** `menus/build_menu.py`, `menus/joy-menu.css`, and `menus/joy-menu.js` are identical in both repositories and change in matching pull requests. Each repository keeps its own menu data (`menus/joy-of-learning.json` here in EDCOR 310, `menus/joy-of-econ.json` in Econ 150). See `menus/README.md`.
 - **Key aphorism boxes:** `aphorism/etb-aphorism.css` (the box styles) and `aphorism/check_aphorisms.py` (a warnings-only check each build runs) are identical in both repositories and change in matching pull requests. The builds copy the stylesheet into the published assets folder and link it from every page; chapters don't carry their own copies of the box styles. Every box is labeled **Key aphorism** (or **Key aphorisms** for an end-of-chapter list of several), and each recap line must match a card in the same chapter. Which lines are approved is recorded in the cross-book aphorism program in the Econ 150 repository (`docs/APHORISM-EDITORIAL-PROGRAM.md` and `docs/APHORISM-CANDIDATE-BANK.md`).
+- **Captions (EDCOR 310 only, for now):** `captions/etb-captions.css` is the one place to style image captions and source lines (stat-card and chart sources). The build copies it into the published assets folder and links it from every page. Chapters don't set their own caption styles, and figcaptions carry no inline `style`. Econ 150 doesn't use it yet; if it adopts it, keep the two copies identical and change them in matching pull requests.
 - **Front pages:** `frontmatter/frontmatter.py` draws both books' cover, contents, and About pages from one design. Both repositories carry identical copies; change it in matching pull requests. Each book passes its own titles, chapters, and colors from its build script (EDCOR 310: `build/build_site.py`; Econ 150: `build/build_front.py`). Never edit the generated pages by hand.
 - **Covers:** the full-size EdTechBooks cover is archived at `etb-live/cover.png`. The web version, cleaned up for the new site, is `build/cover-web.png`.
 

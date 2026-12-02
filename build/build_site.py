@@ -298,6 +298,7 @@ def wrap_chapter_page(title, fragment, nav="", source_path=""):
 <link rel="stylesheet" href="/assets/etb-audio.css">
 <link rel="stylesheet" href="/assets/page-rating.css">
 <link rel="stylesheet" href="/assets/etb-aphorism.css">
+<link rel="stylesheet" href="/assets/etb-captions.css">
 <style>
 html {{ background: #f6f7f9; }}
 body {{ margin: 0; }}
@@ -341,7 +342,8 @@ body {{ margin: 0; }}
 # not in manifest.json, so they stay out of the contents and the Previous / Next sequence.
 # Share the link directly. When a draft is approved, it replaces its chapter's file and
 # its entry here is removed.
-DRAFTS = {}
+DRAFTS = {
+}
 
 DRAFT_BANNER = """<div style="background:#fff8e6;border-bottom:1px solid #e8c96a;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;color:#5a3d00;">
   <div style="max-width:740px;margin:0 auto;padding:.6rem 1rem;"><strong>Draft for review.</strong> This version is not yet part of the book. <a href="/{current}" style="color:#7a5000;">See the current chapter</a>.</div>
@@ -381,6 +383,8 @@ def publish_chapters():
     (OUT / "assets" / "page-rating.css").write_text((ROOT / "feedback" / "page-rating.css").read_text(), encoding="utf-8")
     # Key aphorism boxes; aphorism/etb-aphorism.css is the one place to style them (shared with Econ 150).
     (OUT / "assets" / "etb-aphorism.css").write_text((ROOT / "aphorism" / "etb-aphorism.css").read_text(), encoding="utf-8")
+    # Image captions and source lines; captions/etb-captions.css is the one place to style them.
+    (OUT / "assets" / "etb-captions.css").write_text((ROOT / "captions" / "etb-captions.css").read_text(), encoding="utf-8")
     # The chapters' images, copied from EdTechBooks into etb-live/images/ so the site doesn't depend on it.
     if (SRC / "images").is_dir():
         shutil.copytree(SRC / "images", OUT / "images", dirs_exist_ok=True)
