@@ -61,7 +61,7 @@ The first full draft ran about 7,650 student-facing words. These merges bring it
 
 **Cut or significantly reframed (please check)**
 - **No concepts, examples, studies, figures, boxes, retrieval questions, or videos are cut.**
-- **Vocabulary:** The **System 1 / System 2** pill now starts with a definition ("Names for the two ways of thinking…") so its first sentence works as the tooltip; the Stanovich and West credit follows it. **Elephant and Rider** moves from the "Also know" pills to a Tier 1 card. It's one of the book's five recurring frameworks, introduced here. **Cognitive Bias** is a new card. That makes 6 cards and 7 pills (14 terms in all), which is a lot for one chapter. See flags.
+- **Vocabulary:** The **System 1 / System 2** pill now starts with a definition ("Names for the two ways of thinking…") so its first sentence works as the tooltip; the Stanovich and West credit follows it. **Elephant and Rider** moves from the "Also know" pills to a Tier 1 card. It's one of the book's five recurring frameworks, introduced here. **Cognitive Bias** is a new card. That makes 6 cards and 8 pills (14 terms in all), which is a lot for one chapter. See flags.
 - **Voice:** most em dashes and "not X. It is Y." lines cut. "Crucially," "genuinely," "catastrophically," and stacked restatements trimmed. The paragraph that repeated "You do not experience a gap. You do not see the seam. There is no gaping hole…" is down to one statement of the point.
 - **Primary song:** "children's hymn" → "Primary song" (it's in the *Children's Songbook*). Pacini's #208 already removed the unsourced "82 percent."
 - **Title card:** "Unit 1 · Intro to Psychology" → "Unit 1 · Introduction to Psychology."
@@ -69,7 +69,7 @@ The first full draft ran about 7,650 student-facing words. These merges bring it
 **Flags**
 - **Nietzsche line** ("those who worshipped the question mark as though it were God"). I couldn't confirm this wording in a published translation, so it's now a paraphrase with no quotation marks. If you have the source, the quote can go back.
 - **Gospel callout:** Alma 38:12 is checked word for word against the Gospel Library. The two short Mosiah 3:19 phrases ("yields to the enticings of the Holy Spirit," "becometh a saint through the atonement of Christ the Lord") should get one more look against the Gospel Library before publishing. The point that a bridle directs strength rather than destroying it is the plain meaning of the word, not a doctrinal claim. Your call whether it reads that way.
-- **Tier load:** 6 cards plus 7 pills. Candidates to drop from the pills to Tier 2: *Confabulation* and *Reactance* (both are explained in the text with an example).
+- **Tier load:** 6 cards plus 8 pills. Candidates to drop from the pills to Tier 2: *Confabulation* and *Reactance* (both are explained in the text with an example).
 - **Box stacking in Concept 2:** resolved by merging the Planck box into the misconception box (see Tightening pass).
 - **[POINTER? Ch. 3, Hume's guillotine]** in the classroom list: #208's forward pointer is kept as is.
 - **Not added:** a leadership scenario, a Key aphorism box (strongest candidates: "Confidence is a feeling, not a fact." and "The solution is not a weaker elephant. It is a better-trained one."), or first-person stories from me. All can come later.
