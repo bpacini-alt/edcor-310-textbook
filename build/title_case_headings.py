@@ -12,8 +12,10 @@ left as they are, and so are single lowercase letters used as symbols (Cohen's d
 Only capitalization changes: the words, tags, and attributes stay exactly as they were.
 
 Usage, from the repository root:
-    python3 build/title_case_headings.py --check etb-live/*.html   # list headings to fix
-    python3 build/title_case_headings.py etb-live/*.html           # fix them in place
+    python3 build/title_case_headings.py --check   # list headings to fix
+    python3 build/title_case_headings.py           # fix them in place
+With no file names it works on the pages listed in etb-live/manifest.json (the book's own
+pages, never the generated ones). File names can also be given.
 
 Both textbook repositories carry identical copies of this file.
 """
@@ -106,6 +108,10 @@ def fix_page(text):
 def main(args):
     check = "--check" in args
     files = [a for a in args if a != "--check"]
+    if not files:
+        import json
+        m = json.load(open("etb-live/manifest.json", encoding="utf-8"))
+        files = ["etb-live/" + c["file"] for c in (m["chapters"] if isinstance(m, dict) else m)]
     total = 0
     for path in files:
         text = open(path, encoding="utf-8").read()
