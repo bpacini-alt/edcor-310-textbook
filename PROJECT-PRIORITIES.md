@@ -183,6 +183,14 @@ Current working direction: explore student-choice practice with optional test-ou
 
 The immediate goal is not to standardize every chapter. It is to learn from a few careful pilots, then decide what deserves to scale.
 
+### Priority 2 companion — Retrieval practice and misconception cards (both books, decided December 5, 2026)
+
+**Benjamin's decision:** replaces the November 9 draft ("Standard retrieval practice"). The full standard, with examples and the research behind it, is in the [retrieval and misconception standard](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/RETRIEVAL-AND-MISCONCEPTION-STANDARD.md). Per-chapter status is in the [master chapter tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md#retrieval-boxes-and-misconception-cards).
+
+1. **Fold the Retrieval Practice boxes into the chapter practice.** A chapter's boxes come off the page only when its Tier 1 practice includes deliberate retrieval, where students come up with the answer before they see it. Matching and recognition alone aren't enough. A way for students to produce or type answers still has to be developed in the practice engine.
+2. **Rebuild the misconception boxes as cards:** **Fact** (blue) beside **Common mistake** (red), then **Why it's wrong** and a **Rule of thumb** underneath. Always open, about 60–90 words, at most one per concept. The order follows *The Debunking Handbook 2020*.
+3. **Roll out chapter by chapter, as chapters are revised.** Learning Chapter 1 is first. Decide about the rest of both books once the approach has proven itself.
+
 ### Priority 2 — Make every chapter practice-rich
 
 Over time, make chapters more active and practice-rich through retrieval, explanation, application, feedback, and transfer. The exact design remains an open question; see the [Precise Practice design notebook](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/PRECISE-PRACTICE-DESIGN.md) for deliberate brainstorming and prototype ideas.
@@ -425,7 +433,7 @@ The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These 
 - **Record for later.** Chapter 18's interdependence advice leans on Robbers Cave and the contact research. Classroom evidence on the jigsaw method could strengthen it.
 - **Worth Remembering line needs approval.** Benjamin isn't sure one of the Chapter 17–18 aphorisms has enough power yet. He will say which one.
 - **Chapter 17 recap line.** The end-of-chapter recap still reads "Sometimes. Examine it, then keep the good ones on purpose." The same line in Concept 1 now uses Benjamin's newer wording. Decide whether the recap should match.
-- **Retrieval practice.** The current boxes are mostly quick application checks, so they aren't true retrieval. Standardize retrieval practice to prompts like "What is the word for…" or "Explain in your own words the meaning of…". Quick checks are useful too; they serve a different purpose. Decide whether this applies only to Chapters 17–18 or to the whole book.
+- **Retrieval practice.** Settled for both books on December 5, 2026. See "Retrieval practice and misconception cards" above.
 - **Add practice.** Chapters 17 and 18 still need practice.
 - **Two phrasing issues in Chapter 18.** Benjamin has two minor wording fixes to come back to. He will say which.
 
@@ -511,6 +519,8 @@ Benjamin and Claude rewrote Chapter 16 as **Agency and Self-Belief · What Actua
 **Priority:** Medium. It matters for students who study by listening, but the wording and timing are a design decision, and the change has to land in both books at once.
 
 **Status:** On hold (October 29, 2026). Benjamin likes the direction but wants to think the change through before approving the wording and pause lengths.
+
+**Update (December 5, 2026):** Retrieval Practice boxes are being folded into the chapter practice as chapters are revised (see "Retrieval practice and misconception cards" above), so this item will mostly apply to Quick Checks. The new misconception cards are always open; the player should read them in full.
 
 ### Both books: Pop-up definitions can't be opened by tap or keyboard (recorded October 30, 2026)
 
