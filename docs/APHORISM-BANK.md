@@ -4,6 +4,31 @@ Aphorisms are load-bearing sentences: they compress a chapter’s central insigh
 
 > **November 15, 2026:** the label is now **Key aphorism** (or **Key aphorisms** for a recap list), book-wide. Box styles live in `aphorism/etb-aphorism.css`; see AGENTS.md. The cross-book aphorism program and 52-chapter tracker in the Econ 150 repository (`docs/APHORISM-EDITORIAL-PROGRAM.md`, `docs/APHORISM-CANDIDATE-BANK.md`) is the official record; this file will be folded into it once Econ 150 pull request #178 is settled.
 
+## Learning 24 — Packer moves from card to quotation, November 28, 2026
+
+With the Chapter 24 revision in [Learning #194](https://github.com/bpacini-alt/edcor-310-textbook/pull/194), the chapter keeps two cards: “Good differentiated teaching starts with good teaching.” (Concept 1, Tier 1) and Hattie and Yates’s “We are all visual learners.” (Concept 3, learning styles). Packer’s “The superb teacher also studies the students—studies them seriously and intently” stays in the chapter as a quotation in Concept 4’s “Know the student, not just the file,” not as a card. The recap keeps the id `aph-learning24-recap` and lists the two cards.
+
+## Learning 23 — Boring card reworded as a paraphrase, November 28, 2026
+
+Benjamin replaced the Boring excerpt with his own plain-language paraphrase: “Intelligence is whatever intelligence tests are testing.” The card's sub-line labels it as paraphrased from Edwin G. Boring, “Intelligence as the Tests Test It” (1923), p. 35, and its Learn more toggle quotes Boring's full sentence, including “until further scientific observation allows us to extend the definition.” The card keeps the id `aph-learning23-boring`, opens Concept 1 (“The case for g”), and Hawking stays in Concept 2. It went live with the Chapter 23 revision in [Learning #194](https://github.com/bpacini-alt/edcor-310-textbook/pull/194).
+
+## Additional approvals — Boring and Boser/McDaniels, November 22, 2026
+
+Benjamin explicitly requested these two additions. Both exact excerpts were checked against the original works and are implemented in the existing [Learning #171](https://github.com/bpacini-alt/edcor-310-textbook/pull/171), which now covers Chapters 23 and 25. [Econ #216](https://github.com/bpacini-alt/Econ-150-textbook/pull/216) updates the cross-book approval and coverage records. All new cards remain pending merge.
+
+- **Chapter 23 — Boring:** [card and explanation](../etb-live/chapter23.html#aph-learning23-boring). Source: Edwin G. Boring, “Intelligence as the Tests Test It,” *The New Republic* 36 (1923), 35–37, p. 35 ([original essay, reproduced by Brock University’s Mead Project](https://brocku.ca/MeadProject/sup/Boring_1923.html)). The selected words are a continuous excerpt, capitalized and punctuated as a standalone card. The source continues by allowing further scientific observation to extend the definition. Explain this as an operational starting point, with validity and the broader construct requiring evidence; do not turn it into a dismissal of psychometrics or adopt the essay’s outdated developmental claims. Placement: Concept 1, after the first paragraph; About the Aphorism after the later teacher-implication paragraphs. Hawking remains unchanged in Concept 4.
+- **Chapter 25 — Boser and McDaniels:** [card and explanation](../etb-live/chapter25.html#aph-learning25-research-practice). Source: Ulrich Boser and Abel McDaniels, *Addressing the Gap Between Education Research and Practice: The Need for State Education Capacity Centers*, Center for American Progress, June 20, 2018, p. 1 ([original report, ERIC mirror](https://files.eric.ed.gov/fulltext/ED592773.pdf)). The selected line is the report’s exact opening sentence. Its argument concerns collaboration and practical capacity to use research; it is not a claim that research is useless or an endorsement here of every policy proposal in the report. Placement: end of Concept 1’s structural explanation; About the Aphorism after Concept 2’s broker-role note. Feynman remains unchanged in Concept 6.
+
+Each chapter now has two selected cards and a matching two-line recap after its synthesis: Boring / Hawking in 23, Boser–McDaniels / Feynman in 25. This fills the two-card selection target for both chapters, without claiming a full chapter audit. Learning 26 still needs a companion to Palmer.
+
+## Learning 23 approved placement — November 22, 2026
+
+Benjamin approved Hawking's IQ-boasting remark for Chapter 23, after reviewing the exact wording and source. Use the shared Key aphorism card after the score-interpretation discussion, then a separate About the Aphorism explanation of the interview and the limits of the joke. Source: Deborah Solomon's December 12, 2004 *New York Times Magazine* interview ([original](https://www.nytimes.com/2004/12/12/magazine/12QUESTIONS.html); [contemporaneous excerpt used for verification](https://3quarksdaily.com/3quarksdaily/2004/12/questions_for_s.html)). The original NYT page was not directly accessible. The companion Econ PR records Chamberlin's Chapter 23 approval and the cross-book coverage. The first card is placed after Concept 4’s opening definition and measurement limits, outside the body-text container so it retains the shared typography. Its separate About the Aphorism accordion follows the “Holding the data honestly” note. [Learning #171](https://github.com/bpacini-alt/edcor-310-textbook/pull/171) includes source and regenerated HTML, pending merge; the companion [Econ #216](https://github.com/bpacini-alt/Econ-150-textbook/pull/216) refreshes cross-book coverage. The subsequent Boring approval above fills the second Learning 23 slot, and the matching pair recap is now included.
+
+## Learning 25 placement pass — November 22, 2026
+
+Benjamin approved Richard Feynman's “The first principle is that you must not fool yourself—and you are the easiest person to fool.” for Chapter 25's discussion of resistance to evidence. Source: [“Cargo Cult Science,” Caltech commencement address (1974)](https://calteches.library.caltech.edu/51/2/CargoCult.htm). The paired Econ placement PR records the cross-book selections. The card is placed after the Soft-Adjust explanation in Concept 6, with a separate source/context accordion after the following discussion. Source and generated HTML are included in [Learning #170](https://github.com/bpacini-alt/edcor-310-textbook/pull/170), pending merge. This was the chapter’s first card; the subsequent Boser–McDaniels addition in #171 fills its second slot and adds the matching pair recap. The existing Semmelweis anchor from merged #169 is preserved. The canonical [cross-book coverage tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/APHORISM-COVERAGE-TRACKER.md) records the 20–26 status alongside [Econ #215](https://github.com/bpacini-alt/Econ-150-textbook/pull/215).
+
 ## Working rule
 
 Aim for one or two well-fitting aphorisms per chapter, with three as the maximum. Count existing aphorisms first; do not force additions to meet a quota. Add one only when it:
@@ -19,7 +44,7 @@ When a good aphorism does not fit the current chapter, keep it here with a note 
 
 - Put each aphorism card inside the chapter prose, after students have encountered the idea it condenses. Do not place one in a title card or at the beginning of a chapter before the relevant explanation.
 - Use the live Chapter 11 card structure: a label, one aphorism line, and a short explanatory subtext. For this placement pass, use **Key aphorism** as the label.
-- When a source, fuller meaning, or qualification needs more room, use a separate collapsed **About the Aphorism** accordion farther along in the relevant prose. Keep it nearby, but do not stack it directly with the aphorism card.
+- When a source, fuller meaning, or qualification needs more room, put it in a collapsed **Learn more** toggle inside the card, as its last child: `<details class="etb-aphorism-more" id="aph-…-about" data-narrate="skip"><summary>Learn more</summary><div class="etb-aphorism-more-body"><p>…</p></div></details>`. Benjamin adopted this on November 27, 2026, replacing the separate **About the Aphorism** accordion so the context can't drift away from its line. Chapters that still have separate boxes keep them until the chapter is next revised; convert them then, not in a sweep. The full rule is in the Econ 150 repository's `docs/APHORISM-EDITORIAL-PROGRAM.md`.
 
 ## Current Chapter 11 aphorisms
 
@@ -72,6 +97,26 @@ Benjamin approved two for EDCOR 20, both labeled “Key aphorism” and listed t
 - **Concept 5, after “Hand responsibility back as students grow”:** “The greatest sign of success for a teacher … is to be able to say, ‘The children are now working as if I did not exist.’” A direct quotation from Maria Montessori, *The Absorbent Mind* (1949), chapter 27 (Claremont translation).
 
 Unselected Chapter 20 candidates, **To Review**: “Control leads to compliance; autonomy leads to engagement.” (Daniel Pink, *Drive*, 2009, p. 108; Concept 4), “Don't motivate students. Create the conditions where they motivate themselves.” (adapted from Edward Deci; Concept 1), “Teach it, don't preach it.” (title of Canning & Harackiewicz, 2015; Concept 5), “Interest often follows skill.” (Concept 2), and “Behaviorism builds the house. Intrinsic motivation makes students want to live in it.” (synthesis).
+
+## Approved for Chapters 21 and 22 — November 19, 2026
+
+Benjamin approved these with Mayleigh’s Chapter 21 revision (issue #141) and the Chapter 22 update, merged in pull request #150. Each is labeled “Key aphorism,” and each chapter lists its pair in the recap after the synthesis.
+
+**EDCOR 21, Executive Function & ADHD**
+
+- **Concept 1, after the development table:** “Kids do well if they can.” Ross Greene, *Lost at School* (2008), title of Chapter 2. It was To Review for catchiness; Benjamin chose it once it sat beside the chapter’s “can’t or won’t?” question. An About the Aphorism box says the book borrows Greene’s starting assumption, not his case for replacing rewards and consequences, because the chapter’s strongest evidence (point systems, the Daily Report Card) is behavioral.
+- **Concept 4, after self-monitoring:** “Lend them your systems until they can run their own.” Original to the book, from Mayleigh’s draft. No About box (Benjamin cut it as thin).
+- **Not a card:** “Can’t or won’t?” stays the chapter’s running question in the prose (hook, big picture, Concept 1, closing). Mayleigh’s card version, “Before you decide what to do, ask: can’t, or won’t?”, was not used.
+
+**EDCOR 22, Attention, Memory & Cognitive Load**
+
+- **Concept 4 opener:** “The brain is not designed for thinking. It’s designed to save you from having to think.” Daniel Willingham, *Why Don’t Students Like School?* (2009), exact book wording (his 2009 *American Educator* article title says “mind”). Replaces the old paraphrase “the brain, given the choice, prefers not to think hard,” followed by a short applying paragraph.
+- **Concept 4, next:** “Memory is the residue of thought.” Willingham. The existing prose occurrence became the card, so the line is not repeated. An About the Aphorism box cites his *American Educator* column “What Will Improve a Student’s Memory?” (Winter 2008–2009) and notes the limit: retrieval, spacing, and prior knowledge also shape what lasts.
+- **In the text only, not cards:**
+  - “Practice until you are perfect and you will be perfect only briefly.” Willingham, “Practice Makes Perfect—But Only If You Practice beyond the Point of Perfection,” *American Educator*, Spring 2004 (source verified). It sits in the Spaced Practice section. Chapter 11’s spiral curriculum section was considered and declined; use the line in one chapter only.
+  - “Feeling familiar isn’t the same as knowing it.” Benjamin’s idea, tightened from “Learning doesn’t feel like familiarity; it feels like work.” “Feels like work” was dropped because it can read as “harder is always better,” which conflicts with the chapter’s cognitive load section. It sits in Concept 4 after the rereading sentence.
+
+Unselected Chapter 21 candidates, **To Review**: “A behavior is a clue, not a diagnosis.”, “Look for the missing skill before blaming the will.”, and “A student who can’t plan may need a plan, not another warning.” Benjamin likes “Nets are greater than poles” and “Routines eat willpower for breakfast” but wants them in other chapters. The Willingham deferral below (“Your brain avoids thinking…”) is now covered in Chapter 22 by Willingham’s exact line; keep the deferred wording only if another chapter needs a teacher-facing version.
 
 ## Deferred candidates
 

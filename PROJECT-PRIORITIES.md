@@ -151,6 +151,20 @@ A good version should:
 **Status:** Record for later; approved in principle. Do not implement until a suitable window opens. Design the first version for EDCOR 310, while keeping the search/index architecture reusable for Econ 150 if it proves valuable.
 
 
+#### Medium-high — Reconcile the EDCOR 310 calendar with the online textbook
+
+Compare the Google Doc “EDCOR 310 calendar” against the online textbook website. Give every student-facing item a clear home, verify it there, and then retire the Google Doc as a source of truth.
+
+**Initial scan (December 1, 2026):**
+
+- **Already represented online:** The Joy of Learning menu, including its reading guidance and all 13 weeks; the general textbook study strategies on “How to Get the Most Out of This Book.” After a final cross-check, remove the duplicate Joy of Learning tab from the calendar document.
+- **Reconcile and migrate:** Course-specific reading directions that are not covered by the general study page, and the 13-week Applied Readings schedule (Paper of the Week, 99 Studies, Bluey, and Therapy in a Nutshell), including its timing, instructions, links, and discussion prompts. The current published book source has no parallel weekly Applied Readings schedule.
+- **Open-response questions:** Move the 20 numbered prompts (1.1–4.5) to an appropriate reviewed home; they do not appear in the chapter pages. Item 3.4 has an original and a rough revised version, so choose the canonical prompt before publishing. Keep the four additional topic ideas (cognitive load, moral growth, ADHD Tier 1, and mental health/positive psychology) as candidates, not approved items.
+- **Faculty-facing material:** Find a private home for the course alignment calendar, unit descriptions and outcomes, and chapter study-guide map of major/minor topics and misconceptions. The textbook repository and site are public. The scan found faculty alignment and outcomes material, but no explicitly named accreditation framework; confirm whether that material is in another tab or file.
+- **Review before retiring:** The recorded-lecture list includes Spring 2025 notes and Canvas links; check what is still current before deciding what to archive or omit. Triage the day/image map and the loose planning notes at the end rather than migrating them automatically.
+
+**Status:** Planned; complete after destinations are chosen, migrated material is verified, and the Google Doc is retired.
+
 ### Priority 2 companion — AP Psychology as an EDCOR 310 rigor benchmark
 
 **Status:** Research and alignment first; secondary reference, not the EDCOR instructional blueprint.
@@ -168,6 +182,14 @@ Treat practice design as a high-impact but still exploratory workstream. Keep th
 Current working direction: explore student-choice practice with optional test-out, concept-level Tier 1/Tier 2/Tier 3 possibilities, and distinct Econ/EDCOR applications. Leave the Econ 15 Tayleigh pilot and Econ 16 Benjamin pilot untouched while they are being tested.
 
 The immediate goal is not to standardize every chapter. It is to learn from a few careful pilots, then decide what deserves to scale.
+
+### Priority 2 companion — Retrieval practice and misconception cards (both books, decided December 5, 2026)
+
+**Benjamin's decision:** replaces the November 9 draft ("Standard retrieval practice"). The full standard, with examples and the research behind it, is in the [retrieval and misconception standard](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/RETRIEVAL-AND-MISCONCEPTION-STANDARD.md). Per-chapter status is in the [master chapter tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md#retrieval-boxes-and-misconception-cards).
+
+1. **Fold the Retrieval Practice boxes into the chapter practice.** A chapter's boxes come off the page only when its Tier 1 practice includes deliberate retrieval, where students come up with the answer before they see it. Matching and recognition alone aren't enough. A way for students to produce or type answers still has to be developed in the practice engine.
+2. **Rebuild the misconception boxes as cards:** **Fact** (blue) beside **Common mistake** (red), then **Why it's wrong** and a **Rule of thumb** underneath. Always open, about 60–90 words, at most one per concept. The order follows *The Debunking Handbook 2020*.
+3. **Roll out chapter by chapter, as chapters are revised.** Learning Chapter 1 is first. Decide about the rest of both books once the approach has proven itself.
 
 ### Priority 2 — Make every chapter practice-rich
 
@@ -411,7 +433,7 @@ The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These 
 - **Record for later.** Chapter 18's interdependence advice leans on Robbers Cave and the contact research. Classroom evidence on the jigsaw method could strengthen it.
 - **Worth Remembering line needs approval.** Benjamin isn't sure one of the Chapter 17–18 aphorisms has enough power yet. He will say which one.
 - **Chapter 17 recap line.** The end-of-chapter recap still reads "Sometimes. Examine it, then keep the good ones on purpose." The same line in Concept 1 now uses Benjamin's newer wording. Decide whether the recap should match.
-- **Retrieval practice.** The current boxes are mostly quick application checks, so they aren't true retrieval. Standardize retrieval practice to prompts like "What is the word for…" or "Explain in your own words the meaning of…". Quick checks are useful too; they serve a different purpose. Decide whether this applies only to Chapters 17–18 or to the whole book.
+- **Retrieval practice.** Settled for both books on December 5, 2026. See "Retrieval practice and misconception cards" above.
 - **Add practice.** Chapters 17 and 18 still need practice.
 - **Two phrasing issues in Chapter 18.** Benjamin has two minor wording fixes to come back to. He will say which.
 
@@ -422,6 +444,32 @@ Chapter 19 was rebuilt from Benjamin's draft in the Chapter 16–18 component se
 - **Chapter 20 rebuilt from Mayleigh's draft (pull request for Chapter 20, November 15).** The drawing study, the overjustification card, and the running-prizes question are back in Chapter 20; "Drive Theory" is gone; the candle problem reports the full result. Open decisions are listed in that pull request: concept titles, the second aphorism, where the Christofferson passage sits, and the first Learn More video.
 - **Retrieval practice in both chapters waits for the book-wide pass** (see the Chapters 17–18 item above).
 - **Audio skips the inside of collapsed boxes (both books).** The player reads only the title of a click-to-open box, then pauses. That now covers Chapter 19's strategy cards, as well as every Go Deeper and Common Misconception box in the books. Decide whether listeners should hear the inside of these boxes. If so, change the shared player (`audio/player/etb-audio.js`) in matching pull requests, not chapter by chapter.
+
+### EDCOR 310: Chapters 21–22 reorganization follow-ups (updated November 27, 2026)
+
+PR #182 (November 26) split the chapters into attention and executive function, then memory. PR #185 (November 27) reorganized them again, in the order of the learning process, as **How the Brain Learns, Part I** (Chapter 21) and **Part II** (Chapter 22). Executive function opens Part I as the CEO over the process and returns at the end of Part II.
+
+- **Chapter 21, Part I · Clear Their Path, but Make Them Climb:** 1 Executive Function (with the learning map), 2 Perception and Attention, 3 Working Memory and Cognitive Load, 4 Encoding.
+- **Chapter 22, Part II · Lend Them Your Systems:** 1 Long-Term Memory (chunking, fluency, forgetting), 2 Desirable Difficulties (retrieval, spacing, interleaving), 3 Metacognition, 4 Executive Dysfunction and ADHD, 5 Building and Supporting Executive Function (one evidence table for every support).
+
+Quizzes pair Chapters 21 and 22, so the moves between the two chapters don't change which quiz covers what. Still to do:
+
+- **Chapter 22 hook: done November 27, 2026.** Miller stays, now with his idea of chunks and a Rubik’s Cube paragraph that sets up long-term memory. The old “Four slots isn’t much room…” paragraph was cut because cognitive load now lives in Chapter 21.
+- **Course materials keyed to concept numbers:** Canvas item-bank concept labels and slides for both chapters.
+- **Aphorism bank (Econ 150 repository): recorded November 27, 2026 in [Econ #240](https://github.com/bpacini-alt/Econ-150-textbook/pull/240), pending merge.** Chapter 21 now holds "Clear their path, but make them climb." (Concept 3) and "Memory is the residue of thought." (Concept 4). Chapter 22 holds "The brain is not designed for thinking…" (Concept 3), "Kids do well if they can." (Concept 4), and "Lend them your systems until they can run their own." (Concept 5). "Practice until you are perfect…" is in Chapter 21, Concept 3, Principle 2.
+- **Cross-book anchor ledger (Econ 150 repository):** the selective-attention images stay in Chapter 21, Concept 2. Chapter 22's new anchor is the animated Rubik's Cube solve (`ch22-rubiks-cube-solve.gif`, with a still for reduced motion). Its generation prompt still needs to be recorded in `docs/chapter-anchors/ch22-rubiks-cube-solve.md`.
+- **Chapter 22 recorded audio** (`audio/ch22/`, a preview only, not live) was made from the old text. Regenerate it when narration reaches Chapter 22.
+- **Practice sort** (intrinsic vs. extraneous load) for Chapter 21, Concept 3, during the practice-items work.
+- **References:** the material that came from the old Chapter 22 (memory, cognitive load, encoding, desirable difficulties, metacognition) still has no reference entries in either chapter (see the references workstream above).
+
+### EDCOR 310: Chapters 25–26 revision follow-ups (recorded November 29, 2026)
+
+Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replaced Chapters 25 and 26 (PRs #199 and #201). The review notes and research log are in `docs/CHAPTERS-25-26-DRAFT-REVIEW.md` and `docs/CHAPTERS-25-26-RESEARCH-LOG.md`. Chapter 25 now has six concepts and Chapter 26 has four, so course materials built on the old concept lists need checking. Benjamin will handle these himself; they're recorded here because two of them live in repositories:
+
+- **Exam item banks.** Items and concept labels for Chapters 25–26 need checking against the new concepts. The bank tracker is in the private `practice-engines` repository.
+- **Top Hat reading-check quizzes.** Check any Chapter 25–26 quizzes against the new text (process: `docs/READING-CHECK-QUIZ-QTI-WORKFLOW.md`; tools in `quizzes/top-hat/`).
+- **Class slides.** Benjamin's Google Slides, outside the repositories.
+- **Still open in the chapters:** the doctrine checks flagged in the review notes (James 1:22, D&C 88:118, Elder Maxwell's "hyphenated words" quote, *Teaching in the Savior's Way*, Luke 22:32, D&C 88:78 and 50:22), the Learn More videos (Chapter 25's are all Hattie; one Chapter 26 video is about teacher expectations), and the references marked "confirm" in the review notes.
 
 ### EDCOR 310: Chapter 16 rewrite (recorded October 30, 2026)
 
@@ -472,6 +520,8 @@ Benjamin and Claude rewrote Chapter 16 as **Agency and Self-Belief · What Actua
 
 **Status:** On hold (October 29, 2026). Benjamin likes the direction but wants to think the change through before approving the wording and pause lengths.
 
+**Update (December 5, 2026):** Retrieval Practice boxes are being folded into the chapter practice as chapters are revised (see "Retrieval practice and misconception cards" above), so this item will mostly apply to Quick Checks. The new misconception cards are always open; the player should read them in full.
+
 ### Both books: Pop-up definitions can't be opened by tap or keyboard (recorded October 30, 2026)
 
 **The problem:** the dotted-underlined terms in chapter text (`data-tip`) show their definition only when a mouse hovers over them.
@@ -502,9 +552,9 @@ The original numbering is retained for traceability. Completed migration items a
 10. **Renew the report button's GitHub token (Benjamin), by October 2027.** See "Report a problem button" in `AGENTS.md`.
 11. **One image rule for each whole book.** An image with no width limit spills past the text column and gets cut off, worst on phones. EDCOR 310 Chapter 2 and Econ 150 Chapter 1 now carry their own fix (`:where(.etb) img{max-width:100%;height:auto}` at the start of the chapter's styles), but an image added to any other chapter will have the same problem. Move the rule into each book's page wrapper: `wrap_chapter_page()` in EDCOR 310's `build/build_site.py`, and the page header in Econ 150's `build/wrap_pages.py`. The Econ 150 change rewrites every chapter's header, so rerun the script and commit all the pages. Then remove the two per-chapter copies and check a few chapters with images at phone width.
 12. **Small content fixes.**
-    - **EDCOR 310 Chapter 7:** the title card reads "Chapter 7~ 55 min read." The other chapters put the chapter number and the time in separate `<span>`s, which shows them as two items. Give Chapter 7 the same markup.
+    - ~~**EDCOR 310 Chapter 7:** the title card ran the chapter number and the time together.~~ Done December 5, 2026, with the reading-time standard (Econ 150 Chapter 16 had the same slip and was fixed too).
     - **Econ 150 empty unit pages (Benjamin):** `cvjsuukrox.html` (Unit 1: Markets in Perfect Competition), `PartII.html` (Unit II: The Firm in Perfect Competition), `PartIII.html` (Part II: The Critique of the Market), and `PartIV.html` (Unit IV: The Firm in Imperfect Competition) are empty files, so each shows a blank page on the live site. They were empty on EdTechBooks too, and nothing on the site links to them. Decide whether to write these unit pages (`PartI.html` is the model) or remove them and their `manifest.json` entries.
-13. **EDCOR 310 reading times: consider the audio player's length (Benjamin, later).** The contents page now shows each chapter title card's "~N min read," but those numbers were typed by hand and don't track the text well (Chapter 7: card 55 min, player 67; Chapter 11: card 60, player 33; whole book: 21 hours on the cards, 15 by the player). The player measures what it actually reads aloud: 155 words a minute plus short pauses. That number is listening time, so label it "min listen," or note that silent reading is faster. To use it, either run the player in a headless browser during the build (exact, but the build needs a browser) or repeat its word count in Python (simpler, but the two could drift apart). Update the title cards at the same time, so the contents page and the chapter agree. Once the ElevenLabs recordings exist, use the real file lengths instead. Not urgent.
+13. ~~**EDCOR 310 reading times.**~~ Done December 5, 2026: both books now use one standard. `build/reading_time.py` (shared, identical in both repositories) counts the text the Listen button reads, divides by 180 words a minute, rounds to the nearest 5 minutes, and rewrites each title card's "~ N min read" when the build runs. The contents pages read the cards. Benjamin chose 180 words a minute (the Rice/Wake Forest workload estimator's rate for reading to understand a text with some new concepts) over 238 (average silent reading), 155 (the Listen button's speaking rate), and 130. Once the ElevenLabs recordings exist, the player can show their real lengths as listening time; the title card stays a reading time. See "Reading times" in `AGENTS.md`.
 
 ### The series look and front matter (recorded October 22, 2026)
 
@@ -514,7 +564,7 @@ The mockups are in Benjamin's Claude canvas "BenjaminPacini.com Landing Page": t
 
 **Ready to build (Priority 1: navigation and access)**
 
-*Status, October 31, 2026: the basic cover/contents architecture is complete; see Completed priorities above. Still open: item 3 (the shared top bar on chapter pages), Econ 150's unit hooks and reading times, and EDCOR 310's opening material.
+*Status, October 31, 2026: the basic cover/contents architecture is complete; see Completed priorities above. Still open: item 3 (the shared top bar on chapter pages), Econ 150's unit hooks, and EDCOR 310's opening material.
 
 1. **A cover page for each book.** The cover art, title, subtitle, authors, and course, with an "Open the book" button (to the contents) and one quick-start button. EDCOR 310's current home page becomes this page. Econ 150 has no cover page yet; its cover is `build/cover-web.png`.
 2. **A contents page for each book, in the same design.** A "Start here" group of front matter numbered i, ii, iii. Then each unit with its Roman-numeral badge, a one- or two-sentence hook, and its chapters (number, title, subtitle, reading time). Then back matter, such as EDCOR 310's quick references. Keep EDCOR 310's unit outcomes as a collapsible line under each unit.
@@ -533,7 +583,7 @@ The mockups are in Benjamin's Claude canvas "BenjaminPacini.com Landing Page": t
 **Decisions and quick fixes (Benjamin decides; Priority 1)**
 
 10. **Econ 150 chapter titles disagree** between the home page and the chapters' own title cards in Chapters 7, 11, 12, 14, 19, and 26. Chapter 24's title card says "Imperfect Competition I" instead of II, and Chapter 10's subtitle says "fim" for "firm." Decide which titles win, then make the two match. Pull request #22 (the TA's updates to Chapters 13–26) may change some of these, so check after it is settled.
-11. **Econ 150 reading times.** The chapters don't state a reading time the way EDCOR 310's do. Word-count estimates put Chapters 17–26 at 10 to 20 minutes, far shorter than the earlier chapters. Recheck after #22, and use the same approach as loose end 13.
+11. ~~**Econ 150 reading times.**~~ Done December 5, 2026, with the standard in loose end 13. Econ 150's contents page now shows each chapter's time. Chapters 17–26 come out at 10 to 35 minutes, much shorter than their old hand-typed cards (40–56) and than Chapters 1–15. Whether those chapters need more depth is a content question, not a reading-time one.
 12. **Econ 150's license and cover credit** aren't stated on the new site. EDCOR 310 uses CC BY-SA 4.0.
 
 **The hub at benjaminpacini.com (Priority 0: student access)**
@@ -587,7 +637,7 @@ A consistent opener image for each unit in both books (8 in all). Benjamin wants
 
 ### Found October 24, 2026
 
-1. **EDCOR 310: Add the forgetting curve (Benjamin asked October 24).** The book doesn't mention Ebbinghaus or the forgetting curve anywhere, though retrieval practice and spacing come up in nearly every chapter. The new course workbook's example Class Notes page is built around it, so students will meet it there first. Add it to Chapter 22 (Attention, Memory, and Cognitive Load): a short explanation, a simple figure showing memory falling quickly without review and the curve flattening with each review, and a sentence tying it to the workbook's warm-up and 48-hour check. Verify the claims against the original research and current replications before writing, since popular versions often overstate the exact percentages.
+1. **EDCOR 310: Add the forgetting curve (Benjamin asked October 24). Done November 22, 2026, in PR #160** (Chapter 22, Concept 4: explanation, figure, and the tie to the warm-up and 48-hour check; since the November 26 reorganization in PR #182 it sits in Concept 3, Retention and Transfer). The book doesn't mention Ebbinghaus or the forgetting curve anywhere, though retrieval practice and spacing come up in nearly every chapter. The new course workbook's example Class Notes page is built around it, so students will meet it there first. Add it to Chapter 22 (Attention, Memory, and Cognitive Load): a short explanation, a simple figure showing memory falling quickly without review and the curve flattening with each review, and a sentence tying it to the workbook's warm-up and 48-hour check. Verify the claims against the original research and current replications before writing, since popular versions often overstate the exact percentages.
 
 ### EDCOR 310: Supplemental essay, "The Intuitionist Approach to Education" (recorded October 24, 2026)
 
