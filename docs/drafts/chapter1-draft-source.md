@@ -2,6 +2,20 @@
 
 *Complete draft: every section is written out, including the parts kept from the current chapter, so this can go to Pacini as is.*
 
+## Revision pass, December 5, 2026 (Benjamin, with Claude)
+
+The review page (`etb-live/chapter1a.html`) is now the current text. Everything below this section describes Mayleigh's December 3 draft before this pass; where the two differ, the page wins.
+
+- **Tightening pass.** Repeated points and setup sentences cut, with no concept, example, study, box, or question removed. The chapter is about 5,140 words, near the live chapter's length (Mayleigh's draft was about 5,690).
+- **Gospel lens (Concept 1).** The second paragraph now stresses what Taleb and Ether 12:27 share: weak things become strong, and the person is changed along the way.
+- **Pygmalion (Concept 4).** "Many of the study's findings are debated, and some haven't held up under scrutiny (Chapter 12 has the details), but later studies support one central idea: expectations matter." Then: "How do expectations work? Not in the way many people assume." Benjamin's wording.
+- **"Now hold this finding next to…"** is now "This finding connects to Bloom's affective domain."
+- **Teachers' unawareness** of expectation behaviors is now cited to Brophy (1983), resolving the flag below.
+- **Key aphorisms (three cards and a recap).** Concept 3: "Almost every child can succeed, given high-quality instruction." (paraphrasing Bloom; the Learn more quotes his 1976 sentence, which says *almost all*). Concept 5: "Thinking well requires knowing facts." (Willingham, 2009; wording confirmed through a secondary source, page still to check). Concept 6: "Hercules didn't become a god despite his labors; he became a god through them." (Benjamin).
+- **WGU enrollment** rechecked: WGU reported 197,459 current students on August 31, 2026, so "more than 190,000" stands.
+- **Reading time** recalculated with the build's own estimate (230 words a minute): about 30 minutes, down from the old hand-set 40.
+- **Held for later:** retrieval practice (book-wide format decision) and carrying the practice panels from PR #207 onto the new text.
+
 ## Notes for Pacini (read first)
 
 **The argument in one sentence:** Real growth takes difficulty, so the purpose of school is to form people through the right kind of challenge, and rigor (cognitive demand, not suffering) is how that happens.
