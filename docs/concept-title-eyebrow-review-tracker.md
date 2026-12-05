@@ -2,6 +2,20 @@
 
 This tracker records the title/eyebrow pair for each numbered concept in the two live textbook sources, along with approval status, implementation state, and review batch. The unique key is book + chapter + concept.
 
+## December 5, 2026: all approved pairs are live
+
+Every approved title and eyebrow is now in place in both books: **269 concept pairs** (136 EDCOR, 133 Econ), checked against the live pages. The CSV's current and approved columns now match the live pages, and its source commits point to December 5.
+
+- **EDCOR 8–9:** the approved pairs went live with PR #143. The CSV's Chapter 8 rows had the eyebrows shifted by one concept; they now match #143.
+- **EDCOR 1–2:** the revised chapters (PRs #209, #210) changed two eyebrows on December 5: 1.2 is "Beyond the six-level pyramid" and 2.2 is "Certainty isn't evidence." In 2.1, 2.3 and 2.4, "rider" and "elephant" are lowercase, matching the rest of the book (Chapter 13 and 22 eyebrows, and all the prose).
+- **EDCOR 23–24 and Econ 21:** these chapters were rewritten after the November 18 approvals (EDCOR, published November 28; Econ, Benjamin's November 27 revision). Their rows are rebuilt from the live chapters, so the counts changed (EDCOR 23 and 24 have 5 concepts each, Econ 21 has 4).
+- **Econ 22.3 and 24.4:** their eyebrows changed in the November 27 chapter revisions and are recorded as live.
+- **Econ 5.3** shows two eyebrow-like lines; see its row.
+
+**History.** Every earlier wording, by chapter, is in [concept-title-history.md](concept-title-history.md), so any older title or eyebrow can be brought back.
+
+**Next pass.** Benjamin is reviewing in chapter order, starting with Chapters 1 and 2 and going through 26. Changes he makes then are recorded here and in the history.
+
 ## Scope and source snapshot
 
 - EDCOR 310: Chapters 1–26, `etb-live/chapterN.html`
