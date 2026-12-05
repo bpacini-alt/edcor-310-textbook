@@ -2,6 +2,21 @@
 
 *Complete draft: every section is written out, including the parts kept from the current chapter, so this can go to Pacini as is. Built on the Chapter 2 text in Pacini's open PR #208, so it already includes that accuracy pass (with one correction, below).*
 
+## Revision pass, December 5, 2026 (Benjamin, with Claude)
+
+The review page (`etb-live/chapter2a.html`) is now the current text. Everything below this section describes Mayleigh's December 3 draft before this pass; where the two differ, the page wins.
+
+- **Tightening pass.** Repeated points cut with no idea, example, study, or box removed. *Confabulation* and *Reactance* moved from the "Also know" pills to in-text tooltips (Tier 2).
+- **Hook.** Benjamin's own hook (from PR #208) is back, with six accuracy and consistency fixes: lectures, not an essay; Lewis's worry about schools and the propagandist instead of "swept into atrocity"; seven years to Narnia; "always winter and never Christmas"; "deeply flawed"; "often overpowered"; plus "C. S. Lewis" and "Lewis's." The big picture box was trimmed so it doesn't repeat the hook.
+- **Concept 1 opening.** Lewis's head-and-belly picture is now one example of an old idea (Plato's charioteer is another), so students don't learn a framework only to set it aside. Concept 4 now says *The Abolition of Man* began as a response to a schoolbook, and the closing paragraph introduces the waterfall itself.
+- **Moral dumbfounding.** "In Haidt's terms, the elephant had already decided, and the rider was left searching for reasons."
+- **Gospel lens.** The last paragraph now stresses what the research and the scriptures share: passions and intuitions can be trained and changed.
+- **Bias patterns** are one table (pattern, what it is, where you'll see it at school), with each example in its accordion; the separate summary table is gone.
+- **Concept 2 eyebrow** is now "Certainty isn't evidence" (was "You cannot see a blind spot"), so it doesn't repeat the new aphorism card.
+- **Key aphorisms (three cards and a recap).** Concept 1: "Reason is the press secretary of the emotions." (Haidt, *Chronicle of Higher Education* interview; *The Righteous Mind* calls the rider the elephant's "full-time in-house press secretary"). Concept 2: "You can't see your own blind spots." (Benjamin). Concept 4: "The task of the modern educator is not to cut down jungles but to irrigate deserts." (Lewis; the card replaces the block quotation, and its Learn more carries the rest of the passage).
+- **Reading time** recalculated with the build's own estimate (230 words a minute): about 35 minutes.
+- **Held for later:** retrieval practice (book-wide format decision) and carrying the practice panels from PR #207 onto the new text.
+
 ## Notes for Pacini (read first)
 
 **The argument in one sentence:** Your fast, intuitive mind drives most of what you believe and do, and it has blind spots you can't see from inside; the answer isn't to distrust it but to train it, through well-organized knowledge and through formation, while building outside checks for what training can't fix.
