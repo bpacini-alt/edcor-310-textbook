@@ -27,9 +27,9 @@ Every approved title and eyebrow is now in place in both books: **269 concept pa
 
 ## Capitalization standard
 
-- Concept titles use **Title Case**.
-- Eyebrows use **sentence case**, preserving proper names, acronyms, and named terms such as Rider and Elephant.
-- This standard is applied to EDCOR title-review batches. Econ is untouched until its review.
+**The rule (Benjamin, December 5, 2026): titles and headings are capitalized.** Concept titles and every heading in a chapter (h2, h3, h4) use **Title Case**. `build/title_case_headings.py` applies it and checks for misses (see AGENTS.md).
+
+**Eyebrows don't matter** in Learning: they display in all caps, so the case they're typed in never shows. In Econ, an eyebrow that sits in the italic line under the title (`etb-deck`) displays as typed; those stay in sentence case.
 
 ## Status meanings
 
