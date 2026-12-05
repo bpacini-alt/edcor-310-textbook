@@ -388,6 +388,9 @@ def publish_chapters():
     # The chapters' images, copied from EdTechBooks into etb-live/images/ so the site doesn't depend on it.
     if (SRC / "images").is_dir():
         shutil.copytree(SRC / "images", OUT / "images", dirs_exist_ok=True)
+    # Precise Practice assets are generated into the chapter source by practice-engines.
+    if (SRC / "practice").is_dir():
+        shutil.copytree(SRC / "practice", OUT / "practice", dirs_exist_ok=True)
     # Previous / Next run through the numbered chapters in book order. Unit pages and
     # supplements get the bar too, with only the Contents button active.
     sequence = [e for e in manifest if html.unescape(e["title"]).startswith("Chapter ")]
