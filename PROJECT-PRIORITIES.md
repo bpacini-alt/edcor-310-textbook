@@ -183,6 +183,14 @@ Current working direction: explore student-choice practice with optional test-ou
 
 The immediate goal is not to standardize every chapter. It is to learn from a few careful pilots, then decide what deserves to scale.
 
+### Priority 2 companion — Retrieval practice and misconception cards (both books, decided December 5, 2026)
+
+**Benjamin's decision:** replaces the November 9 draft ("Standard retrieval practice"). The full standard, with examples and the research behind it, is in the [retrieval and misconception standard](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/RETRIEVAL-AND-MISCONCEPTION-STANDARD.md). Per-chapter status is in the [master chapter tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md#retrieval-boxes-and-misconception-cards).
+
+1. **Fold the Retrieval Practice boxes into the chapter practice.** A chapter's boxes come off the page only when its Tier 1 practice includes deliberate retrieval, where students come up with the answer before they see it. Matching and recognition alone aren't enough. A way for students to produce or type answers still has to be developed in the practice engine.
+2. **Rebuild the misconception boxes as cards:** **Fact** (blue) beside **Common mistake** (red), then **Why it's wrong** and a **Rule of thumb** underneath. Always open, about 60–90 words, at most one per concept. The order follows *The Debunking Handbook 2020*.
+3. **Roll out chapter by chapter, as chapters are revised.** Learning Chapter 1 is first. Decide about the rest of both books once the approach has proven itself.
+
 ### Priority 2 — Make every chapter practice-rich
 
 Over time, make chapters more active and practice-rich through retrieval, explanation, application, feedback, and transfer. The exact design remains an open question; see the [Precise Practice design notebook](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/PRECISE-PRACTICE-DESIGN.md) for deliberate brainstorming and prototype ideas.
@@ -425,7 +433,7 @@ The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These 
 - **Record for later.** Chapter 18's interdependence advice leans on Robbers Cave and the contact research. Classroom evidence on the jigsaw method could strengthen it.
 - **Worth Remembering line needs approval.** Benjamin isn't sure one of the Chapter 17–18 aphorisms has enough power yet. He will say which one.
 - **Chapter 17 recap line.** The end-of-chapter recap still reads "Sometimes. Examine it, then keep the good ones on purpose." The same line in Concept 1 now uses Benjamin's newer wording. Decide whether the recap should match.
-- **Retrieval practice.** The current boxes are mostly quick application checks, so they aren't true retrieval. Standardize retrieval practice to prompts like "What is the word for…" or "Explain in your own words the meaning of…". Quick checks are useful too; they serve a different purpose. Decide whether this applies only to Chapters 17–18 or to the whole book.
+- **Retrieval practice.** Settled for both books on December 5, 2026. See "Retrieval practice and misconception cards" above.
 - **Add practice.** Chapters 17 and 18 still need practice.
 - **Two phrasing issues in Chapter 18.** Benjamin has two minor wording fixes to come back to. He will say which.
 
@@ -512,6 +520,8 @@ Benjamin and Claude rewrote Chapter 16 as **Agency and Self-Belief · What Actua
 
 **Status:** On hold (October 29, 2026). Benjamin likes the direction but wants to think the change through before approving the wording and pause lengths.
 
+**Update (December 5, 2026):** Retrieval Practice boxes are being folded into the chapter practice as chapters are revised (see "Retrieval practice and misconception cards" above), so this item will mostly apply to Quick Checks. The new misconception cards are always open; the player should read them in full.
+
 ### Both books: Pop-up definitions can't be opened by tap or keyboard (recorded October 30, 2026)
 
 **The problem:** the dotted-underlined terms in chapter text (`data-tip`) show their definition only when a mouse hovers over them.
@@ -542,9 +552,9 @@ The original numbering is retained for traceability. Completed migration items a
 10. **Renew the report button's GitHub token (Benjamin), by October 2027.** See "Report a problem button" in `AGENTS.md`.
 11. **One image rule for each whole book.** An image with no width limit spills past the text column and gets cut off, worst on phones. EDCOR 310 Chapter 2 and Econ 150 Chapter 1 now carry their own fix (`:where(.etb) img{max-width:100%;height:auto}` at the start of the chapter's styles), but an image added to any other chapter will have the same problem. Move the rule into each book's page wrapper: `wrap_chapter_page()` in EDCOR 310's `build/build_site.py`, and the page header in Econ 150's `build/wrap_pages.py`. The Econ 150 change rewrites every chapter's header, so rerun the script and commit all the pages. Then remove the two per-chapter copies and check a few chapters with images at phone width.
 12. **Small content fixes.**
-    - **EDCOR 310 Chapter 7:** the title card reads "Chapter 7~ 55 min read." The other chapters put the chapter number and the time in separate `<span>`s, which shows them as two items. Give Chapter 7 the same markup.
+    - ~~**EDCOR 310 Chapter 7:** the title card ran the chapter number and the time together.~~ Done December 5, 2026, with the reading-time standard (Econ 150 Chapter 16 had the same slip and was fixed too).
     - **Econ 150 empty unit pages (Benjamin):** `cvjsuukrox.html` (Unit 1: Markets in Perfect Competition), `PartII.html` (Unit II: The Firm in Perfect Competition), `PartIII.html` (Part II: The Critique of the Market), and `PartIV.html` (Unit IV: The Firm in Imperfect Competition) are empty files, so each shows a blank page on the live site. They were empty on EdTechBooks too, and nothing on the site links to them. Decide whether to write these unit pages (`PartI.html` is the model) or remove them and their `manifest.json` entries.
-13. **EDCOR 310 reading times: consider the audio player's length (Benjamin, later).** The contents page now shows each chapter title card's "~N min read," but those numbers were typed by hand and don't track the text well (Chapter 7: card 55 min, player 67; Chapter 11: card 60, player 33; whole book: 21 hours on the cards, 15 by the player). The player measures what it actually reads aloud: 155 words a minute plus short pauses. That number is listening time, so label it "min listen," or note that silent reading is faster. To use it, either run the player in a headless browser during the build (exact, but the build needs a browser) or repeat its word count in Python (simpler, but the two could drift apart). Update the title cards at the same time, so the contents page and the chapter agree. Once the ElevenLabs recordings exist, use the real file lengths instead. Not urgent.
+13. ~~**EDCOR 310 reading times.**~~ Done December 5, 2026: both books now use one standard. `build/reading_time.py` (shared, identical in both repositories) counts the text the Listen button reads, divides by 180 words a minute, rounds to the nearest 5 minutes, and rewrites each title card's "~ N min read" when the build runs. The contents pages read the cards. Benjamin chose 180 words a minute (the Rice/Wake Forest workload estimator's rate for reading to understand a text with some new concepts) over 238 (average silent reading), 155 (the Listen button's speaking rate), and 130. Once the ElevenLabs recordings exist, the player can show their real lengths as listening time; the title card stays a reading time. See "Reading times" in `AGENTS.md`.
 
 ### The series look and front matter (recorded October 22, 2026)
 
@@ -554,7 +564,7 @@ The mockups are in Benjamin's Claude canvas "BenjaminPacini.com Landing Page": t
 
 **Ready to build (Priority 1: navigation and access)**
 
-*Status, October 31, 2026: the basic cover/contents architecture is complete; see Completed priorities above. Still open: item 3 (the shared top bar on chapter pages), Econ 150's unit hooks and reading times, and EDCOR 310's opening material.
+*Status, October 31, 2026: the basic cover/contents architecture is complete; see Completed priorities above. Still open: item 3 (the shared top bar on chapter pages), Econ 150's unit hooks, and EDCOR 310's opening material.
 
 1. **A cover page for each book.** The cover art, title, subtitle, authors, and course, with an "Open the book" button (to the contents) and one quick-start button. EDCOR 310's current home page becomes this page. Econ 150 has no cover page yet; its cover is `build/cover-web.png`.
 2. **A contents page for each book, in the same design.** A "Start here" group of front matter numbered i, ii, iii. Then each unit with its Roman-numeral badge, a one- or two-sentence hook, and its chapters (number, title, subtitle, reading time). Then back matter, such as EDCOR 310's quick references. Keep EDCOR 310's unit outcomes as a collapsible line under each unit.
@@ -573,7 +583,7 @@ The mockups are in Benjamin's Claude canvas "BenjaminPacini.com Landing Page": t
 **Decisions and quick fixes (Benjamin decides; Priority 1)**
 
 10. **Econ 150 chapter titles disagree** between the home page and the chapters' own title cards in Chapters 7, 11, 12, 14, 19, and 26. Chapter 24's title card says "Imperfect Competition I" instead of II, and Chapter 10's subtitle says "fim" for "firm." Decide which titles win, then make the two match. Pull request #22 (the TA's updates to Chapters 13–26) may change some of these, so check after it is settled.
-11. **Econ 150 reading times.** The chapters don't state a reading time the way EDCOR 310's do. Word-count estimates put Chapters 17–26 at 10 to 20 minutes, far shorter than the earlier chapters. Recheck after #22, and use the same approach as loose end 13.
+11. ~~**Econ 150 reading times.**~~ Done December 5, 2026, with the standard in loose end 13. Econ 150's contents page now shows each chapter's time. Chapters 17–26 come out at 10 to 35 minutes, much shorter than their old hand-typed cards (40–56) and than Chapters 1–15. Whether those chapters need more depth is a content question, not a reading-time one.
 12. **Econ 150's license and cover credit** aren't stated on the new site. EDCOR 310 uses CC BY-SA 4.0.
 
 **The hub at benjaminpacini.com (Priority 0: student access)**

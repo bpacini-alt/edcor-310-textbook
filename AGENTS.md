@@ -33,7 +33,7 @@ The website is learning.benjaminpacini.com, served by Cloudflare from the `site/
 |---|---|---|
 | `etb-live/` | The chapter source: every page as captured from EdTechBooks, plus `manifest.json` (book order and titles). Chapter images are in `etb-live/images/`, at the same paths the pages use (`/images/content_images/…`); the build copies them into `site/images/`. | Yes. Chapter content changes go here. |
 | `site/` | The published website, **generated** by `build/build_site.py` | **Never by hand**, except for the private editor's paired update when it saves chapter prose. The next build overwrites other hand edits. |
-| `build/` | `build_site.py` and the web version of the cover | Yes |
+| `build/` | `build_site.py`, `reading_time.py` (see "Reading times" below), and the web version of the cover | Yes |
 | `frontmatter/` | The cover, contents, and About page design, shared with Econ 150 (see "Shared") | Yes, in matching pull requests |
 | `audio/` | The audio player, narration tools, and previews | Yes (player: see "Shared") |
 | `feedback/` | The Report a problem button and the function that receives reports | Yes (see "Shared") |
@@ -75,6 +75,10 @@ The editor changes only page text. It keeps every style, script, and link the pa
 - **Key aphorism boxes:** `aphorism/etb-aphorism.css` (the box styles) and `aphorism/check_aphorisms.py` (a warnings-only check each build runs) are identical in both repositories and change in matching pull requests. The builds copy the stylesheet into the published assets folder and link it from every page; chapters don't carry their own copies of the box styles. Every box is labeled **Key aphorism** (or **Key aphorisms** for an end-of-chapter list of several), and each recap line must match a card in the same chapter. Which lines are approved is recorded in the cross-book aphorism program in the Econ 150 repository (`docs/APHORISM-EDITORIAL-PROGRAM.md` and `docs/APHORISM-CANDIDATE-BANK.md`).
 - **Captions (EDCOR 310 only, for now):** `captions/etb-captions.css` is the one place to style image captions and source lines (stat-card and chart sources). The build copies it into the published assets folder and links it from every page. Chapters don't set their own caption styles, and figcaptions carry no inline `style`. Econ 150 doesn't use it yet; if it adopts it, keep the two copies identical and change them in matching pull requests.
 - **Front pages:** `frontmatter/frontmatter.py` draws both books' cover, contents, and About pages from one design. Both repositories carry identical copies; change it in matching pull requests. Each book passes its own titles, chapters, and colors from its build script (EDCOR 310: `build/build_site.py`; Econ 150: `build/build_front.py`). Never edit the generated pages by hand.
+- **Reading times:** `build/reading_time.py` sets the "~ N min read" on every chapter's title card. Both repositories carry identical copies; change it in matching pull requests. The rule: count the text the Listen button reads, divide by 180 words a minute, and round to the nearest 5 minutes. Never type a reading time by hand. Each book's build (EDCOR 310: `build/build_site.py`; Econ 150: `build/build_front.py`) updates any card that is out of date, then draws the contents page from the cards.
+  - **After editing a chapter,** run `python3 build/reading_time.py --check`. If it lists the chapter, run the build and commit the new time with the edit.
+  - **Private editor saves** skip the build, so a chapter edited there keeps its old time until the next build. The check catches it.
+  - **Keep it in step with the player:** if the Listen button's skip list (`SKIP` in `audio/player/etb-audio.js`) changes, change `SKIP_CLASSES` in `reading_time.py` to match.
 - **Covers:** the full-size EdTechBooks cover is archived at `etb-live/cover.png`. The web version, cleaned up for the new site, is `build/cover-web.png`.
 
 ## Known Cloudflare behavior

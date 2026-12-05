@@ -27,6 +27,8 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "frontmatter"))
 import frontmatter  # noqa: E402  (shared with Econ 150)
+sys.path.insert(0, str(ROOT / "build"))
+import reading_time  # noqa: E402  (shared with Econ 150; sets every "~ N min read")
 SRC = ROOT / "etb-live"
 OUT = ROOT / "site"
 
@@ -51,7 +53,6 @@ BOOK = {
     ],
 }
 
-WORDS_PER_MINUTE = 230
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII"]
 
 
@@ -66,19 +67,6 @@ def esc(s):
 def first_match(pattern, source):
     m = re.search(pattern, source, re.S)
     return text(m.group(1)) if m else ""
-
-
-def reading_minutes(page_html):
-    """The chapter's own estimate from its title card ("~ 50 min read").
-
-    Falls back to a word-count estimate only for a chapter whose title card states none.
-    """
-    meta = re.search(r'class="etb-title-meta"[^>]*>(.*?)</div>', page_html, re.S)
-    stated = re.search(r"~\s*(\d+)\s*min read", text(meta.group(1))) if meta else None
-    if stated:
-        return int(stated.group(1))
-    body = re.sub(r"<(style|script)[^>]*>.*?</\1>", " ", page_html, flags=re.S)
-    return max(1, round(len(text(body).split()) / WORDS_PER_MINUTE))
 
 
 def sentences(paragraph, n):
@@ -112,7 +100,7 @@ def load_book():
             # manifest.json lists pages in book order; a chapter belongs to the Part page before it.
             chapters.append({"num": int(m.group(1)), "title": m.group(2).strip(), "parent": units[-1]["id"],
                              "sub": first_match(r'class="etb-title-sub"[^>]*>(.*?)</p>', page),
-                             "minutes": reading_minutes(page), "href": entry["file"]})
+                             "minutes": reading_time.minutes(page), "href": entry["file"]})
         elif title.startswith("Supplemental"):
             supplements.append({"title": title.split(":", 1)[-1].strip(), "href": entry["file"]})
     for ch in chapters:
@@ -450,6 +438,9 @@ def publish_workbook():
 
 
 def main():
+    # Reading times first: rewrite any title card whose "~ N min read" no longer fits the chapter,
+    # so the chapters and the contents page agree. The rule is in build/reading_time.py.
+    reading_time.report(reading_time.update_pages(reading_time.pages(SRC)), ROOT, write=True)
     units, chapters, supplements = load_book()
     (OUT / "contents").mkdir(parents=True, exist_ok=True)
     (OUT / "assets").mkdir(parents=True, exist_ok=True)
