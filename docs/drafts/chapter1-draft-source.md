@@ -10,6 +10,7 @@ The review page (`etb-live/chapter1a.html`) is now the current text. Everything 
 - **Gospel lens (Concept 1).** The second paragraph now stresses what Taleb and Ether 12:27 share: weak things become strong, and the person is changed along the way.
 - **Pygmalion (Concept 4).** "Many of the study's findings are debated, and some haven't held up under scrutiny (Chapter 12 has the details), but later studies support one central idea: expectations matter." Then: "How do expectations work? Not in the way many people assume." Benjamin's wording.
 - **"Now hold this finding next to…"** is now "This finding connects to Bloom's affective domain."
+- **Concept 2 eyebrow** is now "Beyond the six-level pyramid" (was "Six levels of cognitive demand"), pointing students toward the three domains.
 - **Teachers' unawareness** of expectation behaviors is now cited to Brophy (1983), resolving the flag below.
 - **Key aphorisms (three cards and a recap).** Concept 3: "Almost every child can succeed, given high-quality instruction." (paraphrasing Bloom; the Learn more quotes his 1976 sentence, which says *almost all*). Concept 5: "Thinking well requires knowing facts." (Willingham, 2009; wording confirmed through a secondary source, page still to check). Concept 6: "Hercules didn't become a god despite his labors; he became a god through them." (Benjamin).
 - **WGU enrollment** rechecked: WGU reported 197,459 current students on August 31, 2026, so "more than 190,000" stands.
