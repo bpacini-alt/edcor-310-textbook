@@ -8,6 +8,8 @@
 <link rel="stylesheet" href="/assets/page-rating.css">
 <link rel="stylesheet" href="/assets/etb-aphorism.css">
 <link rel="stylesheet" href="/assets/etb-captions.css">
+<link rel="stylesheet" href="/assets/reader.css">
+<script src="/assets/reader.js" defer data-book="learning" data-book-title="The Science of Learning" data-chapter="2" data-chapter-title="Cognitive Biases" data-previous="/chapter1.html" data-next="/chapter3.html"></script>
 <style>
 html { background: #f6f7f9; }
 body { margin: 0; }
@@ -56,7 +58,7 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </style>
 <div class="etb">
 <!-- ① TITLE CARD -->
-<div class="etb-title-card"><div class="etb-title-watermark">2</div><div class="etb-title-unit">Unit 1 · Introduction to Psychology</div><h2>Cognitive Biases</h2><p class="etb-title-sub">The Biggest Problem Is You</p><div class="etb-title-meta"><span>Chapter 2</span><span>~ 35 min read</span></div></div>
+<div class="etb-title-card"><div class="etb-title-watermark">2</div><div class="etb-title-unit">Unit 1 · Introduction to Psychology</div><h2>Cognitive Biases</h2><p class="etb-title-sub">The Biggest Problem Is You</p><div class="etb-title-meta"><span>Chapter 2</span><span>~ 40 min read</span></div></div>
 <figure class="etb-figure" id="anchor-elephant-rider">
   <img src="/images/chapter-anchors/ch02-elephant-rider.png" width="1671" height="941" alt="At a fork in a sunny path, a rider in plain clothing confidently points left while the large calm elephant beneath him walks to the right." loading="lazy" decoding="async" style="display:block;width:100%;max-width:620px;height:auto;margin:0 auto;">
   <figcaption class="etb-figure-caption">
@@ -148,7 +150,55 @@ lives in the elephant. When Bloom said education should shape values and not jus
 <p>The teacher’s rider heard the argument and may have accepted it intellectually. But the rider doesn’t control behavior. The elephant does, and the elephant wasn’t moved. It holds the intuition that her current approach is right, built through years of practice and tied to her identity as a teacher. One argument, however good, didn’t reach it.</p>
 <p>This isn’t hypocrisy or stubbornness. It’s how minds work. Changing the elephant takes things argument alone can’t provide: emotional weight, repeated exposure, support from people she trusts, or a concrete experience that reshapes the intuition.</p>
 </div></details>
-</div><!-- /.etb-concept 1 -->
+</div>
+<!-- PRECISE PRACTICE: concept 1, built by practice-engines/tools/embed_practice.py --><style>
+.etb .pp-panel{border:1px solid #cbdde6;border-top:3px solid #316f86;border-radius:12px;background:#fff;margin:2rem 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.etb .pp-panel>summary{cursor:pointer;list-style:none;padding:13px 15px;display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+.etb .pp-panel>summary::-webkit-details-marker{display:none}
+.etb .pp-panel>summary:focus-visible{outline:3px solid #19759b;outline-offset:2px;border-radius:10px}
+.etb .pp-kicker{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#316f86;display:block}
+.etb .pp-name{font-size:16px;font-weight:700;color:#1a3a5c}
+.etb .pp-toggle{font-size:13px;font-weight:650;color:#236d87;white-space:nowrap}
+.etb .pp-panel[open] .pp-name{display:none}
+.etb .pp-panel[open] .pp-toggle .pp-show,.etb .pp-panel:not([open]) .pp-toggle .pp-hide{display:none}
+.etb .pp-frame{display:block;width:100%;border:0;height:460px;border-radius:0 0 12px 12px}
+.etb .pp-own{font-size:12.5px;margin:0;padding:6px 15px 12px}.etb .pp-own a{color:#236d87}
+.etb .pp-ready{border:2px solid #1a3a5c;border-radius:12px;background:#fff;margin:2rem 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.etb .pp-ready-head{padding:13px 15px 0}
+.etb .pp-ready-head p{margin:4px 0 0;font-size:14px;line-height:1.5;color:#40576a}
+.etb .pp-frq-lock{display:none;border:1px dashed #b7791f;background:#fff8e8;border-radius:10px;padding:12px 14px;margin:1rem 0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#3d3420}
+.etb .pp-frq-lock button{font:inherit;font-weight:650;margin-top:6px;padding:6px 12px;border-radius:8px;border:1px solid #b7791f;background:#fff;color:#6b4a12;cursor:pointer}
+.etb .pp-frq-locked .pp-frq-lock{display:block}
+.etb .pp-frq-locked .etb-frq{display:none}
+.etb .pp-final-task{border:1px solid #b8cfe0;border-radius:12px;padding:1.2rem;margin:1.5rem 0;font:15px/1.7 system-ui,sans-serif}
+.etb .pp-final-task h2{font-size:20px}.etb .pp-final-task summary{cursor:pointer;font-weight:650}
+</style><script>
+(function () {
+  if (window.ppHost) return; window.ppHost = true;
+  var KEY = "pp-frq-open:" + location.pathname;
+  function wrap() { return document.getElementById("pp-frq-wrap"); }
+  function early() { try { return localStorage.getItem(KEY) === "1"; } catch (e) { return false; } }
+  function setLocked(locked) { var w = wrap(); if (w) w.classList.toggle("pp-frq-locked", locked); }
+  var unlocked = false;
+  function init() {
+    setLocked(!(early() || unlocked));
+    var btn = document.getElementById("pp-frq-early");
+    if (btn) btn.addEventListener("click", function () { try { localStorage.setItem(KEY, "1"); } catch (e) {} setLocked(false); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+  addEventListener("message", function (e) {
+    if (e.origin !== location.origin || !e.data) return;
+    var d = e.data, frames = document.querySelectorAll("iframe.pp-frame"), mine = null;
+    for (var i = 0; i < frames.length; i++) if (frames[i].contentWindow === e.source) mine = frames[i];
+    if (!mine) return;
+    if (d.kind === "etb-precise-height") { var h = Number(d.height); if (h >= 200 && h < 12000) mine.style.height = (h + 8) + "px"; }
+    if (d.kind === "etb-precise-unlock-frq") { unlocked = true; setLocked(false); }
+    if (d.kind === "etb-precise-relock-frq") { unlocked = false; setLocked(!early()); }
+    if (d.kind === "etb-precise-go-frq" && wrap()) { setLocked(false); wrap().scrollIntoView({ behavior: "smooth", block: "start" }); }
+  });
+})();
+</script><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Concept 1</span><span class="pp-name">Dual-Process Theory</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Dual-Process Theory" src="practice/precise-practice.html?bank=edcor-310-ch02&amp;embed=1&amp;concept=1" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch02&amp;concept=1" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE -->
+<!-- /.etb-concept 1 -->
 <!-- CONCEPT 2 -->
 <div class="etb-concept" id="concept-2"><div class="etb-slbl">Major concept 2 · Certainty isn’t evidence</div>
 <h2>Cognitive Biases</h2>
@@ -275,7 +325,9 @@ has more than one meaning. Nietzsche wrote about people who treated the question
 <p>The curse of knowledge may be the most dangerous, because it turns a strength into a weakness. The more expert you become, the harder it is to see the material through students’ fresh eyes.</p>
 <p>Or confirmation bias might deserve the top spot, because it filters the very evidence you would use to catch every other bias. The strongest objection: confirmation bias can be partly corrected by gathering data on purpose, but you can’t un-learn your expertise. The fix for the curse of knowledge has to come from outside: listen to how students describe their confusion instead of re-explaining, and treat wrong answers as clues.</p>
 </div></details>
-</div><!-- /.etb-concept 2 -->
+</div>
+<!-- PRECISE PRACTICE: concept 2, built by practice-engines/tools/embed_practice.py --><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Concept 2</span><span class="pp-name">Cognitive Biases</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Cognitive Biases" src="practice/precise-practice.html?bank=edcor-310-ch02&amp;embed=1&amp;concept=2" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch02&amp;concept=2" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE -->
+<!-- /.etb-concept 2 -->
 <!-- CONCEPT 3 -->
 <div class="etb-concept" id="concept-3"><div class="etb-slbl">Major concept 3 · The need for a better elephant</div>
 <h2>Learning Science and Intuitions</h2>
@@ -363,7 +415,9 @@ Untrained intuition is often wrong, and it feels just as confident when it’s w
 <p><em>What’s wrong:</em>
 Intuition isn’t only bias. When knowledge is well organized and built through lots of practice with quick feedback, fast judgments become reliable. That’s how a veteran teacher reads a room or spots a misconception in a stack of exit tickets. The answer is to train the elephant where it can learn and to check it where it can’t.</p>
 </div></details>
-</div><!-- /.etb-concept 3 -->
+</div>
+<!-- PRECISE PRACTICE: concept 3, built by practice-engines/tools/embed_practice.py --><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Concept 3</span><span class="pp-name">Learning Science and Intuitions</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Learning Science and Intuitions" src="practice/precise-practice.html?bank=edcor-310-ch02&amp;embed=1&amp;concept=3" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch02&amp;concept=3" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE -->
+<!-- /.etb-concept 3 -->
 <!-- CONCEPT 4 -->
 <div class="etb-concept" id="concept-4"><div class="etb-slbl">Major concept 4 · The path to a better elephant</div>
 <h2>The Affective Domain and Formation</h2>
@@ -412,7 +466,33 @@ has knowledge without formation. He can reason about the right thing to do but d
 person is changed by difficulty and comes out of real challenge with stronger intuitions, deeper values, and better responses than before. The difficulty didn’t just leave them intact (resilience) or broken (fragility). It made them.</p>
 <p>This course aims for the second. The mental failures in this chapter are the stressor: the challenge it asks you to face honestly so that your intuitions about evidence, students, and your own judgment actually change.</p>
 </div></details>
-</div><!-- /.etb-concept 4 -->
+</div>
+<!-- PRECISE PRACTICE: concept 4, built by practice-engines/tools/embed_practice.py --><style>
+#week1-quiz-bridge{box-sizing:border-box;max-width:740px;width:calc(100% - 2rem);margin:1.5rem auto;padding:1.25rem 1.5rem;border:1px solid #ccdce5;border-left:4px solid #1a3a5c;border-radius:8px;background:#fff;font:15px/1.8 Georgia,'Times New Roman',serif;color:#1a1a1a}
+#week1-quiz-bridge h3{font:700 20px/1.35 Georgia,serif;margin:0 0 1rem;color:#1a3a5c}
+#week1-quiz-bridge h4{font:700 17px/1.4 Georgia,serif;margin:1.5rem 0 .6rem}
+#week1-quiz-bridge p{margin:0 0 1rem}#week1-quiz-bridge ul{padding-left:1.2rem}#week1-quiz-bridge li{margin:.6rem 0}
+#week1-quiz-bridge a{color:#155a83;overflow-wrap:anywhere}#week1-quiz-bridge .etb-source{font-size:13px;margin-bottom:0}
+@media(max-width:480px){#week1-quiz-bridge{padding:1rem}}
+</style><aside id="week1-quiz-bridge" aria-labelledby="week1-bridge-title">
+<h3 id="week1-bridge-title">Before the Week 1 Quiz: Evidence, Values, and Brain Myths</h3>
+<p>The weekly quiz combines Chapters 1–2 with a few ideas developed in Chapters 3–4. This short preview gives you the distinctions you need now. The practice below includes a terms-and-sources match, two claim sorts, and select-all-that-apply cases.</p>
+<h4 id="week1-evidence-values">What Is True? What Should We Do?</h4>
+<p>A <strong>positive claim</strong> describes what is, what happens, or what causes what. Evidence can test it. Positive does not mean cheerful or correct: “Every pupil learns faster with music” is a positive claim even if the evidence contradicts it. A <strong>normative claim</strong> judges what is valuable or what ought to be done: “Schools ought to prioritize equal access.”</p>
+<p><strong>Hume’s guillotine</strong>, also called the <strong>is/ought distinction</strong>, reminds us that a fact alone does not establish a duty. Suppose tutoring improves reading. To conclude that a school ought to fund it, we also need a value premise, such as a commitment to improving reading, and consideration of costs and competing goals. Evidence informs a decision; making the value premise explicit lets us examine the whole argument. <strong>Epistemology</strong> studies knowledge: what we can know, how we know it, and what justifies a belief. <a href="chapter3.html">Chapter 3 develops these ideas.</a></p>
+<h4 id="week1-neuromyths">A Useful Finding Can Become a Misleading Slogan</h4>
+<p>A <strong>neuromyth</strong> is a misconception about the brain or learning. We do not use only 10% of our brains, although different regions contribute differently across activities. Hemispheric specialization does not divide pupils into “left-brained” and “right-brained” learner types. Pupils have preferences, but a preference survey does not establish that matching instruction to a visual, auditory, or kinesthetic label improves learning. Choose representations to fit the content, learning evidence, and access needs.</p>
+<p>Three supported findings are worth keeping distinct from those myths: <strong>retrieval practice</strong> can strengthen later memory; <strong>sleep</strong> supports memory consolidation; and the brain retains <strong>plasticity</strong>, the capacity to change with experience, throughout life. These findings do not promise perfect recall, learning while asleep instead of studying, or unlimited improvement from any activity. <a href="chapter4.html">Chapter 4 returns to neuromyths and the research–practice gap.</a></p>
+<h4 id="week1-sources">Keep the Names and Ideas Connected</h4>
+<ul><li><strong>Benjamin Bloom:</strong> the taxonomy of educational objectives and mastery learning. The three domains distinguish cognitive knowledge and reasoning, affective values and dispositions, and psychomotor performance.</li>
+<li><strong>Lev Vygotsky:</strong> the zone of proximal development, the distance between independent performance and performance with capable help. Scaffolding is a related teaching approach developed by later researchers; it is not Bloom’s taxonomy or mastery-learning progression rule.</li>
+<li><strong>Daniel Kahneman:</strong> <em>Thinking, Fast and Slow</em> explains automatic and deliberate processing. The familiar labels are System I and System II. Kahneman helped popularize this framework; he did not originate every dual-process idea.</li>
+<li><strong>Jonathan Haidt:</strong> elephant and rider is his metaphor for intuition and deliberation. Moral Foundations Theory, developed with colleagues, examines patterns in moral intuitions and concerns such as care, fairness, loyalty, authority, and sanctity. It is not a list of Bloom’s levels or a proof that every intuition is right.</li></ul>
+<p>Lewis’s “irrigating deserts” image makes the goal memorable: cultivate sound sentiments that support judgment and action. He criticizes the attempt to protect pupils from propaganda by starving their emotional lives.</p>
+<p>For classroom applications, connect the names to decisions: secure safety and help an overwhelmed pupil settle before asking for careful analysis; then listen, examine evidence, and rehearse a better response. Calmness does not erase prior feelings or guarantee that evidence will persuade someone. Building trust can support that work. Warmth does not make a claim true, and the elephant/rider image is a metaphor rather than two brain organs.</p>
+<p class="etb-source">Further reading: <a href="https://www.psychologicalscience.org/journals/pspi/j.1539-6053.2009.01038.x/">Pashler and colleagues on learning styles</a>; <a href="https://www.brainfacts.org/Thinking-Sensing-and-Behaving/Thinking-and-Awareness/2010/10-Percent-Myth">Society for Neuroscience on the 10% myth</a>; <a href="https://moralfoundations.org/">Moral Foundations Theory</a>.</p>
+</aside><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Concept 4</span><span class="pp-name">The Affective Domain and Formation</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: The Affective Domain and Formation" src="practice/precise-practice.html?bank=edcor-310-ch02&amp;embed=1&amp;concept=4" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch02&amp;concept=4" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE -->
+<!-- /.etb-concept 4 -->
 
 <!-- ⑥ APPLICATIONS -->
 <div class="etb-applications"><div class="etb-app-header"><span class="etb-app-badge">In the classroom</span><span class="etb-app-title">What this chapter means for your practice</span></div><div class="etb-app-body"><p>Every idea in this chapter shows up in the daily work of teaching: how you read students, take feedback, weigh research, and make decisions under pressure.</p></div><ul class="etb-app-list">
@@ -425,6 +505,19 @@ person is changed by difficulty and comes out of real challenge with stronger in
 </ul></div>
 
 <!-- ⑦ SYNTHESIS -->
+
+<!-- PRECISE PRACTICE: readiness check, built by practice-engines/tools/embed_practice.py --><div class="pp-ready"><iframe class="pp-frame" title="Chapter readiness check" src="practice/precise-practice.html?bank=edcor-310-ch02&amp;embed=1&amp;concept=ready" sandbox="allow-scripts allow-same-origin"></iframe></div><!-- /PRECISE PRACTICE -->
+<!-- PRECISE PRACTICE: final task --><div id="pp-frq-wrap"><div class="pp-frq-lock" role="note">The FRQ opens when you finish the readiness check above.<br><button type="button" id="pp-frq-early">Show the FRQ now</button></div><div class="etb-frq pp-final-task"><h2>Final Reasoning Task · The Confident Mentor</h2>
+<p>A mentor instantly concludes that quiet pupils do not understand. She gives demanding follow-up questions only to talkative pupils, remembers her correct guesses, and dismisses contrary work samples. Asked about the decision, she gives a polished explanation. She wants trainees to value honest inquiry but currently rewards agreement with her own conclusions.</p>
+<p>Distinguish observation from inference. Identify two specifically supported judgment hazards, explain what elephant and rider can and cannot establish, and propose a plan to improve the mentor's judgments and trainees' evidence-responsive dispositions.</p>
+<details><summary>Compare your reasoning with the essential criteria</summary><ol>
+<li>Link bias claims to defining evidence. Selective recall can support confirmation bias; confidence or an error alone cannot diagnose a particular bias.</li>
+<li>A later reason may justify an intuition without proving how it originated. Do not claim all intuition fails or all deliberation succeeds.</li>
+<li>Use an independent record of prior predictions, complete student work and feedback; explain how it could disconfirm the impression.</li>
+<li>Develop recognition through relevant knowledge, varied cases and feedback, and check intuitions when conditions change.</li>
+<li>Distinguish knowing honesty, compliance and valuing inquiry. Preserve reasoned disagreement and seek patterns across settings before claiming formation.</li>
+</ol><p>A strong answer considers alternatives and preserves agency. It need not diagnose every possible bias.</p></details>
+<p>Your homework isn't done until you understand. Do you understand and feel that you have practiced beyond mastery?</p></div></div><!-- /pp-frq-wrap --><!-- /PRECISE PRACTICE -->
 <div class="etb-synthesis"><div class="etb-syn-header">Chapter synthesis</div><div class="etb-syn-body">The biggest problem isn’t ignorance. It’s the way the mind adds confidence to ignorance and builds convincing explanations for conclusions it reached some other way. Lewis argued that training the head and suppressing the belly would make this worse, and his answer holds up. The solution isn’t a weaker elephant. It’s a better-trained one, paired with honest outside checks for the errors training can’t reach.</div><div class="etb-syn-takes">
 <div class="etb-syn-take"><div class="etb-syn-dot"></div><div class="etb-syn-text">System 1 produces most of what you believe, judge, and do. System 2 often builds the justification afterward. Knowing this changes how you approach your own learning and how you try to persuade students.</div></div>
 <div class="etb-syn-take"><div class="etb-syn-dot"></div><div class="etb-syn-text">Cognitive biases are predictable misfires of useful shortcuts. They feel like being right, and knowing their names doesn’t protect you. Blind spots can’t be fixed by trying harder, only by outside structures that don’t rely on the same machinery.</div></div>
