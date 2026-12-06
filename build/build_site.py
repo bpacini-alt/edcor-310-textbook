@@ -367,7 +367,7 @@ def publish_chapters():
     (OUT / "editor").mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ROOT / "editor" / "index.html", OUT / "editor" / "index.html")
 
-    for name in ("reading-ratings-demo.html", "bang-for-buck.html"):
+    for name in ("reading-ratings-demo.html", "bang-for-buck.html", "learning-foundations-demo.html"):
         demo = SRC / name
         if demo.exists():
             shutil.copyfile(demo, OUT / name)
