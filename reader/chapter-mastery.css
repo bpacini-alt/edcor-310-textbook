@@ -1,0 +1,62 @@
+button .concept-practice-status {
+  display: inline-block;
+  margin: .2rem 0 .2rem .5rem;
+  border-radius: 1rem;
+  padding: .15rem .55rem;
+  border: 1px solid currentColor;
+  color: var(--muted);
+  font: 650 .78rem/1.35 system-ui, sans-serif;
+  white-space: nowrap;
+}
+
+.concept-practice-status:is([data-level="3"], [data-level="4"]) {
+  color: var(--accent);
+}
+
+.mastery-note {
+  color: var(--muted);
+  font-size: .9em;
+}
+
+.chapter-practice-quiz summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.chapter-practice-quiz fieldset {
+  min-width: 0;
+  margin: 1.1rem 0;
+  padding: .65rem .8rem;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+}
+
+.chapter-practice-quiz legend {
+  padding-inline: .25rem;
+  font-weight: 650;
+}
+
+.chapter-practice-quiz fieldset label {
+  display: flex;
+  align-items: baseline;
+  gap: .55rem;
+  padding-block: .35rem;
+  cursor: pointer;
+}
+
+.chapter-frq-check {
+  margin-top: 1rem;
+}
+
+.chapter-frq-check textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  margin-top: .5rem;
+  padding: .65rem;
+  font: inherit;
+  color: inherit;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+}
