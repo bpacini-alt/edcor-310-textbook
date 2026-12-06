@@ -1,0 +1,29 @@
+# Chapter 21 concept map: How the Brain Learns, Part I
+
+**Unit 4 · Cognitive Psychology** · *Clear Their Path, but Make Them Climb* · Mapped from `etb-live/chapter21.html` on `main` (`a63875f`, December 5, 2026)
+
+**The argument:** Learning happens in steps: perception, attention, working memory, and encoding, with executive function managing the process. Executive function is a set of skills that grows slowly and can be taught, attention is limited, working memory holds about four new things, and students remember what they actually think about. The teacher's job is to clear away effort that doesn't help learning so students can spend their effort on what does.
+
+Vital content only. **Vocab** shows where the term sits in the chapter: **CV** = course vocabulary (flip card), **AK** = also know (pill), **Tip** = tooltip only, **—** = an idea, not a vocabulary term.
+
+| Major concept | Key concept | Vocab | What we teach |
+|---|---|---|---|
+| 1 · The skills that turn goals into steps<br>*Executive Function* | Executive function | CV | • The mental skills that let a person plan, focus, control impulses, and adjust to change to reach a goal; the brain's manager<br>• Depends heavily on the prefrontal cortex, which keeps developing into the twenties<br>• Wanting something isn't the same as being able to plan it, start it, and stick with it; breaking a vague goal into clear steps helps (Fryer's book rewards)<br>• Self-control in childhood predicts adult outcomes, and it can grow; school is one place it grows (Dunedin study) |
+| | Three core skills: working memory, inhibitory control, cognitive flexibility | CV | • Working memory: holds information in mind while you use it<br>• Inhibitory control: stops an automatic response so a better one can happen; weak control can look like defiance<br>• Cognitive flexibility: switches between tasks, rules, or ideas; trouble with transitions is a sign it's struggling<br>• Task initiation draws on all three, which is why so many students get stuck at the start |
+| | It develops slowly | — | • Executive function grows from preschool through adolescence and into the twenties; "fully developed at 25" is a rough guide<br>• Set expectations by development: a sixth grader losing track of a two-week project may be at the limit of a sixth-grade brain |
+| 2 · Only what gets noticed can be learned<br>*Perception and Attention* | Selective attention | CV | • The brain chooses what to focus on and filters out the rest; it's the first gate in learning<br>• A student can look right at you and take in nothing; attention filters out far more than we think<br>• Teachers can change the room (phones, clutter) and teach students to notice and redirect drifting attention |
+| | Perceptual load | AK | • How much attention a task uses up; demanding tasks leave little room for distraction, easy ones leave plenty<br>• The target is work demanding enough to hold attention and still within reach |
+| | Classroom environment | — | • Phone bans may help a little, but the evidence is mixed; frame a phone policy as protecting attention<br>• Heavily decorated walls lower learning; keep displays purposeful and tied to current learning |
+| 3 · Spend working memory on what matters<br>*Working Memory and Cognitive Load* | Working memory | CV | • The mind's small workspace for holding and using information during a task<br>• It holds about four new items, for a few seconds unless rehearsed; it's the bottleneck in learning (Miller's "seven" was too high) |
+| | Cognitive load theory | CV | • Working memory can only handle so much, so instruction should spend that space on what students need to learn (Sweller) |
+| | Intrinsic and extraneous load | AK | • Intrinsic load comes from the content and what the learner already knows; teachers manage it<br>• Extraneous load comes from poor design; teachers cut it |
+| | Five principles from cognitive load theory | — | • Ruthlessly cut extraneous load<br>• Practice beyond mastery so skills run from long-term memory<br>• Build an intuition for how much to teach at once (watch the curse of knowledge)<br>• Adjust support based on mastery<br>• Put everything students need in one place (split attention) |
+| | Seductive details | CV | • Interesting but irrelevant material, like a funny video or vivid side story, tends to lower learning by pulling attention away from the content |
+| | The engagement trap | AK | • Mistaking busy, happy students for students who are learning; the better test is what they'll remember in three weeks |
+| | Worked examples and expertise reversal | AK / Tip | • A worked example shows every step solved so beginners can study how the solution works<br>• The benefit fades as students gain skill and can reverse, so fade the examples (expertise reversal effect) |
+| | Line upon line (gospel lens) | — | • The Lord gives knowledge "line upon line, precept upon precept" (2 Nephi 28:30)<br>• Sequencing instruction so students can receive it isn't lowering expectations |
+| 4 · New ideas stick to what students already know<br>*Encoding* | Encoding | CV | • Turning what we notice into a form long-term memory can keep; the first of encoding, storage, and retrieval<br>• New ideas are encoded best when they connect to what students already know (schemas)<br>• Memory stores your version of an experience, shaped by what you were thinking about |
+| | Memory is the residue of thought | — | • Students remember what they actually think about, not what they were shown<br>• Test any activity by asking what students will be thinking about while they do it |
+| | Explain it to learn it | — | • Explaining forces students to order ideas and find gaps; it works once the basics are in place<br>• Platypus teaching, teaching a partner, and reciprocal teaching |
+
+**Key aphorisms:** "Clear their path, but make them climb." · "Memory is the residue of thought."

@@ -1,0 +1,27 @@
+# Chapter 16 concept map: Agency and Self-Belief
+
+**Unit 3 · Motivational Psychology** · Mapped from `etb-live/chapter16.html` on `main` (`a63875f`, December 5, 2026)
+
+**The argument:** Beliefs about ourselves matter, but the ones that help students are specific and built from experience, especially success at hard things. Teachers build agency by arranging experiences where effort visibly works, not through pep talks or quick belief tricks.
+
+Vital content only. **Vocab** shows where the term sits in the chapter: **CV** = course vocabulary (flip card), **AK** = also know (pill), **Tip** = tooltip only, **—** = an idea, not a vocabulary term.
+
+| Major concept | Key concept | Vocab | What we teach |
+|---|---|---|---|
+| 1 · Feel Good First?<br>*Self-Esteem* | Self-esteem | CV | • A general feeling of self-worth, different from confidence about a specific task<br>• Only modestly linked to grades; most of the link runs from doing well to feeling good<br>• Building it first doesn't raise achievement, and self-esteem messages can backfire for struggling students<br>• Specific beliefs built from real success matter more than general self-worth |
+| | Quick belief tricks | — | • Affirmations, power poses, and similar quick manipulations mostly haven't held up when tested<br>• What holds up is experience, practice, and environment |
+| 2 · Are We NPCs?<br>*Determinism* | Determinism | CV | • Every choice is the product of earlier causes (genes, upbringing, circumstances)<br>• Less of what we do is consciously chosen than it feels: habits run much of the day, and we sometimes make up reasons afterward<br>• Autopilot isn't the absence of agency: deliberate plans change behavior, and habits can be built on purpose<br>• Agency works upstream: the rider can't steer every step of the elephant, but it can train it |
+| | Fatalism | AK | • The belief that an outcome will happen no matter what you choose<br>• Different from determinism: even if choices have causes, your choices are among the causes of what happens next<br>• A student who acts like an NPC is a fatalist about school, not a determinist |
+| 3 · Agency grows when effort works<br>*Learned Helplessness* | Learned helplessness | CV | • Giving up after repeated experiences where nothing you did changed the outcome<br>• The researchers later reversed their explanation: passivity is the default, and control is what gets learned<br>• It isn't laziness; more pressure on the same impossible tasks can confirm it<br>• Students learn control from experiences where their effort visibly works, not from being told they're in control |
+| | Locus of control | AK | • Internal: your actions shape what happens; external: luck, fate, or other people do<br>• An external locus often reflects real experience, so it changes through new experience, not reassurance |
+| | Teachers teach control | — | • When promises hold, effort is noticed, and rules stay consistent, students learn their actions matter<br>• The same applies to a faculty: small, documented wins can change what a school believes |
+| 4 · The Stories We Tell About Why<br>*Attribution* | Attribution | CV | • The explanation a person gives for why something happened; it shapes what they do next<br>• The most useful explanation points to something the student did and can change (strategy, preparation)<br>• It should be honest: not every cause is controllable |
+| | Growth mindset | AK | • The belief that ability can develop through effort, good strategies, and help<br>• The belief is true, but teaching it raises achievement only a little, mostly for lower-achieving students and where the teacher shares it |
+| | Feedback and praise | — | • Feedback hands students ready-made attributions<br>• Effective feedback is about the work, specific, and points to a next step<br>• "Praise effort, never intelligence" is too simple; good praise is accurate, specific, and about the work |
+| 5 · Confidence follows success<br>*Efficacy Engineering* | Mastery experience | AK | • Succeeding at something genuinely hard; the strongest source of self-efficacy<br>• Past success builds confidence much more than confidence builds success; confidence is a result of good teaching, not a prerequisite |
+| | Efficacy engineering | CV | • Designing tasks and tests so students get real chances to succeed at challenging work<br>• Three moves: on-ramps, winnable items mixed into hard work, milestones with feedback<br>• Not lowering the bar: too easy gives nothing to master |
+| 6 · Choice needs structure<br>*Autonomy Support* | Autonomy support | CV | • Meaningful choices, reasons behind requirements, and taking students' views seriously<br>• Choice raises motivation, effort, and performance, especially a few real choices (two to four)<br>• Too many options mainly cause trouble when people know little about the choice, as students learning something new do |
+| | Structure | Tip | • Clear goals, routines, examples, guidance, and feedback that show students how to succeed<br>• Improves achievement and engagement, most when it guides without controlling<br>• Autonomy and structure aren't opposites: start with structure, hand over choice as competence grows |
+| Chapter close | Agency (gospel perspective) | — | • Scripture teaches we are agents "to act for themselves" and accountable for our choices (2 Nephi 2:26; D&C 101:78)<br>• A teacher can't give students agency, but can help them learn to use it |
+
+**Key aphorisms:** "Agency is a gift, but using it well is learned." · "Praise says you can. Success shows you can."
