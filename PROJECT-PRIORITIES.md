@@ -179,6 +179,8 @@ Review the current [AP Psychology course framework](https://apcentral.collegeboa
 
 Treat practice design as a high-impact but still exploratory workstream. Keep the canonical cross-book brainstorming, pilots, and open questions in the [Precise Practice design notebook](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/PRECISE-PRACTICE-DESIGN.md). It is not a mandatory chapter protocol, and practice/learning design remains tentative and unscored until the system is defined and tested.
 
+The [reader and practice analytics brainstorm](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/PRECISE-PRACTICE-DESIGN.md#textbook-reader-and-practice-analytics-brainstorm) records possible reading and practice signals, a proposed first capture, and questions to study across both books. Reading activity is proposed as descriptive evidence. Homework completion rules and collection scope are still open.
+
 Current working direction: explore student-choice practice with optional test-out, concept-level Tier 1/Tier 2/Tier 3 possibilities, and distinct Econ/EDCOR applications. Leave the Econ 15 Tayleigh pilot and Econ 16 Benjamin pilot untouched while they are being tested.
 
 The immediate goal is not to standardize every chapter. It is to learn from a few careful pilots, then decide what deserves to scale.
