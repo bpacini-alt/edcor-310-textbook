@@ -223,7 +223,7 @@ Revise both books chapter by chapter so students regularly retrieve, predict, ex
 
   The central distinction is: **choosing asks, “Is this the right tool?” Judging asks, “Is this a good use of the tool?”**
 
-  The framework should include a recurring **Evidence-Based Practice Response**: an AP-FRQ-like case with a short scenario, several directed tasks, and a rubric rewarding accurate reasoning, evidence, limits, judgment, and application. Students should not receive full credit merely for naming a framework; they should connect it to the case, judge its fit and limits, and recommend an action that can be observed and revised.
+  Pilot a recurring [Evidence-Based Practice Response](docs/SHORT-FRQ-STANDARD.md), a 10–15 minute chapter-end FRQ. Students read classroom data or journal evidence, make and explain a judgment, and write a practical next step with a check. Use the [scored examples](docs/SHORT-FRQ-EXAMPLES.md) to review timing and scoring before adopting the format for graded work.
 
   Treat this as a design hypothesis to test, not a decision that prevents a better framework.
 
