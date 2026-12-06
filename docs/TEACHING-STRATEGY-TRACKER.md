@@ -5,6 +5,8 @@
 
 The [shared textbook chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) owns the per-chapter status and completion count. Keep this file for candidate wording, teaching rationale, source notes, approval decisions, and placement evidence.
 
+The [textbook box master tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-BOX-TYPES-TRACKER.md) has the approved copper design, reusable HTML, and draft examples for Learning Chapters 1–8.
+
 ## Strategy goal and definition
 
 Plan for **one practical teaching strategy in each chapter**. A second or third can be added when it teaches a meaningfully different move; the maximum is three per chapter.
