@@ -2,6 +2,8 @@
 
 Aphorisms are load-bearing sentences: they compress a chapter’s central insight into a few memorable words. They should not become decorative slogans or recurring section furniture.
 
+> **December 6, 2026:** Keep individual cards; separate end-of-chapter recap lists are no longer part of standard design and existing lists are being removed. This supersedes older notes below that call for or describe recaps. Learning Chapters 1–2 are held for Benjamin's follow-up.
+
 > **November 15, 2026:** the label is now **Key aphorism** (or **Key aphorisms** for a recap list), book-wide. Box styles live in `aphorism/etb-aphorism.css`; see AGENTS.md. The cross-book aphorism program and 52-chapter tracker in the Econ 150 repository (`docs/APHORISM-EDITORIAL-PROGRAM.md`, `docs/APHORISM-CANDIDATE-BANK.md`) is the official record; this file will be folded into it once Econ 150 pull request #178 is settled.
 
 ## Learning 24 — Packer moves from card to quotation, November 28, 2026
