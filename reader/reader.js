@@ -273,6 +273,9 @@
     const button = document.createElement('button');
     button.type = 'button';
     button.textContent = title;
+    if (window.ETBChapterMastery) {
+      button.dataset.practiceConcept = new URL(node.querySelector('iframe').src).searchParams.get('concept');
+    }
     const li = document.createElement('li');
     li.append(button);
     list.append(li);
@@ -319,6 +322,7 @@
   walletButton.textContent = 'Pacini’s Mini Paninis';
   walletButton.addEventListener('click', () => wallet.showModal());
   stats.append(progressSummary, walletButton);
+  const mastery = window.ETBChapterMastery?.mount({chapter, practiceList, list, progressSummary, wallet, frq});
   const statsKey = `textbook-reader-progress:${config.book}:${chapterNumber}`;
   const scores = [1, 2, 3].map(() => ({right:0, wrong:0}));
   try {
@@ -351,6 +355,10 @@
     const record = engine.recordEvent;
     engine.recordEvent = function (...args) {
       const event = record.apply(this, args);
+      if (mastery) {
+        mastery.record(event);
+        return event;
+      }
       const score = scores[Number(event?.tier) - 1];
       if (score && typeof event.correct === 'boolean' && Number(event.concept) > 0) {
         score[event.correct ? 'right' : 'wrong']++;
@@ -361,11 +369,12 @@
     };
   }
   for (const node of panels) {
+    if (!node.isConnected) continue;
     const frame = node.querySelector('iframe');
     frame.addEventListener('load', () => watchAttempts(frame));
     watchAttempts(frame);
   }
-  showScores();
+  if (!mastery) showScores();
 
   const drawerToggle = header.querySelector('#outline-toggle');
   const settingsToggle = header.querySelector('#settings-toggle');
