@@ -46,7 +46,7 @@
 
 **Cut or significantly reframed (please check)**
 - **No concepts, studies, examples, boxes, retrieval questions, or videos are cut.** The whole-language example is replaced (see above).
-- **Vocabulary trimmed from 6 cards + 17 pills (23 terms) to 7 cards + 12 pills (19 terms):**
+- **Vocabulary trimmed from 6 cards + 17 pills (23 terms) to 7 cards + 13 pills (20 terms):**
   - The Milgram, Asch, and Stanford Prison pills are removed. They're studies, not terms, and the tabs teach them.
   - Single-Blind + Double-Blind → one **Blinding** pill (blind outcome scoring folded in).
   - Control Group & Placebo + Placebo Effect → one pill.
@@ -68,7 +68,7 @@
 - **Concept 3 is now long** (design, three experiments, hierarchy). Nothing in it is off-thread, but it's the heaviest concept in Part I. If it reads long once it's built, the three-experiment tabs could become a Go Deeper box. Not done here.
 - **New tab row** ("What later research found") uses the existing `etb-exp-row` markup with a new tag label. It probably needs one small tag-color style. Your call on the color.
 - **[POINTER? Ch. 16, Milgram variation where two other "teachers" refused]** Kept; it was a deliberate cross-chapter edit.
-- **Tier load:** 7 cards + 12 pills is still a lot. Candidates to drop to Tier 2: Peer Review and Experimenter Bias (both explained in the text with an example).
+- **Tier load:** 7 cards + 13 pills is still a lot. Candidates to drop to Tier 2: Peer Review and Experimenter Bias (both explained in the text with an example).
 - **Key aphorism:** "Certainty is a feeling. Evidence is a test." It sits in Concept 1, beside the empiricism paragraph. It echoes Chapter 2's Concept 2 eyebrow ("Certainty isn't evidence"), which works as a callback, but say if it feels like a repeat. It isn't yet in the cross-book aphorism program in the Econ 150 repo (`docs/APHORISM-EDITORIAL-PROGRAM.md`); it should be added there when this chapter is promoted.
 - **Not added:** a leadership scenario, a mental anchor image, or first-person stories from me. All can come later.
 
