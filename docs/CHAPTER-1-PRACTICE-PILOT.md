@@ -27,3 +27,5 @@ The chapter’s final reasoning task opens after the quiz and is available for r
 ## Quiz flow follow-up
 
 The quiz shows one of the ten questions at a time using the chapter practice controls and immediate feedback. The markers show which questions are pending, correct, or missed. Each correct response counts toward the concept as soon as the student checks the question, including correct parts of a missed multi-part item. A fully correct fresh foundational item and a correct fresh application can accumulate across rounds. The draft final reasoning task follows the ten-question score. The place for retrieval, spiral, and interleaved practice is still open.
+
+The right-side Progress drawer shows chapter standing, a quiz summary, and distinct correct responses at each tier by concept. Quiz markers let students jump between questions and review checked answers. The study guide belongs on the opening screen. Mastered signals readiness to try the Week 1 quiz in Canvas, with room for further study.
