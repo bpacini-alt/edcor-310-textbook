@@ -2,6 +2,21 @@
 
 This pilot runs in the Learning Chapter 1 reader. It uses the existing practice bank and saves evidence on the current browser.
 
+## Week 1 quiz alignment
+
+The [Week 1 Quiz in Canvas](https://byui.instructure.com/courses/423438/modules/items/45051504) covers Chapters 1 and 2. The Canvas export draws six Tier 1, three Tier 2, and one Tier 3 question and uses matching, categorization, multiple answer, and single answer across its banks. The chapter-end practice quiz rehearses the Chapter 1 skills with a separate public form drawn from published Precise Practice questions. One section at the end of Chapter 1 serves as both the rehearsal and the faster way to demonstrate chapter proficiency.
+
+| Week 1 skill | Practice to do first |
+| --- | --- |
+| Identify the thinking a task requires and distinguish cognitive, affective, and psychomotor goals | Chapter 1 Bloom and learning-domain sorts, then the Bloom application cases |
+| Diagnose a missing prerequisite, choose correction, and check independent competence before advancing | Chapter 1 Mastery Learning cases |
+| Hold an ambitious goal, identify usable support, and judge what the work shows about rigor | Chapter 1 High Expectations, Antifragility, and Teleology and Rigor cases |
+| Use relevant subject knowledge to reason about evidence | Chapter 1 Domain-Specific Knowledge cases |
+| Apply dual-process theory and biases, judge when intuitions are trustworthy, and explain affective formation | [Chapter 2 concept practice](https://learning.benjaminpacini.com/chapter2#practice) |
+| Recognize evidence and value claims, research attributions, and neuromyths in the current course scope | [Chapter 2's Week 1 bridge](https://learning.benjaminpacini.com/chapter2#week1-quiz-bridge) and its linked concept practice |
+
+Chapter 1 prepares students for its part of the weekly quiz. The current Canvas banks emphasize Bloom and learning domains and give mastery and expectations narrower coverage. Antifragility and domain-specific knowledge are chapter goals with little direct assessment in the current graded banks. Chapter 2 practice and the bridge cover targets outside Chapter 1. Review the draft replacements in practice-engines #167 before proposing changes to the graded quiz.
+
 - Track Not Started before a scored response, Attempted after a response, and Familiar after a correct response. Proficient takes two distinct first-try Tier 2 or Tier 3 successes, or a correct set of fresh Practice Quiz questions for that concept. Mastered takes two distinct first-try Tier 3 successes. This is a working standard for the pilot. All six concepts must be Proficient or Mastered for homework completion, and all six must be Mastered for chapter mastery.
 - Offer a ten-question Practice Quiz at any time. Draw one Tier 2 question per concept and a second for four concepts, favoring unattempted questions. Score by concept and direct students to gaps. One fresh quiz question can establish pilot proficiency for a concept when the form assigns it one question. Completed questions can be reused for review after the fresh pool is exhausted.
 - Award Mini Paninis for distinct Tier 3 successes and a completed self-check against the existing final reasoning task rubric. Keep the rubric self-check explicitly student-reported.
