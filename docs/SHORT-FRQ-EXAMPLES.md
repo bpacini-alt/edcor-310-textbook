@@ -76,51 +76,75 @@ Three teachers read the study with her. Each is preparing students to judge a fa
 
 </details>
 
-## 2. Whose Attempt Prepares Students for a New Problem?
+## 2. Read the Research FRQ · Does Trying First Help Students Solve Unfamiliar Problems?
 
-A seventh-grade math team wants students to use ratios on unfamiliar problems a week after the lesson. The team can spend ten minutes before the usual explanation. One teacher would have students try the problem themselves. Another would have them evaluate examples of other students' attempts.
+A seventh-grade math team wants students to use ratios on unfamiliar problems a week after the lesson. They have ten minutes before their usual explanation. One teacher would have students try a problem themselves. Another would have students evaluate other students' attempts. The team reads the study below to decide how to use those ten minutes.
 
-**Learning From Your Own and Others' Solutions** · *Fictional research excerpt for this exercise*
+**Does Trying First Help Students Solve Unfamiliar Problems?** · *Fictional research excerpt for this exercise*
 
-**Abstract.** We asked whether evaluating a peer's solution prepares students as well as making an attempt of their own. Eighth graders learning a way to describe how spread out a set of numbers is took part in three lesson sequences. Making an attempt gave students the clearest advantage on problems they had never seen.
+**Abstract.** We asked whether students learn more from trying a new math problem themselves or examining peers' attempts before an explanation. Eighth graders learned how to measure the spread of a set of numbers. Students who tried the problem first did best on unfamiliar problems. The test took place right after the lesson.
 
-**Methods.** Researchers randomly assigned 150 students, 50 per group, to three conditions. One group tried the problem before the teacher's explanation. Another evaluated peers' attempts before the explanation. The third received the explanation before practicing. All groups had the same lesson time and heard the same explanation of the method. The researchers used the same scoring guide across groups for a test given right after the lesson. It included questions about the concept and unfamiliar problems that used it.
+**Methods.** Researchers randomly assigned 150 students to three groups of 50. One group tried the problem before the teacher's explanation. Another evaluated peers' attempts before the explanation. The third received the explanation before practicing. All groups had the same lesson time and heard the same explanation of the method. Researchers used a common scoring guide to assess students' explanations of the concept and solutions to unfamiliar problems.
 
-**Results.** For explaining the concept, average scores were 82% for making an attempt, 71% for evaluating others' attempts, and 60% for explanation-first. On unfamiliar problems, the averages were 70%, 52%, and 51%, respectively. The analysis found a clear advantage for making attempts on unfamiliar problems. The 52% and 51% scores were too close for this study to establish a difference.
+**Results.** For explaining the concept, average scores were 82% for making an attempt, 71% for evaluating peers' attempts, and 60% for explanation-first. On unfamiliar problems, the averages were 70%, 52%, and 51% in that order. For making an attempt versus evaluating peers' attempts, the gap on unfamiliar problems was 18 percentage points (*p* = .003, Cohen's *d* = 0.60). The 52% and 51% scores left the unfamiliar-problem advantage for evaluating peers' attempts uncertain.
 
-**(a) Interpret.** Which group did best on unfamiliar problems? Use the scores to explain how evaluating peers' attempts compared with explanation-first on both outcomes.
+**(a) Interpret · 2 points**
 
-**(b) Analyze the method.** What kind of study is this? Explain how the students were assigned to groups and why this matters for judging whether the activities affected scores.
+1. Which group did best on unfamiliar problems?
+2. On which outcome did evaluating peers' attempts show a clear advantage over explanation-first?
 
-**(c) Evaluate.** A teacher says the study proves that making attempts will improve scores a week later in this ratio unit. Using Chapter 4's evidence-based practice framework, explain which study outcome should carry the most weight and why. Give one specific reason the stronger claim remains open.
+**(b) Analyze the method · 3 points**
 
-**(d) Apply.** Which ten-minute activity would you try first? Outline a fair local comparison and say what result would change your recommendation.
+1. What kind of study is this (i.e., what methodology did the researchers use)?
+2. Name its rung on Chapter 3's evidence hierarchy.
+3. Name one thing the researchers kept the same across the groups.
+
+**(c) Evaluate the study · 2 points**
+
+1. Assume this is the only study on the topic. How strong is the evidence that trying first helps students solve unfamiliar problems? Choose one.
+    - **Weak.** The design gives little basis for tying the result to trying first.
+    - **Moderate.** The study supports the finding under the conditions tested. Its wider reach is still open.
+    - **Strong.** The finding is well established across the people and settings it is meant to cover.
+2. What limitation keeps the study from telling us whether the advantage lasts a week?
+
+**(d) Apply to teaching · 3 points**
+
+Three teachers read the study and make plans for the ratio unit. Their goal is for students to solve unfamiliar problems a week later. Give each teacher a grade and a short phrase explaining it. Grades may repeat.
+
+- **A.** The plan uses the finding to pursue the goal and includes the follow-up it needs.
+- **A−.** The approach fits the goal and leaves an important step missing.
+- **C.** The plan serves a related goal and leaves the main problem unaddressed.
+- **F.** The plan rests on a fundamental misreading of what the study found or tested.
+
+1. **Ms. Ortiz** has students try a ratio problem for ten minutes, then teaches the method. She judges the change by how well students solve routine problems on their exit ticket that day.
+2. **Mr. Bell** has students try a ratio problem for ten minutes and cancels the explanation that would have followed. He says the study showed they learn the method from the attempt alone.
+3. **Ms. Singh** has students try a ratio problem for ten minutes, then teaches the method. A week later, she checks whether they can solve unfamiliar ratio problems independently.
 
 <details>
 <summary>Scoring guide and sample answers</summary>
 
-**Course connection.** Chapter 4 asks teachers to weigh research together with professional judgment and student context. Point c1 requires selecting the outcome that fits this classroom's goal. [Chapter 4, Evidence-Based Practice](../etb-live/chapter4.html).
+**Course connection.** Chapter 4 asks teachers to weigh evidence together with professional judgment and the goal for the learners in front of them. Part (d) asks whether each teacher preserves the study's teaching sequence and checks the kind of learning the team values. Part (b) uses Chapter 3's evidence hierarchy. [Chapter 4, Evidence-Based Practice](../etb-live/chapter4.html) · [Chapter 3, Introduction to Empiricism](../etb-live/chapter3.html).
 
 **New finding.** Evaluating others' attempts helped students explain a concept, while making their own attempts had the clearer benefit for transfer. Point (a) requires reading both outcomes. The specific three-way comparison was checked against current chapters, side quests, and the Learning practice bank available for review.
 
 | Point | Award for |
 | --- | --- |
 | a1 | Identifies making an attempt as the highest-scoring group on unfamiliar problems. |
-| a2 | Uses 71% versus 60% for explaining the concept and 52% versus 51% on unfamiliar problems, with no clear evidence of a transfer advantage for the peer-evaluation group over explanation-first. |
-| b1 | Identifies a controlled experiment comparing instructional activities. |
-| b2 | Describes that the researchers randomly assigned individual students to three groups, with one activity sequence per group. |
-| b3 | Explains that assignment makes pre-existing differences between the groups, such as prior math skill, a less plausible cause of the score difference. |
-| c1 | Gives the greatest weight to the advantage for making attempts on unfamiliar problems because the team's goal is applying ratios in a new situation. Explains why gains in explaining the concept alone are insufficient for this choice. |
-| c2 | Explains why a concrete difference leaves later transfer open, such as the immediate posttest, different topic, or different learners. |
-| d1 | Favors trying their own attempts first based on the transfer evidence, or gives a feasible reason to try peer evaluation despite that evidence. Compares the two activities within the ten-minute constraint and gives both groups a comparable explanation. |
-| d2 | Gives both groups a common measure using unfamiliar ratio problems a week later. |
-| d3 | States a comparative result that would lead the team to keep, change, or revisit its choice. |
+| a2 | Identifies explaining the concept as the outcome on which evaluating peers' attempts outperformed explanation-first. |
+| b1 | Identifies an experiment. Accepts “randomized experiment” or an equivalent description. |
+| b2 | Names Chapter 3's randomized controlled trial rung. Accepts an equivalent name for that rung. |
+| b3 | Names one shared feature such as lesson time, the teacher's explanation, or the scoring guide. |
+| c1 | Selects **Moderate**, defined as support under the tested conditions with wider applicability open. |
+| c2 | Identifies that the study tested students immediately after the lesson and had no week-later measure. |
+| d1 | Grades Ortiz **A−** because the lesson uses the study's approach and the immediate routine problems leave delayed transfer unchecked. Accept either the timing or the kind of problem as the stated gap. |
+| d2 | Grades Bell **F** because students who made attempts in the study still received instruction afterward. |
+| d3 | Grades Singh **A** because she includes attempts followed by explanation and checks unfamiliar ratio problems a week later. A phrase identifying the check as matching the goal is sufficient. |
 
-**Full credit (10/10).** (a) Making attempts led on unfamiliar problems at 70%. Peer evaluation beat explanation-first on explanations, 71% to 60%, but 52% to 51% was inconclusive for unfamiliar problems. (b) It was a controlled experiment. The researchers randomly assigned individual students to three lesson sequences. That makes a pre-existing difference in math skill less likely to explain the score gap. (c) Give the most weight to the advantage for making attempts on unfamiliar problems. The team cares about using ratios in new situations, which an explanation score measures less directly. The study measured learning right after class, so we need evidence a week later. (d) Try making attempts first. Give comparable groups ten minutes to try the same problem or evaluate peers' attempts, then give the same explanation. Test both groups with unfamiliar ratio problems a week later. If the attempt group performs about the same or worse, revisit the choice.
+**Full credit (10/10).** (a1) The students who made their own attempts. (a2) Explaining the concept. (b1) A randomized experiment. (b2) Randomized controlled trial. (b3) Everyone heard the same explanation. (c1) Moderate. (c2) The test was right after the lesson. (d1) A−, checks routine work immediately. (d2) F, the study still taught the method after the attempt. (d3) A, checks unfamiliar ratio problems a week later.
 
-**Partial credit (6/10, a1 a2 b1 b2 c2 d1).** (a) Making attempts did best on unfamiliar problems. Peer evaluation scored 71% compared with 60% on explanations, and 52% versus 51% on unfamiliar problems, which was inconclusive. (b) It was an experiment. The students were randomly assigned to three groups. That means they represent middle school students generally. (c) Focus on explanations because the resulting scores were higher. The study only tested immediately after the lesson, so the result may fade by a week later. (d) Start with making attempts. Give comparable groups ten minutes to make an attempt or evaluate peers' attempts, with the same explanation for both. Check routine calculations right after the lesson.
+**Partial credit (6/10, a1 a2 b1 b2 c2 d3).** (a1) The group that tried the problem first. (a2) Explaining the concept. (b1) An experiment. (b2) Randomized controlled trial. (b3) Each student did the same activities in the same order. (c1) Strong. (c2) They only tested right after the lesson. (d1) A, students try first and she checks that they can do the math. (d2) A−, he cut part of the lesson to free up time. (d3) A, she tests unfamiliar ratio problems a week later.
 
-**Research basis.** The broader synthesis finds benefits from problem solving before instruction under some conditions, with results varying across learners and designs. Kapur's second experiment supplies the specific comparison between making an attempt, evaluating others' attempts, and explanation-first. The school cohort and scores here are fictional. The article presents the uncertainty in the peer-evaluation versus explanation-first transfer comparison and keeps teaching in all three sequences. [Sinha & Kapur (2021)](https://doi.org/10.3102/00346543211019105) · [Kapur (2014), Study 2](https://doi.org/10.1111/cogs.12107).
+**Research basis.** The broader synthesis finds benefits from problem solving before instruction under some conditions, with results varying across learners and designs. Kapur's second experiment supplies the specific comparison between making an attempt, evaluating others' attempts, and explanation-first. The school cohort and scores here are fictional. The 70% and 52% fictional group means with 50 students and a standard deviation of 30 percentage points in each group give Cohen's *d* = 0.60 and a two-sided *p* that rounds to .003. [Sinha & Kapur (2021)](https://doi.org/10.3102/00346543211019105) · [Kapur (2014), Study 2](https://doi.org/10.1111/cogs.12107).
 
 </details>
 
@@ -128,14 +152,14 @@ A seventh-grade math team wants students to use ratios on unfamiliar problems a 
 
 Choose one for the class's assessment target. Each replaces the two criteria in part (c) and keeps the ten-point total.
 
-**Evidence hierarchy · Chapter 3.** “A teacher informally compared two of her usual classes and thought the class that tried problems first did better. For the claim that trying first affected immediate scores, which source deserves more weight and why? What further evidence would make you more confident the result holds across different settings?”
+**Evidence hierarchy · Chapter 3.** “A teacher informally compared two of her usual classes and thought the class that tried problems first did better. Which source gives stronger evidence that trying first affected immediate scores? What further evidence would strengthen the claim across settings?”
 
-**Two-point anchor.** (c1) The randomized trial carries more weight for the causal claim because it systematically compares the same outcome under each activity, while the teacher's observation compares existing classes. (c2) Replications in other schools or grades finding a similar advantage on the same kind of outcome would strengthen the wider claim.
+**Two-point anchor.** (c1) The randomized trial. (c2) Replication with similar results in other schools or grades.
 
-**Statistical significance · Chapter 5.** Add to Results: “For the planned comparison of making attempts versus peer evaluation on unfamiliar problems, the difference was 18 percentage points (*p* = .003).” Ask “What p-value is reported for that comparison, and what does it mean here? A colleague says that this p-value shows that the benefit is large enough to justify a schedule change. How would you evaluate that claim?”
+**Statistical significance · Chapter 5.** “What does *p* = .003 mean for the unfamiliar-problems comparison? Which reported statistic estimates the size of that difference in standardized units?”
 
-**Two-point anchor.** (c1) The value is .003. If the two activities had the same population mean on unfamiliar problems and the test assumptions held, results at least as extreme as this would occur about 0.3% of the time. (c2) Judge the size of the benefit from the score gap on an outcome that matters, and weigh it against the cost in class time. The p-value addresses how unusual the evidence would be under equal means. For author verification, a two-sided comparison of the fictional means of 70% and 52%, with 50 students and a standard deviation of 30 points in each group, rounds to .003.
+**Two-point anchor.** (c1) Under equal population means and the test assumptions, a result at least this extreme would occur about 0.3% of the time. (c2) Cohen's *d* = 0.60.
 
-**Practical significance · Chapter 6.** Add to the classroom scenario: “The team will give this activity a regular slot if it raises average performance on unfamiliar ratio problems a week later by at least 10 percentage points.” Ask “Is the observed gain large enough to be worth a trial? Explain how the team should use the 10-point benchmark when deciding whether to adopt it.”
+**Practical significance · Chapter 6.** Give the team a benchmark of at least 10 additional percentage points on unfamiliar ratio problems a week later. Ask “How does the observed gain compare numerically with the benchmark? What outcome would the team still need to measure before adopting the change?”
 
-**Two-point anchor.** (c1) The 18-point gain on unfamiliar problems clears the 10-point benchmark numerically and gives the team a reason to try the activity. (c2) The study's check was immediate. Adoption depends on a gain of at least 10 points on the team's week-later ratio check.
+**Two-point anchor.** (c1) The 18-point gain is 8 points above the benchmark. (c2) Unfamiliar ratio problems a week later.

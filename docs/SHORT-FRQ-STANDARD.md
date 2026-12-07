@@ -2,7 +2,14 @@
 
 **Prototype 1 of the Evidence-Based Practice Response** for The Joy of Learning and EDCOR 310. See the [two scored practice examples](SHORT-FRQ-EXAMPLES.md).
 
-One short fictional article and one classroom decision carry the whole free-response question (FRQ). Students interpret a finding, analyze how researchers produced it, evaluate what it warrants using a course idea, and apply it to a decision. Like an Econ FRQ, the four parts share a setup. Allow **10–15 minutes**. A sentence or two per part or a few bullets is enough.
+One short fictional article and one classroom decision carry the whole free-response question (FRQ). Students interpret the findings, identify the method, evaluate the evidence, and judge how teachers put it into practice. Like an Econ FRQ, the four parts share a setup. Allow **10–15 minutes**. Short phrases or brief sentences are enough.
+
+## Lessons from the familiarity prototype
+
+- **Give the teacher a reason to read.** The scenario describes a decision the educator needs to make. The FRQ and article use the same plain-language research question. The abstract makes the outcome and its main limit visible.
+- **Give each point one job.** Start with the main finding and put the nuance in a separate prompt. Name the evidence rung directly. Keep reasons short and ask for them where they distinguish an incomplete reading or a misapplication.
+- **Give the two kinds of judgment different jobs.** Part (c) asks how much the study establishes and where its evidence stops. Part (d) asks students to judge what a teacher does with it.
+- **Write the short key early.** Grade three classroom plans. Give each one point for the grade and a phrase explaining the decisive feature. Put one plan at the boundary students are most likely to miss, and check that the grade is defensible from the stated goal and the study.
 
 ## Build the article
 
@@ -20,16 +27,18 @@ Ground the fictional study in the strongest relevant real evidence. Start with a
 
 Choose a finding or qualification students have yet to encounter in assigned chapters, side quests, or practice. The reading supplies all the study details and any background from another subject. The chapter supplies a concept students use to reason with the finding.
 
-## Choose a methods detail and an evaluation focus
+## Analyze the method and evaluate the study
 
-In part (b), students identify the design, read one consequential methods detail, and explain what that choice does for the study. Choose a detail such as assignment, who was sampled, how cases were compared, how an outcome was measured, or how studies were selected for a review. Score the consequence for this study. In part (c), students use a course idea to judge a claim about the results and set a boundary on what they warrant. Choose a distinct piece of reasoning for each part. For example, (b) can ask how random assignment helps compare groups, and (c) can ask whether an immediate test supports a claim about retention.
+In part (b), students name the design, name its rung on the course evidence hierarchy, and identify one concrete feature in Methods. Choose a feature that matters to the comparison, such as assignment, sampling, the comparison group, common procedures, measurement, or study selection. In part (c), ask how strong the evidence is for a named finding and what specific limitation narrows its reach. For example, an immediate test can support a short-term finding while leaving retention open.
 
-Choose a design students can recognize from the [Chapter 3 evidence hierarchy](../etb-live/chapter3.html). Use the actual comparison, assignment, a repeated assessment, or the review's inclusion criteria to make it recognizable. When the item's goal calls for it, ask how much weight this kind of evidence deserves for the specific claim. A single randomized experiment can help identify a causal effect in the study, and the breadth and quality of the underlying studies determine what a synthesis adds.
+Choose a design students can recognize from the [Chapter 3 evidence hierarchy](../etb-live/chapter3.html). Use the actual comparison, assignment, a repeated assessment, or the review's inclusion criteria to make it recognizable. For a strength question, name the claim and define the choices in terms of that claim. A single randomized experiment can help identify a causal effect in its setting, and the breadth and quality of the underlying studies determine what a synthesis adds.
+
+For a single primary study, the default strength choices are **weak** (the design gives little basis for the claim), **moderate** (the finding is supported under the conditions tested, with wider applicability open), and **strong** (the finding is well established across the relevant people and settings). State the scope in the prompt. Use *null* for a study result and *consensus* for agreement across a body of research.
 
 | Focus | What the article supplies | What students do |
 | --- | --- | --- |
-| **Study type and evidence hierarchy** · [Chapter 3](../etb-live/chapter3.html) | What was selected, assigned, compared, or synthesized. For a hierarchy question, give a specific claim and another evidence source for comparison. | Identify the design from its features in (b). The evidence hierarchy can guide (c) when students weigh that design against a different source **for a specific claim**. A randomized comparison can strengthen a causal claim in the setting studied. A synthesis depends on the quality and relevance of its included studies. |
-| **Method and tradeoff** · [Chapters 3](../etb-live/chapter3.html) and [4](../etb-live/chapter4.html) | A consequential method choice, such as random assignment, a common task across groups, or an immediate follow-up. | In (b), explain what the choice improves or what it leaves vulnerable. In (c), trace a consequence for the broader claim or decision when it gives students a distinct judgment to make. |
+| **Study type and evidence hierarchy** · [Chapter 3](../etb-live/chapter3.html) | What was selected, assigned, compared, or synthesized. | Identify the design and name its rung in (b). Judge how much support this study provides for a stated claim in (c). |
+| **Method and tradeoff** · [Chapters 3](../etb-live/chapter3.html) and [4](../etb-live/chapter4.html) | A consequential method choice, such as random assignment, a common task across groups, or an immediate follow-up. | Identify the choice in (b). Connect it to a specific strength or limit of the evidence when that is the focus of (c). |
 | **Statistical significance** · [Chapter 5](../etb-live/chapter5.html) | The exact comparison tested and its p-value. Include information about the test or assumptions when needed for the prompt. | State what the p-value means for that comparison, assuming the null and the test assumptions. Provide the value for interpretation. Require calculation only when computing it is a taught objective. |
 | **Practical significance** · [Chapter 6](../etb-live/chapter6.html) | The direction and size of the effect in usable units, relevant uncertainty, and a decision benchmark or tradeoff such as time or cost. | Judge whether the size of the effect matters for the stated outcome and decision. Use the size, uncertainty, and context to support the judgment. |
 | **Scope of the finding** · [Chapter 4](../etb-live/chapter4.html) | The population, outcome, comparison, or follow-up actually studied. | Explain what evidence a broader claim would require. |
@@ -37,6 +46,19 @@ Choose a design students can recognize from the [Chapter 3 evidence hierarchy](.
 Usually include a p-value and an effect size for the same key result. Use **Cohen's *d*** for a standardized mean difference or **Pearson's *r*** for a linear association. These are the two effect-size measures students are expected to interpret. Other common measures can appear as context. Keep any scored effect-size interpretation within *d* and *r*. When a method does not support a p-value or either effect-size measure, let that design's evidence carry the question, such as a qualitative study's examples and how they were collected.
 
 For p-value questions, interpret the probability of a result at least as extreme as the observed result under the null and the test assumptions. For practical questions, consider the effect size alongside the outcome and the classroom decision. An effect-size label alone leaves the practical judgment open. Identify exactly which result the numbers describe, use an analysis that matches the assignment and measurement, and verify the simulated values from a coherent set of numbers before review. [American Statistical Association statement](https://doi.org/10.1080/00031305.2016.1154108).
+
+## Grade three teaching plans
+
+Give all three teachers the same classroom goal and relevant constraint. Each plan should make one choice visible. The grades may repeat. Ask for a grade and a short phrase identifying the decisive feature of each plan.
+
+| Grade | What earns it |
+| --- | --- |
+| **A** | The plan uses the finding to pursue the stated classroom goal and includes the teaching or follow-up needed to serve it. |
+| **A−** | The plan takes a sound approach to the goal and leaves an important step missing or underspecified. |
+| **C** | The plan builds a related skill or serves a nearby goal, leaving the main problem unaddressed. |
+| **F** | The plan rests on a fundamental misreading of the result or of what the study tested. |
+
+To distinguish **A−** from **C**, check whether the plan actually targets the stated goal. For example, trying a promising lesson sequence and checking the wrong outcome is an incomplete attempt at the goal. Teaching a related skill by itself may be worthwhile while leaving the stated classroom problem untouched.
 
 ## Copyable authoring template
 
@@ -47,7 +69,7 @@ Fill in these six fields before drafting.
 3. **Method.** Study design and its place on the evidence hierarchy, sample size and unit, and which choice changes what the evidence can tell us.
 4. **Evaluation focus.** The claim students judge, the study result and course idea they should use, and one important limit or qualification.
 5. **Decision.** Who is deciding what, for which learners and outcome, under what practical constraint.
-6. **Check.** The observation or comparison that could change the decision.
+6. **Teaching plans.** Three concrete instructional choices, their grades, and the short rationale that distinguishes each one.
 
 Then use the same student-facing structure.
 
@@ -62,28 +84,28 @@ Abstract. [The study's question, setting, and headline result.]
 Methods. [Sample size and unit, comparison and assignment or sampling, measure and timing, and the consequential design choice.]
 Results. [The finding, usually its p-value and Cohen's d or Pearson's r, and a relevant qualification.]
 
-(a) Interpret. [Ask for the key comparison and the qualifying result.]
-(b) Analyze the method. [Ask what kind of study this is, what the researchers did for one design choice, and why it mattered.]
-(c) Evaluate. [Ask students to use the course idea and the results to judge a claim and explain a specific qualification.]
-(d) Apply. [Ask for a feasible next step, a check of the relevant outcome, and what result would change their decision.]
+(a) Interpret. [1. Main finding. 2. One separate qualification or second result.]
+(b) Analyze the method. [1. Study design. 2. Named rung. 3. One detail in Methods.]
+(c) Evaluate the study. [1. Strength of evidence for a stated claim. 2. One specific limit.]
+(d) Apply to teaching. [Three short plans for the same goal. Grade each A, A−, C, or F and add a short phrase.]
 ~~~
 
-Write the ten criteria and the short model answer before finalizing the prose. Use plain-language verbs and name the evidence students should examine without giving them its interpretation. Give each part one job and keep all four focused on the opening classroom decision.
+Write the ten criteria and the short model answer before finalizing the prose. Number each one-point response. Use plain-language verbs and name the evidence students should examine without giving them its interpretation. Keep the reasoning focused on the opening classroom decision.
 
 ## Score out of ten
 
 | Part | Award one point for each criterion |
 | --- | --- |
 | **(a) Interpret, 2 points** | States the key result accurately. States the relevant second result or qualification. |
-| **(b) Analyze the method, 3 points** | Identifies the study design. Describes the selected method choice using a concrete detail. Explains what that choice improves or leaves vulnerable in this study. |
-| **(c) Evaluate, 2 points** | Makes a defensible judgment about the claim using the study and the taught concept. Explains a specific limit, uncertainty, or practical qualification that changes the strength of the claim. |
-| **(d) Apply, 3 points** | Proposes a feasible action that fits the classroom goal and constraint. Specifies a check suited to that goal. States what observed result would lead them to keep, revise, or abandon the action. |
+| **(b) Analyze the method, 3 points** | Identifies the study design. Names its rung on the evidence hierarchy. Identifies the requested design detail. |
+| **(c) Evaluate the study, 2 points** | Judges the strength of evidence for the stated claim. Identifies a specific limit on what the study establishes. |
+| **(d) Apply to teaching, 3 points** | Awards one point per plan when the grade and short rationale fit the study and classroom goal. |
 
-Rewrite these criteria for each item so two scorers can recognize the same reasoning. Use 1 or 0 for each point. Credit the reasoning wherever it appears. Award later points when demonstrated independently of a misread figure or an earlier omission. Include one full-credit anchor and one credible partial-credit anchor that shows exactly where the reasoning goes wrong. Accept alternate actions with a sound rationale and check.
+Rewrite these criteria for each item so two scorers can recognize the same reasoning. Use 1 or 0 for each point. Credit the reasoning wherever it appears. Award later points when demonstrated independently of a misread figure or an earlier omission. Include one full-credit anchor and one credible partial-credit anchor. If two grades are reasonable under the same stated conditions, clarify the plan or specify how the rubric will accept either.
 
 ## Review before reuse
 
-1. **Cover the article.** The chapter alone should leave interpretation and methods points unearned. Next, try answering from the article alone. Check that an evaluation point still needs the course idea. Check that parts (b) and (c) reward distinct reasoning.
+1. **Cover the article.** The chapter alone should leave interpretation and methods points unearned. Next, inspect the teaching plans. Check that a student must connect the study to a taught course idea to grade them. Check that parts (b) and (c) reward distinct reasoning.
 2. **Verify the evidence.** Check the fictional details against the real source notes and verify that the abstract, methods, results, and scoring guide agree. Remove any detail that adds reading without doing work.
 3. **Try a fresh topic with the same template.** Time the authoring, have two reviewers score the anchors blind to the intended scores, and note where they need extra interpretation. Use the disagreements to tighten the template and point guides.
 4. **Pilot with students.** Use the intended time and conditions. Record time, omissions by part, and response patterns. Double-score a common sample and revise criteria where scorers disagree. With enough comparable responses, examine the score spread and its relationship to related performance, excluding the FRQ from that comparison. Use student work to calibrate the anchors.
