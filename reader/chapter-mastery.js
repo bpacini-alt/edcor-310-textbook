@@ -4,6 +4,7 @@
   const bankId = 'edcor-310-ch01';
   const storageKey = 'etb:chapter-mastery:learning:1:v1';
   const levels = ['Not Started', 'Attempted', 'Familiar', 'Proficient', 'Mastered'];
+  const readinessTones = ['unstarted', 'started', 'practiced', 'practiced', 'mastered'];
   const canvasQuiz = 'https://byui.instructure.com/courses/423438/modules/items/45051504';
   const masteryNote = 'Mastered means we think you’re ready to try the Week 1 quiz in Canvas. You may still need to study more.';
   const frqReward = 'chapter1-reasoning-self-check';
@@ -39,9 +40,20 @@
     return evidence.attempted ? 1 : 0;
   }
 
-  function updateReadinessBar(bar, value, goal) {
+  function makeReadinessMeter(label, max) {
+    const wrapper = element('div', '', {class: 'chapter-readiness-meter'});
+    const bar = element('progress', '', {class: 'chapter-readiness-bar', max, value: 0, 'aria-label': label});
+    const percent = element('span', '0%', {class: 'chapter-readiness-percent', 'aria-hidden': 'true'});
+    wrapper.append(bar, percent);
+    return {wrapper, bar, percent};
+  }
+
+  function updateReadinessMeter({wrapper, bar, percent}, value, level, goal) {
+    const label = `${Math.floor(100 * value / bar.max)}%`;
+    wrapper.dataset.tone = readinessTones[level];
     bar.value = value;
-    bar.setAttribute('aria-valuetext', `${Math.floor(100 * value / bar.max)}% toward ${goal}`);
+    bar.setAttribute('aria-valuetext', `${label} toward ${goal}`);
+    percent.textContent = label;
   }
 
   function mount({chapter, practiceList, list, progressSummary, wallet, frq}) {
@@ -90,9 +102,7 @@
     const panel = element('section', '', {class: 'chapter-progress-panel'});
     const progressDetails = element('div', '', {id: 'chapter-progress', class: 'chapter-progress-details', hidden: ''});
     const progressCount = element('span', '', {id: 'chapter-progress-count', class: 'chapter-progress-count'});
-    const readinessBar = element('progress', '', {
-      class: 'chapter-readiness-bar', max: concepts.length, value: 0, 'aria-label': 'Homework readiness'
-    });
+    const chapterMeter = makeReadinessMeter('Homework readiness', concepts.length);
     const progressToggle = element('button', '', {
       class: 'chapter-progress-toggle', type: 'button', 'aria-expanded': 'false',
       'aria-controls': progressDetails.id, 'aria-label': 'Homework Progress', 'aria-describedby': progressCount.id
@@ -121,19 +131,18 @@
       const row = element('tr');
       const name = element('span', concept.name, {id: `chapter-progress-concept-${concept.number}`});
       const header = element('th', '', {scope: 'row', 'aria-labelledby': name.id});
-      const bar = element('progress', '', {
-        class: 'chapter-readiness-bar concept-readiness-bar', max: 1, value: 0,
-        'aria-label': `${concept.name} readiness`
-      });
+      const meter = makeReadinessMeter(`${concept.name} readiness`, 1);
+      meter.wrapper.classList.add('concept-readiness-meter');
+      meter.bar.classList.add('concept-readiness-bar');
       const cells = Array.from({length: 4}, () => element('td'));
-      header.append(name, bar);
+      header.append(name, meter.wrapper);
       row.append(header, ...cells);
       tableBody.append(row);
-      progressRows.set(concept.number, {bar, cells});
+      progressRows.set(concept.number, {meter, cells});
     }
     table.append(element('caption', 'Distinct correct responses by tier'), tableHead, tableBody);
     progressDetails.append(progressSummary, quizStanding, table, guide);
-    panel.append(progressToggle, readinessBar, progressDetails);
+    panel.append(progressToggle, chapterMeter.wrapper, progressDetails);
     const placeProgress = () => {
       const locationForPanel = location.hash === '#practice' ? practiceProgress : quizProgress;
       if (panel.parentElement !== locationForPanel) locationForPanel.prepend(panel);
@@ -161,8 +170,8 @@
         badge.dataset.level = score;
         correct.textContent = total ? `${total} distinct correct` : '';
         correct.hidden = !total;
-        const {bar, cells} = progressRows.get(concept.number);
-        updateReadinessBar(bar, conceptReadiness, 'concept proficiency');
+        const {meter, cells} = progressRows.get(concept.number);
+        updateReadinessMeter(meter, conceptReadiness, score, 'concept proficiency');
         cells[0].textContent = levels[score];
         const counts = [0, 0, 0];
         for (const unit of units) {
@@ -178,7 +187,8 @@
         : ready === concepts.length ? 'Homework complete.' : 'Homework in progress.';
       progressSummary.textContent = `${status} ${ready} of ${concepts.length} concepts proficient or mastered.`;
       progressCount.textContent = `${ready} of ${concepts.length} concepts ready`;
-      updateReadinessBar(readinessBar, readiness, 'homework readiness');
+      const chapterLevel = mastered === concepts.length ? 4 : Math.min(3, Math.max(...scores));
+      updateReadinessMeter(chapterMeter, readiness, chapterLevel, 'homework readiness');
       if (round && !round.finished) {
         const checked = round.results.filter(Boolean);
         const correct = checked.filter(result => result.correct).length;
