@@ -85,6 +85,9 @@
     const panel = element('section', '', {class: 'chapter-progress-panel'});
     const progressDetails = element('div', '', {id: 'chapter-progress', class: 'chapter-progress-details', hidden: ''});
     const progressCount = element('span', '', {id: 'chapter-progress-count', class: 'chapter-progress-count'});
+    const readinessBar = element('progress', '', {
+      class: 'chapter-readiness-bar', max: concepts.length, value: 0, 'aria-label': 'Homework readiness'
+    });
     const progressToggle = element('button', '', {
       class: 'chapter-progress-toggle', type: 'button', 'aria-expanded': 'false',
       'aria-controls': progressDetails.id, 'aria-label': 'Homework Progress', 'aria-describedby': progressCount.id
@@ -118,7 +121,7 @@
     }
     table.append(element('caption', 'Distinct correct responses by tier'), tableHead, tableBody);
     progressDetails.append(progressSummary, quizStanding, table, guide);
-    panel.append(progressToggle, progressDetails);
+    panel.append(progressToggle, readinessBar, progressDetails);
     const placeProgress = () => {
       const locationForPanel = location.hash === '#practice' ? practiceProgress : quizProgress;
       if (panel.parentElement !== locationForPanel) locationForPanel.prepend(panel);
@@ -127,12 +130,21 @@
     placeProgress();
 
     function renderProgress() {
+      let readiness = 0;
       const scores = concepts.map(concept => {
         const evidence = stateFor(state, concept.number);
         const score = levelFor(evidence);
         const {badge, correct} = practiceButtons.get(concept.number);
         const units = evidence.correct || evidence.independent;
         const total = units.length;
+        if (score >= 3) {
+          readiness += 1;
+        } else {
+          // Let each distinct success move the bar while reserving the full share for proficiency.
+          const successes = Math.max(total, evidence.familiar ? 1 : 0);
+          const partial = 0.5 * successes / (successes + 3);
+          readiness += partial + (evidence.foundation || evidence.independent.length ? 0.5 : 0);
+        }
         badge.textContent = levels[score];
         badge.dataset.level = score;
         correct.textContent = total ? `${total} distinct correct` : '';
@@ -153,6 +165,8 @@
         : ready === concepts.length ? 'Homework complete.' : 'Homework in progress.';
       progressSummary.textContent = `${status} ${ready} of ${concepts.length} concepts proficient or mastered.`;
       progressCount.textContent = `${ready} of ${concepts.length} concepts ready`;
+      readinessBar.value = readiness;
+      readinessBar.setAttribute('aria-valuetext', `${Math.floor(100 * readiness / concepts.length)}% toward homework readiness`);
       if (round && !round.finished) {
         const checked = round.results.filter(Boolean);
         const correct = checked.filter(result => result.correct).length;
