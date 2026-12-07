@@ -4,7 +4,6 @@
   const bankId = 'edcor-310-ch01';
   const storageKey = 'etb:chapter-mastery:learning:1:v1';
   const levels = ['Not Started', 'Attempted', 'Familiar', 'Proficient', 'Mastered'];
-  const quizSize = 10;
 
   function element(tag, text, attributes = {}) {
     const node = document.createElement(tag);
@@ -39,15 +38,8 @@
 
   function mount({chapter, practiceList, list, progressSummary, wallet, frq}) {
     const bank = window.PP_BANKS?.[bankId];
-    const concepts = bank?.concepts.map(concept => ({
-      number: concept.number,
-      name: concept.name,
-      questions: concept.activities
-        .filter(activity => activity.tier === 2 && activity.type === 'choice')
-        .flatMap(activity => activity.items)
-        .filter(item => !item.figure)
-    }));
-    if (concepts?.length !== 6 || concepts.some(concept => concept.questions.length < 2)) return null;
+    const concepts = bank?.concepts;
+    if (concepts?.length !== 6 || !window.ETBChapterOneQuiz) return null;
 
     let state = read(storageKey) || {concepts: {}, seen: [], paninis: []};
     const currentState = () => { state = read(storageKey) || state; };
@@ -100,6 +92,11 @@
       currentState();
       const evidence = stateFor(state, concept);
       const fresh = attempt === 1 && !state.seen.includes(unit);
+      recordResult(evidence, tier, unit, correct, fresh);
+      save();
+    }
+
+    function recordResult(evidence, tier, unit, correct, fresh) {
       evidence.attempted = true;
       if (correct) evidence.familiar = true;
       if (correct && fresh && tier >= 2) evidence.independent.push(unit);
@@ -108,109 +105,143 @@
         if (!state.paninis.includes(unit)) state.paninis.push(unit);
       }
       if (!state.seen.includes(unit)) state.seen.push(unit);
-      save();
     }
 
-    const quiz = element('details', '', {class: 'panel-block chapter-practice-quiz'});
-    const quizSummary = element('summary', 'Practice Quiz · 10 questions');
+    const quiz = element('section', '', {id: 'chapter-practice-quiz', class: 'panel-block chapter-practice-quiz read-anchor'});
+    const quizHeading = element('h2', 'Chapter 1 Practice Quiz');
     const quizBody = element('div');
-    quiz.append(quizSummary, quizBody);
-    practiceList.before(quiz);
+    const week = element('section', '', {class: 'week-one-prep'});
+    const weekLinks = element('ul');
+    for (const [label, href] of [
+      ['Chapter 1 concept practice', '#practice'],
+      ['Chapter 2 concept practice', '/chapter2#practice'],
+      ['Chapter 2 review on evidence, values, and brain myths', '/chapter2#week1-quiz-bridge'],
+      ['Week 1 Quiz in Canvas', 'https://byui.instructure.com/courses/423438/modules/items/45051504']
+    ]) {
+      const row = element('li');
+      row.append(element('a', label, {href}));
+      weekLinks.append(row);
+    }
+    week.append(element('h3', 'Prepare for the Week 1 Quiz'),
+      element('p', 'Rehearse Bloom’s levels and learning domains, corrective instruction and reassessment, and how to judge rigor and educational purpose. Week 1 in Canvas also covers Chapter 2 and its short review on evidence, values, and brain myths.'),
+      weekLinks);
+    quiz.append(quizHeading, quizBody, week);
+    const synthesis = chapter.querySelector('.etb-synthesis');
+    if (synthesis) synthesis.after(quiz);
+    else chapter.append(quiz);
 
     function alreadyTried() {
       const prior = read(engineKey)?.attempts || {};
       return id => state.seen.includes(id) || prior[id] > 0;
     }
 
-    function drawQuestions() {
-      currentState();
-      const seen = alreadyTried();
-      const pools = concepts.map(concept => ({
-        concept,
-        items: shuffle(concept.questions).sort((a, b) => Number(seen(a.id)) - Number(seen(b.id)))
-      }));
-      const extra = shuffle(pools).sort((a, b) => Number(seen(a.items[1].id)) - Number(seen(b.items[1].id)))
-        .slice(0, quizSize - concepts.length);
-      const questions = pools.map(({concept, items}) => ({concept, item: items[0]}));
-      questions.push(...extra.map(({concept, items}) => ({concept, item: items[1]})));
-      return shuffle(questions);
-    }
-
     function showQuizStart() {
       const start = element('button', 'Start the Practice Quiz', {type: 'button', class: 'dialog-done'});
       start.addEventListener('click', startQuiz);
       quizBody.replaceChildren(
-        element('p', 'Try this at any time. Answer all ten questions independently and get feedback at the end. Each round covers all six concepts.'),
+        element('p', 'Ten questions cover all six concepts. Match and classify examples, select all that apply, and make classroom judgments. Feedback comes after you submit.'),
         start
       );
     }
 
     function startQuiz() {
-      const questions = drawQuestions();
+      currentState();
+      const questions = window.ETBChapterOneQuiz.draw(bank, alreadyTried(), shuffle);
       const form = element('form');
-      for (const [index, {item}] of questions.entries()) {
-        const fieldset = element('fieldset');
-        fieldset.append(element('legend', `${index + 1}. ${item.prompt}`));
-        for (const option of shuffle(item.options.map((_, i) => i))) {
-          const radio = element('input', '', {type: 'radio', name: `question-${index}`, value: option, required: ''});
-          const label = element('label');
-          label.append(radio, document.createTextNode(item.options[option]));
-          fieldset.append(label);
+      for (const [index, question] of questions.entries()) {
+        const fieldset = element('fieldset', '', {class: 'chapter-quiz-question', 'data-tier': question.tier});
+        fieldset.append(element('legend', `${index + 1}. ${question.title}`));
+        for (const part of question.parts) {
+          fieldset.append(renderPart(part));
         }
         form.append(fieldset);
       }
-      form.append(element('button', 'Check the Practice Quiz', {type: 'submit', class: 'dialog-done'}));
+      const notice = element('p', '', {role: 'status'});
+      form.append(element('button', 'Check the Practice Quiz', {type: 'submit', class: 'dialog-done'}), notice);
       form.addEventListener('submit', event => {
         event.preventDefault();
         const answers = new FormData(form);
-        if (!questions.every((_, index) => answers.has(`question-${index}`))) return;
-        scoreQuiz(questions.map((question, index) => ({...question, option: Number(answers.get(`question-${index}`))})));
+        const blank = questions.find(question => question.parts[0].kind === 'check' && !question.parts.some(part => answers.has(part.id)));
+        if (blank) {
+          notice.textContent = 'Select an answer in each select-all question before submitting.';
+          form.elements.namedItem(blank.parts[0].id).focus();
+          return;
+        }
+        scoreQuiz(questions, answers);
       });
       quizBody.replaceChildren(form);
-      form.querySelector('input').focus();
+      form.querySelector('select, input').focus();
     }
 
-    function scoreQuiz(answers) {
+    function renderPart(part) {
+      if (part.kind === 'match') {
+        const label = element('label', part.prompt, {class: 'chapter-quiz-match'});
+        const select = element('select', '', {name: part.id, required: ''});
+        select.append(element('option', 'Choose a category', {value: ''}));
+        part.options.forEach((label, index) => select.append(element('option', label, {value: index})));
+        label.append(select);
+        return label;
+      }
+      if (part.kind === 'check') {
+        const label = element('label');
+        label.append(element('input', '', {type: 'checkbox', name: part.id, value: '1'}), document.createTextNode(part.prompt));
+        return label;
+      }
+      const group = element('fieldset', '', {class: 'chapter-quiz-choice'});
+      group.append(element('legend', part.prompt));
+      for (const index of shuffle(part.options.map((_, i) => i))) {
+        const label = element('label');
+        label.append(element('input', '', {type: 'radio', name: part.id, value: index, required: ''}),
+          document.createTextNode(part.options[index]));
+        group.append(label);
+      }
+      return group;
+    }
+
+    function scoreQuiz(questions, answers) {
       currentState();
       const seen = alreadyTried();
-      const results = answers.map(answer => ({
-        ...answer,
-        correct: answer.option === answer.item.answer,
-        fresh: !seen(answer.item.id)
+      const scored = questions.map(question => question.parts.map(part => {
+        const option = Number(answers.get(part.id));
+        return {...part, option, correct: option === part.answer, fresh: !seen(part.id)};
       }));
+      const results = scored.flat();
       for (const concept of concepts) {
         const evidence = stateFor(state, concept.number);
-        const group = results.filter(result => result.concept.number === concept.number);
-        evidence.attempted = true;
-        if (group.some(result => result.correct)) evidence.familiar = true;
-        if (group.every(result => result.correct && result.fresh)) evidence.quiz = true;
-        for (const {item, correct, fresh} of group) {
-          if (correct && fresh) evidence.independent.push(item.id);
-          if (!state.seen.includes(item.id)) state.seen.push(item.id);
+        const group = results.filter(result => result.concept === concept.number);
+        const proficiency = group.filter(result => result.tier <= 2);
+        if (proficiency.length && proficiency.every(result => result.correct && result.fresh)) evidence.quiz = true;
+        for (const {tier, id, correct, fresh} of group) {
+          recordResult(evidence, tier, id, correct, fresh);
         }
       }
       save();
-      const heading = element('h3', `${results.filter(result => result.correct).length} of ${quizSize} correct`, {tabindex: '-1'});
+      const correctCount = scored.filter(group => group.every(part => part.correct)).length;
+      const heading = element('h3', `${correctCount} of ${questions.length} correct`, {tabindex: '-1'});
       const review = element('ul');
-      for (const {item, correct, option} of results) {
+      for (const {prompt, options, answer, why, correct, option, kind} of results) {
         if (correct) continue;
         const row = element('li');
-        row.append(element('strong', item.prompt), element('p', `Your answer: ${item.options[option]}`),
-          element('p', `Best answer: ${item.options[item.answer]}`), element('p', item.why));
+        const labels = kind === 'check' ? ['Leave unchecked', 'Select this example'] : options;
+        row.append(element('strong', prompt), element('p', `Your answer: ${labels[option]}`),
+          element('p', `Best answer: ${labels[answer]}`), element('p', why));
         review.append(row);
       }
       const next = element('ul', '', {class: 'practice-list'});
       for (const concept of concepts) {
         if (levelFor(stateFor(state, concept.number)) >= 3) continue;
         const button = element('button', `Practice ${concept.name}`, {type: 'button'});
-        button.addEventListener('click', () => practiceButtons.get(concept.number).button.click());
+        button.addEventListener('click', () => {
+          addEventListener('hashchange', () => practiceButtons.get(concept.number).button.click(), {once: true});
+          location.hash = 'practice';
+        });
         const row = element('li');
         row.append(button);
         next.append(row);
       }
       const restart = element('button', 'Try another Practice Quiz', {type: 'button', class: 'dialog-done'});
       restart.addEventListener('click', startQuiz);
-      quizBody.replaceChildren(heading);
+      quizBody.replaceChildren(heading, element('p', progressSummary.textContent));
       if (results.some(result => !result.fresh)) quizBody.append(element('p', 'This round included review questions. Fresh answers can add new proficiency evidence.'));
       if (next.childElementCount) quizBody.append(element('p', 'Keep practicing these concepts:'), next);
       if (review.childElementCount) quizBody.append(review);
@@ -218,11 +249,10 @@
       heading.focus();
     }
 
-    const quizLink = element('a', 'Try the 10-question Practice Quiz', {href: '#practice'});
-    quizLink.addEventListener('click', () => { quiz.open = true; });
-    const invitation = element('p');
-    invitation.append(quizLink);
-    chapter.querySelector('.pp-ready')?.replaceWith(invitation);
+    const invitation = element('p', '', {class: 'panel-block'});
+    invitation.append(element('a', 'Take the chapter-end Practice Quiz', {href: '#chapter-practice-quiz'}));
+    practiceList.before(invitation);
+    chapter.querySelector('.pp-ready')?.remove();
     list.querySelector('button[data-practice-concept="ready"]')?.closest('li').remove();
     showQuizStart();
 
