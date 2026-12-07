@@ -4,6 +4,8 @@
   const bankId = 'edcor-310-ch01';
   const storageKey = 'etb:chapter-mastery:learning:1:v1';
   const levels = ['Not Started', 'Attempted', 'Familiar', 'Proficient', 'Mastered'];
+  const canvasQuiz = 'https://byui.instructure.com/courses/423438/modules/items/45051504';
+  const masteryNote = 'Mastered means we think you’re ready to try the Week 1 quiz in Canvas. You may still need to study more.';
   const frqReward = 'chapter1-reasoning-self-check';
 
   function element(tag, text, attributes = {}) {
@@ -43,8 +45,17 @@
     if (concepts?.length !== 6 || !window.ETBChapterOneQuiz) return null;
 
     let state = read(storageKey) || {concepts: {}, seen: [], paninis: []};
+    let round = null;
     const currentState = () => { state = read(storageKey) || state; };
     const engineKey = `pp:${bankId}:${bank.storage_version || 1}`;
+    const unitTiers = new Map();
+    for (const concept of concepts) {
+      for (const activity of concept.activities) {
+        for (const unit of [...(activity.items || []), ...(activity.cards || []), ...(activity.rounds || [])]) {
+          unitTiers.set(unit.id, activity.tier);
+        }
+      }
+    }
     const practiceButtons = new Map();
     for (const concept of concepts) {
       const button = list.querySelector(`button[data-practice-concept="${concept.number}"]`);
@@ -69,16 +80,58 @@
     oldWalletCopy.textContent = 'Earn one Mini Panini for each distinct Tier 3 question you solve and one for a self-checked final reasoning task.';
     wallet.querySelector('.paninis-counts').remove();
 
+    const drawer = element('dialog', '', {id: 'chapter-progress', class: 'chapter-progress-drawer', 'aria-labelledby': 'chapter-progress-title'});
+    const drawerHead = element('div', '', {class: 'dialog-head'});
+    const closeDrawer = element('button', '×', {type: 'button', class: 'icon-close', 'aria-label': 'Close progress'});
+    drawerHead.append(element('h2', 'Chapter 1 Progress', {id: 'chapter-progress-title'}), closeDrawer);
+    const standing = element('p', '', {class: 'chapter-progress-standing', role: 'status'});
+    const quizStanding = element('p', '', {class: 'chapter-progress-score'});
+    const table = element('table', '', {class: 'chapter-progress-table'});
+    const tableHead = element('thead');
+    const headers = element('tr');
+    for (const label of ['Concept', 'Status', 'Tier 1', 'Tier 2', 'Tier 3']) {
+      headers.append(element('th', label, {scope: 'col'}));
+    }
+    tableHead.append(headers);
+    const tableBody = element('tbody');
+    const progressCells = new Map();
+    for (const concept of concepts) {
+      const row = element('tr');
+      const cells = Array.from({length: 4}, () => element('td'));
+      row.append(element('th', concept.name, {scope: 'row'}), ...cells);
+      tableBody.append(row);
+      progressCells.set(concept.number, cells);
+    }
+    table.append(element('caption', 'Distinct correct responses by tier'), tableHead, tableBody);
+    drawer.append(drawerHead, standing, quizStanding, table, element('p', masteryNote, {class: 'mastery-note'}));
+    const openDrawer = element('button', 'Progress', {class: 'chapter-progress-tab', type: 'button', 'aria-haspopup': 'dialog', 'aria-controls': drawer.id});
+    openDrawer.addEventListener('click', () => {
+      currentState();
+      renderProgress();
+      drawer.showModal();
+    });
+    closeDrawer.addEventListener('click', () => drawer.close());
+    document.body.append(openDrawer, drawer);
+
     function renderProgress() {
       const scores = concepts.map(concept => {
         const evidence = stateFor(state, concept.number);
         const score = levelFor(evidence);
         const {badge, correct} = practiceButtons.get(concept.number);
-        const total = evidence.correct?.length ?? evidence.independent.length;
+        const units = evidence.correct || evidence.independent;
+        const total = units.length;
         badge.textContent = levels[score];
         badge.dataset.level = score;
         correct.textContent = total ? `${total} distinct correct` : '';
         correct.hidden = !total;
+        const cells = progressCells.get(concept.number);
+        cells[0].textContent = levels[score];
+        const counts = [0, 0, 0];
+        for (const unit of units) {
+          const tier = unitTiers.get(unit);
+          if (tier) counts[tier - 1]++;
+        }
+        counts.forEach((count, tier) => { cells[tier + 1].textContent = count; });
         return score;
       });
       const ready = scores.filter(score => score >= 3).length;
@@ -86,6 +139,15 @@
       const status = mastered === concepts.length ? 'Chapter mastered. Homework complete.'
         : ready === concepts.length ? 'Homework complete.' : 'Homework in progress.';
       progressSummary.textContent = `${status} ${ready} of ${concepts.length} concepts proficient or mastered.`;
+      standing.textContent = progressSummary.textContent;
+      if (round && !round.finished) {
+        const checked = round.results.filter(Boolean);
+        const correct = checked.filter(result => result.correct).length;
+        quizStanding.textContent = `Current quiz: ${checked.length} of ${round.questions.length} checked, ${correct} correct.`;
+      } else {
+        quizStanding.textContent = state.latestQuiz ? `Latest quiz: ${state.latestQuiz.correct} of ${state.latestQuiz.total} correct.` : '';
+      }
+      quizStanding.hidden = !quizStanding.textContent;
       wallet.querySelector('[data-panini-balance]').textContent = state.paninis.length;
     }
 
@@ -127,7 +189,7 @@
     const quiz = element('section', '', {id: 'chapter-practice-quiz', class: 'panel-block chapter-practice-quiz read-anchor'});
     const quizHeading = element('h2', 'Chapter 1 Practice Quiz');
     const quizBody = element('div', '', {class: 'chapter-quiz-flow'});
-    const markers = element('ol', '', {class: 'chapter-quiz-markers', 'aria-label': 'Quiz question results'});
+    const markers = element('ol', '', {class: 'chapter-quiz-markers', 'aria-label': 'Quiz questions'});
     const quizStage = element('div');
     quizBody.append(markers, quizStage);
     const followUp = element('div');
@@ -139,7 +201,7 @@
       ['Chapter 1 concept practice', '#practice'],
       ['Chapter 2 concept practice', '/chapter2#practice'],
       ['Chapter 2 review on evidence, values, and brain myths', '/chapter2#week1-quiz-bridge'],
-      ['Week 1 Quiz in Canvas', 'https://byui.instructure.com/courses/423438/modules/items/45051504']
+      ['Week 1 Quiz in Canvas', canvasQuiz]
     ]) {
       const row = element('li');
       row.append(element('a', label, {href}));
@@ -147,8 +209,9 @@
     }
     week.append(element('h3', 'Prepare for the Week 1 Quiz'),
       element('p', 'Rehearse Bloom’s levels and learning domains, corrective instruction and reassessment, and how to judge rigor and educational purpose. Week 1 in Canvas also covers Chapter 2 and its short review on evidence, values, and brain myths.'),
+      element('p', masteryNote),
       weekLinks);
-    quiz.append(quizHeading, quizBody, followUp, week);
+    quiz.append(quizHeading, week, quizBody, followUp);
     const synthesis = chapter.querySelector('.etb-synthesis');
     if (synthesis) synthesis.after(quiz);
     else chapter.append(quiz);
@@ -161,9 +224,9 @@
     function showQuizStart() {
       const start = element('button', 'Start the Practice Quiz', {type: 'button', class: 'dialog-done'});
       start.addEventListener('click', startQuiz);
-      showMarkers(10, []);
+      showMarkers();
       quizStage.replaceChildren(
-        element('p', 'Work through ten questions, one at a time. Check each answer for feedback, then try the draft free-response question after your score.'),
+        element('p', 'Check each answer for feedback. You can start anywhere and come back to any question using the numbered markers.'),
         start
       );
     }
@@ -171,64 +234,103 @@
     function startQuiz() {
       currentState();
       const questions = window.ETBChapterOneQuiz.draw(bank, alreadyTried(), shuffle);
-      quizActive = true;
-      followUp.replaceChildren();
-      showFrq();
-      showQuestion({questions, results: []});
+      const choices = new Map(questions.flatMap(question => question.parts)
+        .filter(part => part.kind === 'choice')
+        .map(part => [part.id, shuffle(part.options.map((_, index) => index))]));
+      round = {questions, choices, results: [], answers: [], index: -1, finished: false};
+      week.hidden = true;
+      renderProgress();
+      showQuestion(0);
     }
 
-    function showMarkers(total, results, current = -1) {
+    function showMarkers(current = -1) {
+      const total = round?.questions.length || 10;
       const items = Array.from({length: total}, (_, index) => {
-        const result = results[index];
+        const result = round?.results[index];
         const status = result ? (result.correct ? 'Correct' : 'Missed') : 'Unanswered';
-        const marker = element('li', '', {'data-result': status.toLowerCase(), 'aria-label': `Question ${index + 1}: ${status}`});
-        if (index === current) marker.setAttribute('aria-current', 'step');
-        marker.append(element('span', result ? (result.correct ? '✓' : '×') : '·', {'aria-hidden': 'true'}));
+        const marker = element('li', '', {'data-result': status.toLowerCase()});
+        const button = element('button', result ? (result.correct ? '✓' : '×') : String(index + 1), {
+          type: 'button', 'aria-label': `Question ${index + 1}: ${status}`
+        });
+        button.disabled = !round;
+        if (index === current) button.setAttribute('aria-current', 'step');
+        button.addEventListener('click', () => showQuestion(index));
+        marker.append(button);
         return marker;
       });
       markers.replaceChildren(...items);
     }
 
-    function showQuestion(round) {
-      const index = round.results.length;
+    function showQuestion(index) {
+      const previous = quizStage.querySelector('form');
+      if (previous && round.index >= 0 && !round.results[round.index]) {
+        round.answers[round.index] = new FormData(previous);
+      }
+      round.index = index;
+      quizActive = true;
+      showFrq();
+      followUp.hidden = true;
       const question = round.questions[index];
-      showMarkers(round.questions.length, round.results, index);
+      showMarkers(index);
       const position = element('p', `Question ${index + 1} of ${round.questions.length}`, {class: 'chapter-quiz-step', tabindex: '-1'});
       const form = element('form');
       const fieldset = element('fieldset', '', {class: 'chapter-quiz-question', 'data-tier': question.tier});
       fieldset.append(element('legend', question.title));
       for (const part of question.parts) {
-        fieldset.append(renderPart(part));
+        fieldset.append(renderPart(part, round.choices.get(part.id)));
       }
+      form.append(fieldset);
+      const saved = round.answers[index];
+      if (saved) {
+        for (const input of form.elements) {
+          if (input.type === 'radio' || input.type === 'checkbox') input.checked = saved.get(input.name) === input.value;
+          if (input.tagName === 'SELECT' && saved.has(input.name)) input.value = saved.get(input.name);
+        }
+      }
+
+      function showChecked(result) {
+        fieldset.disabled = true;
+        const after = round.questions.findIndex((_, i) => i > index && !round.results[i]);
+        const nextIndex = after < 0 ? round.questions.findIndex((_, i) => !round.results[i]) : after;
+        const label = nextIndex < 0 ? 'See score and FRQ' : 'Next unanswered question';
+        const next = element('button', label, {type: 'button', class: 'dialog-done'});
+        next.addEventListener('click', () => nextIndex < 0 ? finishQuiz() : showQuestion(nextIndex));
+        const feedback = questionFeedback(result);
+        form.append(feedback, next);
+        return feedback;
+      }
+
       const notice = element('p', '', {role: 'status'});
       const check = element('button', 'Check answer', {type: 'submit', class: 'dialog-done'});
-      form.append(fieldset, check, notice);
+      if (round.results[index]) showChecked(round.results[index]);
+      else form.append(check, notice);
       form.addEventListener('submit', event => {
         event.preventDefault();
-        if (round.results.length !== index) return;
+        if (round.results[index]) return;
         const answers = new FormData(form);
         if (question.parts[0].kind === 'check' && !question.parts.some(part => answers.has(part.id))) {
           notice.textContent = 'Select at least one answer before checking.';
           form.elements.namedItem(question.parts[0].id).focus();
           return;
         }
-        const result = checkQuestion(question, answers);
-        round.results.push(result);
-        showMarkers(round.questions.length, round.results, index);
-        const last = round.results.length === round.questions.length;
-        const next = element('button', last ? 'See score and FRQ' : 'Next question', {type: 'button', class: 'dialog-done'});
-        next.addEventListener('click', () => last ? finishQuiz(round) : showQuestion(round), {once: true});
-        fieldset.disabled = true;
+        round.answers[index] = answers;
+        round.results[index] = checkQuestion(question, answers);
+        if (round.questions.every((_, i) => round.results[i])) {
+          round.finished = true;
+          state.quizFinished = true;
+          state.latestQuiz = {correct: round.results.filter(result => result.correct).length, total: round.questions.length};
+        }
+        save();
+        showMarkers(index);
         notice.remove();
-        const feedback = questionFeedback(result);
-        check.replaceWith(feedback, next);
-        feedback.focus();
+        check.remove();
+        showChecked(round.results[index]).focus();
       });
       quizStage.replaceChildren(position, form);
       position.focus();
     }
 
-    function renderPart(part) {
+    function renderPart(part, order) {
       if (part.kind === 'match') {
         const label = element('label', part.prompt, {class: 'chapter-quiz-match'});
         const select = element('select', '', {name: part.id, required: ''});
@@ -244,7 +346,7 @@
       }
       const group = element('fieldset', '', {class: 'chapter-quiz-choice'});
       group.append(element('legend', part.prompt));
-      for (const index of shuffle(part.options.map((_, i) => i))) {
+      for (const index of order) {
         const label = element('label');
         label.append(element('input', '', {type: 'radio', name: part.id, value: index, required: ''}),
           document.createTextNode(part.options[index]));
@@ -269,7 +371,6 @@
       if (question.tier === 1 && parts.every(part => part.correct && part.fresh)) {
         stateFor(state, parts[0].concept).foundation = true;
       }
-      save();
       return {parts, correct: parts.every(part => part.correct), credited};
     }
 
@@ -297,14 +398,14 @@
       if (frqShortcut) frqShortcut.hidden = !show;
     }
 
-    function finishQuiz({questions, results}) {
+    function finishQuiz() {
       currentState();
-      state.quizFinished = true;
-      save();
+      const {questions, results} = round;
+      const correctCount = results.filter(result => result.correct).length;
+      renderProgress();
       quizActive = false;
       showFrq();
-      showMarkers(questions.length, results);
-      const correctCount = results.filter(result => result.correct).length;
+      showMarkers();
       const heading = element('h3', `${correctCount} of ${questions.length} correct`, {tabindex: '-1'});
       quizStage.replaceChildren(heading, element('p', progressSummary.textContent));
       if (frq) quizStage.append(element('p', 'Next, try the draft free-response question below.'));
@@ -325,8 +426,12 @@
       }
       const restart = element('button', 'Try another Practice Quiz', {type: 'button', class: 'dialog-done'});
       restart.addEventListener('click', startQuiz);
+      followUp.replaceChildren();
+      followUp.hidden = false;
       if (next.childElementCount) followUp.append(element('p', 'Keep practicing these concepts:'), next);
-      followUp.append(restart);
+      const canvasLink = element('p');
+      canvasLink.append(element('a', 'Week 1 Quiz in Canvas', {href: canvasQuiz}));
+      followUp.append(restart, canvasLink);
       heading.focus();
     }
 
