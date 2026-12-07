@@ -6,17 +6,33 @@ One short fictional article and one classroom decision carry the whole free-resp
 
 ## Build the article
 
-Use the label **Fictional research excerpt for this exercise** next to the title. Give students an abstract and exactly two short excerpts from the article. Aim for about **150–200 words total** for all three passages.
+Use the label **Fictional research excerpt for this exercise** next to the title. Give students an abstract and exactly two short excerpts from the article. Aim for **150–200 words total**. When evaluating the method is central, give Methods the longest paragraph and allow up to about **225 words total**. Test the whole prompt against the 10–15 minute target.
 
 | Section | What goes in it |
 | --- | --- |
 | **Abstract** | The research question, who or what was studied, and the main result in a few sentences. |
-| **Methods** | How researchers made the comparison, what they measured, and when. Include the design detail that matters for judging the claim. |
+| **Methods** | Who or what was studied, how researchers chose or assigned cases, what the comparison was, and how and when they measured the outcome. Add details that let students infer the design or judge a tradeoff. For example, describe recruitment, the comparison group, outcome scoring, or study-selection rules when relevant to the question. |
 | **Results** | The result students must use, plus a meaningful qualification such as a second outcome or a result for a relevant subgroup. Put details here that students need in addition to the abstract. Include a plain-language boundary when the question depends on what went unmeasured. |
 
 Ground the fictional study in the strongest relevant real evidence. Start with a credible synthesis when one directly addresses the claim. Check an original study for any specific design, result pattern, or boundary carried into the item. Preserve the important comparison, direction, and qualifications. Keep genuine uncertainty visible. An inconclusive comparison supports a narrower statement than an equivalence claim. Invent the setting, sample, and illustrative results only as needed. Keep those details plausible and consistent with the evidence. Use the real citations in the author notes and leave the fictional article clearly labeled.
 
 Choose a finding or qualification students have yet to encounter in assigned chapters, side quests, or practice. The reading supplies all the study details and any background from another subject. The chapter supplies a concept students use to reason with the finding.
+
+## Choose an evaluation focus
+
+Use one of these as the main job of part (c). Rotate the focus across FRQs according to what students have learned. A short task can link two ideas when the same decision calls for both, such as interpreting a p-value in (c) and weighing the effect against a classroom goal in (d).
+
+Vary the paper design when it serves the question. A survey can estimate how common something is, interviews can explore students' experiences, a randomized trial can test a causal comparison, and a systematic review can assess the pattern across studies. When students identify the study type, give them the design clues in Methods and ask them to use those clues to judge the claim.
+
+| Focus | What the article supplies | What students do |
+| --- | --- | --- |
+| **Study type and evidence hierarchy** · [Chapter 3](../etb-live/chapter3.html) | What was selected, assigned, compared, or synthesized. A specific claim and, when useful, another evidence source for comparison. | Identify the design from its features and explain how much weight it deserves **for that claim**. A randomized comparison can strengthen a causal claim in the setting studied. A synthesis depends on the quality and relevance of its included studies. |
+| **Method and tradeoff** · [Chapters 3](../etb-live/chapter3.html) and [4](../etb-live/chapter4.html) | A consequential method choice, such as random assignment, a common task across groups, or an immediate follow-up. | Explain what the choice improves and what limitation remains, or compare it with an alternative. Tie the tradeoff to the decision at hand. |
+| **Statistical significance** · [Chapter 5](../etb-live/chapter5.html) | The exact comparison tested and its p-value. Include information about the test or assumptions when needed for the prompt. | State what the p-value means for that comparison, assuming the null and the test assumptions. Provide the value for interpretation. Require calculation only when computing it is a taught objective. |
+| **Practical significance** · [Chapter 6](../etb-live/chapter6.html) | The direction and size of the effect in usable units, relevant uncertainty, and a decision benchmark or tradeoff such as time or cost. | Judge whether the size of the effect matters for the stated outcome and decision. Use the size, uncertainty, and context to support the judgment. |
+| **Scope of the finding** · [Chapter 4](../etb-live/chapter4.html) | The population, outcome, comparison, or follow-up actually studied. | Explain what evidence a broader claim would require. |
+
+For p-value questions, interpret the probability of a result at least as extreme as the observed result under the null and the test assumptions. For practical questions, use the size of the effect and the decision context. Report simulated statistics consistently with the group results and verify them before review. [American Statistical Association statement](https://doi.org/10.1080/00031305.2016.1154108).
 
 ## Copyable authoring template
 
@@ -24,7 +40,7 @@ Fill in these five fields before drafting.
 
 1. **Course idea.** Exact chapter and section, and the reasoning students have practiced there.
 2. **New finding.** The result students must read, the real source that supports it, and assigned material checked for prior coverage.
-3. **Boundary.** One important scope, design, or measurement detail and the tempting claim that goes beyond it.
+3. **Evaluation focus.** One method, result, or tradeoff students should evaluate and the claim or decision it bears on. Include the specific detail that makes the evaluation possible.
 4. **Decision.** Who is deciding what, for which learners and outcome, under what practical constraint.
 5. **Check.** The observation or comparison that could change the decision.
 
@@ -38,12 +54,12 @@ Allow 10–15 minutes. Answer (a) through (d) briefly. Bullets are fine.
 
 [Fictional study title] · Fictional research excerpt for this exercise
 Abstract. [The study's question, setting, and headline result.]
-Methods. [Comparison, assignment or sampling where material, measure, and timing.]
+Methods. [Comparison, assignment or sampling, measure and timing, plus the design detail part (c) needs.]
 Results. [The decisive finding and a specific qualification, with any necessary figures.]
 
 (a) Interpret. [Ask for the key comparison and the qualifying result.]
 (b) Explain. [Ask students to use a specific course idea to make sense of what the pattern means.]
-(c) Evaluate. [Give a plausible claim and ask where the design or evidence falls short, or what comparison would test it.]
+(c) Evaluate. [Ask one question about the design, strength of evidence, statistics, practical importance, or limits of the result. Tie it to this case.]
 (d) Apply. [Ask for a feasible next step and an observable result that would change their recommendation.]
 ~~~
 
@@ -55,7 +71,7 @@ Write the six criteria and the short model answer before finalizing the prose. U
 | --- | --- |
 | **(a) Interpret, 2 points** | States the key result accurately. States the relevant second result or qualification. |
 | **(b) Explain, 1 point** | Uses the taught concept to explain what the result means for this case. |
-| **(c) Evaluate, 1 point** | Identifies a specific limit or missing comparison and connects it to the claim. |
+| **(c) Evaluate, 1 point** | Makes a defensible judgment about the selected method, strength of evidence, statistic, practical importance, or scope and supports it with a specific detail from the article. |
 | **(d) Apply, 2 points** | Proposes a feasible action tied to the study and classroom goal. Gives a check and says what outcome would affect the decision. |
 
 Rewrite these criteria for each item so two scorers can recognize the same reasoning. Use 1 or 0 for each point. Credit the reasoning wherever it appears. Award later points when demonstrated independently of a misread figure or an earlier omission. Include one full-credit anchor and one credible partial-credit anchor that shows exactly where the reasoning goes wrong. Accept alternate actions with a sound rationale and check.
