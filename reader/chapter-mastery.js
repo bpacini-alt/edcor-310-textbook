@@ -39,6 +39,11 @@
     return evidence.attempted ? 1 : 0;
   }
 
+  function updateReadinessBar(bar, value, goal) {
+    bar.value = value;
+    bar.setAttribute('aria-valuetext', `${Math.floor(100 * value / bar.max)}% toward ${goal}`);
+  }
+
   function mount({chapter, practiceList, list, progressSummary, wallet, frq}) {
     const bank = window.PP_BANKS?.[bankId];
     const concepts = bank?.concepts;
@@ -111,13 +116,20 @@
     }
     tableHead.append(headers);
     const tableBody = element('tbody');
-    const progressCells = new Map();
+    const progressRows = new Map();
     for (const concept of concepts) {
       const row = element('tr');
+      const name = element('span', concept.name, {id: `chapter-progress-concept-${concept.number}`});
+      const header = element('th', '', {scope: 'row', 'aria-labelledby': name.id});
+      const bar = element('progress', '', {
+        class: 'chapter-readiness-bar concept-readiness-bar', max: 1, value: 0,
+        'aria-label': `${concept.name} readiness`
+      });
       const cells = Array.from({length: 4}, () => element('td'));
-      row.append(element('th', concept.name, {scope: 'row'}), ...cells);
+      header.append(name, bar);
+      row.append(header, ...cells);
       tableBody.append(row);
-      progressCells.set(concept.number, cells);
+      progressRows.set(concept.number, {bar, cells});
     }
     table.append(element('caption', 'Distinct correct responses by tier'), tableHead, tableBody);
     progressDetails.append(progressSummary, quizStanding, table, guide);
@@ -137,19 +149,20 @@
         const {badge, correct} = practiceButtons.get(concept.number);
         const units = evidence.correct || evidence.independent;
         const total = units.length;
-        if (score >= 3) {
-          readiness += 1;
-        } else {
+        let conceptReadiness = 1;
+        if (score < 3) {
           // Let each distinct success move the bar while reserving the full share for proficiency.
           const successes = Math.max(total, evidence.familiar ? 1 : 0);
           const partial = 0.5 * successes / (successes + 3);
-          readiness += partial + (evidence.foundation || evidence.independent.length ? 0.5 : 0);
+          conceptReadiness = partial + (evidence.foundation || evidence.independent.length ? 0.5 : 0);
         }
+        readiness += conceptReadiness;
         badge.textContent = levels[score];
         badge.dataset.level = score;
         correct.textContent = total ? `${total} distinct correct` : '';
         correct.hidden = !total;
-        const cells = progressCells.get(concept.number);
+        const {bar, cells} = progressRows.get(concept.number);
+        updateReadinessBar(bar, conceptReadiness, 'concept proficiency');
         cells[0].textContent = levels[score];
         const counts = [0, 0, 0];
         for (const unit of units) {
@@ -165,8 +178,7 @@
         : ready === concepts.length ? 'Homework complete.' : 'Homework in progress.';
       progressSummary.textContent = `${status} ${ready} of ${concepts.length} concepts proficient or mastered.`;
       progressCount.textContent = `${ready} of ${concepts.length} concepts ready`;
-      readinessBar.value = readiness;
-      readinessBar.setAttribute('aria-valuetext', `${Math.floor(100 * readiness / concepts.length)}% toward homework readiness`);
+      updateReadinessBar(readinessBar, readiness, 'homework readiness');
       if (round && !round.finished) {
         const checked = round.results.filter(Boolean);
         const correct = checked.filter(result => result.correct).length;
