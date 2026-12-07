@@ -359,6 +359,21 @@ button .concept-practice-status {
 .chapter-progress-table thead th:first-child { width: 40%; }
 .chapter-progress-table thead th:nth-child(2) { width: 24%; }
 
+@media (max-width: 420px) {
+  .chapter-progress-toggle {
+    grid-template-columns: minmax(0, 1fr) auto;
+    row-gap: .15rem;
+  }
+
+  .chapter-progress-toggle::after {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .chapter-progress-count { grid-column: 1; }
+  .chapter-progress-table :is(th, td) { padding-inline: .125rem; }
+}
+
 @media (max-width: 360px) {
   .chapter-quiz-flow .chapter-quiz-markers {
     grid-template-columns: repeat(5, minmax(0, 1fr));
