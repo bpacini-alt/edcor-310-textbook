@@ -101,7 +101,6 @@
 
     const guide = element('details', '', {class: 'mastery-note'});
     guide.append(element('summary', 'How progress works'),
-      element('p', `Tier 1 practice can fill the first ${Math.round(foundationCap * 100)}% of a concept bar. You can keep practicing Tier 1 as long as you like. Try a Tier 2 or Tier 3 question to go further.`),
       element('p', 'Earn Proficient with two fresh Tier 2 or Tier 3 successes, or by passing both a fresh quiz foundation item and a fresh application for the concept. Two fresh Tier 3 successes earn Mastered.'),
       element('p', 'This pilot saves progress in this browser from practice done in the chapter.'));
     progressSummary.setAttribute('role', 'status');
@@ -154,7 +153,8 @@
       progressRows.set(concept.number, {meter, cells});
     }
     table.append(element('caption', 'Distinct correct responses by tier'), tableHead, tableBody);
-    progressDetails.append(progressSummary, quizStanding, table, guide);
+    const tierNote = element('p', `Tier 1 practice fills up to ${Math.round(foundationCap * 100)}% of each concept bar. Try Tier 2 or Tier 3 to go further.`);
+    progressDetails.append(progressSummary, quizStanding, table, tierNote, guide);
     panel.append(progressToggle, chapterMeter.wrapper, progressDetails);
     const placeProgress = () => {
       const locationForPanel = location.hash === '#practice' ? practiceProgress : quizProgress;
