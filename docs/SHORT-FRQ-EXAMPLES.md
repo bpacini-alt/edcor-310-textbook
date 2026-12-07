@@ -4,7 +4,7 @@ Two examples for the [Read Research prototype](SHORT-FRQ-STANDARD.md). For each,
 
 ## 1. Read the Research FRQ · Does Repetition Make False Claims Seem True?
 
-A media literacy teacher wants her students to spot false claims about facts they've already studied. A colleague says that once students pass the unit's fact quiz, they can trust a claim that sounds familiar. While planning her next lesson, the teacher finds the study below. She reads it to decide whether to teach students to check familiar claims against a source before accepting them.
+A media literacy teacher wants her students to spot false claims about facts they've already studied. While planning her next lesson, she finds the study below. She reads it to decide whether knowing the facts is enough or whether to teach a separate routine for checking familiar claims against a source.
 
 **Does Repetition Make False Claims Seem True?** · *Fictional research excerpt for this exercise*
 
@@ -18,7 +18,7 @@ A media literacy teacher wants her students to spot false claims about facts the
 
 **(b) Analyze the method.** What kind of study is this? Describe how researchers decided which claims each reader saw twice, and explain why that choice matters when comparing truth ratings.
 
-**(c) Evaluate.** A colleague says that passing the fact quiz makes it safe to trust familiarity. Use Chapter 2's distinction between an impression and an evidence check to judge that claim. What does the study leave open about whether a source check would help?
+**(c) Evaluate.** Does passing a fact quiz make it safe to trust a claim that sounds familiar? Use Chapter 2's distinction between an impression and an evidence check to explain your answer. What does the study leave open about whether a source check would help?
 
 **(d) Apply.** Write the one-sentence instruction you would give students before they rate a familiar claim. Say how you would check whether the instruction helps and what result would make you keep it.
 
@@ -38,13 +38,13 @@ A media literacy teacher wants her students to spot false claims about facts the
 | b1 | Identifies an experiment that manipulates exposure to claims. |
 | b2 | Describes that the researchers randomly varied early exposure so the same claim was repeated for some readers and new for others. |
 | b3 | Explains that comparing the same claims under both conditions helps rule out some claims being inherently more believable as the explanation for the difference. |
-| c1 | Rejects the colleague's claim using the effect among facts readers got right. Explains that a fact can be available while a quick familiarity judgment still proceeds without using it. |
+| c1 | Explains, using the effect among facts readers got right, why passing a fact quiz is insufficient grounds for trusting familiarity. A fact can be available while a quick familiarity judgment still proceeds without using it. |
 | c2 | Explains that the study leaves the benefit of a source check open because participants rated claims without a reference source and there was no source-check condition. |
 | d1 | Gives a usable instruction to consult a credible or assigned source and connect what it says to the specific claim before rating it. |
 | d2 | Compares responses to similar claims with and without the instruction, using false endorsements or another suitable accuracy measure. |
 | d3 | States that fewer false endorsements or another specified improvement in accuracy with the instruction would justify keeping it. |
 
-**Full credit (10/10).** (a) For facts people got right, repeats were rated 2.8 versus 2.4 for new claims. For repeated claims it was 2.8 when people knew the fact versus 4.1 when they missed it. (b) This was an experiment. Early exposure was varied randomly so the same claim could be familiar to one person and new to another. That helps separate repetition from how believable a claim already sounds. (c) Drop the rule. The quiz shows the fact was available, while the higher ratings show that familiarity can still sway judgment when readers have that fact. The study had no group that checked sources, so it leaves the benefit of a check open. (d) “Before rating a claim, find a line in the assigned source and say whether it supports or contradicts the claim.” Give comparable groups the same claims, with the instruction in one group, and count false endorsements. Keep the instruction if that group accepts fewer false claims.
+**Full credit (10/10).** (a) For facts people got right, repeats were rated 2.8 versus 2.4 for new claims. For repeated claims it was 2.8 when people knew the fact versus 4.1 when they missed it. (b) This was an experiment. Early exposure was varied randomly so the same claim could be familiar to one person and new to another. That helps separate repetition from how believable a claim already sounds. (c) Passing the quiz is insufficient. The quiz shows the fact was available, while the higher ratings show that familiarity can still sway judgment when readers have that fact. The study had no group that checked sources, so it leaves the benefit of a check open. (d) “Before rating a claim, find a line in the assigned source and say whether it supports or contradicts the claim.” Give comparable groups the same claims, with the instruction in one group, and count false endorsements. Keep the instruction if that group accepts fewer false claims.
 
 **Partial credit (6/10, a1 a2 b1 b2 c2 d1).** (a) For known facts, repeats were 2.8 and new claims were 2.4. Repeats were 4.1 when the fact was missed. (b) It was an experiment. Researchers randomly varied which claims people saw early, so each claim was new to some readers. That makes the adults representative of my students. (c) Repetition makes knowledge useless. Nobody was asked to use a reference source, so the source check itself was never tested. (d) “Find a line in the textbook that supports or contradicts the claim before rating it.” Keep it if students say they feel more careful.
 
