@@ -11,7 +11,7 @@
   if (!chapter || !header || !outline) return;
 
   const chapterNumber = document.querySelector('script[src*="reader.js"]')?.dataset.chapter || '1';
-  const prefsKey = 'etb:reader-prototype:prefs';
+  const prefsKey = 'etb:reader-prototype:prefs:v2';
   const readingKey = `etb:reading:learning:${chapterNumber}:v1`;
   const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
   const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* stays in this page */ } };
@@ -24,7 +24,7 @@
 
   /* ── Choices: opening layout, spotlight, image drift ─────────────── */
   const params = new URLSearchParams(location.search);
-  const prefs = Object.assign({opening: 'a', spot: 'dim', drift: 'on', collapsed: false}, read(prefsKey, {}));
+  const prefs = Object.assign({opening: 'c', spot: 'black', drift: 'on', collapsed: false}, read(prefsKey, {}));
   for (const key of ['opening', 'spot', 'drift']) if (params.get(key)) prefs[key] = params.get(key);
   function applyPrefs() {
     root.dataset.proto = prefs.opening;
@@ -44,11 +44,11 @@
 <fieldset><legend>Hook spotlight</legend><div class="choices">
 <label><input type="radio" name="spot" value="off">Off</label>
 <label><input type="radio" name="spot" value="dim">Dim</label>
-<label><input type="radio" name="spot" value="blur">Dim + blur</label></div></fieldset>
+<label><input type="radio" name="spot" value="black">Black</label></div></fieldset>
 <fieldset><legend>Image drift on scroll</legend><div class="choices">
 <label><input type="radio" name="drift" value="on">On</label>
 <label><input type="radio" name="drift" value="off">Off</label></div></fieldset>
-<p class="hint">A: classic card, big image below. B: side by side. C: wide image, card resting on it.</p>`;
+<p class="hint">A: classic card, big image below. B: side by side. C: wide image, card resting on it. With the spotlight on, the opening image lingers, then drifts away.</p>`;
   document.body.append(switcher);
   for (const input of switcher.querySelectorAll('input')) {
     input.checked = prefs[input.name] === input.value;
@@ -94,7 +94,8 @@
   const opening = chapter.querySelector('.reader-banner:not(.chapter-return)');
   const dimmed = [];
   if (hook && opening) {
-    dimmed.push(opening, outline, header.querySelector('.tabs'), header.querySelector('.tools'), header.querySelector('.header-start'));
+    dimmed.push(opening.querySelector('.etb-title-card'), opening.querySelector(':scope > figcaption'),
+      outline, header.querySelector('.tabs'), header.querySelector('.tools'), header.querySelector('.header-start'));
     let after = hook.nextElementSibling;
     while (after) { dimmed.push(after); after = after.nextElementSibling; }
     for (const node of dimmed) node?.classList.add('spot-dim');
@@ -103,8 +104,28 @@
     if (!hook || !opening || chapter.hidden) { delete root.dataset.spotActive; return; }
     const openingBottom = opening.getBoundingClientRect().bottom;
     const hookBottom = hook.getBoundingClientRect().bottom;
-    const on = scrollY > 40 && openingBottom < innerHeight * 0.45 && hookBottom > innerHeight * 0.42;
+    const on = scrollY > 40 && openingBottom < innerHeight * 0.45 && hookBottom > innerHeight * 0.6;
     if (on) root.dataset.spotActive = ''; else delete root.dataset.spotActive;
+  }
+
+  /* Linger: as the page goes dark, the opening image holds near the top, rising at
+     about 40% of the scroll speed, then fades away once the hook is underway. */
+  const frame = opening?.querySelector('.chapter-banner-art');
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  let shift = 0;
+  function linger() {
+    if (!frame) return;
+    if (root.dataset.spot === 'off' || chapter.hidden) {
+      shift = 0; frame.style.transform = ''; frame.style.opacity = ''; return;
+    }
+    const natural = frame.getBoundingClientRect().top - shift;
+    const pin = (root.dataset.headerTucked !== undefined ? 0 : header.getBoundingClientRect().bottom) + 12;
+    const past = Math.max(0, pin - natural);
+    const height = frame.offsetHeight;
+    shift = still.matches ? 0 : past * 0.6;
+    const fade = Math.min(1, Math.max(0, (past - height * 0.55) / (height * 0.7)));
+    frame.style.transform = shift ? `translateY(${shift}px)` : '';
+    frame.style.opacity = fade ? String(1 - fade) : '';
   }
 
   /* ── Outline follows the reader ──────────────────────────────────── */
@@ -281,6 +302,66 @@
     }).observe(panel, {subtree: true, childList: true, characterData: true, attributes: true});
   }
 
+  /* ── Practice in a side sheet: small by default, with Expand ─────── */
+  const practiceSheet = el('aside', {class: 'proto-sheet proto-practice', id: 'proto-practice', 'aria-labelledby': 'proto-practice-title', hidden: ''});
+  practiceSheet.innerHTML = `
+<div class="sheet-head"><div><p class="sheet-kicker"></p><h2 id="proto-practice-title"></h2></div>
+<div class="sheet-actions"><button type="button" class="sheet-expand" aria-pressed="false">Expand</button><button type="button" class="sheet-close" aria-label="Close practice">×</button></div></div>
+<div class="sheet-frame"></div>`;
+  document.querySelector('.workspace').append(practiceSheet);
+  const scrim = el('div', {class: 'proto-scrim', hidden: ''});
+  document.body.append(scrim);
+  const expand = practiceSheet.querySelector('.sheet-expand');
+  let borrowed = null;
+  function setExpanded(on) {
+    practiceSheet.classList.toggle('expanded', on);
+    expand.setAttribute('aria-pressed', String(on));
+    expand.textContent = on ? 'Shrink' : 'Expand';
+    scrim.hidden = !on;
+    if (!practiceSheet.hidden) document.body.dataset.progress = on ? 'expanded' : 'open';
+  }
+  function closePractice() {
+    if (borrowed) { borrowed.marker.replaceWith(borrowed.frame); borrowed.opener.focus({preventScroll: true}); borrowed = null; }
+    setExpanded(false);
+    practiceSheet.hidden = true;
+    if (sheet.hidden) document.body.dataset.progress = 'closed';
+  }
+  function openPractice(panel) {
+    const iframe = panel.querySelector('iframe');
+    if (!iframe) return;
+    closePractice();
+    setSheet(false);
+    practiceSheet.querySelector('.sheet-kicker').textContent = panel.querySelector('.pp-kicker')?.textContent.trim() || 'Practice';
+    practiceSheet.querySelector('h2').textContent = panel.querySelector('.pp-name')?.textContent.trim() || '';
+    const marker = document.createComment('practice frame');
+    iframe.before(marker);
+    iframe.loading = 'eager';
+    practiceSheet.querySelector('.sheet-frame').append(iframe);
+    borrowed = {frame: iframe, marker, opener: panel.querySelector('summary')};
+    practiceSheet.hidden = false;
+    document.body.dataset.progress = 'open';
+    practiceSheet.querySelector('.sheet-close').focus({preventScroll: true});
+  }
+  for (const panel of chapter.querySelectorAll('details.pp-panel')) {
+    const summary = panel.querySelector('summary');
+    const show = summary?.querySelector('.pp-show');
+    if (show) show.textContent = 'Practice ▸';
+    summary?.addEventListener('click', event => {
+      if (chapter.hidden || !panel.closest('.etb.reader')) return; // the Practice tab keeps its own view
+      event.preventDefault();
+      openPractice(panel);
+    });
+  }
+  expand.addEventListener('click', () => setExpanded(!practiceSheet.classList.contains('expanded')));
+  scrim.addEventListener('click', () => setExpanded(false));
+  practiceSheet.querySelector('.sheet-close').addEventListener('click', closePractice);
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || practiceSheet.hidden || document.querySelector('dialog[open]')) return;
+    if (practiceSheet.classList.contains('expanded')) setExpanded(false); else closePractice();
+  });
+  addEventListener('hashchange', () => { if (location.hash === '#practice' || location.hash === '#resources') closePractice(); });
+  progressButton.addEventListener('click', () => { if (!practiceSheet.hidden) closePractice(); }, {capture: true});
+
   /* Active reading time: counts only while the page is visible and the reader has
      scrolled, typed, pointed, or touched in the last two minutes, or audio is playing. */
   let lastActivity = Date.now();
@@ -307,7 +388,7 @@
   function paint() {
     if (pending) return;
     pending = true;
-    requestAnimationFrame(() => { pending = false; spotlight(); follow(); tuck(); });
+    requestAnimationFrame(() => { pending = false; spotlight(); linger(); follow(); tuck(); });
   }
   addEventListener('scroll', paint, {passive: true});
   addEventListener('resize', paint);
