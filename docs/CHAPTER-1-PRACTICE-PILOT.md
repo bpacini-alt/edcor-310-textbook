@@ -33,3 +33,9 @@ The Homework Progress button expands the chapter standing, a quiz summary, and d
 The chapter readiness bar stays visible when Homework Progress is collapsed. Expand Homework Progress to see a bar for each concept next to its current status and tier counts. Each concept contributes an equal share of the chapter bar. Distinct correct responses give partial credit toward that share, strong foundational or independent evidence advances it further, and reaching Proficient or Mastered fills it. Both views update from concept practice and the chapter quiz.
 
 The chapter and concept bars display whole percentages toward readiness. A concept fills at Proficient. The chapter fills when all six concepts are at least Proficient. Gray means Not Started, orange means Attempted, green means Familiar or Proficient, and blue means Mastered. The chapter uses the highest tier reached, with blue reserved for mastery of all six concepts.
+
+## Tier 1 readiness cap
+
+In this trial, Tier 1 contributes up to 40% of each concept's homework readiness. Each of the first four distinct correct Tier 1 responses adds 10 percentage points. A fully correct fresh foundation set on the Practice Quiz earns the full Tier 1 share. Students can keep practicing and see their distinct correct counts rise after they reach the cap. Tier 2 and Tier 3 successes contribute application evidence. The existing proficiency, mastery, and Mini Panini rules apply.
+
+A proposed next step is to retain mastery evidence for each concept and require one chapter-level free response that meets the rubric for chapter mastery. The current self-check records a student report and earns a Mini Panini. Decide how the rubric will be scored before using it as evidence of mastery.
