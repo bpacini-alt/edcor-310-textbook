@@ -106,6 +106,8 @@ Write item-specific checks for each 0/1 point and include full- and partial-cred
 
 ## Review before reuse
 
+Use this standard to draft new forms. Have the instructor approve each scenario and its scoring guide before adding it to student-facing practice or a graded assessment. Review the fictional article, the three teaching plans, and the key together.
+
 1. **Cover the article.** The chapter alone should leave interpretation and methodology points unearned. Check that students need the study and a taught idea to judge each teaching plan.
 2. **Verify the evidence and key.** Check the real source, fictional numbers, focal comparison, limitation and nuance. Verify that the student prompts match the template word for word. Score the anchors against all ten criteria.
 3. **Try a fresh topic.** Time how long the template takes to author and have two reviewers score the anchors independently. Refine criteria where the reviewers disagree.
