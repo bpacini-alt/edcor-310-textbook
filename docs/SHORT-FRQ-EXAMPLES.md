@@ -14,18 +14,34 @@ A media literacy teacher wants her students to spot false claims about facts the
 
 **Results.** For facts participants answered correctly, false claims averaged 2.8 when repeated and 2.4 when new, a gap of 0.4 points on the six-point scale (*p* = .001, Cohen's *d* = 0.50). When participants missed the fact question, ratings averaged 4.1 for repeated claims and 3.7 for new ones. The study measured how true claims sounded at the time of rating.
 
-**(a) Interpret.** For facts participants could recall, how did repetition affect truth ratings? For repeated false claims, compare the ratings when participants knew the fact and when they did not. Use the figures.
+**(a) Interpret · 2 points**
 
-**(b) Analyze the method.** What kind of study is this? Describe how researchers decided which claims each reader saw twice, and explain why that choice matters when comparing truth ratings.
+1. How did repetition affect truth ratings for false claims? Use one pair of ratings from the study.
+2. How did ratings differ when readers knew the correct fact and when they missed it? Compare the two groups for either repeated or new false claims.
 
-**(c) Evaluate.** Does passing a fact quiz make it safe to trust a claim that sounds familiar? Use Chapter 2's distinction between an impression and an evidence check to explain your answer. What does the study leave open about whether a source check would help?
+**(b) Analyze the method · 3 points**
 
-**(d) Apply.** Write the one-sentence instruction you would give students before they rate a familiar claim. Say how you would check whether the instruction helps and what result would make you keep it.
+1. What kind of study is this?
+2. Where does it sit on Chapter 3's evidence hierarchy? Compare it with one other kind of evidence.
+3. If this were the only study on the topic, how strong would you say the evidence is? Give one reason for your judgment.
+
+**(c) Evaluate · 2 points**
+
+1. The teacher's students keep seeing a post that says summer happens because Earth moves closer to the Sun. They pass a quiz showing that they know Earth's tilt causes the seasons. The teacher takes that as evidence they will reject the post when they see it again. Why might her plan fall short? Use a result from the study.
+2. A different teacher reads the study and decides she should never bring up myths in class, even to correct them. Does the study justify that decision? Explain what it leaves open.
+
+**(d) Apply · 3 points**
+
+The first teacher has two minutes to teach a source check. Her source card says, “Earth's tilt changes how directly sunlight strikes each hemisphere and how long daylight lasts. Those changes cause the seasons.”
+
+1. Write the one-sentence instruction students would see before they judge the summer post. Have them use the source card.
+2. In a trial, one group gets your instruction and another group judges the same posts as usual. What percentage would you record for each group to see if the instruction helps students reject the false post?
+3. Both groups also judge a true post. With your instruction, false-post acceptance drops from 40% to 20%, and true-post acceptance drops from 85% to 65%. Would you keep the instruction as written? Give one reason.
 
 <details>
 <summary>Scoring guide and sample answers</summary>
 
-**Course connection.** Chapter 2 teaches students to check quick impressions against evidence. Point c1 requires using that principle to distinguish being able to recall a fact from bringing it to bear on a current judgment. [Chapter 2, Learning Science and Intuitions](../etb-live/chapter2.html#concept-3).
+**Course connection.** Chapter 2 teaches students to check quick impressions against evidence. Point c1 requires using that principle to distinguish knowing a fact from using it when judging a familiar claim. Part (b) applies the hierarchy of evidence introduced in Chapter 3. [Chapter 2, Learning Science and Intuitions](../etb-live/chapter2.html#concept-3) · [Chapter 3, Introduction to Empiricism](../etb-live/chapter3.html).
 
 **New finding.** The repetition effect remained on claims whose underlying fact the participant got right, even though those false claims drew lower ratings overall. Point (a) requires reading both comparisons. The primary finding and the distinction were checked against the current chapter text, its side quests, and the Learning practice bank available for review.
 
@@ -33,20 +49,20 @@ A media literacy teacher wants her students to spot false claims about facts the
 
 | Point | Award for |
 | --- | --- |
-| a1 | Compares repeated 2.8 with new 2.4 among claims whose facts a participant got right. |
-| a2 | Compares 2.8 with 4.1 for repeated claims and recognizes that participants rated the false claim lower when they could give the fact. |
-| b1 | Identifies an experiment that manipulates exposure to claims. |
-| b2 | Describes that the researchers randomly varied early exposure so the same claim was repeated for some readers and new for others. |
-| b3 | Explains that comparing the same claims under both conditions helps rule out some claims being inherently more believable as the explanation for the difference. |
-| c1 | Explains, using the effect among facts readers got right, why passing a fact quiz is insufficient grounds for trusting familiarity. A fact can be available while a quick familiarity judgment still proceeds without using it. |
-| c2 | Explains that the study leaves the benefit of a source check open because participants rated claims without a reference source and there was no source-check condition. |
-| d1 | Gives a usable instruction to consult a credible or assigned source and connect what it says to the specific claim before rating it. |
-| d2 | Compares responses to similar claims with and without the instruction, using false endorsements or another suitable accuracy measure. |
-| d3 | States that fewer false endorsements or another specified improvement in accuracy with the instruction would justify keeping it. |
+| a1 | States that repetition raised ratings of false claims and supports it with 2.8 versus 2.4 or 4.1 versus 3.7, comparing repeated and new claims within one knowledge group. |
+| a2 | States that false claims received lower ratings when participants could give the correct fact and supports it with 2.8 versus 4.1 for repeated claims or 2.4 versus 3.7 for new claims. |
+| b1 | Identifies an experiment with randomly varied exposure. Accept “randomized experiment” or an equivalent description. |
+| b2 | Places a single randomized experiment correctly relative to another kind of evidence, such as above an uncontrolled observation for the causal claim or below a sound synthesis of comparable randomized experiments. |
+| b3 | Gives a calibrated judgment about relying on this one study and a concrete reason. For example, it is credible for immediate ratings under the tested conditions, while one adult sample leaves confidence in a broader claim provisional. |
+| c1 | Uses the higher ratings of repeated false claims among people who knew the correct fact to explain why students might endorse the summer post after passing the quiz. |
+| c2 | Explains that the recommendation goes beyond the study because it compared repeated and new claims without testing what happens when a teacher presents and immediately corrects a myth. |
+| d1 | Gives an actionable instruction to compare the cause given in the post with the cause given on the source card before rating the post. Accepts equivalent wording that directs students to compare the two explanations. |
+| d2 | Specifies the percentage of students in each group who accept the false post, or the equivalent percentage who correctly reject it. |
+| d3 | Says to revise or retest before keeping the instruction as written because true-post acceptance also fell. |
 
-**Full credit (10/10).** (a) For facts people got right, repeats were rated 2.8 versus 2.4 for new claims. For repeated claims it was 2.8 when people knew the fact versus 4.1 when they missed it. (b) This was an experiment. Early exposure was varied randomly so the same claim could be familiar to one person and new to another. That helps separate repetition from how believable a claim already sounds. (c) Passing the quiz is insufficient. The quiz shows the fact was available, while the higher ratings show that familiarity can still sway judgment when readers have that fact. The study had no group that checked sources, so it leaves the benefit of a check open. (d) “Before rating a claim, find a line in the assigned source and say whether it supports or contradicts the claim.” Give comparable groups the same claims, with the instruction in one group, and count false endorsements. Keep the instruction if that group accepts fewer false claims.
+**Full credit (10/10).** (a1) Repetition increased ratings, 2.8 versus 2.4 for new claims among facts participants knew. (a2) With repetition held constant, people who knew the fact rated false claims lower, 2.8 versus 4.1. (b1) A randomized experiment. (b2) It sits above an uncontrolled observation for this causal question. (b3) It's credible for immediate ratings in this study. A single sample of adults leaves open whether the effect is similar in younger students. (c1) Students may still accept the summer post. People who could give the fact rated repeated false claims higher. (c2) The study leaves open what happens when a teacher names and then corrects a myth. (d1) “Before rating the post, compare its distance explanation with the source card's tilt explanation.” (d2) Compare the percentage in each group who mark the false post true. (d3) Revise and retest. The instruction group also accepted fewer true posts.
 
-**Partial credit (6/10, a1 a2 b1 b2 c2 d1).** (a) For known facts, repeats were 2.8 and new claims were 2.4. Repeats were 4.1 when the fact was missed. (b) It was an experiment. Researchers randomly varied which claims people saw early, so each claim was new to some readers. That makes the adults representative of my students. (c) Repetition makes knowledge useless. Nobody was asked to use a reference source, so the source check itself was never tested. (d) “Find a line in the textbook that supports or contradicts the claim before rating it.” Keep it if students say they feel more careful.
+**Partial credit (6/10, a1 a2 b1 b2 c1 d2).** (a1) Repeats were rated higher, 2.8 versus 2.4 for facts participants knew. (a2) For repeated claims, ratings were lower when they knew the fact, 2.8 versus 4.1. (b1) A randomized experiment. (b2) Stronger than an observation for cause and effect. (b3) This settles how repetition works for everyone. (c1) The passing quiz proves the tilt explanation is available, but familiar false claims still got higher ratings even among people who could recall the fact. (c2) The teacher should stop mentioning myths because this study found a repetition effect. (d1) “Read the source card carefully.” (d2) Record the percentage who marked the false post true in each group. (d3) Keep the instruction because false-post acceptance went down.
 
 **Research basis.** The repetition effect is documented in a synthesis of 51 studies. Fazio and colleagues' first experiment supplies the distinctive result that repetition can influence judgments even when the underlying fact is available, alongside more accurate judgments for known facts overall. The study excerpt and all numbers above were created for this exercise. For the fictional known-fact comparison, a paired mean difference of 0.4 points with a standard deviation of paired differences of 0.8 across 48 readers yields Cohen's *d* = 0.50 and a two-sided *p* that rounds to .001. [Dechêne et al. (2010)](https://doi.org/10.1177/1088868309352251) · [Fazio et al. (2015), Experiment 1](https://doi.org/10.1037/xge0000098).
 
