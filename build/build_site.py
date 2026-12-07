@@ -357,6 +357,32 @@ DRAFT_BANNER = """<div style="background:#fff8e6;border-bottom:1px solid #e8c96a
 </div>"""
 
 
+# Reader design prototypes: a chapter rebuilt from its live source with experimental reader
+# styles and scripts (reader/reader-prototype.*), published at its own address for review.
+# Kept out of the contents and the Previous / Next bar; search engines skip it. Remove the
+# entry (and the prototype files) once the design is decided.
+PROTOTYPES = {
+    "chapter1-prototype.html": "chapter1.html",
+}
+
+
+def publish_prototypes():
+    titles = {e["file"]: html.unescape(e["title"]) for e in json.loads((SRC / "manifest.json").read_text())["chapters"]}
+    for name in ("reader-prototype.js", "reader-prototype.css"):
+        shutil.copyfile(ROOT / "reader" / name, OUT / "assets" / name)
+    for name, source in PROTOTYPES.items():
+        page = wrap_chapter_page(titles[source], (SRC / source).read_text(encoding="utf-8"), nav_bar(None, None), source)
+        page = page.replace('<link rel="stylesheet" href="/assets/reader.css">\n',
+                            '<link rel="stylesheet" href="/assets/reader.css">\n'
+                            '<link rel="stylesheet" href="/assets/reader-prototype.css">\n', 1)
+        page = re.sub(r'(<script src="/assets/reader\.js"[^>]*></script>\n)',
+                      r'\1<script src="/assets/reader-prototype.js" defer></script>\n', page, count=1)
+        page = re.sub(r'<a href="/editor/[^"]*">Edit</a>', '', page)
+        page = page.replace('<meta name="viewport"', '<meta name="robots" content="noindex">\n<meta name="viewport"', 1)
+        page = page.replace("<title>", "<title>Prototype · ", 1)
+        (OUT / name).write_text(page, encoding="utf-8")
+
+
 def publish_drafts():
     for name, (title, current) in DRAFTS.items():
         source = SRC / name
@@ -472,6 +498,7 @@ def main():
     publish_workbook()
     publish_chapters()
     publish_drafts()
+    publish_prototypes()
     publish_recorded_lectures()
     publish_menu()
     pages = front_pages(units, chapters, supplements)
