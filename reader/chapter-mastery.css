@@ -13,6 +13,18 @@ button .concept-practice-status {
   color: var(--accent);
 }
 
+.concept-practice-evidence {
+  display: grid;
+  justify-items: end;
+  gap: .15rem;
+  margin-left: auto;
+  text-align: right;
+}
+
+.practice-list .concept-practice-count {
+  font-size: .73rem;
+}
+
 .mastery-note {
   color: var(--muted);
   font-size: .9em;
@@ -64,6 +76,106 @@ button .concept-practice-status {
 .chapter-practice-quiz .chapter-quiz-choice {
   border: 0;
   padding-inline: 0;
+}
+
+.chapter-quiz-flow {
+  font: 15px/1.5 system-ui, sans-serif;
+}
+
+.chapter-quiz-flow .dialog-done {
+  min-height: 44px;
+  border-radius: 9px;
+  background: #145c78;
+  color: #fff;
+}
+
+.chapter-quiz-flow .chapter-quiz-markers {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: clamp(.2rem, 1vw, .45rem);
+  max-width: 21rem;
+  list-style: none;
+  padding: 0;
+  margin: .9rem 0;
+}
+
+.chapter-quiz-markers li {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--muted);
+  font-weight: 750;
+}
+
+.chapter-quiz-markers [aria-current="step"] {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.chapter-quiz-markers [data-result="correct"] {
+  border-color: #1f7a46;
+  color: #1f7a46;
+  background: #e5f4ea;
+}
+
+.chapter-quiz-markers [data-result="missed"] {
+  border-color: #a33a2b;
+  color: #a33a2b;
+  background: #fbeae6;
+}
+
+.chapter-quiz-step {
+  color: var(--muted);
+  font: 800 .73rem/1.45 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+.chapter-quiz-flow .chapter-quiz-question {
+  padding: .75rem;
+  border-radius: 12px;
+  background: var(--canvas);
+}
+
+.chapter-quiz-flow fieldset label:has(input) {
+  padding: .55rem;
+  margin: .35rem 0;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--paper);
+}
+
+.chapter-quiz-flow fieldset label:has(input:checked) {
+  border-color: var(--accent);
+}
+
+.chapter-quiz-flow input {
+  accent-color: #145c78;
+}
+
+.chapter-quiz-feedback {
+  padding: .65rem .85rem;
+  margin: .65rem 0;
+  border-radius: 10px;
+  border-inline-start: 4px solid #1f7a46;
+  color: #21313e;
+  background: #e5f4ea;
+}
+
+.chapter-quiz-feedback[data-result="missed"] {
+  border-inline-start-color: #a33a2b;
+  background: #fbeae6;
+}
+
+.chapter-quiz-feedback p {
+  margin: .35rem 0;
+}
+
+.chapter-quiz-frq {
+  margin-block: 1.25rem;
 }
 
 .week-one-prep {
