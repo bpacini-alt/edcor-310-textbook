@@ -246,6 +246,13 @@ button .concept-practice-status {
   font-weight: 600;
 }
 
+.chapter-mastery-label {
+  margin: .5rem .75rem 0;
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 650;
+}
+
 .chapter-readiness-meter {
   --readiness-fill: var(--accent);
   --readiness-track: var(--line);
