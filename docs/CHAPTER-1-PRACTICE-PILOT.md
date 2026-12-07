@@ -23,3 +23,7 @@ Chapter 1 prepares students for its part of the weekly quiz. The current Canvas 
 - Keep the official first-attempt homework exemption in the graded quiz workflow. Before using the pilot for course credit, settle the qualifying score and how course records will verify completion.
 
 The chapter’s final reasoning task is available from Practice throughout the pilot. The rubric check saves the reward on the current device. Written responses stay in the page for the student to copy. Concept progress uses evidence collected in this pilot and the existing bank’s attempt history to identify fresh questions.
+
+## Quiz flow follow-up
+
+Show one of the ten questions at a time using the chapter practice controls and immediate feedback. The markers show which questions are pending, correct, or missed. Save each correct response to its concept as soon as the student checks the question, including correct parts of a missed multi-part item. Reveal the draft final reasoning task after the ten-question score. The place for retrieval, spiral, and interleaved practice is still open.
