@@ -223,7 +223,7 @@ Revise both books chapter by chapter so students regularly retrieve, predict, ex
 
   The central distinction is: **choosing asks, “Is this the right tool?” Judging asks, “Is this a good use of the tool?”**
 
-  Develop the [Read Research prototype](docs/SHORT-FRQ-STANDARD.md) first for the 10–15 minute chapter-end Evidence-Based Practice Response. Students read a fictional abstract and two short article excerpts grounded in real findings, then answer four linked parts. Use the [scored examples](docs/SHORT-FRQ-EXAMPLES.md) to check whether the template is easy to reuse and produces consistently scored work.
+  The [Read the Research format](docs/SHORT-FRQ-STANDARD.md) is approved for authoring the first 10–15 minute chapter-end Evidence-Based Practice Response. Use the same four prompts and 3/2/2/3 point split each time. Every article includes a p-value and Cohen's *d* or Pearson's *r* for the focal result, a specific limitation, and a separate nuance in the results. Use the [scored examples](docs/SHORT-FRQ-EXAMPLES.md) to pilot timing and scoring agreement before placement in chapter practice.
 
   Treat this as a design hypothesis to test, not a decision that prevents a better framework.
 
