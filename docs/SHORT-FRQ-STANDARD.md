@@ -7,7 +7,7 @@ One short fictional article and one classroom decision carry the whole free-resp
 ## Lessons from the familiarity prototype
 
 - **Give the teacher a reason to read.** The scenario describes a decision the educator needs to make. The FRQ and article use the same plain-language research question. The abstract makes the outcome and its main limit visible.
-- **Give each point one job.** Start with the main finding and put the nuance in a separate prompt. Name the evidence rung directly. Keep reasons short and ask for them where they distinguish an incomplete reading or a misapplication.
+- **Give each point one job.** Start with the key result and put the nuance in a separate prompt. Ask for a comparison from Results when the abstract already gives the headline. Use the evidence rung as a prompt when it requires a response distinct from naming the study design. Keep reasons short and ask for them where they distinguish an incomplete reading or a misapplication.
 - **Give the two kinds of judgment different jobs.** Part (c) asks how much the study establishes and where its evidence stops. Part (d) asks students to judge what a teacher does with it.
 - **Write the short key early.** Grade three classroom plans. Give each one point for the grade and a phrase explaining the decisive feature. Put one plan at the boundary students are most likely to miss, and check that the grade is defensible from the stated goal and the study.
 
@@ -29,15 +29,17 @@ Choose a finding or qualification students have yet to encounter in assigned cha
 
 ## Analyze the method and evaluate the study
 
-In part (b), students name the design, name its rung on the course evidence hierarchy, and identify one concrete feature in Methods. Choose a feature that matters to the comparison, such as assignment, sampling, the comparison group, common procedures, measurement, or study selection. In part (c), ask how strong the evidence is for a named finding and what specific limitation narrows its reach. For example, an immediate test can support a short-term finding while leaving retention open.
+In part (b), students name the design and answer two short questions about how the evidence was gathered. Choose features that matter to the comparison, such as assignment, sampling, the comparison group, common procedures, measurement, or study selection. Use a hierarchy question when students have to make a distinct judgment about the evidence. Write the answers side by side during review. If naming the design also answers the hierarchy question, use a second methods detail. In part (c), ask how strong the evidence is for a named finding and what specific limitation narrows its reach. For example, an immediate test can support a short-term finding while leaving retention open.
 
 Choose a design students can recognize from the [Chapter 3 evidence hierarchy](../etb-live/chapter3.html). Use the actual comparison, assignment, a repeated assessment, or the review's inclusion criteria to make it recognizable. For a strength question, name the claim and define the choices in terms of that claim. A single randomized experiment can help identify a causal effect in its setting, and the breadth and quality of the underlying studies determine what a synthesis adds.
+
+Across the bank, include **randomized experiments, correlational studies, and meta-analyses**. Record the design with each draft so the mix is easy to review. An experiment can ask what the comparison group received. A correlational study can ask which variables were measured, with possible confounding addressed in (c). A meta-analysis can ask what made a study eligible to be pooled. Choose the design that fits the question the educator needs to answer.
 
 For a single primary study, the default strength choices are **weak** (the design gives little basis for the claim), **moderate** (the finding is supported under the conditions tested, with wider applicability open), and **strong** (the finding is well established across the relevant people and settings). State the scope in the prompt. Use *null* for a study result and *consensus* for agreement across a body of research.
 
 | Focus | What the article supplies | What students do |
 | --- | --- | --- |
-| **Study type and evidence hierarchy** · [Chapter 3](../etb-live/chapter3.html) | What was selected, assigned, compared, or synthesized. | Identify the design and name its rung in (b). Judge how much support this study provides for a stated claim in (c). |
+| **Study type and evidence hierarchy** · [Chapter 3](../etb-live/chapter3.html) | What was selected, assigned, compared, or synthesized. | Identify the design in (b). Use the hierarchy when it adds a distinct judgment about the evidence. Judge how much support the study provides for a stated claim in (c). |
 | **Method and tradeoff** · [Chapters 3](../etb-live/chapter3.html) and [4](../etb-live/chapter4.html) | A consequential method choice, such as random assignment, a common task across groups, or an immediate follow-up. | Identify the choice in (b). Connect it to a specific strength or limit of the evidence when that is the focus of (c). |
 | **Statistical significance** · [Chapter 5](../etb-live/chapter5.html) | The exact comparison tested and its p-value. Include information about the test or assumptions when needed for the prompt. | State what the p-value means for that comparison, assuming the null and the test assumptions. Provide the value for interpretation. Require calculation only when computing it is a taught objective. |
 | **Practical significance** · [Chapter 6](../etb-live/chapter6.html) | The direction and size of the effect in usable units, relevant uncertainty, and a decision benchmark or tradeoff such as time or cost. | Judge whether the size of the effect matters for the stated outcome and decision. Use the size, uncertainty, and context to support the judgment. |
@@ -85,7 +87,7 @@ Methods. [Sample size and unit, comparison and assignment or sampling, measure a
 Results. [The finding, usually its p-value and Cohen's d or Pearson's r, and a relevant qualification.]
 
 (a) Interpret. [1. Main finding. 2. One separate qualification or second result.]
-(b) Analyze the method. [1. Study design. 2. Named rung. 3. One detail in Methods.]
+(b) Analyze the method. [1. Study design. 2. A method detail or a distinct hierarchy question. 3. Another detail in Methods.]
 (c) Evaluate the study. [1. Strength of evidence for a stated claim. 2. One specific limit.]
 (d) Apply to teaching. [Three short plans for the same goal. Grade each A, A−, C, or F and add a short phrase.]
 ~~~
@@ -97,7 +99,7 @@ Write the ten criteria and the short model answer before finalizing the prose. N
 | Part | Award one point for each criterion |
 | --- | --- |
 | **(a) Interpret, 2 points** | States the key result accurately. States the relevant second result or qualification. |
-| **(b) Analyze the method, 3 points** | Identifies the study design. Names its rung on the evidence hierarchy. Identifies the requested design detail. |
+| **(b) Analyze the method, 3 points** | Identifies the study design. Identifies one requested design detail or makes a distinct hierarchy judgment. Identifies another requested feature of the method. |
 | **(c) Evaluate the study, 2 points** | Judges the strength of evidence for the stated claim. Identifies a specific limit on what the study establishes. |
 | **(d) Apply to teaching, 3 points** | Awards one point per plan when the grade and short rationale fit the study and classroom goal. |
 

@@ -76,27 +76,27 @@ Three teachers read the study with her. Each is preparing students to judge a fa
 
 </details>
 
-## 2. Read the Research FRQ · Does Trying First Help Students Solve Unfamiliar Problems?
+## 2. Read the Research FRQ · Does Trying a Math Problem Before Instruction Help Students Solve Unfamiliar Problems?
 
 A seventh-grade math team wants students to use ratios on unfamiliar problems a week after the lesson. They have ten minutes before their usual explanation. One teacher would have students try a problem themselves. Another would have students evaluate other students' attempts. The team reads the study below to decide how to use those ten minutes.
 
-**Does Trying First Help Students Solve Unfamiliar Problems?** · *Fictional research excerpt for this exercise*
+**Does Trying a Math Problem Before Instruction Help Students Solve Unfamiliar Problems?** · *Fictional research excerpt for this exercise*
 
 **Abstract.** We asked whether students learn more from trying a new math problem themselves or examining peers' attempts before an explanation. Eighth graders learned how to measure the spread of a set of numbers. Students who tried the problem first did best on unfamiliar problems. The test took place right after the lesson.
 
 **Methods.** Researchers randomly assigned 150 students to three groups of 50. One group tried the problem before the teacher's explanation. Another evaluated peers' attempts before the explanation. The third received the explanation before practicing. All groups had the same lesson time and heard the same explanation of the method. Researchers used a common scoring guide to assess students' explanations of the concept and solutions to unfamiliar problems.
 
-**Results.** For explaining the concept, average scores were 82% for making an attempt, 71% for evaluating peers' attempts, and 60% for explanation-first. On unfamiliar problems, the averages were 70%, 52%, and 51% in that order. For making an attempt versus evaluating peers' attempts, the gap on unfamiliar problems was 18 percentage points (*p* = .003, Cohen's *d* = 0.60). The 52% and 51% scores left the unfamiliar-problem advantage for evaluating peers' attempts uncertain.
+**Results.** For explaining the concept, average scores were 82% for making an attempt, 71% for evaluating peers' attempts, and 60% for explanation-first. On unfamiliar problems, the averages were 70%, 52%, and 51% in that order. For making an attempt versus evaluating peers' attempts on unfamiliar problems, *p* = .003 and Cohen's *d* = 0.60. The 52% and 51% scores left the unfamiliar-problem advantage for evaluating peers' attempts uncertain.
 
 **(a) Interpret · 2 points**
 
-1. Which group did best on unfamiliar problems?
+1. Compare the unfamiliar-problem scores for making your own attempt and evaluating peers' attempts.
 2. On which outcome did evaluating peers' attempts show a clear advantage over explanation-first?
 
 **(b) Analyze the method · 3 points**
 
 1. What kind of study is this (i.e., what methodology did the researchers use)?
-2. Name its rung on Chapter 3's evidence hierarchy.
+2. Which group served as the comparison for both activities done before the explanation?
 3. Name one thing the researchers kept the same across the groups.
 
 **(c) Evaluate the study · 2 points**
@@ -129,10 +129,10 @@ Three teachers read the study and make plans for the ratio unit. Their goal is f
 
 | Point | Award for |
 | --- | --- |
-| a1 | Identifies making an attempt as the highest-scoring group on unfamiliar problems. |
+| a1 | Gives 70% for making an attempt and 52% for evaluating peers' attempts on unfamiliar problems. Accepts an 18-percentage-point advantage for making an attempt. |
 | a2 | Identifies explaining the concept as the outcome on which evaluating peers' attempts outperformed explanation-first. |
 | b1 | Identifies an experiment. Accepts “randomized experiment” or an equivalent description. |
-| b2 | Names Chapter 3's randomized controlled trial rung. Accepts an equivalent name for that rung. |
+| b2 | Identifies the explanation-first group as the comparison for the two pre-explanation groups. |
 | b3 | Names one shared feature such as lesson time, the teacher's explanation, or the scoring guide. |
 | c1 | Selects **Moderate**, defined as support under the tested conditions with wider applicability open. |
 | c2 | Identifies that the study tested students immediately after the lesson and had no week-later measure. |
@@ -140,9 +140,9 @@ Three teachers read the study and make plans for the ratio unit. Their goal is f
 | d2 | Grades Bell **F** because students who made attempts in the study still received instruction afterward. |
 | d3 | Grades Singh **A** because she includes attempts followed by explanation and checks unfamiliar ratio problems a week later. A phrase identifying the check as matching the goal is sufficient. |
 
-**Full credit (10/10).** (a1) The students who made their own attempts. (a2) Explaining the concept. (b1) A randomized experiment. (b2) Randomized controlled trial. (b3) Everyone heard the same explanation. (c1) Moderate. (c2) The test was right after the lesson. (d1) A−, checks routine work immediately. (d2) F, the study still taught the method after the attempt. (d3) A, checks unfamiliar ratio problems a week later.
+**Full credit (10/10).** (a1) Making an attempt scored 70% versus 52% for evaluating peers' attempts. (a2) Explaining the concept. (b1) A randomized experiment. (b2) Explanation-first. (b3) Everyone heard the same explanation. (c1) Moderate. (c2) The test was right after the lesson. (d1) A−, checks routine work immediately. (d2) F, the study still taught the method after the attempt. (d3) A, checks unfamiliar ratio problems a week later.
 
-**Partial credit (6/10, a1 a2 b1 b2 c2 d3).** (a1) The group that tried the problem first. (a2) Explaining the concept. (b1) An experiment. (b2) Randomized controlled trial. (b3) Each student did the same activities in the same order. (c1) Strong. (c2) They only tested right after the lesson. (d1) A, students try first and she checks that they can do the math. (d2) A−, he cut part of the lesson to free up time. (d3) A, she tests unfamiliar ratio problems a week later.
+**Partial credit (6/10, a1 a2 b1 b2 c2 d3).** (a1) 70% for trying the problem first and 52% for evaluating attempts. (a2) Explaining the concept. (b1) An experiment. (b2) Explanation-first. (b3) Each student did the same activities in the same order. (c1) Strong. (c2) They only tested right after the lesson. (d1) A, students try first and she checks that they can do the math. (d2) A−, he cut part of the lesson to free up time. (d3) A, she tests unfamiliar ratio problems a week later.
 
 **Research basis.** The broader synthesis finds benefits from problem solving before instruction under some conditions, with results varying across learners and designs. Kapur's second experiment supplies the specific comparison between making an attempt, evaluating others' attempts, and explanation-first. The school cohort and scores here are fictional. The 70% and 52% fictional group means with 50 students and a standard deviation of 30 percentage points in each group give Cohen's *d* = 0.60 and a two-sided *p* that rounds to .003. [Sinha & Kapur (2021)](https://doi.org/10.3102/00346543211019105) · [Kapur (2014), Study 2](https://doi.org/10.1111/cogs.12107).
 
