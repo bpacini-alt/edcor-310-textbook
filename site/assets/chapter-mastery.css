@@ -110,9 +110,31 @@ button .concept-practice-status {
   font-weight: 750;
 }
 
-.chapter-quiz-markers [aria-current="step"] {
+.chapter-quiz-markers button {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: inherit;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+}
+
+.chapter-quiz-markers button:disabled {
+  cursor: default;
+}
+
+.chapter-quiz-markers button[aria-current="step"] {
   outline: 2px solid var(--accent);
   outline-offset: 1px;
+}
+
+.chapter-quiz-markers button:hover:enabled {
+  box-shadow: inset 0 0 0 2px var(--accent);
 }
 
 .chapter-quiz-markers [data-result="correct"] {
@@ -176,6 +198,100 @@ button .concept-practice-status {
 
 .chapter-quiz-frq {
   margin-block: 1.25rem;
+}
+
+.chapter-progress-tab {
+  position: fixed;
+  z-index: 9;
+  inset-inline-end: 0;
+  top: 42%;
+  writing-mode: vertical-rl;
+  min-width: 2rem;
+  padding: .7rem .35rem;
+  border: 1px solid var(--line);
+  border-inline-end: 0;
+  border-radius: .5rem 0 0 .5rem;
+  background: var(--tint);
+  color: var(--ink);
+  font: 700 .8rem/1.2 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.chapter-progress-tab:focus-visible {
+  outline-offset: -3px;
+}
+
+dialog.chapter-progress-drawer {
+  position: fixed;
+  box-sizing: border-box;
+  inset: 0 0 0 auto;
+  width: min(100vw, 31rem);
+  height: 100dvh;
+  max-height: none;
+  max-width: 100%;
+  margin: 0;
+  padding: clamp(.85rem, 4vw, 1.5rem);
+  border-radius: 0;
+  border-width: 0 0 0 1px;
+  font: 15px/1.45 system-ui, sans-serif;
+  overflow-y: auto;
+}
+
+.chapter-progress-standing {
+  padding: .7rem .8rem;
+  border-radius: .45rem;
+  background: var(--tint);
+  font-weight: 650;
+}
+
+.chapter-progress-score {
+  margin: .75rem 0;
+  font-weight: 650;
+}
+
+.chapter-progress-table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: clamp(.72rem, 2.9vw, .87rem);
+}
+
+.chapter-progress-table caption {
+  text-align: left;
+  font-weight: 700;
+  padding: .75rem 0 .35rem;
+}
+
+.chapter-progress-table :is(th, td) {
+  padding: .55rem .25rem;
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.chapter-progress-table :is(th, td):nth-child(-n + 2) {
+  text-align: left;
+}
+
+.chapter-progress-table thead th:first-child { width: 40%; }
+.chapter-progress-table thead th:nth-child(2) { width: 24%; }
+
+@media (max-width: 360px) {
+  .chapter-quiz-flow .chapter-quiz-markers {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    max-width: 12rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .chapter-progress-tab {
+    inset: auto .55rem .65rem auto;
+    writing-mode: horizontal-tb;
+    min-height: 40px;
+    padding: .55rem .7rem;
+    border-inline-end: 1px solid var(--line);
+    border-radius: .5rem;
+  }
 }
 
 .week-one-prep {
