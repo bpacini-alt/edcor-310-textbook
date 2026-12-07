@@ -1,4 +1,4 @@
-# Read Research
+# Read the Research
 
 **Prototype 1 of the Evidence-Based Practice Response** for The Joy of Learning and EDCOR 310. See the [two scored practice examples](SHORT-FRQ-EXAMPLES.md).
 
@@ -6,13 +6,15 @@ One short fictional article and one classroom decision carry the whole free-resp
 
 ## Build the article
 
-Use the label **Fictional research excerpt for this exercise** next to the title. Give students an abstract and exactly two short excerpts from the article. Aim for **150–200 words total**. When evaluating the method is central, give Methods the longest paragraph and allow up to about **225 words total**. Test the whole prompt against the 10–15 minute target.
+Open with **Read the Research FRQ · [Research question]**. Write a short question that names the relationship or comparison the article actually studies. Then introduce the educator's goal, what they need to decide, and why they read the study. Make the transition explicit, such as “While planning the lesson, she finds the study below and reads it to decide what to teach.” Repeat the same research question as the article title next to the label **Fictional research excerpt for this exercise**.
+
+Give students an abstract and exactly two short excerpts from the article. Aim for **150–200 words total**. When evaluating the method is central, give Methods the longest paragraph and allow up to about **225 words total**. Use a concrete example or a brief explanation of the sequence when it would help students understand what was actually tested. Test the whole prompt against the 10–15 minute target.
 
 | Section | What goes in it |
 | --- | --- |
-| **Abstract** | The research question, who or what was studied, and the main result in a few sentences. |
-| **Methods** | Who or what was studied, how researchers chose or assigned cases, what the comparison was, and how and when they measured the outcome. Add details that let students infer the design or judge a tradeoff. For example, describe recruitment, the comparison group, outcome scoring, or study-selection rules when relevant to the question. |
-| **Results** | The result students must use, plus a meaningful qualification such as a second outcome or a result for a relevant subgroup. Put details here that students need in addition to the abstract. Include a plain-language boundary when the question depends on what went unmeasured. |
+| **Abstract** | The research question, who or what was studied, and the main result in a few sentences. State what the outcome actually captures, such as how true a claim sounded at the time of rating. |
+| **Methods** | The sample size and unit counted, who or what was studied, what researchers assigned or observed, and how and when they measured the outcome. Give the clues that place the design on the Chapter 3 evidence hierarchy. For a synthesis, say how many studies were included and what designs they used. |
+| **Results** | The result students must use, a meaningful qualification, and usually the p-value and Cohen's *d* or Pearson's *r* for the key comparison. Give results in their original units when those units help students judge practical importance. Put details here that students need in addition to the abstract. |
 
 Ground the fictional study in the strongest relevant real evidence. Start with a credible synthesis when one directly addresses the claim. Check an original study for any specific design, result pattern, or boundary carried into the item. Preserve the important comparison, direction, and qualifications. Keep genuine uncertainty visible. An inconclusive comparison supports a narrower statement than an equivalence claim. Invent the setting, sample, and illustrative results only as needed. Keep those details plausible and consistent with the evidence. Use the real citations in the author notes and leave the fictional article clearly labeled.
 
@@ -22,7 +24,7 @@ Choose a finding or qualification students have yet to encounter in assigned cha
 
 In part (b), students identify the design, read one consequential methods detail, and explain what that choice does for the study. Choose a detail such as assignment, who was sampled, how cases were compared, how an outcome was measured, or how studies were selected for a review. Score the consequence for this study. In part (c), students use a course idea to judge a claim about the results and set a boundary on what they warrant. Choose a distinct piece of reasoning for each part. For example, (b) can ask how random assignment helps compare groups, and (c) can ask whether an immediate test supports a claim about retention.
 
-Vary the paper design when it serves the question. A survey can estimate how common something is, interviews can explore students' experiences, a randomized trial can test a causal comparison, and a systematic review can assess the pattern across studies. When students identify the study type, give them the design clues in Methods and ask them to use those clues to judge the claim.
+Choose a design students can recognize from the [Chapter 3 evidence hierarchy](../etb-live/chapter3.html). Use the actual comparison, assignment, a repeated assessment, or the review's inclusion criteria to make it recognizable. When the item's goal calls for it, ask how much weight this kind of evidence deserves for the specific claim. A single randomized experiment can help identify a causal effect in the study, and the breadth and quality of the underlying studies determine what a synthesis adds.
 
 | Focus | What the article supplies | What students do |
 | --- | --- | --- |
@@ -32,7 +34,9 @@ Vary the paper design when it serves the question. A survey can estimate how com
 | **Practical significance** · [Chapter 6](../etb-live/chapter6.html) | The direction and size of the effect in usable units, relevant uncertainty, and a decision benchmark or tradeoff such as time or cost. | Judge whether the size of the effect matters for the stated outcome and decision. Use the size, uncertainty, and context to support the judgment. |
 | **Scope of the finding** · [Chapter 4](../etb-live/chapter4.html) | The population, outcome, comparison, or follow-up actually studied. | Explain what evidence a broader claim would require. |
 
-For p-value questions, interpret the probability of a result at least as extreme as the observed result under the null and the test assumptions. For practical questions, use the size of the effect and the decision context. Report simulated statistics consistently with the group results and verify them before review. [American Statistical Association statement](https://doi.org/10.1080/00031305.2016.1154108).
+Usually include a p-value and an effect size for the same key result. Use **Cohen's *d*** for a standardized mean difference or **Pearson's *r*** for a linear association. These are the two effect-size measures students are expected to interpret. Other common measures can appear as context. Keep any scored effect-size interpretation within *d* and *r*. When a method does not support a p-value or either effect-size measure, let that design's evidence carry the question, such as a qualitative study's examples and how they were collected.
+
+For p-value questions, interpret the probability of a result at least as extreme as the observed result under the null and the test assumptions. For practical questions, consider the effect size alongside the outcome and the classroom decision. An effect-size label alone leaves the practical judgment open. Identify exactly which result the numbers describe, use an analysis that matches the assignment and measurement, and verify the simulated values from a coherent set of numbers before review. [American Statistical Association statement](https://doi.org/10.1080/00031305.2016.1154108).
 
 ## Copyable authoring template
 
@@ -40,7 +44,7 @@ Fill in these six fields before drafting.
 
 1. **Course idea.** Exact chapter and section, and the reasoning students have practiced there.
 2. **New finding.** The result students must read, the real source that supports it, and assigned material checked for prior coverage.
-3. **Method.** Study design, one specific choice in how evidence was gathered, and what that choice changes about the comparison or measure.
+3. **Method.** Study design and its place on the evidence hierarchy, sample size and unit, and which choice changes what the evidence can tell us.
 4. **Evaluation focus.** The claim students judge, the study result and course idea they should use, and one important limit or qualification.
 5. **Decision.** Who is deciding what, for which learners and outcome, under what practical constraint.
 6. **Check.** The observation or comparison that could change the decision.
@@ -48,15 +52,15 @@ Fill in these six fields before drafting.
 Then use the same student-facing structure.
 
 ~~~text
-[Short title]
+Read the Research FRQ · [Research question]
 Allow 10–15 minutes. Answer (a) through (d) briefly. Bullets are fine.
 
-[One teacher, one instructional decision, one goal and any relevant constraint.]
+[Educator's goal and a decision they need to make. Say why they read the study below.]
 
-[Fictional study title] · Fictional research excerpt for this exercise
+[Same research question] · Fictional research excerpt for this exercise
 Abstract. [The study's question, setting, and headline result.]
-Methods. [Comparison, assignment or sampling, measure and timing, plus the consequential design choice.]
-Results. [The decisive finding and a specific qualification, with any necessary figures.]
+Methods. [Sample size and unit, comparison and assignment or sampling, measure and timing, and the consequential design choice.]
+Results. [The finding, usually its p-value and Cohen's d or Pearson's r, and a relevant qualification.]
 
 (a) Interpret. [Ask for the key comparison and the qualifying result.]
 (b) Analyze the method. [Ask what kind of study this is, what the researchers did for one design choice, and why it mattered.]

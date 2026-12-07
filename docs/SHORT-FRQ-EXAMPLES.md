@@ -2,17 +2,17 @@
 
 Two examples for the [Read Research prototype](SHORT-FRQ-STANDARD.md). For each, allow **10–15 minutes**. Answer (a) through (d) briefly. Bullets are fine. Try the question before opening the scoring guide.
 
-## 1. When a False Claim Sounds Familiar
+## 1. Read the Research FRQ · Does Repetition Make False Claims Seem True?
 
-A media literacy teacher wants students to reject misleading claims about facts they have studied. A colleague says students who pass the unit's fact quiz can trust a claim that sounds familiar. The teacher can teach one quick routine for judging claims.
+A media literacy teacher wants her students to spot false claims about facts they've already studied. A colleague says that once students pass the unit's fact quiz, they can trust a claim that sounds familiar. While planning her next lesson, the teacher finds the study below. She reads it to decide whether to teach students to check familiar claims against a source before accepting them.
 
-**Repetition and Truth Judgments** · *Fictional research excerpt for this exercise*
+**Does Repetition Make False Claims Seem True?** · *Fictional research excerpt for this exercise*
 
-**Abstract.** Does knowing a fact protect people from the influence of repetition? In a study of adult learners, participants read short trivia statements, rated how true they seemed, and completed a fact quiz. Repetition raised truth ratings for false claims, even when participants could later give the correct underlying fact.
+**Abstract.** Seeing a claim again can make it feel familiar. We asked whether that feeling might make a false claim seem more believable even when readers know the correct fact. Adults gave higher truth ratings to repeated false claims than to new ones, even on facts they answered correctly on a later quiz.
 
-**Methods.** Participants first read a mixture of true and false trivia statements. Next everyone rated the same set of claims from 1 (definitely false) to 6 (definitely true). The researchers randomly varied which claims each participant had read earlier, so the same claim was repeated for some readers and new to others. A final quiz asked for the correct facts. The researchers grouped each participant's earlier ratings according to which facts that participant got right.
+**Methods.** Forty-eight adults first read a mix of true and false trivia claims. Researchers randomly varied which claims each person saw. Then everyone rated the same list from 1 (definitely false) to 6 (definitely true), without looking anything up. The same claim was familiar to some readers and new to others. A final quiz checked the underlying facts. For example, if a claim named the wrong capital, the quiz asked for the correct one. Researchers grouped each person's ratings by which facts they got right.
 
-**Results.** When participants answered the fact question correctly, false claims averaged 2.8 if repeated and 2.4 if new. When they missed the fact question, the averages were 4.1 for repeated claims and 3.7 for new claims. Participants gave their ratings without using a reference source.
+**Results.** For facts participants answered correctly, false claims averaged 2.8 when repeated and 2.4 when new, a gap of 0.4 points on the six-point scale (*p* = .001, Cohen's *d* = 0.50). When participants missed the fact question, ratings averaged 4.1 for repeated claims and 3.7 for new ones. The study measured how true claims sounded at the time of rating.
 
 **(a) Interpret.** For facts participants could recall, how did repetition affect truth ratings? For repeated false claims, compare the ratings when participants knew the fact and when they did not. Use the figures.
 
@@ -28,6 +28,8 @@ A media literacy teacher wants students to reject misleading claims about facts 
 **Course connection.** Chapter 2 teaches students to check quick impressions against evidence. Point c1 requires using that principle to distinguish being able to recall a fact from bringing it to bear on a current judgment. [Chapter 2, Learning Science and Intuitions](../etb-live/chapter2.html#concept-3).
 
 **New finding.** The repetition effect remained on claims whose underlying fact the participant got right, even though those false claims drew lower ratings overall. Point (a) requires reading both comparisons. The primary finding and the distinction were checked against the current chapter text, its side quests, and the Learning practice bank available for review.
+
+**Evidence quality.** On Chapter 3's hierarchy, this is a single randomized experiment. Its comparison of repeated and new claims gives stronger evidence about the effect of repetition on immediate ratings than an uncontrolled observation would. Knowledge was measured afterward. The known-versus-missed comparison describes the ratings for those items.
 
 | Point | Award for |
 | --- | --- |
@@ -46,7 +48,7 @@ A media literacy teacher wants students to reject misleading claims about facts 
 
 **Partial credit (6/10, a1 a2 b1 b2 c2 d1).** (a) For known facts, repeats were 2.8 and new claims were 2.4. Repeats were 4.1 when the fact was missed. (b) It was an experiment. Researchers randomly varied which claims people saw early, so each claim was new to some readers. That makes the adults representative of my students. (c) Repetition makes knowledge useless. Nobody was asked to use a reference source, so the source check itself was never tested. (d) “Find a line in the textbook that supports or contradicts the claim before rating it.” Keep it if students say they feel more careful.
 
-**Research basis.** The repetition effect is documented in a synthesis of 51 studies. Fazio and colleagues' first experiment supplies the distinctive result that repetition can influence judgments even when the underlying fact is available, alongside more accurate judgments for known facts overall. The study excerpt and all ratings above were created for this exercise. The instructional routine is a proposal for students to test. [Dechêne et al. (2010)](https://doi.org/10.1177/1088868309352251) · [Fazio et al. (2015), Experiment 1](https://doi.org/10.1037/xge0000098).
+**Research basis.** The repetition effect is documented in a synthesis of 51 studies. Fazio and colleagues' first experiment supplies the distinctive result that repetition can influence judgments even when the underlying fact is available, alongside more accurate judgments for known facts overall. The study excerpt and all numbers above were created for this exercise. For the fictional known-fact comparison, a paired mean difference of 0.4 points with a standard deviation of paired differences of 0.8 across 48 readers yields Cohen's *d* = 0.50 and a two-sided *p* that rounds to .001. [Dechêne et al. (2010)](https://doi.org/10.1177/1088868309352251) · [Fazio et al. (2015), Experiment 1](https://doi.org/10.1037/xge0000098).
 
 </details>
 
