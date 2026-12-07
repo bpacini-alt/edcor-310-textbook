@@ -272,34 +272,50 @@
 }
 :root[data-proto] .reader .etb-concept h2 { font-family: Georgia, "Times New Roman", serif; }
 
-/* ── Hook spotlight ───────────────────────────────────────────────── */
-:root[data-proto] .spot-dim { transition: opacity .8s ease, filter .8s ease; }
-:root[data-proto][data-spot-active]:not([data-spot="off"]) .spot-dim { opacity: .14; }
-:root[data-proto] .reader .chapter-banner-art { will-change: transform, opacity; }
-:root[data-proto] .reader .etb-hook,
-:root[data-proto] .reader .reader-banner > figcaption { position: relative; z-index: 2; }
+/* ── The hook sequence ───────────────────────────────────────────────
+   reader-prototype.js sets --d (0 = page as normal, 1 = black) and --dl (text
+   lightness, which turns over a little later so type never sits gray on gray). */
+:root[data-proto] { --d: 0; --dl: 0; --dc: 0; --dh: 0; --night: #0b0d10; --night-ink: #ece6da; }
+:root[data-proto][data-spot="black"] :is(body, .workspace, .view-stack) {
+  background-color: color-mix(in srgb, var(--night) calc(var(--d) * 100%), var(--canvas));
+}
+:root[data-proto][data-spot="black"] :is(.topbar, .outline, .etb.reader) {
+  background-color: color-mix(in srgb, var(--night) calc(var(--d) * 100%), var(--paper));
+  border-color: color-mix(in srgb, transparent calc(var(--dc) * 100%), var(--line));
+}
+:root[data-proto][data-spot="black"][data-dark] :is(.topbar > *, .outline > *, .reader .chapter-banner .etb-title-card, .after-hook) {
+  opacity: calc(1 - var(--dc));
+}
+:root[data-proto][data-spot="black"][data-dark] :is(.topbar > *, .outline > *, .after-hook) { pointer-events: none; }
+:root[data-proto][data-spot="black"] .reader .etb-hook {
+  border-bottom-color: color-mix(in srgb, transparent calc(var(--d) * 100%), var(--line));
+}
+/* Text near the dark stretch fades out in dark ink, then back in as light ink. */
+:root[data-proto][data-spot="black"] :is(.reader .etb-hook, .reader .reader-banner figcaption) {
+  opacity: max(var(--dh), calc(1 - var(--dc)));
+}
+:root[data-proto][data-spot="black"][data-ink="light"] .reader .etb-hook { color: var(--night-ink); }
+:root[data-proto][data-spot="black"][data-ink="light"] .reader .etb-hook a { color: #f1d9ae; }
+:root[data-proto][data-spot="black"][data-ink="light"] .reader .etb-hook > p:first-child::first-letter { color: #e4cda0; }
+:root[data-proto][data-spot="black"][data-ink="light"] .reader .reader-banner figcaption { color: #b9b2a5; }
+:root[data-proto][data-spot="black"][data-ink="light"] .reader .reader-banner figcaption strong { color: var(--night-ink); }
+:root[data-proto][data-spot="black"] .reader .chapter-return img {
+  box-shadow: 0 22px 44px -26px color-mix(in srgb, transparent calc(var(--d) * 100%), rgba(22, 40, 58, .55));
+}
 
-/* Black: the hook and nothing but the hook */
-:root[data-proto] :is(html, body, .workspace, .topbar, .outline, .etb.reader),
-:root[data-proto] .reader .etb-hook,
-:root[data-proto] .reader .etb-hook a { transition: background-color .9s ease, color .9s ease, border-color .9s ease; }
-:root[data-proto][data-spot="black"][data-spot-active],
-:root[data-proto][data-spot="black"][data-spot-active] :is(body, .workspace, .topbar, .outline, .etb.reader) {
-  background-color: #0c0e11;
-  border-color: transparent;
+/* Holds. Option C stacks image and card in normal flow so the image can stick. */
+.hold-spacer { display: none; }
+:root[data-proto="c"][data-spot="black"] .reader .chapter-banner { display: block; }
+:root[data-proto="c"][data-spot="black"] .reader .chapter-banner-art {
+  position: sticky;
+  top: calc(var(--header-height) + 12px);
+  z-index: 0;
 }
-:root[data-proto][data-spot="black"][data-spot-active] .spot-dim { opacity: 0; }
-:root[data-proto][data-spot="black"][data-spot-active] .reader .etb-hook { color: #ece6da; border-color: transparent; }
-:root[data-proto][data-spot="black"][data-spot-active] .reader .etb-hook a { color: #f1d9ae; }
-:root[data-proto][data-spot="black"][data-spot-active] .reader .etb-hook > p:first-child::first-letter { color: #e4cda0; }
-:root[data-proto][data-spot="black"][data-spot-active] .read-progress { opacity: 0; }
-:root[data-proto][data-spot="black"][data-spot-active] .reader .chapter-banner-art {
-  -webkit-mask-image: linear-gradient(#000 55%, transparent);
-  mask-image: linear-gradient(#000 55%, transparent);
-}
-@media (prefers-reduced-motion: reduce) {
-  :root[data-proto] .spot-dim { transition-duration: .2s; }
-}
+:root[data-proto="c"][data-spot="black"] .reader .chapter-banner .etb-title-card { position: relative; z-index: 1; }
+:root[data-proto="c"][data-spot="black"] .reader .open-hold { display: block; height: 35vh; order: 2; }
+:root[data-proto][data-spot="black"] .reader .chapter-return.linger { margin-block: 3rem 2rem; }
+:root[data-proto][data-spot="black"] .reader .linger-pin { position: sticky; top: var(--pin-top, 20vh); }
+:root[data-proto][data-spot="black"] .reader .return-hold { display: block; height: 55vh; }
 
 /* ── Outline follows the reader ───────────────────────────────────── */
 :root[data-proto] .outline li a { transition: background .2s, color .2s; }

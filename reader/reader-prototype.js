@@ -11,7 +11,7 @@
   if (!chapter || !header || !outline) return;
 
   const chapterNumber = document.querySelector('script[src*="reader.js"]')?.dataset.chapter || '1';
-  const prefsKey = 'etb:reader-prototype:prefs:v2';
+  const prefsKey = 'etb:reader-prototype:prefs:v3';
   const readingKey = `etb:reading:learning:${chapterNumber}:v1`;
   const read = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
   const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* stays in this page */ } };
@@ -26,6 +26,7 @@
   const params = new URLSearchParams(location.search);
   const prefs = Object.assign({opening: 'c', spot: 'black', drift: 'on', collapsed: false}, read(prefsKey, {}));
   for (const key of ['opening', 'spot', 'drift']) if (params.get(key)) prefs[key] = params.get(key);
+  if (!['off', 'black'].includes(prefs.spot)) prefs.spot = 'black';
   function applyPrefs() {
     root.dataset.proto = prefs.opening;
     root.dataset.spot = prefs.spot;
@@ -41,14 +42,13 @@
 <label><input type="radio" name="opening" value="a">A</label>
 <label><input type="radio" name="opening" value="b">B</label>
 <label><input type="radio" name="opening" value="c">C</label></div></fieldset>
-<fieldset><legend>Hook spotlight</legend><div class="choices">
-<label><input type="radio" name="spot" value="off">Off</label>
-<label><input type="radio" name="spot" value="dim">Dim</label>
-<label><input type="radio" name="spot" value="black">Black</label></div></fieldset>
+<fieldset><legend>Hook on black</legend><div class="choices">
+<label><input type="radio" name="spot" value="black">On</label>
+<label><input type="radio" name="spot" value="off">Off</label></div></fieldset>
 <fieldset><legend>Image drift on scroll</legend><div class="choices">
 <label><input type="radio" name="drift" value="on">On</label>
 <label><input type="radio" name="drift" value="off">Off</label></div></fieldset>
-<p class="hint">A: classic card, big image below. B: side by side. C: wide image, card resting on it. With the spotlight on, the opening image lingers, then drifts away.</p>`;
+<p class="hint">A: classic card, big image below. B: side by side. C: wide image, card resting on it. The hook sequence is tuned for C.</p>`;
   document.body.append(switcher);
   for (const input of switcher.querySelectorAll('input')) {
     input.checked = prefs[input.name] === input.value;
@@ -89,43 +89,59 @@
     return current || sections[0];
   }
 
-  /* ── Hook spotlight ──────────────────────────────────────────────── */
+  /* ── The hook sequence ───────────────────────────────────────────
+     Everything is driven by scroll position, so it plays the same forward and back:
+     1. The opening image holds near the top while the title card slides over it.
+     2. The page darkens gradually, finishing before the hook reaches reading height.
+     3. The hook is read on black. No image ever sits behind its text.
+     4. The "Returning" image comes up and holds, still on black.
+     5. The page lightens back to white during that hold; the chapter fades back in. */
   const hook = chapter.querySelector('.etb-hook');
   const opening = chapter.querySelector('.reader-banner:not(.chapter-return)');
-  const dimmed = [];
-  if (hook && opening) {
-    dimmed.push(opening.querySelector('.etb-title-card'), opening.querySelector(':scope > figcaption'),
-      outline, header.querySelector('.tabs'), header.querySelector('.tools'), header.querySelector('.header-start'));
-    let after = hook.nextElementSibling;
-    while (after) { dimmed.push(after); after = after.nextElementSibling; }
-    for (const node of dimmed) node?.classList.add('spot-dim');
+  const banner = opening?.querySelector('.chapter-banner');
+  const ret = chapter.querySelector('.chapter-return');
+  const openHold = el('div', {class: 'hold-spacer open-hold', 'aria-hidden': 'true'});
+  banner?.append(openHold);
+  let retHold = null;
+  if (ret) {
+    const pin = el('div', {class: 'linger-pin'});
+    pin.append(...ret.childNodes);
+    retHold = el('div', {class: 'hold-spacer return-hold', 'aria-hidden': 'true'});
+    ret.append(pin, retHold);
+    ret.classList.add('linger');
+    new ResizeObserver(() => {
+      ret.style.setProperty('--pin-top', `${Math.max(header.offsetHeight + 16, (innerHeight - pin.offsetHeight) / 2)}px`);
+    }).observe(pin);
   }
-  function spotlight() {
-    if (!hook || !opening || chapter.hidden) { delete root.dataset.spotActive; return; }
-    const openingBottom = opening.getBoundingClientRect().bottom;
-    const hookBottom = hook.getBoundingClientRect().bottom;
-    const on = scrollY > 40 && openingBottom < innerHeight * 0.45 && hookBottom > innerHeight * 0.6;
-    if (on) root.dataset.spotActive = ''; else delete root.dataset.spotActive;
-  }
+  // Everything after the returning image fades back in as the lights come up.
+  for (let after = (ret || hook)?.nextElementSibling; after; after = after.nextElementSibling) after.classList.add('after-hook');
 
-  /* Linger: as the page goes dark, the opening image holds near the top, rising at
-     about 40% of the scroll speed, then fades away once the hook is underway. */
-  const frame = opening?.querySelector('.chapter-banner-art');
-  const still = matchMedia('(prefers-reduced-motion: reduce)');
-  let shift = 0;
-  function linger() {
-    if (!frame) return;
-    if (root.dataset.spot === 'off' || chapter.hidden) {
-      shift = 0; frame.style.transform = ''; frame.style.opacity = ''; return;
+  const clamp = value => Math.min(1, Math.max(0, value));
+  const ease = value => value * value * (3 - 2 * value);
+  function sequence() {
+    let dark = 0;
+    if (hook && root.dataset.spot !== 'off' && !chapter.hidden) {
+      const vh = innerHeight;
+      const hookTop = hook.getBoundingClientRect().top;
+      const into = ease(clamp((1.2 * vh - hookTop) / (0.65 * vh))) * clamp(scrollY / (0.1 * vh));
+      let back = 0;
+      if (ret && retHold) {
+        const pinTop = parseFloat(getComputedStyle(ret).getPropertyValue('--pin-top')) || vh * 0.2;
+        const hold = retHold.offsetHeight;
+        const past = pinTop - ret.getBoundingClientRect().top;
+        back = ease(clamp((past - 0.35 * hold) / (0.65 * hold + 0.2 * vh)));
+      } else {
+        back = ease(clamp((0.6 * vh - hook.getBoundingClientRect().bottom) / (0.4 * vh)));
+      }
+      dark = into * (1 - back);
     }
-    const natural = frame.getBoundingClientRect().top - shift;
-    const pin = (root.dataset.headerTucked !== undefined ? 0 : header.getBoundingClientRect().bottom) + 12;
-    const past = Math.max(0, pin - natural);
-    const height = frame.offsetHeight;
-    shift = still.matches ? 0 : past * 0.6;
-    const fade = Math.min(1, Math.max(0, (past - height * 0.55) / (height * 0.7)));
-    frame.style.transform = shift ? `translateY(${shift}px)` : '';
-    frame.style.opacity = fade ? String(1 - fade) : '';
+    root.style.setProperty('--d', dark.toFixed(3));
+    root.style.setProperty('--dl', clamp((dark - 0.25) / 0.5).toFixed(3));
+    root.style.setProperty('--dc', clamp(dark * 2.2).toFixed(3));
+    root.style.setProperty('--dh', clamp((dark - 0.7) / 0.25).toFixed(3));
+    // Type switches from dark to light only while it is faded out, so it never sits gray on gray.
+    if (dark >= 0.48) root.dataset.ink = 'light'; else delete root.dataset.ink;
+    if (dark > 0.02) root.dataset.dark = ''; else delete root.dataset.dark;
   }
 
   /* ── Outline follows the reader ──────────────────────────────────── */
@@ -388,7 +404,7 @@
   function paint() {
     if (pending) return;
     pending = true;
-    requestAnimationFrame(() => { pending = false; spotlight(); linger(); follow(); tuck(); });
+    requestAnimationFrame(() => { pending = false; sequence(); follow(); tuck(); });
   }
   addEventListener('scroll', paint, {passive: true});
   addEventListener('resize', paint);
