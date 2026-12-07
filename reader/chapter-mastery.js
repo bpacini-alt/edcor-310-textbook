@@ -74,17 +74,31 @@
     guide.append(element('summary', 'How progress works'),
       element('p', 'Earn Proficient with two fresh Tier 2 or Tier 3 successes, or by passing both a fresh quiz foundation item and a fresh application for the concept. Two fresh Tier 3 successes earn Mastered.'),
       element('p', 'This pilot saves progress in this browser from practice done in the chapter.'));
-    progressSummary.after(guide);
     progressSummary.setAttribute('role', 'status');
     const oldWalletCopy = wallet.querySelector('.progress-summary');
     oldWalletCopy.textContent = 'Earn one Mini Panini for each distinct Tier 3 question you solve and one for a self-checked final reasoning task.';
     wallet.querySelector('.paninis-counts').remove();
 
-    const drawer = element('dialog', '', {id: 'chapter-progress', class: 'chapter-progress-drawer', 'aria-labelledby': 'chapter-progress-title'});
-    const drawerHead = element('div', '', {class: 'dialog-head'});
-    const closeDrawer = element('button', '×', {type: 'button', class: 'icon-close', 'aria-label': 'Close progress'});
-    drawerHead.append(element('h2', 'Chapter 1 Progress', {id: 'chapter-progress-title'}), closeDrawer);
-    const standing = element('p', '', {class: 'chapter-progress-standing', role: 'status'});
+    const practiceProgress = progressSummary.parentElement;
+    practiceProgress.querySelector('h2')?.remove();
+    const quizProgress = element('div', '', {class: 'chapter-quiz-progress'});
+    const panel = element('section', '', {class: 'chapter-progress-panel'});
+    const progressDetails = element('div', '', {id: 'chapter-progress', class: 'chapter-progress-details', hidden: ''});
+    const progressCount = element('span', '', {id: 'chapter-progress-count', class: 'chapter-progress-count'});
+    const progressToggle = element('button', '', {
+      class: 'chapter-progress-toggle', type: 'button', 'aria-expanded': 'false',
+      'aria-controls': progressDetails.id, 'aria-label': 'Homework Progress', 'aria-describedby': progressCount.id
+    });
+    progressToggle.append(element('span', 'Homework Progress'), progressCount);
+    progressToggle.addEventListener('click', () => {
+      const open = progressDetails.hidden;
+      progressDetails.hidden = !open;
+      progressToggle.setAttribute('aria-expanded', String(open));
+      if (open) {
+        currentState();
+        renderProgress();
+      }
+    });
     const quizStanding = element('p', '', {class: 'chapter-progress-score'});
     const table = element('table', '', {class: 'chapter-progress-table'});
     const tableHead = element('thead');
@@ -103,15 +117,14 @@
       progressCells.set(concept.number, cells);
     }
     table.append(element('caption', 'Distinct correct responses by tier'), tableHead, tableBody);
-    drawer.append(drawerHead, standing, quizStanding, table, element('p', masteryNote, {class: 'mastery-note'}));
-    const openDrawer = element('button', 'Progress', {class: 'chapter-progress-tab', type: 'button', 'aria-haspopup': 'dialog', 'aria-controls': drawer.id});
-    openDrawer.addEventListener('click', () => {
-      currentState();
-      renderProgress();
-      drawer.showModal();
-    });
-    closeDrawer.addEventListener('click', () => drawer.close());
-    document.body.append(openDrawer, drawer);
+    progressDetails.append(progressSummary, quizStanding, table, guide);
+    panel.append(progressToggle, progressDetails);
+    const placeProgress = () => {
+      const locationForPanel = location.hash === '#practice' ? practiceProgress : quizProgress;
+      if (panel.parentElement !== locationForPanel) locationForPanel.prepend(panel);
+    };
+    addEventListener('hashchange', placeProgress);
+    placeProgress();
 
     function renderProgress() {
       const scores = concepts.map(concept => {
@@ -139,7 +152,7 @@
       const status = mastered === concepts.length ? 'Chapter mastered. Homework complete.'
         : ready === concepts.length ? 'Homework complete.' : 'Homework in progress.';
       progressSummary.textContent = `${status} ${ready} of ${concepts.length} concepts proficient or mastered.`;
-      standing.textContent = progressSummary.textContent;
+      progressCount.textContent = `${ready} of ${concepts.length} concepts ready`;
       if (round && !round.finished) {
         const checked = round.results.filter(Boolean);
         const correct = checked.filter(result => result.correct).length;
@@ -195,7 +208,8 @@
     const followUp = element('div');
     const frqShortcut = frq ? list.querySelector(`a[href="#${frq.id}"]`)?.closest('li') : null;
     let quizActive = false;
-    const week = element('section', '', {class: 'week-one-prep'});
+    const week = element('section', '', {class: 'etb-note week-one-prep', 'aria-labelledby': 'week-one-prep-title'});
+    const weekBody = element('div', '', {class: 'etb-note-body'});
     const weekLinks = element('ul');
     for (const [label, href] of [
       ['Chapter 1 concept practice', '#practice'],
@@ -207,11 +221,12 @@
       row.append(element('a', label, {href}));
       weekLinks.append(row);
     }
-    week.append(element('h3', 'Prepare for the Week 1 Quiz'),
+    weekBody.append(
       element('p', 'Rehearse Bloom’s levels and learning domains, corrective instruction and reassessment, and how to judge rigor and educational purpose. Week 1 in Canvas also covers Chapter 2 and its short review on evidence, values, and brain myths.'),
       element('p', masteryNote),
       weekLinks);
-    quiz.append(quizHeading, week, quizBody, followUp);
+    week.append(element('h3', 'Prepare for the Week 1 Quiz', {id: 'week-one-prep-title', class: 'etb-note-label'}), weekBody);
+    quiz.append(quizHeading, quizProgress, week, quizBody, followUp);
     const synthesis = chapter.querySelector('.etb-synthesis');
     if (synthesis) synthesis.after(quiz);
     else chapter.append(quiz);

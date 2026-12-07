@@ -200,48 +200,58 @@ button .concept-practice-status {
   margin-block: 1.25rem;
 }
 
-.chapter-progress-tab {
-  position: fixed;
-  z-index: 9;
-  inset-inline-end: 0;
-  top: 42%;
-  writing-mode: vertical-rl;
-  min-width: 2rem;
-  padding: .7rem .35rem;
+.chapter-progress-panel {
+  margin: 0 0 .9rem;
   border: 1px solid var(--line);
-  border-inline-end: 0;
-  border-radius: .5rem 0 0 .5rem;
+  border-radius: .55rem;
+  background: var(--paper);
+  font: 15px/1.45 system-ui, sans-serif;
+}
+
+.chapter-progress-toggle {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: .6rem;
+  width: 100%;
+  min-height: 44px;
+  padding: .6rem .75rem;
+  border: 0;
+  border-radius: .5rem;
   background: var(--tint);
   color: var(--ink);
-  font: 700 .8rem/1.2 system-ui, sans-serif;
+  font: 700 .92rem/1.3 system-ui, sans-serif;
+  text-align: left;
   cursor: pointer;
 }
 
-.chapter-progress-tab:focus-visible {
-  outline-offset: -3px;
+.chapter-progress-toggle::after {
+  content: '';
+  width: .45rem;
+  height: .45rem;
+  margin: -.2rem .15rem 0;
+  border: solid var(--accent);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
 }
 
-dialog.chapter-progress-drawer {
-  position: fixed;
-  box-sizing: border-box;
-  inset: 0 0 0 auto;
-  width: min(100vw, 31rem);
-  height: 100dvh;
-  max-height: none;
-  max-width: 100%;
-  margin: 0;
-  padding: clamp(.85rem, 4vw, 1.5rem);
-  border-radius: 0;
-  border-width: 0 0 0 1px;
-  font: 15px/1.45 system-ui, sans-serif;
-  overflow-y: auto;
+.chapter-progress-toggle[aria-expanded="true"]::after {
+  margin-top: .2rem;
+  transform: rotate(225deg);
 }
 
-.chapter-progress-standing {
-  padding: .7rem .8rem;
-  border-radius: .45rem;
-  background: var(--tint);
-  font-weight: 650;
+.chapter-progress-count {
+  color: var(--muted);
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+.chapter-progress-details {
+  padding: .75rem;
+}
+
+.chapter-progress-details .mastery-note {
+  margin-top: .75rem;
 }
 
 .chapter-progress-score {
@@ -283,20 +293,12 @@ dialog.chapter-progress-drawer {
   }
 }
 
-@media (max-width: 600px) {
-  .chapter-progress-tab {
-    inset: auto .55rem .65rem auto;
-    writing-mode: horizontal-tb;
-    min-height: 40px;
-    padding: .55rem .7rem;
-    border-inline-end: 1px solid var(--line);
-    border-radius: .5rem;
-  }
+.week-one-prep .etb-note-label {
+  margin-top: 0;
 }
 
-.week-one-prep {
-  border-top: 1px solid var(--line);
-  margin-top: 1rem;
+.week-one-prep .etb-note-body > :last-child {
+  margin-bottom: 0;
 }
 
 .chapter-frq-check {
