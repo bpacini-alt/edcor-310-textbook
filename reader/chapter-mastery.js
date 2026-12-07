@@ -5,6 +5,7 @@
   const storageKey = 'etb:chapter-mastery:learning:1:v1';
   const levels = ['Not Started', 'Attempted', 'Familiar', 'Proficient', 'Mastered'];
   const readinessTones = ['unstarted', 'started', 'practiced', 'practiced', 'mastered'];
+  const foundationCap = 0.4;
   const canvasQuiz = 'https://byui.instructure.com/courses/423438/modules/items/45051504';
   const masteryNote = 'Mastered means we think you’re ready to try the Week 1 quiz in Canvas. You may still need to study more.';
   const frqReward = 'chapter1-reasoning-self-check';
@@ -38,6 +39,17 @@
     if (evidence.quiz || (evidence.foundation && evidence.application) || evidence.independent.length >= 2) return 3;
     if (evidence.familiar || evidence.independent.length) return 2;
     return evidence.attempted ? 1 : 0;
+  }
+
+  function readinessFor(evidence, level, correctCount, tierCounts) {
+    if (level >= 3) return 1;
+    const appliedCount = Math.max(tierCounts[1] + tierCounts[2], evidence.independent.length);
+    // Older progress can record familiarity without identifying a correct response.
+    const foundationCount = correctCount ? Math.max(0, correctCount - appliedCount) : (evidence.familiar ? 1 : 0);
+    const foundation = evidence.foundation ? foundationCap : Math.min(foundationCap, foundationCount / 10);
+    const partial = appliedCount / (appliedCount + 3);
+    const application = evidence.independent.length ? 0.5 + 0.1 * partial : 0.5 * partial;
+    return foundation + application;
   }
 
   function makeReadinessMeter(label, max) {
@@ -89,6 +101,7 @@
 
     const guide = element('details', '', {class: 'mastery-note'});
     guide.append(element('summary', 'How progress works'),
+      element('p', `Tier 1 practice can fill the first ${Math.round(foundationCap * 100)}% of a concept bar. You can keep practicing Tier 1 as long as you like. Try a Tier 2 or Tier 3 question to go further.`),
       element('p', 'Earn Proficient with two fresh Tier 2 or Tier 3 successes, or by passing both a fresh quiz foundation item and a fresh application for the concept. Two fresh Tier 3 successes earn Mastered.'),
       element('p', 'This pilot saves progress in this browser from practice done in the chapter.'));
     progressSummary.setAttribute('role', 'status');
@@ -158,13 +171,12 @@
         const {badge, correct} = practiceButtons.get(concept.number);
         const units = evidence.correct || evidence.independent;
         const total = units.length;
-        let conceptReadiness = 1;
-        if (score < 3) {
-          // Let each distinct success move the bar while reserving the full share for proficiency.
-          const successes = Math.max(total, evidence.familiar ? 1 : 0);
-          const partial = 0.5 * successes / (successes + 3);
-          conceptReadiness = partial + (evidence.foundation || evidence.independent.length ? 0.5 : 0);
+        const counts = [0, 0, 0];
+        for (const unit of units) {
+          const tier = unitTiers.get(unit);
+          if (tier) counts[tier - 1]++;
         }
+        const conceptReadiness = readinessFor(evidence, score, total, counts);
         readiness += conceptReadiness;
         badge.textContent = levels[score];
         badge.dataset.level = score;
@@ -173,11 +185,6 @@
         const {meter, cells} = progressRows.get(concept.number);
         updateReadinessMeter(meter, conceptReadiness, score, 'concept proficiency');
         cells[0].textContent = levels[score];
-        const counts = [0, 0, 0];
-        for (const unit of units) {
-          const tier = unitTiers.get(unit);
-          if (tier) counts[tier - 1]++;
-        }
         counts.forEach((count, tier) => { cells[tier + 1].textContent = count; });
         return score;
       });
