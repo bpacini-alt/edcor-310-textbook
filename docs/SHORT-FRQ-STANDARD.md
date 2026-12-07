@@ -1,58 +1,70 @@
-# Evidence-Based Practice Response
+# Read Research
 
-Proposed short free-response question (FRQ) standard for The Joy of Learning and EDCOR 310. See the [four scored practice examples](SHORT-FRQ-EXAMPLES.md).
+**Prototype 1 of the Evidence-Based Practice Response** for The Joy of Learning and EDCOR 310. See the [two scored practice examples](SHORT-FRQ-EXAMPLES.md).
 
-The student makes a decision somebody in a school could act on. They read a small piece of evidence, work out what it warrants, and produce a recommendation and a check. As in an Econ FRQ, each step does intellectual work: reading a result, explaining what it means for the decision, and using it to decide what happens next.
+One short fictional article and one classroom decision carry the whole free-response question (FRQ). Students interpret a finding they encounter in the article, explain it using a course idea, evaluate what the study warrants, and apply it to a decision. Like an Econ FRQ, the four parts share a setup. Allow **10–15 minutes**. A sentence or two per part or a few bullets is enough.
 
-## The student task
+## Build the article
 
-- **Time.** 10–15 minutes total. Budget 2–3 to read, 6–9 to answer, and 2–3 to review. A short answer under each of A, B, and C is enough. Allow bullets and short sentences.
-- **One decision and one learning objective.** Give the student a real decision, a goal and any constraint that changes the choice. Name the exact taught idea in the author record. Make at least one scoring point depend on using it with the evidence. State any needed background from other subjects and any local decision rule in the prompt.
-- **One compact source.** Use either format below. Show the source on the same page as the prompt. Use table headers with units and denominators, direct graph labels, and a text alternative for a visual. Give article evidence in readable text.
-- **Three connected moves.** A reads the evidence. B makes and justifies a judgment. C produces a specific action plus a check that could change the plan. Tailor the verbs to the decision. Put the reasoning burden in choosing and connecting evidence. Skip introductions, definitions by themselves, open-ended summaries, formal citations, and arbitrary word counts.
+Use the label **Fictional research excerpt for this exercise** next to the title. Give students an abstract and exactly two short excerpts from the article. Aim for about **150–200 words total** for all three passages.
 
-| Format | Give students | Make the source matter |
-| --- | --- | --- |
-| **Classroom data** | A small table or simple graph. Include who or what was measured, when, and what each measure means. Label simulated data. | Use a comparison that calls for a specific concept from the chapter. For mastery learning, guided and independent scores should support different decisions. Include arithmetic only when interpreting it is part of the target. |
-| **Journal evidence** | One short verified abstract segment or a labeled plain-language paraphrase of methods and results, usually 60–110 words. Include the study setting, what was compared, what was measured, and a finding the assigned course materials have yet to teach. Put the source citation with the passage. | Ask students to use a taught reasoning skill to interpret and apply that new finding. Supply the methods and results the scoring guide requires. Check assigned chapters, side quests, and practice for the same finding. A new citation alone adds little when the finding is already familiar. |
+| Section | What goes in it |
+| --- | --- |
+| **Abstract** | The research question, who or what was studied, and the main result in a few sentences. |
+| **Methods** | How researchers made the comparison, what they measured, and when. Include the design detail that matters for judging the claim. |
+| **Results** | The result students must use, plus a meaningful qualification such as a second outcome or a result for a relevant subgroup. Put details here that students need in addition to the abstract. Include a plain-language boundary when the question depends on what went unmeasured. |
+
+Ground the fictional study in the strongest relevant real evidence. Start with a credible synthesis when one directly addresses the claim. Check an original study for any specific design, result pattern, or boundary carried into the item. Preserve the important comparison, direction, and qualifications. Keep genuine uncertainty visible. An inconclusive comparison supports a narrower statement than an equivalence claim. Invent the setting, sample, and illustrative results only as needed. Keep those details plausible and consistent with the evidence. Use the real citations in the author notes and leave the fictional article clearly labeled.
+
+Choose a finding or qualification students have yet to encounter in assigned chapters, side quests, or practice. The reading supplies all the study details and any background from another subject. The chapter supplies a concept students use to reason with the finding.
 
 ## Copyable authoring template
 
-Fill in the brackets and replace generic instructions with the details of the case. Put the information that gives away the reasoning in the scoring guide.
+Fill in these five fields before drafting.
 
-```text
+1. **Course idea.** Exact chapter and section, and the reasoning students have practiced there.
+2. **New finding.** The result students must read, the real source that supports it, and assigned material checked for prior coverage.
+3. **Boundary.** One important scope, design, or measurement detail and the tempting claim that goes beyond it.
+4. **Decision.** Who is deciding what, for which learners and outcome, under what practical constraint.
+5. **Check.** The observation or comparison that could change the decision.
+
+Then use the same student-facing structure.
+
+~~~text
 [Short title]
-Allow 10–15 minutes. Answer A, B, and C briefly. Bullets are fine.
+Allow 10–15 minutes. Answer (a) through (d) briefly. Bullets are fine.
 
-[Who must decide what, what they want students to learn, and any relevant constraint.]
-[One compact classroom display or journal passage. Include source or simulated-data label.]
+[One teacher, one instructional decision, one goal and any relevant constraint.]
 
-A. [Identify the comparison or finding that matters. Cite the specified values or source details.]
-B. [Make the decision. Use the targeted course idea to explain what the evidence warrants or how far it applies.]
-C. [Write the specific action, procedure, or check the teacher could use. Say what result would affect the next decision.]
-```
+[Fictional study title] · Fictional research excerpt for this exercise
+Abstract. [The study's question, setting, and headline result.]
+Methods. [Comparison, assignment or sampling where material, measure, and timing.]
+Results. [The decisive finding and a specific qualification, with any necessary figures.]
 
-For the author record, link the exact section that teaches the idea, name the scoring point that requires it, and identify where students practice that reasoning. For a journal task, also record the new finding, where you checked for prior coverage, and the scoring point that requires reading it. Draft the score points alongside the question. Add a full-credit response, a plausible partial response with its point breakdown, any defensible alternate approach, and a brief explanation of the common error.
+(a) Interpret. [Ask for the key comparison and the qualifying result.]
+(b) Explain. [Ask students to use a specific course idea to make sense of what the pattern means.]
+(c) Evaluate. [Give a plausible claim and ask where the design or evidence falls short, or what comparison would test it.]
+(d) Apply. [Ask for a feasible next step and an observable result that would change their recommendation.]
+~~~
 
-## Scoring
+Write the six criteria and the short model answer before finalizing the prose. Use plain-language verbs and name the evidence students should examine without giving them its interpretation. Skip definitions on their own and avoid turning (b) into a second request for the figures in (a). Every part should still address the opening classroom decision.
 
-Use six independently scored points. State the item-specific requirement for each point so a reader can recognize it in several wordings. Give each point 1 if demonstrated and 0 otherwise. Practice feedback can name the missing points directly.
+## Score out of six
 
-| Part | First point | Second point |
-| --- | --- | --- |
-| **A. Interpret, 2 points** | Identifies the key evidence accurately. | Gives the comparison or second detail that makes the evidence useful. |
-| **B. Judge, 2 points** | Makes a defensible decision or gives a claim the source warrants. | Explains the relevant learning principle, competing explanation, or boundary of the inference. |
-| **C. Act and check, 2 points** | Produces a feasible action suited to the diagnosis. | Specifies an observable result and how it would guide the next decision. |
+| Part | Award one point for each criterion |
+| --- | --- |
+| **(a) Interpret, 2 points** | States the key result accurately. States the relevant second result or qualification. |
+| **(b) Explain, 1 point** | Uses the taught concept to explain what the result means for this case. |
+| **(c) Evaluate, 1 point** | Identifies a specific limit or missing comparison and connects it to the claim. |
+| **(d) Apply, 2 points** | Proposes a feasible action tied to the study and classroom goal. Gives a check and says what outcome would affect the decision. |
 
-Score the substance wherever it appears. Accept any defensible approach that meets the item criteria, including a qualified decision to wait when it fits the facts and the student specifies what evidence would justify action. Award later points for reasoning that stands on its own. If a student makes a transcription or arithmetic slip, give credit for any later criterion they still demonstrate. Accept plain language and score equivalent reasoning consistently.
+Rewrite these criteria for each item so two scorers can recognize the same reasoning. Use 1 or 0 for each point. Credit the reasoning wherever it appears. Award later points when demonstrated independently of a misread figure or an earlier omission. Include one full-credit anchor and one credible partial-credit anchor that shows exactly where the reasoning goes wrong. Accept alternate actions with a sound rationale and check.
 
 ## Review before reuse
 
-1. **Check what the task depends on.** Try it with the evidence covered, then try it without using the course idea. In each pass, name a point that should remain unearned. For a journal task, also check that a student who remembers the chapter still has to read the new result. Remove words, numbers, or steps that serve no scoring purpose.
-2. **Try two defensible responses.** Score a strong response and a plausible incomplete one. Check that the score changes for a substantive reason, such as making a causal claim from the wrong comparison or treating an immediate result as evidence of retention. Check that the prompt asks for everything the scoring guide rewards.
-3. **Pilot the time and the scoring.** Have students try the prompt under intended conditions and record response times and where they stop or get stuck. Have two scorers independently mark a common set, discuss disagreements point by point, and revise ambiguous wording or criteria. Use real responses as scoring anchors once available.
-4. **Check discrimination with response evidence.** Review point-level score spread, omissions, and disagreement between scorers. With enough comparable responses, compare the FRQ score with a related assessment score that excludes the FRQ itself. Investigate weak or reversed relationships alongside response and timing evidence. Difficulty, scoring drift, and reading or writing burden can all affect the result. Treat early observations as provisional.
+1. **Cover the article.** The chapter alone should leave at least one interpretation point unearned. Next, try answering from the article alone. Look for an explanation point that still needs the course idea.
+2. **Verify the evidence.** Check the fictional details against the real source notes and verify that the abstract, methods, results, and scoring guide agree. Remove any detail that adds reading without doing work.
+3. **Try a fresh topic with the same template.** Time the authoring, have two reviewers score the anchors blind to the intended scores, and note where they need extra interpretation. Use the disagreements to tighten the template and point guides.
+4. **Pilot with students.** Use the intended time and conditions. Record time, omissions by part, and response patterns. Double-score a common sample and revise criteria where scorers disagree. With enough comparable responses, examine the score spread and its relationship to related performance, excluding the FRQ from that comparison. Use student work to calibrate the anchors.
 
-For chapter practice, put the response after readiness and let students attempt it before seeing the scoring guide and models. For a graded pilot, write a fresh task that assesses the same reasoning with a different source and decision. These practice examples are public. Review the graded prompt and guide together before assigning it.
-
-Assessment reference for short constructed responses and scoring-guide development. [NAEP 2026 reading item specifications](https://www.nagb.gov/content/dam/nagb/en/documents/publications/frameworks/reading/naep-2026-reading-specifications.pdf).
+Place chapter practice after readiness and reveal the model and scoring guide after an attempt. A graded version uses a fresh fictional study and decision at comparable demand. The [previous classroom-data sketches](https://github.com/bpacini-alt/edcor-310-textbook/blob/af908196a9fef0034af1ec6847ca37fc46bd5c9c/docs/SHORT-FRQ-EXAMPLES.md) are available for a later design round.

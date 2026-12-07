@@ -223,7 +223,7 @@ Revise both books chapter by chapter so students regularly retrieve, predict, ex
 
   The central distinction is: **choosing asks, “Is this the right tool?” Judging asks, “Is this a good use of the tool?”**
 
-  Pilot a recurring [Evidence-Based Practice Response](docs/SHORT-FRQ-STANDARD.md), a 10–15 minute chapter-end FRQ. Students read classroom data or journal evidence, make and explain a judgment, and write a practical next step with a check. Use the [scored examples](docs/SHORT-FRQ-EXAMPLES.md) to review timing and scoring before adopting the format for graded work.
+  Develop the [Read Research prototype](docs/SHORT-FRQ-STANDARD.md) first for the 10–15 minute chapter-end Evidence-Based Practice Response. Students read a fictional abstract and two short article excerpts grounded in real findings, then answer four linked parts. Use the [scored examples](docs/SHORT-FRQ-EXAMPLES.md) to check whether the template is easy to reuse and produces consistently scored work.
 
   Treat this as a design hypothesis to test, not a decision that prevents a better framework.
 
