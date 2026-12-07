@@ -44,6 +44,33 @@ button .concept-practice-status {
   cursor: pointer;
 }
 
+.chapter-practice-quiz fieldset .chapter-quiz-match {
+  display: grid;
+  gap: .35rem;
+  margin-bottom: .55rem;
+}
+
+.chapter-quiz-match select {
+  max-width: 100%;
+  width: fit-content;
+  padding: .4rem;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  color: var(--ink);
+  background: var(--paper);
+  font: inherit;
+}
+
+.chapter-practice-quiz .chapter-quiz-choice {
+  border: 0;
+  padding-inline: 0;
+}
+
+.week-one-prep {
+  border-top: 1px solid var(--line);
+  margin-top: 1rem;
+}
+
 .chapter-frq-check {
   margin-top: 1rem;
 }
