@@ -275,6 +275,12 @@ button .concept-practice-status {
   background: var(--accent);
 }
 
+.concept-readiness-bar {
+  width: 100%;
+  height: .35rem;
+  margin: .4rem 0 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .chapter-readiness-bar::-webkit-progress-value { transition: none; }
 }
