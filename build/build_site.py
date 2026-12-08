@@ -394,7 +394,7 @@ def publish_chapters():
     (OUT / "assets" / "etb-aphorism.css").write_text((ROOT / "aphorism" / "etb-aphorism.css").read_text(), encoding="utf-8")
     # Image captions and source lines; captions/etb-captions.css is the one place to style them.
     (OUT / "assets" / "etb-captions.css").write_text((ROOT / "captions" / "etb-captions.css").read_text(), encoding="utf-8")
-    for name in ("reader.js", "reader.css", "chapter1-quiz.js", "chapter-mastery.js", "chapter-mastery.css"):
+    for name in ("reader.js", "reader.css", "chapter-statement.css", "chapter1-quiz.js", "chapter-mastery.js", "chapter-mastery.css"):
         shutil.copyfile(ROOT / "reader" / name, OUT / "assets" / name)
     # Full-book search; search/ is the one place to edit it (shared with Econ 150).
     for name in ("book-search.js", "book-search.css"):
