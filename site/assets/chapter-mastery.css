@@ -265,15 +265,19 @@ button .concept-practice-status {
   font-size: .8rem;
 }
 
-.chapter-readiness-meter:is([data-tone="started"], [data-tone="practiced"], [data-tone="mastered"]) {
+/* Level colors, shared with the Progress drawer (reader.css): Practiced sand, Familiar medium green,
+   Proficient deep green ("practiced" tone), Mastered blue. */
+.chapter-readiness-meter:is([data-tone="started"], [data-tone="familiar"], [data-tone="practiced"], [data-tone="mastered"]) {
   --readiness-track: color-mix(in srgb, var(--readiness-fill) 25%, var(--paper));
 }
 
-.chapter-readiness-meter[data-tone="started"] { --readiness-fill: #b55a15; }
+.chapter-readiness-meter[data-tone="started"] { --readiness-fill: #b08a45; }
+.chapter-readiness-meter[data-tone="familiar"] { --readiness-fill: #4f9d6e; }
 .chapter-readiness-meter[data-tone="practiced"] { --readiness-fill: #267b48; }
-.chapter-readiness-meter[data-tone="mastered"] { --readiness-fill: #2477a6; }
+.chapter-readiness-meter[data-tone="mastered"] { --readiness-fill: #2c6188; }
 
-:root[data-theme="night"] .chapter-readiness-meter[data-tone="started"] { --readiness-fill: #f2a568; }
+:root[data-theme="night"] .chapter-readiness-meter[data-tone="started"] { --readiness-fill: #e0c48c; }
+:root[data-theme="night"] .chapter-readiness-meter[data-tone="familiar"] { --readiness-fill: #9fd8b3; }
 :root[data-theme="night"] .chapter-readiness-meter[data-tone="practiced"] { --readiness-fill: #84d2a0; }
 :root[data-theme="night"] .chapter-readiness-meter[data-tone="mastered"] { --readiness-fill: #8ec9ef; }
 

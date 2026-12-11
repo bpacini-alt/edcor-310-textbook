@@ -142,6 +142,7 @@ def front_pages(units, chapters, supplements):
         ],
         "cover": {"src": "/assets/cover.jpg", "width": COVER_SIZE[0], "height": COVER_SIZE[1], "alt": BOOK["cover_alt"]},
         "theme": THEME,
+        "key": "learning",  # the reader's data-book: turns on the Mastery Tracker (/tracker/)
         "stats": f"{len(chapters)} chapters in {len(units)} units · about {hours} hours of reading · free and open",
         "contents_sub": f"{len(chapters)} chapters in {len(units)} units, about {hours} hours of reading",
         "count": str(len(chapters)),
@@ -488,6 +489,7 @@ def main():
         1,
     )
     for path, content in pages.items():
+        (OUT / path).parent.mkdir(parents=True, exist_ok=True)
         (OUT / path).write_text(content)
     print(f"{len(units)} units, {len(chapters)} chapters, {len(supplements)} supplements")
     for u in units:

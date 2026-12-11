@@ -3,11 +3,17 @@
 
   const bankId = 'edcor-310-ch01';
   const storageKey = 'etb:chapter-mastery:learning:1:v1';
-  const levels = ['Not Started', 'Attempted', 'Familiar', 'Proficient', 'Mastered'];
-  const masteryTones = ['unstarted', 'started', 'practiced', 'practiced', 'mastered'];
-  const foundationCap = 40;
-  const applicationCap = 65;
+  // Levels and how full each one makes a concept's circle (decided December 10, 2026; see PROJECT-PRIORITIES.md,
+  // "Progress circles, the Mastery Tracker, and how practice counts"). Proficient and Mastered are both full;
+  // Mastered turns the circle blue.
+  const levels = ['Not Started', 'Practiced', 'Familiar', 'Proficient', 'Mastered'];
+  const masteryTones = ['unstarted', 'started', 'familiar', 'practiced', 'mastered'];
+  const fills = [0, 1 / 3, 2 / 3, 1, 1];
   const masteryCap = 100;
+  // Mini Paninis are effort points: they never move a circle.
+  const paniniForTier = {1: 1, 2: 3, 3: 5};
+  const frqPaninis = 20;
+  const perfectQuizPaninis = 25;
   const canvasQuiz = 'https://byui.instructure.com/courses/423438/modules/items/45051504';
   const masteryNote = 'Once every concept is Proficient or Mastered, we think you’re ready to try the Week 1 quiz in Canvas. You may still need to study more.';
   const frqReward = 'chapter1-reasoning-self-check';
@@ -36,25 +42,21 @@
     return state.concepts[concept] ||= {attempted: false, familiar: false, quiz: false, independent: [], advanced: []};
   }
 
-  function levelFor(evidence) {
+  // What concept practice alone can earn. Only first tries on questions the student hasn't seen count.
+  // Tier 1 can reach Familiar; two first-try successes at Tier 2 or 3 reach Proficient. Practice never
+  // reaches Mastered: only the Practice Quiz does (see checkQuestion).
+  function practiceLevel(evidence) {
+    if (evidence.independent.length >= 2) return 3;
+    if (evidence.familiar) return 2;
+    return evidence.attempted ? 1 : 0;
+  }
+
+  // The rule before December 10, 2026. Used once, so nobody loses a level they had already earned.
+  function legacyLevel(evidence) {
     if (evidence.advanced.length >= 2) return 4;
     if (evidence.quiz || (evidence.foundation && evidence.application) || evidence.independent.length >= 2) return 3;
     if (evidence.familiar || evidence.independent.length) return 2;
     return evidence.attempted ? 1 : 0;
-  }
-
-  function masteryFor(evidence, level, correctCount, tierCounts) {
-    if (level === 4) return masteryCap;
-    const appliedCount = Math.max(tierCounts[1] + tierCounts[2], evidence.independent.length);
-    // Older progress can record familiarity without identifying a correct response.
-    const foundationCount = correctCount ? Math.max(0, correctCount - appliedCount) : (evidence.familiar ? 1 : 0);
-    const foundation = evidence.foundation ? foundationCap : Math.min(foundationCap, foundationCount * 10);
-    const application = evidence.independent.length ? 20 : Math.min(15, appliedCount * 5);
-    const proficiency = level === 3 ? applicationCap : foundation + application;
-    const independentTierThree = evidence.advanced.length;
-    const reviewedTierThree = Math.max(0, tierCounts[2] - independentTierThree);
-    const reasoning = independentTierThree * 20 + Math.min(10, reviewedTierThree * 5);
-    return proficiency + reasoning;
   }
 
   function makeMasteryMeter(label, max) {
@@ -78,9 +80,24 @@
     const concepts = bank?.concepts;
     if (concepts?.length !== 6 || !window.ETBChapterOneQuiz) return null;
 
-    let state = read(storageKey) || {concepts: {}, seen: [], paninis: []};
+    let state = upgrade(read(storageKey) || {concepts: {}, seen: [], paninis: []});
     let round = null;
-    const currentState = () => { state = read(storageKey) || state; };
+    const currentState = () => { state = upgrade(read(storageKey) || state); };
+    // Version 2 (December 10, 2026) stores each concept's level and a Panini count. Earlier progress keeps
+    // the level it had, and its Panini balance carries over.
+    function upgrade(saved) {
+      if (saved.v === 2) return saved;
+      saved.levels ||= {};
+      for (const [number, evidence] of Object.entries(saved.concepts || {})) {
+        saved.levels[number] = Math.max(saved.levels[number] || 0, legacyLevel({independent: [], advanced: [], ...evidence}));
+      }
+      saved.energy = (saved.energy || 0) + (saved.paninis || []).length;
+      saved.v = 2;
+      return saved;
+    }
+    function levelOf(number) {
+      return Math.max(state.levels?.[number] || 0, practiceLevel(stateFor(state, number)));
+    }
     const engineKey = `pp:${bankId}:${bank.storage_version || 1}`;
     const unitTiers = new Map();
     for (const concept of concepts) {
@@ -107,11 +124,12 @@
     const guide = element('details', '', {class: 'mastery-note'});
     guide.append(element('summary', 'How progress works'),
       element('p', 'Homework is complete when every concept is Proficient or Mastered.'),
-      element('p', 'Earn Proficient with two fresh Tier 2 or Tier 3 successes, or by passing both a fresh quiz foundation item and a fresh application for the concept. Two fresh Tier 3 successes earn Mastered.'),
-      element('p', 'This pilot saves progress in this browser from practice done in the chapter.'));
+      element('p', 'Only first tries on questions you haven’t seen count. Tier 1 can take a concept to Familiar. Two first-try successes at Tier 2 or 3 make it Proficient.'),
+      element('p', 'A first-try correct answer on the Practice Quiz moves that concept up one level, once per quiz. The quiz is the only way to Mastered.'),
+      element('p', 'Progress is saved in this browser from practice done in the chapter.'));
     progressSummary.setAttribute('role', 'status');
     const oldWalletCopy = wallet.querySelector('.progress-summary');
-    oldWalletCopy.textContent = 'Earn one Mini Panini for each distinct Tier 3 question you solve and one for a self-checked final reasoning task.';
+    oldWalletCopy.textContent = `Mini Paninis are for effort. Earn ${paniniForTier[1]} for each correct Tier 1 answer, ${paniniForTier[2]} for Tier 2, and ${paniniForTier[3]} for Tier 3, repeats included; ${frqPaninis} for the free-response self-check; and ${perfectQuizPaninis} for a perfect Practice Quiz. Wrong answers don’t cost any, and Paninis don’t change your progress.`;
     wallet.querySelector('.paninis-counts').remove();
 
     const practiceProgress = progressSummary.parentElement;
@@ -160,7 +178,7 @@
       progressRows.set(concept.number, {meter, cells});
     }
     table.append(element('caption', 'Distinct correct responses by tier'), tableHead, tableBody);
-    const tierNote = element('p', `Tier 1 practice can take a concept to ${foundationCap}%, and Tier 2 to ${applicationCap}%. Two distinct first-try Tier 3 successes fill the bar.`);
+    const tierNote = element('p', 'Tier 1 practice can take a concept to Familiar (two thirds). Two first-try successes at Tier 2 or 3 make it Proficient (full). The Practice Quiz takes a Proficient concept to Mastered.');
     progressDetails.append(progressSummary, quizStanding, table, tierNote, guide);
     panel.append(progressToggle, masteryLabel, chapterMeter.wrapper, progressDetails);
     const placeProgress = () => {
@@ -174,7 +192,7 @@
       let chapterMastery = 0;
       const scores = concepts.map(concept => {
         const evidence = stateFor(state, concept.number);
-        const score = levelFor(evidence);
+        const score = levelOf(concept.number);
         const {badge, correct} = practiceButtons.get(concept.number);
         const units = evidence.correct || evidence.independent;
         const total = units.length;
@@ -183,7 +201,7 @@
           const tier = unitTiers.get(unit);
           if (tier) counts[tier - 1]++;
         }
-        const conceptMastery = masteryFor(evidence, score, total, counts);
+        const conceptMastery = Math.round(fills[score] * masteryCap);
         chapterMastery += conceptMastery;
         badge.textContent = levels[score];
         badge.dataset.level = score;
@@ -198,7 +216,7 @@
       const ready = scores.filter(score => score >= 3).length;
       const mastered = scores.filter(score => score === 4).length;
       const homeworkComplete = ready === concepts.length;
-      const status = mastered === concepts.length ? 'Chapter mastered. Homework complete.'
+      const status = mastered === concepts.length && state.paninis.includes(frqReward) ? 'Chapter mastered. Homework complete.'
         : homeworkComplete ? 'Homework complete.' : 'Homework in progress.';
       progressSummary.textContent = `${status} ${ready} of ${concepts.length} concepts proficient or mastered.`;
       progressCount.textContent = homeworkComplete ? 'Homework Complete' : `${ready} of ${concepts.length} concepts ready`;
@@ -212,7 +230,8 @@
         quizStanding.textContent = state.latestQuiz ? `Latest quiz: ${state.latestQuiz.correct} of ${state.latestQuiz.total} correct.` : '';
       }
       quizStanding.hidden = !quizStanding.textContent;
-      wallet.querySelector('[data-panini-balance]').textContent = state.paninis.length;
+      wallet.querySelector('[data-panini-balance]').textContent = state.energy || 0;
+      document.dispatchEvent(new CustomEvent('etb:progress'));
     }
 
     function save() {
@@ -233,8 +252,9 @@
     function recordResult(evidence, tier, unit, correct, fresh) {
       evidence.attempted = true;
       let credited = false;
+      if (correct) state.energy = (state.energy || 0) + (paniniForTier[tier] || 0);
+      if (correct && fresh) evidence.familiar = true;
       if (correct) {
-        evidence.familiar = true;
         evidence.correct ||= [...evidence.independent];
         if (!evidence.correct.includes(unit)) {
           evidence.correct.push(unit);
@@ -242,10 +262,7 @@
         }
       }
       if (correct && fresh && tier >= 2) evidence.independent.push(unit);
-      if (correct && tier === 3) {
-        if (fresh) evidence.advanced.push(unit);
-        if (!state.paninis.includes(unit)) state.paninis.push(unit);
-      }
+      if (correct && tier === 3 && fresh) evidence.advanced.push(unit);
       if (!state.seen.includes(unit)) state.seen.push(unit);
       return credited;
     }
@@ -303,7 +320,7 @@
       const choices = new Map(questions.flatMap(question => question.parts)
         .filter(part => part.kind === 'choice')
         .map(part => [part.id, shuffle(part.options.map((_, index) => index))]));
-      round = {questions, choices, results: [], answers: [], index: -1, finished: false};
+      round = {questions, choices, results: [], answers: [], index: -1, finished: false, raised: new Set()};
       week.hidden = true;
       renderProgress();
       showQuestion(0);
@@ -385,6 +402,10 @@
           round.finished = true;
           state.quizFinished = true;
           state.latestQuiz = {correct: round.results.filter(result => result.correct).length, total: round.questions.length};
+          if (state.latestQuiz.correct === state.latestQuiz.total) {
+            state.energy = (state.energy || 0) + perfectQuizPaninis;
+            state.perfectQuizzes = (state.perfectQuizzes || 0) + 1;
+          }
         }
         save();
         showMarkers(index);
@@ -429,6 +450,8 @@
         return {...part, option, correct: option === part.answer, fresh: !seen(part.id)};
       });
       const credited = new Set();
+      const raised = new Map();
+      const before = new Map(parts.map(part => [part.concept, levelOf(part.concept)]));
       for (const {concept, tier, id, correct, fresh} of parts) {
         const evidence = stateFor(state, concept);
         if (recordResult(evidence, tier, id, correct, fresh)) credited.add(concept);
@@ -437,14 +460,25 @@
       if (question.tier === 1 && parts.every(part => part.correct && part.fresh)) {
         stateFor(state, parts[0].concept).foundation = true;
       }
-      return {parts, correct: parts.every(part => part.correct), credited};
+      // The quiz moves a concept up one level for a first-try correct answer, once per quiz. Tier 1 parts
+      // can raise a concept only as far as Familiar; Tier 2 and 3 can take a Proficient concept to Mastered.
+      for (const {concept, tier, correct, fresh} of parts) {
+        if (!correct || !fresh || round.raised.has(concept)) continue;
+        const target = Math.min(tier >= 2 ? 4 : 2, before.get(concept) + 1);
+        if (target <= levelOf(concept)) continue;
+        state.levels[concept] = target;
+        round.raised.add(concept);
+        raised.set(concept, target);
+      }
+      return {parts, correct: parts.every(part => part.correct), credited, raised};
     }
 
     function questionFeedback(result) {
       const feedback = element('div', '', {class: 'chapter-quiz-feedback', role: 'status', tabindex: '-1', 'data-result': result.correct ? 'correct' : 'missed'});
       feedback.append(element('strong', result.correct ? 'Correct.' : 'Review the parts you missed.'));
-      const names = concepts.filter(concept => result.credited.has(concept.number)).map(concept => concept.name);
-      if (names.length) feedback.append(element('p', `Progress recorded for ${names.join(' and ')}.`));
+      const moved = concepts.filter(concept => result.raised?.has(concept.number))
+        .map(concept => `${concept.name} is now ${levels[result.raised.get(concept.number)]}`);
+      if (moved.length) feedback.append(element('p', `Moved up: ${moved.join('; ')}.`));
       const notes = element('ul');
       for (const {prompt, options, answer, why, correct, kind} of result.parts) {
         if (correct) continue;
@@ -480,7 +514,7 @@
       }
       const next = element('ul', '', {class: 'practice-list'});
       for (const concept of concepts) {
-        if (levelFor(stateFor(state, concept.number)) >= 3) continue;
+        if (levelOf(concept.number) >= 3) continue;
         const button = element('button', `Practice ${concept.name}`, {type: 'button'});
         button.addEventListener('click', () => {
           addEventListener('hashchange', () => practiceButtons.get(concept.number).button.click(), {once: true});
@@ -541,7 +575,7 @@
       function showEarned() {
         if (!state.paninis.includes(frqReward)) return;
         submit.disabled = true;
-        message.textContent = 'You earned a Mini Panini for this self-check.';
+        message.textContent = `Self-check done. You earned ${frqPaninis} Mini Paninis.`;
       }
       form.addEventListener('submit', event => {
         event.preventDefault();
@@ -551,7 +585,10 @@
           return;
         }
         currentState();
-        if (!state.paninis.includes(frqReward)) state.paninis.push(frqReward);
+        if (!state.paninis.includes(frqReward)) {
+          state.paninis.push(frqReward);
+          state.energy = (state.energy || 0) + frqPaninis;
+        }
         save();
         showEarned();
       });
@@ -568,8 +605,22 @@
       renderProgress();
       showFrq();
     });
+    // What the Progress drawer and the Mastery Tracker show (reader.js reads this).
+    function snapshot() {
+      currentState();
+      const list = concepts.map(concept => ({number: Number(concept.number), name: concept.name, level: levelOf(concept.number)}));
+      const frqDone = state.paninis.includes(frqReward);
+      return {
+        mode: 'mastery', levels, fills, concepts: list, frq: Boolean(frq), frqDone,
+        homeworkComplete: list.every(concept => concept.level >= 3),
+        mastered: list.every(concept => concept.level === 4) && (!frq || frqDone),
+        energy: state.energy || 0
+      };
+    }
     renderProgress();
-    return {record};
+    const api = {record, snapshot};
+    window.ETBChapterMastery.active = api;
+    return api;
   }
 
   window.ETBChapterMastery = {mount};
