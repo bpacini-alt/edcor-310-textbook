@@ -120,6 +120,12 @@ Benjamin approved these with Mayleigh’s Chapter 21 revision (issue #141) and t
 
 Unselected Chapter 21 candidates, **To Review**: “A behavior is a clue, not a diagnosis.”, “Look for the missing skill before blaming the will.”, and “A student who can’t plan may need a plan, not another warning.” Benjamin likes “Nets are greater than poles” and “Routines eat willpower for breakfast” but wants them in other chapters. The Willingham deferral below (“Your brain avoids thinking…”) is now covered in Chapter 22 by Willingham’s exact line; keep the deferred wording only if another chapter needs a teacher-facing version.
 
+## New candidate — December 10, 2026
+
+> Culture eats pedagogy for breakfast.
+
+This is Benjamin's original line; preserve it as his. He considers it a particularly strong aphorism. EDCOR 19 (Behaviorism) is a possible home, but placement is undecided and Benjamin wants to revisit it later.
+
 ## Deferred candidates
 
 ### Cognition / Willingham
