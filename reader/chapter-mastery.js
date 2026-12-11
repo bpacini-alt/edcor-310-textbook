@@ -1,8 +1,31 @@
 (() => {
   'use strict';
 
-  const bankId = 'edcor-310-ch01';
-  const storageKey = 'etb:chapter-mastery:learning:1:v1';
+  // The reader chapters on the mastery model, by book and chapter (the reader's data-book and data-chapter).
+  // Each needs its Precise Practice bank loaded on the page. A chapter with a "blueprint" uses that hand-built
+  // Practice Quiz; the others draw one from their bank (drawQuiz). Spiral review questions come from the
+  // earlier chapters listed here for the same book. This file is shared by both textbook repositories.
+  const chapters = {
+    'learning:1': {
+      bank: 'edcor-310-ch01', blueprint: 'ETBChapterOneQuiz', frqReward: 'chapter1-reasoning-self-check',
+      canvas: {label: 'Week 1 Quiz in Canvas', href: 'https://byui.instructure.com/courses/423438/modules/items/45051504'},
+      note: 'Once every concept is Proficient or Mastered, we think you’re ready to try the Week 1 quiz in Canvas. You may still need to study more.',
+      prep: {
+        title: 'Prepare for the Week 1 Quiz',
+        text: 'Rehearse Bloom’s levels and learning domains, corrective instruction and reassessment, and how to judge rigor and educational purpose. Week 1 in Canvas also covers Chapter 2 and its short review on evidence, values, and brain myths.',
+        links: [['Chapter 1 concept practice', '#practice'], ['Chapter 2 concept practice', '/chapter2#practice'],
+          ['Chapter 2 review on evidence, values, and brain myths', '/chapter2#week1-quiz-bridge']]
+      }
+    },
+    'learning:2': {
+      bank: 'edcor-310-ch02',
+      canvas: {label: 'Week 1 Quiz in Canvas', href: 'https://byui.instructure.com/courses/423438/modules/items/45051504'}
+    },
+    'econ:0': {bank: 'econ-150-ch00'},
+    'econ:1': {bank: 'econ-150-ch01'}
+  };
+  const quizLength = 10;
+  const spiralSlots = 3;
   // Levels and how full each one makes a concept's circle (decided December 10, 2026; see PROJECT-PRIORITIES.md,
   // "Progress circles, the Mastery Tracker, and how practice counts"). Proficient and Mastered are both full;
   // Mastered turns the circle blue.
@@ -14,9 +37,6 @@
   const paniniForTier = {1: 1, 2: 3, 3: 5};
   const frqPaninis = 20;
   const perfectQuizPaninis = 25;
-  const canvasQuiz = 'https://byui.instructure.com/courses/423438/modules/items/45051504';
-  const masteryNote = 'Once every concept is Proficient or Mastered, we think you’re ready to try the Week 1 quiz in Canvas. You may still need to study more.';
-  const frqReward = 'chapter1-reasoning-self-check';
 
   function element(tag, text, attributes = {}) {
     const node = document.createElement(tag);
@@ -59,6 +79,80 @@
     return evidence.attempted ? 1 : 0;
   }
 
+  // Version 2 (December 10, 2026) stores each concept's level and a Panini count. Earlier progress keeps
+  // the level it had, and its Panini balance carries over.
+  function upgrade(saved) {
+    saved.concepts ||= {};
+    saved.seen ||= [];
+    saved.paninis ||= [];
+    if (saved.v === 2) return saved;
+    saved.levels ||= {};
+    for (const [number, evidence] of Object.entries(saved.concepts)) {
+      saved.levels[number] = Math.max(saved.levels[number] || 0, legacyLevel({independent: [], advanced: [], ...evidence}));
+    }
+    saved.energy = (saved.energy || 0) + saved.paninis.length;
+    saved.v = 2;
+    return saved;
+  }
+
+  function levelIn(saved, number) {
+    return Math.max(saved.levels?.[number] || 0, practiceLevel(stateFor(saved, number)));
+  }
+
+  const storageKeyFor = (book, number) => `etb:chapter-mastery:${book}:${number}:v1`;
+  const frqRewardFor = (book, number) => chapters[`${book}:${number}`]?.frqReward || `${book}-chapter${number}-reasoning-self-check`;
+
+  // Tier 2 and Tier 3 multiple-choice items for a concept: what a drawn Practice Quiz and spiral review use.
+  function choiceItems(concept, tier) {
+    return concept.activities
+      .filter(activity => activity.tier === tier && (activity.type || activity.kind) === 'choice')
+      .flatMap(activity => activity.items || [])
+      .filter(item => Array.isArray(item.options) && Number.isInteger(item.answer));
+  }
+
+  // A Practice Quiz drawn from the chapter's bank: one question per concept (Tier 3 for a concept that is
+  // already Proficient, otherwise Tier 2), then more Tier 3 questions to fill, all mixed together with any
+  // spiral review questions. Questions the student hasn't tried come first.
+  function drawQuiz(bank, tried, shuffle, levelOf, slots) {
+    const used = new Set();
+    const questions = [];
+    function take(concept, tier) {
+      const pool = choiceItems(concept, tier).filter(item => !used.has(item.id));
+      const fresh = pool.filter(item => !tried(item.id));
+      const item = shuffle(fresh.length ? fresh : pool)[0];
+      if (!item) return false;
+      used.add(item.id);
+      const number = Number(concept.number);
+      questions.push({title: concept.name, tier, parts: [{...item, concept: number, tier, kind: 'choice'}]});
+      return true;
+    }
+    for (const concept of shuffle(bank.concepts)) {
+      if (questions.length >= slots) break;
+      if (levelOf(Number(concept.number)) >= 3) take(concept, 3) || take(concept, 2);
+      else take(concept, 2) || take(concept, 3);
+    }
+    for (let pass = 0; questions.length < slots && pass < 6; pass++) {
+      for (const concept of shuffle(bank.concepts)) {
+        if (questions.length >= slots) break;
+        take(concept, 3) || take(concept, 2);
+      }
+    }
+    return questions;
+  }
+
+  // Load another chapter's bank (for spiral review) from the same folder as this chapter's bank.
+  function loadBank(id, nextTo) {
+    if (window.PP_BANKS?.[id]) return Promise.resolve(window.PP_BANKS[id]);
+    const here = document.querySelector(`script[src*="banks/${nextTo}.js"]`);
+    const src = here ? new URL(`${id}.js`, here.src).href : `/practice/banks/${id}.js`;
+    return new Promise(resolve => {
+      const tag = element('script', '', {src});
+      tag.onload = () => resolve(window.PP_BANKS?.[id] || null);
+      tag.onerror = () => resolve(null);
+      document.head.append(tag);
+    });
+  }
+
   function makeMasteryMeter(label, max) {
     const wrapper = element('div', '', {class: 'chapter-readiness-meter'});
     const bar = element('progress', '', {class: 'chapter-readiness-bar', max, value: 0, 'aria-label': label});
@@ -75,29 +169,20 @@
     percent.textContent = label;
   }
 
-  function mount({chapter, practiceList, list, progressSummary, wallet, frq}) {
+  function mount({chapter, practiceList, list, progressSummary, wallet, frq, book, number}) {
+    const config = chapters[`${book}:${number}`];
+    if (!config) return null;
+    const bankId = config.bank;
     const bank = window.PP_BANKS?.[bankId];
     const concepts = bank?.concepts;
-    if (concepts?.length !== 6 || !window.ETBChapterOneQuiz) return null;
+    if (!concepts?.length || (config.blueprint && !window[config.blueprint])) return null;
+    const storageKey = storageKeyFor(book, number);
+    const frqReward = frqRewardFor(book, number);
 
-    let state = upgrade(read(storageKey) || {concepts: {}, seen: [], paninis: []});
+    let state = upgrade(read(storageKey) || {});
     let round = null;
     const currentState = () => { state = upgrade(read(storageKey) || state); };
-    // Version 2 (December 10, 2026) stores each concept's level and a Panini count. Earlier progress keeps
-    // the level it had, and its Panini balance carries over.
-    function upgrade(saved) {
-      if (saved.v === 2) return saved;
-      saved.levels ||= {};
-      for (const [number, evidence] of Object.entries(saved.concepts || {})) {
-        saved.levels[number] = Math.max(saved.levels[number] || 0, legacyLevel({independent: [], advanced: [], ...evidence}));
-      }
-      saved.energy = (saved.energy || 0) + (saved.paninis || []).length;
-      saved.v = 2;
-      return saved;
-    }
-    function levelOf(number) {
-      return Math.max(state.levels?.[number] || 0, practiceLevel(stateFor(state, number)));
-    }
+    const levelOf = concept => levelIn(state, concept);
     const engineKey = `pp:${bankId}:${bank.storage_version || 1}`;
     const unitTiers = new Map();
     for (const concept of concepts) {
@@ -268,7 +353,7 @@
     }
 
     const quiz = element('section', '', {id: 'chapter-practice-quiz', class: 'panel-block chapter-practice-quiz read-anchor'});
-    const quizHeading = element('h2', 'Chapter 1 Practice Quiz');
+    const quizHeading = element('h2', `Chapter ${number} Practice Quiz`);
     const quizBody = element('div', '', {class: 'chapter-quiz-flow'});
     const markers = element('ol', '', {class: 'chapter-quiz-markers', 'aria-label': 'Quiz questions'});
     const quizStage = element('div');
@@ -276,24 +361,23 @@
     const followUp = element('div');
     const frqShortcut = frq ? list.querySelector(`a[href="#${frq.id}"]`)?.closest('li') : null;
     let quizActive = false;
+    // A box to prepare for the Canvas quiz, for chapters that have one (config.prep).
     const week = element('section', '', {class: 'etb-note week-one-prep', 'aria-labelledby': 'week-one-prep-title'});
-    const weekBody = element('div', '', {class: 'etb-note-body'});
-    const weekLinks = element('ul');
-    for (const [label, href] of [
-      ['Chapter 1 concept practice', '#practice'],
-      ['Chapter 2 concept practice', '/chapter2#practice'],
-      ['Chapter 2 review on evidence, values, and brain myths', '/chapter2#week1-quiz-bridge'],
-      ['Week 1 Quiz in Canvas', canvasQuiz]
-    ]) {
-      const row = element('li');
-      row.append(element('a', label, {href}));
-      weekLinks.append(row);
+    if (config.prep) {
+      const weekBody = element('div', '', {class: 'etb-note-body'});
+      const weekLinks = element('ul');
+      for (const [label, href] of [...config.prep.links, ...(config.canvas ? [[config.canvas.label, config.canvas.href]] : [])]) {
+        const row = element('li');
+        row.append(element('a', label, {href}));
+        weekLinks.append(row);
+      }
+      weekBody.append(element('p', config.prep.text));
+      if (config.note) weekBody.append(element('p', config.note));
+      weekBody.append(weekLinks);
+      week.append(element('h3', config.prep.title, {id: 'week-one-prep-title', class: 'etb-note-label'}), weekBody);
+    } else {
+      week.hidden = true;
     }
-    weekBody.append(
-      element('p', 'Rehearse Bloom’s levels and learning domains, corrective instruction and reassessment, and how to judge rigor and educational purpose. Week 1 in Canvas also covers Chapter 2 and its short review on evidence, values, and brain myths.'),
-      element('p', masteryNote),
-      weekLinks);
-    week.append(element('h3', 'Prepare for the Week 1 Quiz', {id: 'week-one-prep-title', class: 'etb-note-label'}), weekBody);
     quiz.append(quizHeading, quizProgress, week, quizBody, followUp);
     const synthesis = chapter.querySelector('.etb-synthesis');
     if (synthesis) synthesis.after(quiz);
@@ -310,13 +394,22 @@
       showMarkers();
       quizStage.replaceChildren(
         element('p', 'Check each answer for feedback. You can start anywhere and come back to any question using the numbered markers.'),
+        element('p', 'Each concept you get right on the first try moves up one level. Some questions may review earlier chapters; missing one of those moves a Mastered concept back to Proficient.'),
         start
       );
     }
 
-    function startQuiz() {
+    let starting = false;
+    async function startQuiz() {
+      if (starting) return;
+      starting = true;
       currentState();
-      const questions = window.ETBChapterOneQuiz.draw(bank, alreadyTried(), shuffle);
+      let review = [];
+      try { review = await spiralQuestions(); } catch { /* No review questions this time. */ }
+      starting = false;
+      const questions = config.blueprint
+        ? [...window[config.blueprint].draw(bank, alreadyTried(), shuffle), ...review]
+        : shuffle([...drawQuiz(bank, alreadyTried(), shuffle, levelOf, quizLength - review.length), ...review]);
       const choices = new Map(questions.flatMap(question => question.parts)
         .filter(part => part.kind === 'choice')
         .map(part => [part.id, shuffle(part.options.map((_, index) => index))]));
@@ -327,7 +420,7 @@
     }
 
     function showMarkers(current = -1) {
-      const total = round?.questions.length || 10;
+      const total = round?.questions.length || quizLength;
       const items = Array.from({length: total}, (_, index) => {
         const result = round?.results[index];
         const status = result ? (result.correct ? 'Correct' : 'Missed') : 'Unanswered';
@@ -444,11 +537,15 @@
 
     function checkQuestion(question, answers) {
       currentState();
-      const seen = alreadyTried();
+      const seen = question.review ? question.review.tried : alreadyTried();
       const parts = question.parts.map(part => {
         const option = Number(answers.get(part.id));
         return {...part, option, correct: option === part.answer, fresh: !seen(part.id)};
       });
+      if (question.review) {
+        const change = applyReview(parts[0], question.review);
+        return {parts, correct: parts[0].correct, credited: new Set(), raised: new Map(), review: {...question.review, change}};
+      }
       const credited = new Set();
       const raised = new Map();
       const before = new Map(parts.map(part => [part.concept, levelOf(part.concept)]));
@@ -473,12 +570,103 @@
       return {parts, correct: parts.every(part => part.correct), credited, raised};
     }
 
+    /* Spiral review: up to three questions from earlier chapters on the mastery model, from concepts the
+       student already has at Proficient or better, longest-unreviewed first, using questions they haven't
+       tried. A first-try right answer moves that concept up one level (once per quiz); a miss moves a
+       Mastered concept back to Proficient. Nothing else in practice lowers a level. The result is saved in
+       that chapter's own progress, and its Mastery Tracker summary is updated. */
+    async function spiralQuestions() {
+      const earlier = Object.entries(chapters)
+        .filter(([id]) => id.startsWith(book + ':') && Number(id.split(':')[1]) < Number(number))
+        .map(([id, chapterConfig]) => ({chapter: id.split(':')[1], config: chapterConfig}));
+      const candidates = [];
+      for (const {chapter: earlierNumber, config: earlierConfig} of earlier) {
+        const key = storageKeyFor(book, earlierNumber);
+        const saved = read(key);
+        if (!saved) continue;
+        upgrade(saved);
+        const numbers = new Set([...Object.keys(saved.concepts), ...Object.keys(saved.levels || {})]);
+        for (const concept of numbers) {
+          if (levelIn(saved, concept) < 3) continue;
+          candidates.push({chapter: earlierNumber, config: earlierConfig, key, concept: Number(concept), reviewed: saved.reviewed?.[concept] || ''});
+        }
+      }
+      const picks = shuffle(candidates).sort((a, b) => a.reviewed.localeCompare(b.reviewed)).slice(0, spiralSlots);
+      const questions = [];
+      for (const pick of picks) {
+        const earlierBank = await loadBank(pick.config.bank, bankId);
+        const concept = earlierBank?.concepts.find(c => Number(c.number) === pick.concept);
+        if (!concept) continue;
+        const saved = upgrade(read(pick.key) || {});
+        const attempts = read(`pp:${pick.config.bank}:${earlierBank.storage_version || 1}`)?.attempts || {};
+        const tried = id => saved.seen.includes(id) || attempts[id] > 0;
+        const pool = [...choiceItems(concept, 3), ...choiceItems(concept, 2)];
+        const fresh = pool.filter(item => !tried(item.id));
+        const item = shuffle(fresh.length ? fresh : pool)[0];
+        if (!item) continue;
+        const tier = choiceItems(concept, 3).includes(item) ? 3 : 2;
+        questions.push({
+          title: `Review from Chapter ${pick.chapter}: ${concept.name}`, tier,
+          review: {chapter: pick.chapter, concept: pick.concept, name: concept.name, key: pick.key, bank: earlierBank, config: pick.config, tried},
+          parts: [{...item, concept: pick.concept, tier, kind: 'choice'}]
+        });
+      }
+      return questions;
+    }
+
+    function applyReview(part, review) {
+      const saved = upgrade(read(review.key) || {});
+      const evidence = stateFor(saved, review.concept);
+      const before = levelIn(saved, review.concept);
+      evidence.attempted = true;
+      if (part.correct && part.fresh) evidence.familiar = true;
+      if (part.correct && part.fresh && part.tier >= 2) evidence.independent.push(part.id);
+      if (!saved.seen.includes(part.id)) saved.seen.push(part.id);
+      saved.reviewed ||= {};
+      saved.reviewed[review.concept] = new Date().toISOString();
+      let change = null;
+      const raisedKey = `${review.chapter}:${review.concept}`;
+      if (part.correct && part.fresh && !round.raised.has(raisedKey) && before < 4) {
+        saved.levels[review.concept] = before + 1;
+        round.raised.add(raisedKey);
+        change = before + 1;
+      } else if (!part.correct && before === 4) {
+        saved.levels[review.concept] = 3;
+        change = 3;
+      }
+      // Mini Paninis go to this chapter, where the work was done.
+      if (part.correct) state.energy = (state.energy || 0) + (paniniForTier[part.tier] || 0);
+      try { localStorage.setItem(review.key, JSON.stringify(saved)); } catch { /* Progress stays in this page. */ }
+      // Keep that chapter's Mastery Tracker summary current.
+      const summaryKey = `etb:summary:${book}:${review.chapter}`;
+      const summary = read(summaryKey);
+      if (summary?.practice) {
+        const list = review.bank.concepts.map(concept => levelIn(saved, Number(concept.number)));
+        const all4 = list.every(level => level === 4);
+        summary.practice.share = Number((list.reduce((sum, level) => sum + fills[level], 0) / list.length).toFixed(3));
+        summary.practice.tone = ['none', 'started', 'familiar', 'proficient', 'mastered'][all4 ? 4 : Math.min(3, Math.max(...list))];
+        summary.practice.done = list.every(level => level >= 3);
+        summary.practice.mastered = all4 && saved.paninis.includes(frqRewardFor(book, review.chapter));
+        summary.practice.label = `${list.filter(level => level >= 3).length} of ${list.length} concepts proficient`;
+        try { localStorage.setItem(summaryKey, JSON.stringify(summary)); } catch { /* Progress stays in this page. */ }
+      }
+      return change;
+    }
+
     function questionFeedback(result) {
       const feedback = element('div', '', {class: 'chapter-quiz-feedback', role: 'status', tabindex: '-1', 'data-result': result.correct ? 'correct' : 'missed'});
       feedback.append(element('strong', result.correct ? 'Correct.' : 'Review the parts you missed.'));
       const moved = concepts.filter(concept => result.raised?.has(concept.number))
         .map(concept => `${concept.name} is now ${levels[result.raised.get(concept.number)]}`);
       if (moved.length) feedback.append(element('p', `Moved up: ${moved.join('; ')}.`));
+      const review = result.review;
+      if (review?.change && result.correct) {
+        feedback.append(element('p', `Review: ${review.name} (Chapter ${review.chapter}) is now ${levels[review.change]}.`));
+      } else if (review?.change === 3) {
+        feedback.append(element('p', `Review: ${review.name} (Chapter ${review.chapter}) moved back to Proficient. A first-try right answer on a later quiz brings it back to Mastered.`));
+      } else if (review) {
+        feedback.append(element('p', `Review from Chapter ${review.chapter}: ${review.name}.`));
+      }
       const notes = element('ul');
       for (const {prompt, options, answer, why, correct, kind} of result.parts) {
         if (correct) continue;
@@ -529,9 +717,12 @@
       followUp.replaceChildren();
       followUp.hidden = false;
       if (next.childElementCount) followUp.append(element('p', 'Keep practicing these concepts:'), next);
-      const canvasLink = element('p');
-      canvasLink.append(element('a', 'Week 1 Quiz in Canvas', {href: canvasQuiz}));
-      followUp.append(restart, canvasLink);
+      followUp.append(restart);
+      if (config.canvas) {
+        const canvasLink = element('p');
+        canvasLink.append(element('a', config.canvas.label, {href: config.canvas.href}));
+        followUp.append(canvasLink);
+      }
       heading.focus();
     }
 
@@ -544,7 +735,12 @@
 
     if (frq) {
       const task = frq.querySelector('.etb-frq') || frq;
-      const rubric = task.querySelector('details');
+      // The rubric: a details box holding .etb-rubric, or one whose summary names a rubric, criteria, or
+      // scoring guide (some chapters also have a sample answer in a details box before it).
+      const boxes = [...task.querySelectorAll('details')];
+      const rubric = boxes.find(box => box.querySelector('.etb-rubric'))
+        || boxes.find(box => /rubric|criteria|scoring/i.test(box.querySelector('summary')?.textContent || ''))
+        || boxes.find(box => box.querySelector('li'));
       const criteria = [...(rubric?.querySelectorAll('li') || [])];
       frq.classList.add('chapter-quiz-frq');
       quiz.insertBefore(frq, followUp);
@@ -560,7 +756,7 @@
 
     function addReasoningSelfCheck(task, rubric, criteria) {
       const form = element('form', '', {class: 'chapter-practice-quiz chapter-frq-check'});
-      const response = element('textarea', '', {id: 'chapter1-reasoning-response', rows: '6', required: ''});
+      const response = element('textarea', '', {id: `chapter${number}-reasoning-response`, rows: '6', required: ''});
       form.append(element('label', 'Draft your recommendation', {for: response.id}), response,
         element('p', 'Copy your response before leaving the page. The browser saves your Panini, and the self-check is for practice.'));
       const fieldset = element('fieldset');
