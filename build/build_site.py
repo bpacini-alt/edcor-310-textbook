@@ -266,6 +266,9 @@ def page_rating_html(title, source_path):
 <!-- /PAGE RATING -->"""
 
 
+# Reader chapters on the mastery model, with their practice banks. Keep in step with `chapters` in
+# reader/chapter-mastery.js.
+MASTERY_BANKS = {1: "edcor-310-ch01", 2: "edcor-310-ch02"}
 READER_PILOT = {
     "chapter1.html": (1, "", "/chapter2.html"),
     "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
@@ -288,11 +291,12 @@ def wrap_chapter_page(title, fragment, nav="", source_path=""):
         reader_script = (f'<script src="/assets/reader.js" defer data-book="learning" '
                          f'data-book-title="The Science of Learning" data-chapter="{number}" '
                          f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"></script>\n')
-        if number == 1:
+        # Chapters on the mastery model (reader/chapter-mastery.js lists them). Chapter 1 keeps its hand-built quiz.
+        if number in MASTERY_BANKS:
             reader_style += '<link rel="stylesheet" href="/assets/chapter-mastery.css">\n'
-            reader_script = ('<script src="/practice/banks/edcor-310-ch01.js" defer></script>\n'
-                             '<script src="/assets/chapter1-quiz.js" defer></script>\n'
-                             '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
+            quiz = '<script src="/assets/chapter1-quiz.js" defer></script>\n' if number == 1 else ''
+            reader_script = (f'<script src="/practice/banks/{MASTERY_BANKS[number]}.js" defer></script>\n'
+                             + quiz + '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
     edit_link = ""
     rating = page_rating_html(title, source_path)
     if source_path and fragment.strip():
