@@ -2,7 +2,9 @@
 (function (PP) {
   "use strict";
   const { esc } = PP.util;
-  const normalize = text => text.normalize("NFKC").toLowerCase().replace(/[-–—]/g, " ").replace(/\s+/g, " ").trim();
+  // Case, dashes, spacing, outer punctuation, and a leading "the", "a", or "an" don't count against a match.
+  const normalize = text => text.normalize("NFKC").toLowerCase().replace(/[-–—]/g, " ").replace(/\s+/g, " ").trim()
+    .replace(/^["'“‘(]+|[.,;:!?"'”’)]+$/g, "").replace(/^(the|a|an) /, "").trim();
 
   PP.register("recall", {
     render(host, activity, ctx) {
