@@ -150,7 +150,53 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </div>
 
 <!-- CONCEPT 2 -->
-<div class="etb-concept"><div class="etb-slbl">Major concept 2 · Start with hunger, but don’t stop there.</div><h2>Drive Reduction Theory</h2>
+<!-- PRECISE PRACTICE: concept 1, built by practice-engines/tools/embed_practice.py --><style>
+.etb .pp-panel{border:1px solid #cbdde6;border-top:3px solid #316f86;border-radius:12px;background:#fff;margin:2rem 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.etb .pp-panel>summary{cursor:pointer;list-style:none;padding:13px 15px;display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+.etb .pp-panel>summary::-webkit-details-marker{display:none}
+.etb .pp-panel>summary:focus-visible{outline:3px solid #19759b;outline-offset:2px;border-radius:10px}
+.etb .pp-kicker{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#316f86;display:block}
+.etb .pp-name{font-size:16px;font-weight:700;color:#1a3a5c}
+.etb .pp-toggle{font-size:13px;font-weight:650;color:#236d87;white-space:nowrap}
+.etb .pp-panel[open] .pp-name{display:none}
+.etb .pp-panel[open] .pp-toggle .pp-show,.etb .pp-panel:not([open]) .pp-toggle .pp-hide{display:none}
+.etb .pp-frame{display:block;width:100%;border:0;height:460px;border-radius:0 0 12px 12px}
+.etb .pp-own{font-size:12.5px;margin:0;padding:6px 15px 12px}.etb .pp-own a{color:#236d87}
+.etb .pp-ready{border:2px solid #1a3a5c;border-radius:12px;background:#fff;margin:2rem 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.etb .pp-ready-head{padding:13px 15px 0}
+.etb .pp-ready-head p{margin:4px 0 0;font-size:14px;line-height:1.5;color:#40576a}
+.etb .pp-frq-lock{display:none;border:1px dashed #b7791f;background:#fff8e8;border-radius:10px;padding:12px 14px;margin:1rem 0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#3d3420}
+.etb .pp-frq-lock button{font:inherit;font-weight:650;margin-top:6px;padding:6px 12px;border-radius:8px;border:1px solid #b7791f;background:#fff;color:#6b4a12;cursor:pointer}
+.etb .pp-frq-locked .pp-frq-lock{display:block}
+.etb .pp-frq-locked .etb-frq{display:none}
+.etb .pp-final-task{border:1px solid #b8cfe0;border-radius:12px;padding:1.2rem;margin:1.5rem 0;font:15px/1.7 system-ui,sans-serif}
+.etb .pp-final-task h2{font-size:20px}.etb .pp-final-task summary{cursor:pointer;font-weight:650}
+</style><script>
+(function () {
+  if (window.ppHost) return; window.ppHost = true;
+  var KEY = "pp-frq-open:" + location.pathname;
+  function wrap() { return document.getElementById("pp-frq-wrap"); }
+  function early() { try { return localStorage.getItem(KEY) === "1"; } catch (e) { return false; } }
+  function setLocked(locked) { var w = wrap(); if (w) w.classList.toggle("pp-frq-locked", locked); }
+  var unlocked = false;
+  function init() {
+    setLocked(!(early() || unlocked));
+    var btn = document.getElementById("pp-frq-early");
+    if (btn) btn.addEventListener("click", function () { try { localStorage.setItem(KEY, "1"); } catch (e) {} setLocked(false); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+  addEventListener("message", function (e) {
+    if (e.origin !== location.origin || !e.data) return;
+    var d = e.data, frames = document.querySelectorAll("iframe.pp-frame"), mine = null;
+    for (var i = 0; i < frames.length; i++) if (frames[i].contentWindow === e.source) mine = frames[i];
+    if (!mine) return;
+    if (d.kind === "etb-precise-height") { var h = Number(d.height); if (h >= 200 && h < 12000) mine.style.height = (h + 8) + "px"; }
+    if (d.kind === "etb-precise-unlock-frq") { unlocked = true; setLocked(false); }
+    if (d.kind === "etb-precise-relock-frq") { unlocked = false; setLocked(!early()); }
+    if (d.kind === "etb-precise-go-frq" && wrap()) { setLocked(false); wrap().scrollIntoView({ behavior: "smooth", block: "start" }); }
+  });
+})();
+</script><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Concept 1</span><span class="pp-name">Intrinsic Motivation</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Intrinsic Motivation" src="practice/precise-practice.html?bank=edcor-310-ch20&amp;embed=1&amp;concept=1" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch20&amp;concept=1" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><div class="etb-concept"><div class="etb-slbl">Major concept 2 · Start with hunger, but don’t stop there.</div><h2>Drive Reduction Theory</h2>
 <div class="etb-body">
 <p>One of psychology’s first big explanations of motivation was <span data-tip="An early idea that we act to relieve uncomfortable body states like hunger and thirst."><strong> drive reduction theory</strong></span>, developed most fully by Clark Hull in the 1940s. The idea grew out of behaviorism and early biology: our bodies have needs, those needs create uncomfortable tension called drives, and we act to make the tension go away. Hunger is a drive, so we eat. Thirst is a drive, so we drink. The goal, on this view, is to get back to a calm, balanced state and stay there.</p>
 <p>Drive reduction explains a lot of survival behavior, and it gets something right: discomfort really does push us to act. A student who skipped breakfast or slept three hours is fighting a drive all morning, and learning loses that fight.</p>
@@ -162,7 +208,7 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </div>
 
 <!-- CONCEPT 3 -->
-<div class="etb-concept"><div class="etb-slbl">Major concept 3 · The Pyramid You’ve Seen—and Its Complications</div><h2>Maslow’s Hierarchy of Needs</h2>
+<!-- PRECISE PRACTICE: concept 2, built by practice-engines/tools/embed_practice.py --><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Concept 2</span><span class="pp-name">Drive Reduction Theory</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Drive Reduction Theory" src="practice/precise-practice.html?bank=edcor-310-ch20&amp;embed=1&amp;concept=2" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch20&amp;concept=2" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><div class="etb-concept"><div class="etb-slbl">Major concept 3 · The Pyramid You’ve Seen—and Its Complications</div><h2>Maslow’s Hierarchy of Needs</h2>
 <div class="etb-body">
 <p>In 1943, Abraham Maslow offered a bigger picture of motivation. He proposed that people have a hierarchy of needs, and that lower needs have to be reasonably met before higher ones take over. A hungry person isn’t thinking about personal growth. A person who doesn’t feel safe can’t focus on belonging. It’s one of the best-known ideas in psychology, and you’ve probably seen it as a pyramid on a classroom wall. From the top down:</p>
 </div>
@@ -177,7 +223,7 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </div>
 
 <!-- CONCEPT 4 -->
-<div class="etb-concept"><div class="etb-slbl">Major concept 4 · Autonomy, Mastery, Purpose—and Daniel Pink’s Drive</div><h2>Self-Determination Theory</h2>
+<!-- PRECISE PRACTICE: concept 3, built by practice-engines/tools/embed_practice.py --><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Concept 3</span><span class="pp-name">Maslow’s Hierarchy of Needs</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Maslow’s Hierarchy of Needs" src="practice/precise-practice.html?bank=edcor-310-ch20&amp;embed=1&amp;concept=3" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch20&amp;concept=3" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><div class="etb-concept"><div class="etb-slbl">Major concept 4 · Autonomy, Mastery, Purpose—and Daniel Pink’s Drive</div><h2>Self-Determination Theory</h2>
 <div class="etb-body">
 <p>The best-supported explanation of intrinsic motivation comes from Edward Deci and Richard Ryan’s decades of work on <span data-tip="The theory that people have three basic psychological needs: autonomy, competence, and relatedness."><strong> Self-Determination Theory (SDT)</strong></span>. Their main finding is that people have three basic psychological needs. When those needs are met, motivation, well-being, and learning grow. When they’re blocked, motivation withers, no matter what rewards are offered.</p>
 <p>In his book<em> Drive</em>, Daniel Pink turned this research into a framework for workplaces and schools: autonomy, mastery, and purpose. He mostly followed SDT, but swapped its third need, relatedness (feeling connected to people), for purpose (feeling connected to something bigger than yourself). Both belong in a classroom.</p>
@@ -219,7 +265,7 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </div>
 
 <!-- CONCEPT 5 -->
-<div class="etb-concept"><div class="etb-slbl">Major concept 5 · What Teachers Can Actually Do</div><h2>Supporting Student Motivation</h2>
+<!-- PRECISE PRACTICE: concept 4, built by practice-engines/tools/embed_practice.py --><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Concept 4</span><span class="pp-name">Self-Determination Theory</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Self-Determination Theory" src="practice/precise-practice.html?bank=edcor-310-ch20&amp;embed=1&amp;concept=4" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch20&amp;concept=4" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><div class="etb-concept"><div class="etb-slbl">Major concept 5 · What Teachers Can Actually Do</div><h2>Supporting Student Motivation</h2>
 <div class="etb-body">
 <p>Marcus’s teacher can’t hand him a Minecraft project every day, and she still has standards to teach. So what can she actually change? The research points to a clear order: first, stop doing harm. Then, build.</p>
 <h3>First, Do No Harm</h3>
@@ -275,10 +321,19 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </div>
 
 <!-- IN THE CLASSROOM -->
-<div class="etb-applications"><div class="etb-app-header"><span class="etb-app-badge">In the classroom</span><span class="etb-app-title">What this chapter means for your practice</span></div><div class="etb-app-body"><p>Intrinsic motivation can’t be installed, but it can be protected and grown, and it grows best inside a well-run classroom. Start with the structure from Chapter 19: routines, clear expectations, and consistent reinforcement. Then use these practices to build students’ own reasons to engage.</p></div><ul class="etb-app-list"><li><strong>Check for demotivators first. </strong>Before adding new incentives, look at your current reward systems. Sticker charts for reading, public leaderboards, and grading curves all carry risk, especially for students who already care.</li><li><strong>Help students find the why. </strong>Give a real reason for required work, and better yet, ask students to work out how it connects to their own lives.</li><li><strong>Use informational feedback instead of controlling rewards. </strong>“Here’s how your thinking is growing, and one thing that would make it stronger” builds competence. “Good job, 4 out of 5 stars” mostly signals your approval.</li><li><strong>Offer real choices. </strong>Task, time, technique, or team. Small real choices matter; cosmetic ones don’t.</li><li><strong>Aim for the right level of challenge. </strong>Too easy bores students; too hard makes them anxious. Quick, honest feedback helps students see their own progress.</li><li><strong>Don’t wait for motivation before practice. </strong>Interest often follows competence. Structured practice, with support, is how many students start to like a subject.</li><li><strong>When a student seems unmotivated, check needs before blaming attitude. </strong>And remember that hardship at home doesn’t make you powerless. It makes the relationship more important.</li><li><strong>Plan to take the scaffolding down. </strong>Structure that helped in week two can become a ceiling by week twelve.</li></ul></div>
+<!-- PRECISE PRACTICE: concept 5, built by practice-engines/tools/embed_practice.py --><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Concept 5</span><span class="pp-name">Supporting Student Motivation</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Supporting Student Motivation" src="practice/precise-practice.html?bank=edcor-310-ch20&amp;embed=1&amp;concept=5" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch20&amp;concept=5" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><!-- PRECISE PRACTICE: concept 6, built by practice-engines/tools/embed_practice.py --><details class="pp-panel"><summary><span><span class="pp-kicker">Practice · Whole Chapter</span><span class="pp-name">Key Aphorisms</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Key Aphorisms" src="practice/precise-practice.html?bank=edcor-310-ch20&amp;embed=1&amp;concept=6" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch20&amp;concept=6" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><div class="etb-applications"><div class="etb-app-header"><span class="etb-app-badge">In the classroom</span><span class="etb-app-title">What this chapter means for your practice</span></div><div class="etb-app-body"><p>Intrinsic motivation can’t be installed, but it can be protected and grown, and it grows best inside a well-run classroom. Start with the structure from Chapter 19: routines, clear expectations, and consistent reinforcement. Then use these practices to build students’ own reasons to engage.</p></div><ul class="etb-app-list"><li><strong>Check for demotivators first. </strong>Before adding new incentives, look at your current reward systems. Sticker charts for reading, public leaderboards, and grading curves all carry risk, especially for students who already care.</li><li><strong>Help students find the why. </strong>Give a real reason for required work, and better yet, ask students to work out how it connects to their own lives.</li><li><strong>Use informational feedback instead of controlling rewards. </strong>“Here’s how your thinking is growing, and one thing that would make it stronger” builds competence. “Good job, 4 out of 5 stars” mostly signals your approval.</li><li><strong>Offer real choices. </strong>Task, time, technique, or team. Small real choices matter; cosmetic ones don’t.</li><li><strong>Aim for the right level of challenge. </strong>Too easy bores students; too hard makes them anxious. Quick, honest feedback helps students see their own progress.</li><li><strong>Don’t wait for motivation before practice. </strong>Interest often follows competence. Structured practice, with support, is how many students start to like a subject.</li><li><strong>When a student seems unmotivated, check needs before blaming attitude. </strong>And remember that hardship at home doesn’t make you powerless. It makes the relationship more important.</li><li><strong>Plan to take the scaffolding down. </strong>Structure that helped in week two can become a ceiling by week twelve.</li></ul></div>
 
 <!-- SYNTHESIS -->
-<div class="etb-synthesis"><div class="etb-syn-header">Chapter synthesis</div><div class="etb-syn-body">Marcus was never unmotivated. He was motivated by things his math class didn’t offer.</div><div class="etb-syn-takes">
+<!-- PRECISE PRACTICE: readiness check, built by practice-engines/tools/embed_practice.py --><div class="pp-ready"><iframe class="pp-frame" title="Chapter readiness check" src="practice/precise-practice.html?bank=edcor-310-ch20&amp;embed=1&amp;concept=ready" sandbox="allow-scripts allow-same-origin"></iframe></div><!-- /PRECISE PRACTICE --><!-- PRECISE PRACTICE: final task --><div id="pp-frq-wrap"><div class="pp-frq-lock" role="note">The FRQ opens when you finish the readiness check above.<br><button type="button" id="pp-frq-early">Show the FRQ now</button></div><div class="etb-frq pp-final-task"><h2>Final Reasoning Task · After the Workshop Routine Sticks</h2>
+<p>Three weeks later, Ms. Reyes’s seventh-grade design class uses a tray cue and most teams start their first sketch in two minutes. They get a small ticket for starting safely. On two days with no tickets, some teams started independently and others waited. Three learners who used to sketch in their free time say they are drawing mainly for tickets now. Several others want to help design a ramp for younger pupils but say they cannot yet make a usable scale drawing. Daniel follows the turn-taking routine but says nobody usually asks for his ideas.</p>
+<p>Plan the next two weeks. Decide what structure to keep, where and how to fade tickets, and how to support ownership, progress, and connection while keeping the same design standards. Explain how you would distinguish better compliance from growing motivation. State one observation that would lead you to revise your plan.</p>
+<details><summary>Compare your reasoning with the essential criteria</summary><ol>
+<li>Keep the predictable safety cue and taught steps. Fade the outside incentive in stages, using evidence from independent starts and giving extra routine practice where it is needed.</li>
+<li>Protect earlier interest. Let keen sketchers return without payment and check what they choose. A temporary scaffold can still help a learner who needs a start.</li>
+<li>Give learners a real bounded decision, model a reachable scale-drawing step, and use specific feedback. Arrange a real role for Daniel and a way for peers to hear his ideas.</li>
+<li>Retain the worthwhile ramp-design purpose while distinguishing it from connection to other people. Ownership can also show in students who value a task they do not particularly enjoy.</li>
+<li>Track safe independent starts, quality of scale drawings, return to optional sketching, and learners’ reasons or choices after the fade. Specify a result that would lead you to adjust support.</li>
+</ol><p>Strong plans can differ. Check whether the class can use more responsibility while doing work that matters to them.</p></details></div></div><!-- /pp-frq-wrap --><!-- /PRECISE PRACTICE --><div class="etb-synthesis"><div class="etb-syn-header">Chapter synthesis</div><div class="etb-syn-body">Marcus was never unmotivated. He was motivated by things his math class didn’t offer.</div><div class="etb-syn-takes">
 <div class="etb-syn-take"><div class="etb-syn-dot"></div><div class="etb-syn-text"><strong>Intrinsic motivation is ownership, not just fun. </strong>It can’t be installed, only supported. Motivation runs along a continuum, and helping students reach “I see why this matters” is a realistic goal.</div></div>
 <div class="etb-syn-take"><div class="etb-syn-dot"></div><div class="etb-syn-text"><strong>Drive reduction explains survival behavior but not curiosity, play, or meaning. </strong>Meeting basic needs is the floor, not the ceiling.</div></div>
 <div class="etb-syn-take"><div class="etb-syn-dot"></div><div class="etb-syn-text"><strong>Maslow’s hierarchy works best as interacting needs, not a strict ladder. </strong>His late addition, self-transcendence, suggests the highest motivation is serving something bigger than yourself. A caring teacher can matter enormously even when needs aren’t met at home.</div></div>
