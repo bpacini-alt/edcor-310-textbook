@@ -1,6 +1,6 @@
 # Practice Verification Tracker (The Science of Learning)
 
-Started December 12, 2026; Chapter 23 added December 13. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
+Started December 12, 2026; Chapters 23 and 26 added December 13. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
 
 **Built is not verified.** Every Learning bank so far was written and checked by Claude. That catches a lot, but the [bank-size standard](https://github.com/bpacini-alt/practice-engines/blob/main/docs/BANK-SIZE-STANDARD.md) asks for an independent pass, and only a person counts: Benjamin, Mayleigh, or a TA. AI review can't check off a row here.
 
@@ -10,9 +10,10 @@ Started December 12, 2026; Chapter 23 added December 13. This file tracks one th
 |---|---|---|---|---:|---|
 | 1. The Purpose of Education | Dec 1–12, 2026 (practice-engines #149, #171, #176, #178, #189) | Claude, Dec 1 and Dec 10–11 | Not started | 0 | — |
 | 2. Cognitive Biases | Dec 1–12, 2026 (practice-engines #149, #189) | Claude key review, Dec 12 (5 fixes). The Dec 12 retrieval and aphorism items were written by Claude and not yet reviewed by anyone else | Not started | 0 | — |
-| 23. Intelligence and IQ | Dec 13, 2026 (practice-engines PR pending, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
+| 23. Intelligence and IQ | Dec 13, 2026 (practice-engines #196, Learning #271) | Claude, Dec 13 | Not started | 0 | — |
 | 24. Learner Differences | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
 | 25. The Research-to-Practice Gap | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
+| 26. The Grand Adventure, Reprise | Dec 13, 2026 (practice-engines PR pending, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
 
 A chapter is **signed off** when every row in its table below is checked and its flags are fixed or closed. Then put the reviewer and date in "Signed off," and update the chapter's Precise Practice cell in the master tracker.
 
@@ -244,6 +245,38 @@ Flag an item if:
 | 6. Career Paths and the Broker Role | Which role is this? | 1 | 24 | Not checked | |
 | 6. Career Paths and the Broker Role | Use the idea | 2 | 12 | Not checked | |
 | 6. Career Paths and the Broker Role | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
+
+### Chapter 26: The Grand Adventure, Reprise
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Teacher Value-Added | Recall It First | 1 | 8 | Not checked | |
+| 1. Teacher Value-Added | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Teacher Value-Added | Definition Detective | 1 | 8 | Not checked | |
+| 1. Teacher Value-Added | How does the claim use the teacher research? | 1 | 24 | Not checked | |
+| 1. Teacher Value-Added | Use the idea | 2 | 12 | Not checked | |
+| 1. Teacher Value-Added | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Habituation and Bildung | Recall It First | 1 | 8 | Not checked | |
+| 2. Habituation and Bildung | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Habituation and Bildung | Definition Detective | 1 | 8 | Not checked | |
+| 2. Habituation and Bildung | Formed by the work, or not? | 1 | 24 | Not checked | |
+| 2. Habituation and Bildung | Use the idea | 2 | 12 | Not checked | |
+| 2. Habituation and Bildung | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Recall It First | 1 | 8 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Definition Detective | 1 | 8 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Instruction, Formation, or a Hidden Lesson? | 1 | 24 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Use the idea | 2 | 12 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Vocation and the Return | Recall It First | 1 | 8 | Not checked | |
+| 4. Vocation and the Return | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Vocation and the Return | Definition Detective | 1 | 8 | Not checked | |
+| 4. Vocation and the Return | Job, career, or vocation? | 1 | 24 | Not checked | |
+| 4. Vocation and the Return | Use the idea | 2 | 12 | Not checked | |
+| 4. Vocation and the Return | Weigh the case and decide | 3 | 16 | Not checked | |
 | Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
 | Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
 | Readiness check | Chapter readiness questions | — | 24 | Not checked | |
