@@ -1,6 +1,6 @@
 # Practice Verification Tracker (The Science of Learning)
 
-Started December 12, 2026. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
+Started December 12, 2026; Chapter 23 added December 13. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
 
 **Built is not verified.** Every Learning bank so far was written and checked by Claude. That catches a lot, but the [bank-size standard](https://github.com/bpacini-alt/practice-engines/blob/main/docs/BANK-SIZE-STANDARD.md) asks for an independent pass, and only a person counts: Benjamin, Mayleigh, or a TA. AI review can't check off a row here.
 
@@ -10,6 +10,7 @@ Started December 12, 2026. This file tracks one thing: whether a person who didn
 |---|---|---|---|---:|---|
 | 1. The Purpose of Education | Dec 1–12, 2026 (practice-engines #149, #171, #176, #178, #189) | Claude, Dec 1 and Dec 10–11 | Not started | 0 | — |
 | 2. Cognitive Biases | Dec 1–12, 2026 (practice-engines #149, #189) | Claude key review, Dec 12 (5 fixes). The Dec 12 retrieval and aphorism items were written by Claude and not yet reviewed by anyone else | Not started | 0 | — |
+| 23. Intelligence and IQ | Dec 13, 2026 (practice-engines PR pending, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
 | 24. Learner Differences | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
 | 25. The Research-to-Practice Gap | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
 
@@ -126,6 +127,44 @@ Flag an item if:
 | Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
 | Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
 | Readiness check | Chapter readiness questions | — | 32 | Not checked | |
+
+### Chapter 23: Intelligence and IQ
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. General Intelligence (g) | Recall It First | 1 | 8 | Not checked | |
+| 1. General Intelligence (g) | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. General Intelligence (g) | Definition Detective | 1 | 8 | Not checked | |
+| 1. General Intelligence (g) | What does the task mostly draw on? | 1 | 24 | Not checked | |
+| 1. General Intelligence (g) | Use the idea | 2 | 12 | Not checked | |
+| 1. General Intelligence (g) | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Recall It First | 1 | 8 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Definition Detective | 1 | 8 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Does the claim fit the evidence? | 1 | 24 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Use the idea | 2 | 12 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Heritability and the Flynn Effect | Recall It First | 1 | 8 | Not checked | |
+| 3. Heritability and the Flynn Effect | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Heritability and the Flynn Effect | Definition Detective | 1 | 8 | Not checked | |
+| 3. Heritability and the Flynn Effect | What does the evidence on genes and scores support? | 1 | 24 | Not checked | |
+| 3. Heritability and the Flynn Effect | Use the idea | 2 | 12 | Not checked | |
+| 3. Heritability and the Flynn Effect | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. What Raises IQ | Recall It First | 1 | 8 | Not checked | |
+| 4. What Raises IQ | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. What Raises IQ | Definition Detective | 1 | 8 | Not checked | |
+| 4. What Raises IQ | Which lever does the action work on? | 1 | 24 | Not checked | |
+| 4. What Raises IQ | Use the idea | 2 | 12 | Not checked | |
+| 4. What Raises IQ | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Intelligence and Schools | Recall It First | 1 | 8 | Not checked | |
+| 5. Intelligence and Schools | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Intelligence and Schools | Definition Detective | 1 | 8 | Not checked | |
+| 5. Intelligence and Schools | How is the teacher reading the student? | 1 | 24 | Not checked | |
+| 5. Intelligence and Schools | Use the idea | 2 | 12 | Not checked | |
+| 5. Intelligence and Schools | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
 
 ### Chapter 24: Learner Differences
 
