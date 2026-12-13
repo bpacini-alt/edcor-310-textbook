@@ -13,6 +13,7 @@ Started December 12, 2026; Chapters 21, 23, and 26 added December 13. This file 
 | 3. An Introduction to Empiricism | Dec 13, 2026 (practice-engines #201, Learning #275) | Claude, Dec 13 | Not started | 0 | — |
 | 4. Evidence-Based Practice | Dec 13, 2026 (practice-engines #202, Learning #276) | Claude, Dec 13 | Not started | 0 | — |
 | 5. Statistical Significance | Dec 13, 2026 (practice-engines #203, Learning #278) | Claude, Dec 13 | Not started | 0 | — |
+| 6. Practical Significance | Dec 13, 2026 (practice-engines #204, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
 | 21. How the Brain Learns, Part I | Dec 13, 2026 (practice-engines #198, Learning #273) | Claude, Dec 13 | Not started | 0 | — |
 | 22. How the Brain Learns, Part II | Dec 13, 2026 (practice-engines #199, Learning #274) | Claude, Dec 13 | Not started | 0 | — |
 | 23. Intelligence and IQ | Dec 13, 2026 (practice-engines #196, Learning #271) | Claude, Dec 13 | Not started | 0 | — |
@@ -240,6 +241,42 @@ Flag an item if:
 | 5. The Replication Crisis | What is the problem? | 1 | 24 | Not checked | |
 | 5. The Replication Crisis | Use the idea | 2 | 12 | Not checked | |
 | 5. The Replication Crisis | Weigh the case and decide | 3 | 16 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
+
+### Chapter 6: Practical Significance
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. How Guilty? | Recall It First | 1 | 8 | Not checked | |
+| 1. How Guilty? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. How Guilty? | Definition Detective | 1 | 8 | Not checked | |
+| 1. How Guilty? | Real? Worth it? | 1 | 24 | Not checked | |
+| 1. How Guilty? | Use the idea | 2 | 12 | Not checked | |
+| 1. How Guilty? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Cohen’s d | Recall It First | 1 | 8 | Not checked | |
+| 2. Cohen’s d | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Cohen’s d | Definition Detective | 1 | 8 | Not checked | |
+| 2. Cohen’s d | What size is this effect? | 1 | 24 | Not checked | |
+| 2. Cohen’s d | Use the idea | 2 | 12 | Not checked | |
+| 2. Cohen’s d | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Pearson’s r | Recall It First | 1 | 8 | Not checked | |
+| 3. Pearson’s r | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Pearson’s r | Definition Detective | 1 | 8 | Not checked | |
+| 3. Pearson’s r | How strong is this relationship? | 1 | 24 | Not checked | |
+| 3. Pearson’s r | Use the idea | 2 | 12 | Not checked | |
+| 3. Pearson’s r | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Recall It First | 1 | 8 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Definition Detective | 1 | 8 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Which critique applies? | 1 | 24 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Use the idea | 2 | 12 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Recall It First | 1 | 8 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Definition Detective | 1 | 8 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Too easy, too hard, or well calibrated? | 1 | 24 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Use the idea | 2 | 12 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Weigh the case and decide | 3 | 16 | Not checked | |
 | Readiness check | Chapter readiness questions | — | 24 | Not checked | |
 
 ### Chapter 21: How the Brain Learns, Part I
