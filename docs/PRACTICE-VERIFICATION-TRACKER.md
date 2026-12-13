@@ -1,6 +1,6 @@
 # Practice Verification Tracker (The Science of Learning)
 
-Started December 12, 2026. Chapters 3–6 and 17–26 added December 13, when their concept practice went live for TA review. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
+Started December 12, 2026. Chapters 3–8 and 17–26 added December 13, when their concept practice went live for TA review. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
 
 **Built is not verified.** Every Learning bank so far was written and checked by an AI (Claude, or ChatGPT/Codex for Chapters 17–20). That catches a lot, but the [bank-size standard](https://github.com/bpacini-alt/practice-engines/blob/main/docs/BANK-SIZE-STANDARD.md) asks for an independent pass, and only a person counts: Benjamin, Mayleigh, or a TA. AI review can't check off a row here.
 
@@ -14,6 +14,8 @@ Started December 12, 2026. Chapters 3–6 and 17–26 added December 13, when th
 | 4. Evidence-Based Practice | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #202) | Claude, Dec 13 | Not started | 0 | — |
 | 5. Statistical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #203) | Claude, Dec 13 | Not started | 0 | — |
 | 6. Practical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #204) | Claude, Dec 13 | Not started | 0 | — |
+| 7. Mental Health | Dec 13, 2026 (practice-engines #207, Learning PR for Chapters 7–8) | Claude, Dec 13 | Not started | 0 | — |
+| 8. Positive Psychology | Dec 13, 2026 (practice-engines #207, Learning PR for Chapters 7–8) | Claude, Dec 13 | Not started | 0 | — |
 | 17. Anthropology & Culture | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 18. Belonging, Social Structure & Tribalism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 19. Extrinsic Motivation & Behaviorism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #195) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
@@ -25,7 +27,7 @@ Started December 12, 2026. Chapters 3–6 and 17–26 added December 13, when th
 | 25. The Research-to-Practice Gap | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
 | 26. The Grand Adventure, Reprise | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #197) | Claude, Dec 13 | Not started | 0 | — |
 
-Chapters 3–6, 17–23, and 26 have concept practice only for now. Their readiness checks and final reasoning tasks are built but not on the page yet, so they have no readiness row.
+Chapters 3–8, 17–23, and 26 have concept practice only for now. Their readiness checks and final reasoning tasks are built but not on the page yet, so they have no readiness row.
 
 A chapter is **signed off** when every row in its table below is checked and its flags are fixed or closed. Then put the reviewer and date in "Signed off," and update the chapter's Precise Practice cell in the master tracker.
 
@@ -280,6 +282,82 @@ Flag an item if:
 | 5. Too Easy or Too Hard to Convince | Too easy, too hard, or well calibrated? | 1 | 24 | Not checked | |
 | 5. Too Easy or Too Hard to Convince | Use the idea | 2 | 12 | Not checked | |
 | 5. Too Easy or Too Hard to Convince | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 7: Mental Health
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. The Youth Mental Health Crisis | Recall It First | 1 | 8 | Not checked | |
+| 1. The Youth Mental Health Crisis | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. The Youth Mental Health Crisis | Definition Detective | 1 | 8 | Not checked | |
+| 1. The Youth Mental Health Crisis | Which explanation does it support? | 1 | 24 | Not checked | |
+| 1. The Youth Mental Health Crisis | Use the idea | 2 | 12 | Not checked | |
+| 1. The Youth Mental Health Crisis | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Evidence-Based Mental Health Practice | Recall It First | 1 | 8 | Not checked | |
+| 2. Evidence-Based Mental Health Practice | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Evidence-Based Mental Health Practice | Definition Detective | 1 | 8 | Not checked | |
+| 2. Evidence-Based Mental Health Practice | What does this program feature suggest? | 1 | 24 | Not checked | |
+| 2. Evidence-Based Mental Health Practice | Use the idea | 2 | 12 | Not checked | |
+| 2. Evidence-Based Mental Health Practice | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Avoidance vs. Resilience | Recall It First | 1 | 8 | Not checked | |
+| 3. Avoidance vs. Resilience | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Avoidance vs. Resilience | Definition Detective | 1 | 8 | Not checked | |
+| 3. Avoidance vs. Resilience | Which response is this? | 1 | 24 | Not checked | |
+| 3. Avoidance vs. Resilience | Use the idea | 2 | 12 | Not checked | |
+| 3. Avoidance vs. Resilience | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Teacher Burnout | Recall It First | 1 | 8 | Not checked | |
+| 4. Teacher Burnout | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Teacher Burnout | Definition Detective | 1 | 8 | Not checked | |
+| 4. Teacher Burnout | Which burnout dimension does this sound like? | 1 | 24 | Not checked | |
+| 4. Teacher Burnout | Use the idea | 2 | 12 | Not checked | |
+| 4. Teacher Burnout | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Tier 1 Intervention in Mental Health | Recall It First | 1 | 8 | Not checked | |
+| 5. Tier 1 Intervention in Mental Health | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Tier 1 Intervention in Mental Health | Definition Detective | 1 | 8 | Not checked | |
+| 5. Tier 1 Intervention in Mental Health | Whose job is it? | 1 | 24 | Not checked | |
+| 5. Tier 1 Intervention in Mental Health | Use the idea | 2 | 12 | Not checked | |
+| 5. Tier 1 Intervention in Mental Health | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. Limitations and Capacities | Recall It First | 1 | 8 | Not checked | |
+| 6. Limitations and Capacities | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. Limitations and Capacities | Definition Detective | 1 | 8 | Not checked | |
+| 6. Limitations and Capacities | Which episode of confident harm is this? | 1 | 24 | Not checked | |
+| 6. Limitations and Capacities | Use the idea | 2 | 12 | Not checked | |
+| 6. Limitations and Capacities | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 8: Positive Psychology
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Positive Psychology | Recall It First | 1 | 8 | Not checked | |
+| 1. Positive Psychology | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Positive Psychology | Definition Detective | 1 | 8 | Not checked | |
+| 1. Positive Psychology | Which model does this reflect? | 1 | 24 | Not checked | |
+| 1. Positive Psychology | Use the idea | 2 | 12 | Not checked | |
+| 1. Positive Psychology | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Critiques of Positive Psychology | Recall It First | 1 | 8 | Not checked | |
+| 2. Critiques of Positive Psychology | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Critiques of Positive Psychology | Definition Detective | 1 | 8 | Not checked | |
+| 2. Critiques of Positive Psychology | Which problem does this show? | 1 | 24 | Not checked | |
+| 2. Critiques of Positive Psychology | Use the idea | 2 | 12 | Not checked | |
+| 2. Critiques of Positive Psychology | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Models of Well-Being | Recall It First | 1 | 8 | Not checked | |
+| 3. Models of Well-Being | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Models of Well-Being | Definition Detective | 1 | 8 | Not checked | |
+| 3. Models of Well-Being | Which PERMA element does this classroom move build? | 1 | 24 | Not checked | |
+| 3. Models of Well-Being | Use the idea | 2 | 12 | Not checked | |
+| 3. Models of Well-Being | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. What Happiness Research Finds | Recall It First | 1 | 8 | Not checked | |
+| 4. What Happiness Research Finds | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. What Happiness Research Finds | Definition Detective | 1 | 8 | Not checked | |
+| 4. What Happiness Research Finds | How well supported is it? | 1 | 24 | Not checked | |
+| 4. What Happiness Research Finds | Use the idea | 2 | 12 | Not checked | |
+| 4. What Happiness Research Finds | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Building Resilience | Recall It First | 1 | 8 | Not checked | |
+| 5. Building Resilience | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Building Resilience | Definition Detective | 1 | 8 | Not checked | |
+| 5. Building Resilience | Which response is this? | 1 | 24 | Not checked | |
+| 5. Building Resilience | Use the idea | 2 | 12 | Not checked | |
+| 5. Building Resilience | Weigh the case and decide | 3 | 16 | Not checked | |
 
 ### Chapter 17: Anthropology & Culture
 
