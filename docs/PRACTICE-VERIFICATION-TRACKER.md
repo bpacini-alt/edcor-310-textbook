@@ -1,0 +1,216 @@
+# Practice Verification Tracker (The Science of Learning)
+
+Started December 12, 2026. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
+
+**Built is not verified.** Every Learning bank so far was written and checked by Claude. That catches a lot, but the [bank-size standard](https://github.com/bpacini-alt/practice-engines/blob/main/docs/BANK-SIZE-STANDARD.md) asks for an independent pass, and only a person counts: Benjamin, Mayleigh, or a TA. AI review can't check off a row here.
+
+## Where things stand
+
+| Chapter | Built | Author check | Independent check | Open flags | Signed off |
+|---|---|---|---|---:|---|
+| 1. The Purpose of Education | Dec 1–12, 2026 (practice-engines #149, #171, #176, #178, #189) | Claude, Dec 1 and Dec 10–11 | Not started | 0 | — |
+| 2. Cognitive Biases | Dec 1–12, 2026 (practice-engines #149, #189) | Claude key review, Dec 12 (5 fixes). The Dec 12 retrieval and aphorism items were written by Claude and not yet reviewed by anyone else | Not started | 0 | — |
+| 24. Learner Differences | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
+| 25. The Research-to-Practice Gap | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
+
+A chapter is **signed off** when every row in its table below is checked and its flags are fixed or closed. Then put the reviewer and date in "Signed off," and update the chapter's Precise Practice cell in the master tracker.
+
+## How to check an activity
+
+Open the chapter on the live site, open a concept's practice panel, pick the tier, and choose the activity from **Practice style**. Work through the whole pool: an activity deals every item before it repeats any. Answer each item yourself before reading the feedback.
+
+Flag an item if:
+
+- **The key is wrong,** or the chapter doesn't support it.
+- **Two answers are defensible.** This is the most common slip in a bank this size.
+- **It goes beyond the chapter,** or tests something students haven't learned yet.
+- **The wording is unclear,** or the question asks two things.
+- **The feedback doesn't explain** why the key is right and why the tempting wrong answer is wrong.
+- **It gives itself away:** the key is the longest or most careful-sounding choice, or a wrong choice is silly.
+- **It repeats** another item or a Canvas quiz question too closely.
+
+**To report a flag,** use the **Report a problem** button while the item is on screen. It records the page and what you saw. Or add a row to the flag log at the bottom. Quote the question's first few words, so the item can be found.
+
+**To check off a row,** replace "Not checked" with your initials and the date, and note the number of flags (or "none"). TAs can edit this file on GitHub; the edit goes in as a small pull request.
+
+**Who fixes what:** fixes are made in the practice-engines authoring files, never in the book's copies, then re-embedded. Whoever makes the fix records it in the flag log with the pull request number.
+
+## Activities to check
+
+### Chapter 1: The Purpose of Education
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Antifragility | Definition Detective | 1 | 8 | Not checked | |
+| 1. Antifragility | Sort the defining features | 1 | 24 | Not checked | |
+| 1. Antifragility | Choose the next step | 2 | 16 | Not checked | |
+| 1. Antifragility | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 1. Antifragility | Tell What Changed After a Challenge | 3 | 5 | Not checked | |
+| 1. Antifragility | Recall It First | 1 | 3 | Not checked | |
+| 1. Antifragility | Think First, Then Choose | 1 | 2 | Not checked | |
+| 2. Bloom's Taxonomy | Definition Detective | 1 | 8 | Not checked | |
+| 2. Bloom's Taxonomy | Sort the defining features | 1 | 24 | Not checked | |
+| 2. Bloom's Taxonomy | Choose the next step | 2 | 16 | Not checked | |
+| 2. Bloom's Taxonomy | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 2. Bloom's Taxonomy | Match the Assessment to the Thinking | 3 | 5 | Not checked | |
+| 2. Bloom's Taxonomy | Recall It First | 1 | 3 | Not checked | |
+| 2. Bloom's Taxonomy | Think First, Then Choose | 1 | 2 | Not checked | |
+| 3. Mastery Learning | Definition Detective | 1 | 8 | Not checked | |
+| 3. Mastery Learning | Sort the defining features | 1 | 24 | Not checked | |
+| 3. Mastery Learning | Which learning domain is the target? | 1 | 24 | Not checked | |
+| 3. Mastery Learning | Choose the next step | 2 | 16 | Not checked | |
+| 3. Mastery Learning | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 3. Mastery Learning | Evaluate the Evidence for Advancement | 3 | 4 | Not checked | |
+| 3. Mastery Learning | Recall It First | 1 | 3 | Not checked | |
+| 3. Mastery Learning | Think First, Then Choose | 1 | 2 | Not checked | |
+| 3. Mastery Learning | What Controls Advancement? | 2 | 8 | Not checked | |
+| 3. Mastery Learning | Grade the Teaching Plans | 3 | 3 | Not checked | |
+| 4. High Expectations | Definition Detective | 1 | 8 | Not checked | |
+| 4. High Expectations | Sort the defining features | 1 | 24 | Not checked | |
+| 4. High Expectations | Choose the next step | 2 | 16 | Not checked | |
+| 4. High Expectations | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 4. High Expectations | Judge What Changed for Students | 3 | 4 | Not checked | |
+| 4. High Expectations | Recall It First | 1 | 3 | Not checked | |
+| 4. High Expectations | Think First, Then Choose | 1 | 2 | Not checked | |
+| 5. Domain-Specific Knowledge | Definition Detective | 1 | 8 | Not checked | |
+| 5. Domain-Specific Knowledge | Sort the defining features | 1 | 24 | Not checked | |
+| 5. Domain-Specific Knowledge | Choose the next step | 2 | 16 | Not checked | |
+| 5. Domain-Specific Knowledge | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 5. Domain-Specific Knowledge | Judge When Knowledge Supports Thinking | 3 | 4 | Not checked | |
+| 5. Domain-Specific Knowledge | Recall It First | 1 | 2 | Not checked | |
+| 5. Domain-Specific Knowledge | Think First, Then Choose | 1 | 2 | Not checked | |
+| 6. Teleology and Rigor | Definition Detective | 1 | 8 | Not checked | |
+| 6. Teleology and Rigor | What demonstrates rigor? | 1 | 24 | Not checked | |
+| 6. Teleology and Rigor | Choose the next step | 2 | 16 | Not checked | |
+| 6. Teleology and Rigor | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 6. Teleology and Rigor | Judge Rigor Against the Goal | 3 | 4 | Not checked | |
+| 6. Teleology and Rigor | Recall It First | 1 | 2 | Not checked | |
+| 6. Teleology and Rigor | Think First, Then Choose | 1 | 2 | Not checked | |
+| 6. Teleology and Rigor | Grade the Teaching Plans | 3 | 3 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
+
+### Chapter 2: Cognitive Biases
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Dual-Process Theory | Definition Detective | 1 | 8 | Not checked | |
+| 1. Dual-Process Theory | Sort the defining features | 1 | 24 | Not checked | |
+| 1. Dual-Process Theory | Choose the next step | 2 | 12 | Not checked | |
+| 1. Dual-Process Theory | Weigh the evidence and decide | 3 | 20 | Not checked | |
+| 1. Dual-Process Theory | Recall It First | 1 | 8 | Not checked | |
+| 1. Dual-Process Theory | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Cognitive Biases | Definition Detective | 1 | 8 | Not checked | |
+| 2. Cognitive Biases | Sort the defining features | 1 | 24 | Not checked | |
+| 2. Cognitive Biases | Choose the next step | 2 | 12 | Not checked | |
+| 2. Cognitive Biases | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 2. Cognitive Biases | Recall It First | 1 | 8 | Not checked | |
+| 2. Cognitive Biases | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Learning Science and Intuitions | Definition Detective | 1 | 8 | Not checked | |
+| 3. Learning Science and Intuitions | Sort the defining features | 1 | 24 | Not checked | |
+| 3. Learning Science and Intuitions | Choose the next step | 2 | 12 | Not checked | |
+| 3. Learning Science and Intuitions | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 3. Learning Science and Intuitions | Recall It First | 1 | 8 | Not checked | |
+| 3. Learning Science and Intuitions | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. The Affective Domain and Formation | Definition Detective | 1 | 8 | Not checked | |
+| 4. The Affective Domain and Formation | Sort the defining features | 1 | 24 | Not checked | |
+| 4. The Affective Domain and Formation | Choose the next step | 2 | 12 | Not checked | |
+| 4. The Affective Domain and Formation | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 4. The Affective Domain and Formation | Weekly quiz: terms and sources | 1 | 20 | Not checked | |
+| 4. The Affective Domain and Formation | Weekly quiz: what is / what ought | 1 | 24 | Not checked | |
+| 4. The Affective Domain and Formation | Weekly quiz: check the brain claim | 1 | 24 | Not checked | |
+| 4. The Affective Domain and Formation | Weekly quiz: select every supported answer | 2 | 12 | Not checked | |
+| 4. The Affective Domain and Formation | Recall It First | 1 | 8 | Not checked | |
+| 4. The Affective Domain and Formation | Think First, Then Choose | 1 | 8 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 32 | Not checked | |
+
+### Chapter 24: Learner Differences
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Tier 1 Instruction and UDL | Recall It First | 1 | 8 | Not checked | |
+| 1. Tier 1 Instruction and UDL | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Tier 1 Instruction and UDL | Definition Detective | 1 | 8 | Not checked | |
+| 1. Tier 1 Instruction and UDL | Does the change keep the goal? | 1 | 24 | Not checked | |
+| 1. Tier 1 Instruction and UDL | Use the idea | 2 | 12 | Not checked | |
+| 1. Tier 1 Instruction and UDL | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Instructional Hierarchy | Recall It First | 1 | 8 | Not checked | |
+| 2. Instructional Hierarchy | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Instructional Hierarchy | Definition Detective | 1 | 8 | Not checked | |
+| 2. Instructional Hierarchy | Which stage is the student at with this skill? | 1 | 24 | Not checked | |
+| 2. Instructional Hierarchy | Use the idea | 2 | 12 | Not checked | |
+| 2. Instructional Hierarchy | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Learning Styles and Multiple Intelligences | Recall It First | 1 | 8 | Not checked | |
+| 3. Learning Styles and Multiple Intelligences | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Learning Styles and Multiple Intelligences | Definition Detective | 1 | 8 | Not checked | |
+| 3. Learning Styles and Multiple Intelligences | Supported by the evidence, or not? | 1 | 24 | Not checked | |
+| 3. Learning Styles and Multiple Intelligences | Use the idea | 2 | 12 | Not checked | |
+| 3. Learning Styles and Multiple Intelligences | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Contextual Differences | Recall It First | 1 | 8 | Not checked | |
+| 4. Contextual Differences | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Contextual Differences | Definition Detective | 1 | 8 | Not checked | |
+| 4. Contextual Differences | Where does this information come from? | 1 | 24 | Not checked | |
+| 4. Contextual Differences | Use the idea | 2 | 12 | Not checked | |
+| 4. Contextual Differences | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Exceptional Learners | Recall It First | 1 | 8 | Not checked | |
+| 5. Exceptional Learners | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Exceptional Learners | Definition Detective | 1 | 8 | Not checked | |
+| 5. Exceptional Learners | Which kind of support is it? | 1 | 24 | Not checked | |
+| 5. Exceptional Learners | Use the idea | 2 | 12 | Not checked | |
+| 5. Exceptional Learners | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
+
+### Chapter 25: The Research-to-Practice Gap
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. The Research-to-Practice Gap | Recall It First | 1 | 8 | Not checked | |
+| 1. The Research-to-Practice Gap | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. The Research-to-Practice Gap | Definition Detective | 1 | 8 | Not checked | |
+| 1. The Research-to-Practice Gap | Which cause of the gap is this? | 1 | 24 | Not checked | |
+| 1. The Research-to-Practice Gap | Use the idea | 2 | 12 | Not checked | |
+| 1. The Research-to-Practice Gap | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Conceptual Change | Recall It First | 1 | 8 | Not checked | |
+| 2. Conceptual Change | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Conceptual Change | Definition Detective | 1 | 8 | Not checked | |
+| 2. Conceptual Change | Which condition does this move work on? | 1 | 24 | Not checked | |
+| 2. Conceptual Change | Use the idea | 2 | 12 | Not checked | |
+| 2. Conceptual Change | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Settled vs. Contested Evidence | Recall It First | 1 | 8 | Not checked | |
+| 3. Settled vs. Contested Evidence | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Settled vs. Contested Evidence | Definition Detective | 1 | 8 | Not checked | |
+| 3. Settled vs. Contested Evidence | How sure should a teacher be? | 1 | 24 | Not checked | |
+| 3. Settled vs. Contested Evidence | Use the idea | 2 | 12 | Not checked | |
+| 3. Settled vs. Contested Evidence | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Three Failure Modes | Recall It First | 1 | 8 | Not checked | |
+| 4. Three Failure Modes | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Three Failure Modes | Definition Detective | 1 | 8 | Not checked | |
+| 4. Three Failure Modes | Which failure mode, if any? | 1 | 24 | Not checked | |
+| 4. Three Failure Modes | Use the idea | 2 | 12 | Not checked | |
+| 4. Three Failure Modes | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. What Keeps Teachers in the Evidence | Recall It First | 1 | 8 | Not checked | |
+| 5. What Keeps Teachers in the Evidence | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. What Keeps Teachers in the Evidence | Definition Detective | 1 | 8 | Not checked | |
+| 5. What Keeps Teachers in the Evidence | Which anchor does this build? | 1 | 24 | Not checked | |
+| 5. What Keeps Teachers in the Evidence | Use the idea | 2 | 12 | Not checked | |
+| 5. What Keeps Teachers in the Evidence | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. Career Paths and the Broker Role | Recall It First | 1 | 8 | Not checked | |
+| 6. Career Paths and the Broker Role | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. Career Paths and the Broker Role | Definition Detective | 1 | 8 | Not checked | |
+| 6. Career Paths and the Broker Role | Which role is this? | 1 | 24 | Not checked | |
+| 6. Career Paths and the Broker Role | Use the idea | 2 | 12 | Not checked | |
+| 6. Career Paths and the Broker Role | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
+
+## Flag log
+
+| Date | Chapter | Activity | Item (first words or ID) | Problem | Fix (PR) | Status |
+|---|---|---|---|---|---|---|
+| | | | | | | |
