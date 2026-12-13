@@ -1,17 +1,31 @@
 # Practice Verification Tracker (The Science of Learning)
 
-Started December 12, 2026. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
+Started December 12, 2026. Chapters 3–6 and 17–26 added December 13, when their concept practice went live for TA review. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
 
-**Built is not verified.** Every Learning bank so far was written and checked by Claude. That catches a lot, but the [bank-size standard](https://github.com/bpacini-alt/practice-engines/blob/main/docs/BANK-SIZE-STANDARD.md) asks for an independent pass, and only a person counts: Benjamin, Mayleigh, or a TA. AI review can't check off a row here.
+**Built is not verified.** Every Learning bank so far was written and checked by an AI (Claude, or ChatGPT/Codex for Chapters 17–20). That catches a lot, but the [bank-size standard](https://github.com/bpacini-alt/practice-engines/blob/main/docs/BANK-SIZE-STANDARD.md) asks for an independent pass, and only a person counts: Benjamin, Mayleigh, or a TA. AI review can't check off a row here.
 
 ## Where things stand
 
 | Chapter | Built | Author check | Independent check | Open flags | Signed off |
 |---|---|---|---|---:|---|
-| 1. The Purpose of Education | Dec 1–12, 2026 (practice-engines #149, #171, #176, #178, #189) | Claude, Dec 1 and Dec 10–11 | Not started | 0 | — |
+| 1. The Purpose of Education | Dec 1–13, 2026 (practice-engines #149, #171, #176, #178, #189, #205; Learning #280) | Claude, Dec 1 and Dec 10–11. Recall and think-first pools filled out by ChatGPT (Codex), Dec 13 | Not started | 0 | — |
 | 2. Cognitive Biases | Dec 1–12, 2026 (practice-engines #149, #189) | Claude key review, Dec 12 (5 fixes). The Dec 12 retrieval and aphorism items were written by Claude and not yet reviewed by anyone else | Not started | 0 | — |
+| 3. An Introduction to Empiricism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #201) | Claude, Dec 13 | Not started | 0 | — |
+| 4. Evidence-Based Practice | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #202) | Claude, Dec 13 | Not started | 0 | — |
+| 5. Statistical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #203) | Claude, Dec 13 | Not started | 0 | — |
+| 6. Practical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #204) | Claude, Dec 13 | Not started | 0 | — |
+| 17. Anthropology & Culture | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
+| 18. Belonging, Social Structure & Tribalism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
+| 19. Extrinsic Motivation & Behaviorism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #195) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
+| 20. Intrinsic Motivation | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #195) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
+| 21. How the Brain Learns, Part I | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #198) | Claude, Dec 13 | Not started | 0 | — |
+| 22. How the Brain Learns, Part II | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #199) | Claude, Dec 13 | Not started | 0 | — |
+| 23. Intelligence and IQ | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #196) | Claude, Dec 13 | Not started | 0 | — |
 | 24. Learner Differences | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
 | 25. The Research-to-Practice Gap | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
+| 26. The Grand Adventure, Reprise | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #197) | Claude, Dec 13 | Not started | 0 | — |
+
+Chapters 3–6, 17–23, and 26 have concept practice only for now. Their readiness checks and final reasoning tasks are built but not on the page yet, so they have no readiness row.
 
 A chapter is **signed off** when every row in its table below is checked and its flags are fixed or closed. Then put the reviewer and date in "Signed off," and update the chapter's Precise Practice cell in the master tracker.
 
@@ -46,23 +60,23 @@ Flag an item if:
 | 1. Antifragility | Choose the next step | 2 | 16 | Not checked | |
 | 1. Antifragility | Weigh the evidence and decide | 3 | 16 | Not checked | |
 | 1. Antifragility | Tell What Changed After a Challenge | 3 | 5 | Not checked | |
-| 1. Antifragility | Recall It First | 1 | 3 | Not checked | |
-| 1. Antifragility | Think First, Then Choose | 1 | 2 | Not checked | |
+| 1. Antifragility | Recall It First | 1 | 8 | Not checked | |
+| 1. Antifragility | Think First, Then Choose | 1 | 8 | Not checked | |
 | 2. Bloom's Taxonomy | Definition Detective | 1 | 8 | Not checked | |
 | 2. Bloom's Taxonomy | Sort the defining features | 1 | 24 | Not checked | |
 | 2. Bloom's Taxonomy | Choose the next step | 2 | 16 | Not checked | |
 | 2. Bloom's Taxonomy | Weigh the evidence and decide | 3 | 16 | Not checked | |
 | 2. Bloom's Taxonomy | Match the Assessment to the Thinking | 3 | 5 | Not checked | |
-| 2. Bloom's Taxonomy | Recall It First | 1 | 3 | Not checked | |
-| 2. Bloom's Taxonomy | Think First, Then Choose | 1 | 2 | Not checked | |
+| 2. Bloom's Taxonomy | Recall It First | 1 | 8 | Not checked | |
+| 2. Bloom's Taxonomy | Think First, Then Choose | 1 | 8 | Not checked | |
 | 3. Mastery Learning | Definition Detective | 1 | 8 | Not checked | |
 | 3. Mastery Learning | Sort the defining features | 1 | 24 | Not checked | |
 | 3. Mastery Learning | Which learning domain is the target? | 1 | 24 | Not checked | |
 | 3. Mastery Learning | Choose the next step | 2 | 16 | Not checked | |
 | 3. Mastery Learning | Weigh the evidence and decide | 3 | 16 | Not checked | |
 | 3. Mastery Learning | Evaluate the Evidence for Advancement | 3 | 4 | Not checked | |
-| 3. Mastery Learning | Recall It First | 1 | 3 | Not checked | |
-| 3. Mastery Learning | Think First, Then Choose | 1 | 2 | Not checked | |
+| 3. Mastery Learning | Recall It First | 1 | 8 | Not checked | |
+| 3. Mastery Learning | Think First, Then Choose | 1 | 8 | Not checked | |
 | 3. Mastery Learning | What Controls Advancement? | 2 | 8 | Not checked | |
 | 3. Mastery Learning | Grade the Teaching Plans | 3 | 3 | Not checked | |
 | 4. High Expectations | Definition Detective | 1 | 8 | Not checked | |
@@ -70,22 +84,22 @@ Flag an item if:
 | 4. High Expectations | Choose the next step | 2 | 16 | Not checked | |
 | 4. High Expectations | Weigh the evidence and decide | 3 | 16 | Not checked | |
 | 4. High Expectations | Judge What Changed for Students | 3 | 4 | Not checked | |
-| 4. High Expectations | Recall It First | 1 | 3 | Not checked | |
-| 4. High Expectations | Think First, Then Choose | 1 | 2 | Not checked | |
+| 4. High Expectations | Recall It First | 1 | 8 | Not checked | |
+| 4. High Expectations | Think First, Then Choose | 1 | 8 | Not checked | |
 | 5. Domain-Specific Knowledge | Definition Detective | 1 | 8 | Not checked | |
 | 5. Domain-Specific Knowledge | Sort the defining features | 1 | 24 | Not checked | |
 | 5. Domain-Specific Knowledge | Choose the next step | 2 | 16 | Not checked | |
 | 5. Domain-Specific Knowledge | Weigh the evidence and decide | 3 | 16 | Not checked | |
 | 5. Domain-Specific Knowledge | Judge When Knowledge Supports Thinking | 3 | 4 | Not checked | |
-| 5. Domain-Specific Knowledge | Recall It First | 1 | 2 | Not checked | |
-| 5. Domain-Specific Knowledge | Think First, Then Choose | 1 | 2 | Not checked | |
+| 5. Domain-Specific Knowledge | Recall It First | 1 | 8 | Not checked | |
+| 5. Domain-Specific Knowledge | Think First, Then Choose | 1 | 8 | Not checked | |
 | 6. Teleology and Rigor | Definition Detective | 1 | 8 | Not checked | |
 | 6. Teleology and Rigor | What demonstrates rigor? | 1 | 24 | Not checked | |
 | 6. Teleology and Rigor | Choose the next step | 2 | 16 | Not checked | |
 | 6. Teleology and Rigor | Weigh the evidence and decide | 3 | 16 | Not checked | |
 | 6. Teleology and Rigor | Judge Rigor Against the Goal | 3 | 4 | Not checked | |
-| 6. Teleology and Rigor | Recall It First | 1 | 2 | Not checked | |
-| 6. Teleology and Rigor | Think First, Then Choose | 1 | 2 | Not checked | |
+| 6. Teleology and Rigor | Recall It First | 1 | 8 | Not checked | |
+| 6. Teleology and Rigor | Think First, Then Choose | 1 | 8 | Not checked | |
 | 6. Teleology and Rigor | Grade the Teaching Plans | 3 | 3 | Not checked | |
 | Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
 | Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
@@ -126,6 +140,416 @@ Flag an item if:
 | Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
 | Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
 | Readiness check | Chapter readiness questions | — | 32 | Not checked | |
+
+### Chapter 3: An Introduction to Empiricism
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. How Do We Know What We Know? | Recall It First | 1 | 8 | Not checked | |
+| 1. How Do We Know What We Know? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. How Do We Know What We Know? | Definition Detective | 1 | 8 | Not checked | |
+| 1. How Do We Know What We Know? | Where does this evidence rank? | 1 | 24 | Not checked | |
+| 1. How Do We Know What We Know? | Use the idea | 2 | 12 | Not checked | |
+| 1. How Do We Know What We Know? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. No Single Approach Captures Everything | Recall It First | 1 | 8 | Not checked | |
+| 2. No Single Approach Captures Everything | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. No Single Approach Captures Everything | Definition Detective | 1 | 8 | Not checked | |
+| 2. No Single Approach Captures Everything | Measurement side or meaning side? | 1 | 24 | Not checked | |
+| 2. No Single Approach Captures Everything | Use the idea | 2 | 12 | Not checked | |
+| 2. No Single Approach Captures Everything | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Recall It First | 1 | 8 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Definition Detective | 1 | 8 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Positive or normative? | 1 | 24 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Use the idea | 2 | 12 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Recall It First | 1 | 8 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Definition Detective | 1 | 8 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | What is the main threat to this claim? | 1 | 24 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Use the idea | 2 | 12 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 4: Evidence-Based Practice
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Evidence Informs Judgment; It Does Not Replace It | Recall It First | 1 | 8 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Definition Detective | 1 | 8 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Which leg of the stool is this? | 1 | 24 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Use the idea | 2 | 12 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Recall It First | 1 | 8 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Definition Detective | 1 | 8 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Where does it fall in Hattie’s chart? | 1 | 24 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Use the idea | 2 | 12 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Recall It First | 1 | 8 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Definition Detective | 1 | 8 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Which source of efficacy is this? | 1 | 24 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Use the idea | 2 | 12 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Recall It First | 1 | 8 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Definition Detective | 1 | 8 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Myth, sound finding, or kernel of truth stretched? | 1 | 24 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Use the idea | 2 | 12 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Reading Is Not Natural | Recall It First | 1 | 8 | Not checked | |
+| 5. Reading Is Not Natural | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Reading Is Not Natural | Definition Detective | 1 | 8 | Not checked | |
+| 5. Reading Is Not Natural | Which reading skill is this? | 1 | 24 | Not checked | |
+| 5. Reading Is Not Natural | Use the idea | 2 | 12 | Not checked | |
+| 5. Reading Is Not Natural | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Recall It First | 1 | 8 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Definition Detective | 1 | 8 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Positive question or normative decision? | 1 | 24 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Use the idea | 2 | 12 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 5: Statistical Significance
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Preparing for Trial | Recall It First | 1 | 8 | Not checked | |
+| 1. Preparing for Trial | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Preparing for Trial | Definition Detective | 1 | 8 | Not checked | |
+| 1. Preparing for Trial | Null or alternative? | 1 | 24 | Not checked | |
+| 1. Preparing for Trial | Use the idea | 2 | 12 | Not checked | |
+| 1. Preparing for Trial | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. How Spread Out Are the Scores? | Recall It First | 1 | 8 | Not checked | |
+| 2. How Spread Out Are the Scores? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. How Spread Out Are the Scores? | Definition Detective | 1 | 8 | Not checked | |
+| 2. How Spread Out Are the Scores? | How unusual is this score? | 1 | 24 | Not checked | |
+| 2. How Spread Out Are the Scores? | Use the idea | 2 | 12 | Not checked | |
+| 2. How Spread Out Are the Scores? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Recall It First | 1 | 8 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Definition Detective | 1 | 8 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | What is the verdict? (α = .05) | 1 | 24 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Use the idea | 2 | 12 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. When the Verdict Is Wrong | Recall It First | 1 | 8 | Not checked | |
+| 4. When the Verdict Is Wrong | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. When the Verdict Is Wrong | Definition Detective | 1 | 8 | Not checked | |
+| 4. When the Verdict Is Wrong | Type I, Type II, or a correct verdict? | 1 | 24 | Not checked | |
+| 4. When the Verdict Is Wrong | Use the idea | 2 | 12 | Not checked | |
+| 4. When the Verdict Is Wrong | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. The Replication Crisis | Recall It First | 1 | 8 | Not checked | |
+| 5. The Replication Crisis | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. The Replication Crisis | Definition Detective | 1 | 8 | Not checked | |
+| 5. The Replication Crisis | What is the problem? | 1 | 24 | Not checked | |
+| 5. The Replication Crisis | Use the idea | 2 | 12 | Not checked | |
+| 5. The Replication Crisis | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 6: Practical Significance
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. How Guilty? | Recall It First | 1 | 8 | Not checked | |
+| 1. How Guilty? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. How Guilty? | Definition Detective | 1 | 8 | Not checked | |
+| 1. How Guilty? | Real? Worth it? | 1 | 24 | Not checked | |
+| 1. How Guilty? | Use the idea | 2 | 12 | Not checked | |
+| 1. How Guilty? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Cohen’s d | Recall It First | 1 | 8 | Not checked | |
+| 2. Cohen’s d | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Cohen’s d | Definition Detective | 1 | 8 | Not checked | |
+| 2. Cohen’s d | What size is this effect? | 1 | 24 | Not checked | |
+| 2. Cohen’s d | Use the idea | 2 | 12 | Not checked | |
+| 2. Cohen’s d | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Pearson’s r | Recall It First | 1 | 8 | Not checked | |
+| 3. Pearson’s r | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Pearson’s r | Definition Detective | 1 | 8 | Not checked | |
+| 3. Pearson’s r | How strong is this relationship? | 1 | 24 | Not checked | |
+| 3. Pearson’s r | Use the idea | 2 | 12 | Not checked | |
+| 3. Pearson’s r | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Recall It First | 1 | 8 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Definition Detective | 1 | 8 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Which critique applies? | 1 | 24 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Use the idea | 2 | 12 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Recall It First | 1 | 8 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Definition Detective | 1 | 8 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Too easy, too hard, or well calibrated? | 1 | 24 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Use the idea | 2 | 12 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 17: Anthropology & Culture
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Culture | Recall It First | 1 | 8 | Not checked | |
+| 1. Culture | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Culture | Definition Detective | 1 | 8 | Not checked | |
+| 1. Culture | Shared custom, personal outlook, or claim to check? | 1 | 24 | Not checked | |
+| 1. Culture | Use the idea | 2 | 12 | Not checked | |
+| 1. Culture | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Conformity | Recall It First | 1 | 8 | Not checked | |
+| 2. Conformity | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Conformity | Definition Detective | 1 | 8 | Not checked | |
+| 2. Conformity | What does this evidence show? | 1 | 24 | Not checked | |
+| 2. Conformity | Use the idea | 2 | 12 | Not checked | |
+| 2. Conformity | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Expressive Individualism | Recall It First | 1 | 8 | Not checked | |
+| 3. Expressive Individualism | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Expressive Individualism | Definition Detective | 1 | 8 | Not checked | |
+| 3. Expressive Individualism | What grounds the choice? | 1 | 24 | Not checked | |
+| 3. Expressive Individualism | Use the idea | 2 | 12 | Not checked | |
+| 3. Expressive Individualism | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Stoicism | Recall It First | 1 | 8 | Not checked | |
+| 4. Stoicism | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Stoicism | Definition Detective | 1 | 8 | Not checked | |
+| 4. Stoicism | What can the learner do about this? | 1 | 24 | Not checked | |
+| 4. Stoicism | Use the idea | 2 | 12 | Not checked | |
+| 4. Stoicism | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Culture Wars | Recall It First | 1 | 8 | Not checked | |
+| 5. Culture Wars | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Culture Wars | Definition Detective | 1 | 8 | Not checked | |
+| 5. Culture Wars | What kind of question is it? | 1 | 24 | Not checked | |
+| 5. Culture Wars | Use the idea | 2 | 12 | Not checked | |
+| 5. Culture Wars | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. Student Cultures | Recall It First | 1 | 8 | Not checked | |
+| 6. Student Cultures | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. Student Cultures | Definition Detective | 1 | 8 | Not checked | |
+| 6. Student Cultures | What did the teacher do with the context? | 1 | 24 | Not checked | |
+| 6. Student Cultures | Use the idea | 2 | 12 | Not checked | |
+| 6. Student Cultures | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+
+### Chapter 18: Belonging, Social Structure & Tribalism
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Belonging | Recall It First | 1 | 8 | Not checked | |
+| 1. Belonging | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Belonging | Definition Detective | 1 | 8 | Not checked | |
+| 1. Belonging | What does the record support? | 1 | 24 | Not checked | |
+| 1. Belonging | Use the idea | 2 | 12 | Not checked | |
+| 1. Belonging | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Norms and Anomie | Recall It First | 1 | 8 | Not checked | |
+| 2. Norms and Anomie | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Norms and Anomie | Definition Detective | 1 | 8 | Not checked | |
+| 2. Norms and Anomie | What kind of group expectation is operating? | 1 | 24 | Not checked | |
+| 2. Norms and Anomie | Use the idea | 2 | 12 | Not checked | |
+| 2. Norms and Anomie | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Tribalism | Recall It First | 1 | 8 | Not checked | |
+| 3. Tribalism | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Tribalism | Definition Detective | 1 | 8 | Not checked | |
+| 3. Tribalism | What pattern is most directly shown? | 1 | 24 | Not checked | |
+| 3. Tribalism | Use the idea | 2 | 12 | Not checked | |
+| 3. Tribalism | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. The Contact Hypothesis | Recall It First | 1 | 8 | Not checked | |
+| 4. The Contact Hypothesis | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. The Contact Hypothesis | Definition Detective | 1 | 8 | Not checked | |
+| 4. The Contact Hypothesis | Which supportive condition does the detail establish? | 1 | 24 | Not checked | |
+| 4. The Contact Hypothesis | Use the idea | 2 | 12 | Not checked | |
+| 4. The Contact Hypothesis | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. The Contact Hypothesis | Grade the contact plans | 3 | 3 | Not checked | |
+| 5. Building Belonging | Recall It First | 1 | 8 | Not checked | |
+| 5. Building Belonging | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Building Belonging | Definition Detective | 1 | 8 | Not checked | |
+| 5. Building Belonging | What is the design supplying? | 1 | 24 | Not checked | |
+| 5. Building Belonging | Use the idea | 2 | 12 | Not checked | |
+| 5. Building Belonging | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+
+### Chapter 19: Extrinsic Motivation & Behaviorism
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Behaviorism | Recall It First | 1 | 8 | Not checked | |
+| 1. Behaviorism | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Behaviorism | Definition Detective | 1 | 8 | Not checked | |
+| 1. Behaviorism | What can the teacher actually establish? | 1 | 24 | Not checked | |
+| 1. Behaviorism | Apply the distinction | 2 | 12 | Not checked | |
+| 1. Behaviorism | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 2. Classical Conditioning | Recall It First | 1 | 8 | Not checked | |
+| 2. Classical Conditioning | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Classical Conditioning | Definition Detective | 1 | 8 | Not checked | |
+| 2. Classical Conditioning | Cue pairing, consequences, or neither? | 1 | 24 | Not checked | |
+| 2. Classical Conditioning | Apply the distinction | 2 | 12 | Not checked | |
+| 2. Classical Conditioning | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 3. Operant Conditioning | Learn the distinction | 1 | 16 | Not checked | |
+| 3. Operant Conditioning | Recall It First | 1 | 8 | Not checked | |
+| 3. Operant Conditioning | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Operant Conditioning | Definition Detective | 1 | 8 | Not checked | |
+| 3. Operant Conditioning | What happened to the behavior? | 1 | 24 | Not checked | |
+| 3. Operant Conditioning | Reveal examples and eliminate rules | 2 | 8 | Not checked | |
+| 3. Operant Conditioning | Apply the distinction | 2 | 12 | Not checked | |
+| 3. Operant Conditioning | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 4. The Case for Behaviorism | Recall It First | 1 | 8 | Not checked | |
+| 4. The Case for Behaviorism | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. The Case for Behaviorism | Definition Detective | 1 | 8 | Not checked | |
+| 4. The Case for Behaviorism | How is the teacher using rewards? | 1 | 24 | Not checked | |
+| 4. The Case for Behaviorism | Apply the distinction | 2 | 12 | Not checked | |
+| 4. The Case for Behaviorism | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 5. Behavior Management | Recall It First | 1 | 8 | Not checked | |
+| 5. Behavior Management | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Behavior Management | Definition Detective | 1 | 8 | Not checked | |
+| 5. Behavior Management | What job is the teacher’s move doing? | 1 | 24 | Not checked | |
+| 5. Behavior Management | Apply the distinction | 2 | 12 | Not checked | |
+| 5. Behavior Management | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 5. Behavior Management | Grade the teaching plans | 3 | 3 | Not checked | |
+| 6. Behavioral & Neurodevelopmental Considerations | Recall It First | 1 | 8 | Not checked | |
+| 6. Behavioral & Neurodevelopmental Considerations | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. Behavioral & Neurodevelopmental Considerations | Definition Detective | 1 | 8 | Not checked | |
+| 6. Behavioral & Neurodevelopmental Considerations | Which part of the support process fits? | 1 | 24 | Not checked | |
+| 6. Behavioral & Neurodevelopmental Considerations | Apply the distinction | 2 | 12 | Not checked | |
+| 6. Behavioral & Neurodevelopmental Considerations | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+
+### Chapter 20: Intrinsic Motivation
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Intrinsic Motivation | Recall It First | 1 | 8 | Not checked | |
+| 1. Intrinsic Motivation | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Intrinsic Motivation | Definition Detective | 1 | 8 | Not checked | |
+| 1. Intrinsic Motivation | What reason does the learner give? | 1 | 24 | Not checked | |
+| 1. Intrinsic Motivation | Apply the distinction | 2 | 12 | Not checked | |
+| 1. Intrinsic Motivation | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 2. Drive Reduction Theory | Recall It First | 1 | 8 | Not checked | |
+| 2. Drive Reduction Theory | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Drive Reduction Theory | Definition Detective | 1 | 8 | Not checked | |
+| 2. Drive Reduction Theory | What best explains this action? | 1 | 24 | Not checked | |
+| 2. Drive Reduction Theory | Apply the distinction | 2 | 12 | Not checked | |
+| 2. Drive Reduction Theory | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 3. Maslow’s Hierarchy of Needs | Recall It First | 1 | 8 | Not checked | |
+| 3. Maslow’s Hierarchy of Needs | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Maslow’s Hierarchy of Needs | Definition Detective | 1 | 8 | Not checked | |
+| 3. Maslow’s Hierarchy of Needs | Which need or aim is most directly at issue? | 1 | 24 | Not checked | |
+| 3. Maslow’s Hierarchy of Needs | Apply the distinction | 2 | 12 | Not checked | |
+| 3. Maslow’s Hierarchy of Needs | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 4. Self-Determination Theory | Recall It First | 1 | 8 | Not checked | |
+| 4. Self-Determination Theory | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Self-Determination Theory | Definition Detective | 1 | 8 | Not checked | |
+| 4. Self-Determination Theory | Which lever is the teacher using most directly? | 1 | 24 | Not checked | |
+| 4. Self-Determination Theory | Apply the distinction | 2 | 12 | Not checked | |
+| 4. Self-Determination Theory | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 5. Supporting Student Motivation | Recall It First | 1 | 8 | Not checked | |
+| 5. Supporting Student Motivation | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Supporting Student Motivation | Definition Detective | 1 | 8 | Not checked | |
+| 5. Supporting Student Motivation | What is the teacher changing first? | 1 | 24 | Not checked | |
+| 5. Supporting Student Motivation | Apply the distinction | 2 | 12 | Not checked | |
+| 5. Supporting Student Motivation | Weigh the evidence and decide | 3 | 16 | Not checked | |
+| 5. Supporting Student Motivation | Grade the teaching plans | 3 | 3 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+
+### Chapter 21: How the Brain Learns, Part I
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Executive Function | Recall It First | 1 | 8 | Not checked | |
+| 1. Executive Function | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Executive Function | Definition Detective | 1 | 8 | Not checked | |
+| 1. Executive Function | Which core skill is struggling most? | 1 | 24 | Not checked | |
+| 1. Executive Function | Use the idea | 2 | 12 | Not checked | |
+| 1. Executive Function | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Perception and Attention | Recall It First | 1 | 8 | Not checked | |
+| 2. Perception and Attention | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Perception and Attention | Definition Detective | 1 | 8 | Not checked | |
+| 2. Perception and Attention | What is happening to attention? | 1 | 24 | Not checked | |
+| 2. Perception and Attention | Use the idea | 2 | 12 | Not checked | |
+| 2. Perception and Attention | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Working Memory and Cognitive Load | Recall It First | 1 | 8 | Not checked | |
+| 3. Working Memory and Cognitive Load | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Working Memory and Cognitive Load | Definition Detective | 1 | 8 | Not checked | |
+| 3. Working Memory and Cognitive Load | Manage It, Cut It, or Drop the Extra? | 1 | 24 | Not checked | |
+| 3. Working Memory and Cognitive Load | Use the idea | 2 | 12 | Not checked | |
+| 3. Working Memory and Cognitive Load | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Encoding | Recall It First | 1 | 8 | Not checked | |
+| 4. Encoding | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Encoding | Definition Detective | 1 | 8 | Not checked | |
+| 4. Encoding | What will students mostly be thinking about? | 1 | 24 | Not checked | |
+| 4. Encoding | Use the idea | 2 | 12 | Not checked | |
+| 4. Encoding | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+
+### Chapter 22: How the Brain Learns, Part II
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. What Students Know Changes What They Can Think About | Recall It First | 1 | 8 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Definition Detective | 1 | 8 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Which meaning of “chunking” is this? | 1 | 24 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Use the idea | 2 | 12 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Harder Now, Stronger Later | Recall It First | 1 | 8 | Not checked | |
+| 2. Harder Now, Stronger Later | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Harder Now, Stronger Later | Definition Detective | 1 | 8 | Not checked | |
+| 2. Harder Now, Stronger Later | Which strategy is this? | 1 | 24 | Not checked | |
+| 2. Harder Now, Stronger Later | Use the idea | 2 | 12 | Not checked | |
+| 2. Harder Now, Stronger Later | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. The Rider Teaches the Elephant | Recall It First | 1 | 8 | Not checked | |
+| 3. The Rider Teaches the Elephant | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. The Rider Teaches the Elephant | Definition Detective | 1 | 8 | Not checked | |
+| 3. The Rider Teaches the Elephant | Monitoring, control, or neither? | 1 | 24 | Not checked | |
+| 3. The Rider Teaches the Elephant | Use the idea | 2 | 12 | Not checked | |
+| 3. The Rider Teaches the Elephant | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Look for the Missing Skill First | Recall It First | 1 | 8 | Not checked | |
+| 4. Look for the Missing Skill First | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Look for the Missing Skill First | Definition Detective | 1 | 8 | Not checked | |
+| 4. Look for the Missing Skill First | Inside or outside the teacher’s role? | 1 | 24 | Not checked | |
+| 4. Look for the Missing Skill First | Use the idea | 2 | 12 | Not checked | |
+| 4. Look for the Missing Skill First | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Recall It First | 1 | 8 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Definition Detective | 1 | 8 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Where does the evidence stand? | 1 | 24 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Use the idea | 2 | 12 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+
+### Chapter 23: Intelligence and IQ
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. General Intelligence (g) | Recall It First | 1 | 8 | Not checked | |
+| 1. General Intelligence (g) | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. General Intelligence (g) | Definition Detective | 1 | 8 | Not checked | |
+| 1. General Intelligence (g) | What does the task mostly draw on? | 1 | 24 | Not checked | |
+| 1. General Intelligence (g) | Use the idea | 2 | 12 | Not checked | |
+| 1. General Intelligence (g) | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Recall It First | 1 | 8 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Definition Detective | 1 | 8 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Does the claim fit the evidence? | 1 | 24 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Use the idea | 2 | 12 | Not checked | |
+| 2. What IQ Predicts and What It Doesn’t Decide | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Heritability and the Flynn Effect | Recall It First | 1 | 8 | Not checked | |
+| 3. Heritability and the Flynn Effect | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Heritability and the Flynn Effect | Definition Detective | 1 | 8 | Not checked | |
+| 3. Heritability and the Flynn Effect | What does the evidence on genes and scores support? | 1 | 24 | Not checked | |
+| 3. Heritability and the Flynn Effect | Use the idea | 2 | 12 | Not checked | |
+| 3. Heritability and the Flynn Effect | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. What Raises IQ | Recall It First | 1 | 8 | Not checked | |
+| 4. What Raises IQ | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. What Raises IQ | Definition Detective | 1 | 8 | Not checked | |
+| 4. What Raises IQ | Which lever does the action work on? | 1 | 24 | Not checked | |
+| 4. What Raises IQ | Use the idea | 2 | 12 | Not checked | |
+| 4. What Raises IQ | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Intelligence and Schools | Recall It First | 1 | 8 | Not checked | |
+| 5. Intelligence and Schools | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Intelligence and Schools | Definition Detective | 1 | 8 | Not checked | |
+| 5. Intelligence and Schools | How is the teacher reading the student? | 1 | 24 | Not checked | |
+| 5. Intelligence and Schools | Use the idea | 2 | 12 | Not checked | |
+| 5. Intelligence and Schools | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
 
 ### Chapter 24: Learner Differences
 
@@ -208,6 +632,37 @@ Flag an item if:
 | Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
 | Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
 | Readiness check | Chapter readiness questions | — | 24 | Not checked | |
+
+### Chapter 26: The Grand Adventure, Reprise
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Teacher Value-Added | Recall It First | 1 | 8 | Not checked | |
+| 1. Teacher Value-Added | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Teacher Value-Added | Definition Detective | 1 | 8 | Not checked | |
+| 1. Teacher Value-Added | How does the claim use the teacher research? | 1 | 24 | Not checked | |
+| 1. Teacher Value-Added | Use the idea | 2 | 12 | Not checked | |
+| 1. Teacher Value-Added | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Habituation and Bildung | Recall It First | 1 | 8 | Not checked | |
+| 2. Habituation and Bildung | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Habituation and Bildung | Definition Detective | 1 | 8 | Not checked | |
+| 2. Habituation and Bildung | Formed by the work, or not? | 1 | 24 | Not checked | |
+| 2. Habituation and Bildung | Use the idea | 2 | 12 | Not checked | |
+| 2. Habituation and Bildung | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Recall It First | 1 | 8 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Definition Detective | 1 | 8 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Instruction, Formation, or a Hidden Lesson? | 1 | 24 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Use the idea | 2 | 12 | Not checked | |
+| 3. Hidden Curriculum and Moral Formation | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Vocation and the Return | Recall It First | 1 | 8 | Not checked | |
+| 4. Vocation and the Return | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Vocation and the Return | Definition Detective | 1 | 8 | Not checked | |
+| 4. Vocation and the Return | Job, career, or vocation? | 1 | 24 | Not checked | |
+| 4. Vocation and the Return | Use the idea | 2 | 12 | Not checked | |
+| 4. Vocation and the Return | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
 
 ## Flag log
 
