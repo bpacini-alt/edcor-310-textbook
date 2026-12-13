@@ -10,7 +10,8 @@ Started December 12, 2026; Chapters 21, 23, and 26 added December 13. This file 
 |---|---|---|---|---:|---|
 | 1. The Purpose of Education | Dec 1–12, 2026 (practice-engines #149, #171, #176, #178, #189) | Claude, Dec 1 and Dec 10–11 | Not started | 0 | — |
 | 2. Cognitive Biases | Dec 1–12, 2026 (practice-engines #149, #189) | Claude key review, Dec 12 (5 fixes). The Dec 12 retrieval and aphorism items were written by Claude and not yet reviewed by anyone else | Not started | 0 | — |
-| 21. How the Brain Learns, Part I | Dec 13, 2026 (practice-engines PR pending, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
+| 21. How the Brain Learns, Part I | Dec 13, 2026 (practice-engines #198, Learning #273) | Claude, Dec 13 | Not started | 0 | — |
+| 22. How the Brain Learns, Part II | Dec 13, 2026 (practice-engines #199, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
 | 23. Intelligence and IQ | Dec 13, 2026 (practice-engines #196, Learning #271) | Claude, Dec 13 | Not started | 0 | — |
 | 24. Learner Differences | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
 | 25. The Research-to-Practice Gap | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
@@ -158,6 +159,44 @@ Flag an item if:
 | 4. Encoding | What will students mostly be thinking about? | 1 | 24 | Not checked | |
 | 4. Encoding | Use the idea | 2 | 12 | Not checked | |
 | 4. Encoding | Weigh the case and decide | 3 | 16 | Not checked | |
+| Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
+
+### Chapter 22: How the Brain Learns, Part II
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. What Students Know Changes What They Can Think About | Recall It First | 1 | 8 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Definition Detective | 1 | 8 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Which meaning of “chunking” is this? | 1 | 24 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Use the idea | 2 | 12 | Not checked | |
+| 1. What Students Know Changes What They Can Think About | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Harder Now, Stronger Later | Recall It First | 1 | 8 | Not checked | |
+| 2. Harder Now, Stronger Later | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Harder Now, Stronger Later | Definition Detective | 1 | 8 | Not checked | |
+| 2. Harder Now, Stronger Later | Which strategy is this? | 1 | 24 | Not checked | |
+| 2. Harder Now, Stronger Later | Use the idea | 2 | 12 | Not checked | |
+| 2. Harder Now, Stronger Later | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. The Rider Teaches the Elephant | Recall It First | 1 | 8 | Not checked | |
+| 3. The Rider Teaches the Elephant | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. The Rider Teaches the Elephant | Definition Detective | 1 | 8 | Not checked | |
+| 3. The Rider Teaches the Elephant | Monitoring, control, or neither? | 1 | 24 | Not checked | |
+| 3. The Rider Teaches the Elephant | Use the idea | 2 | 12 | Not checked | |
+| 3. The Rider Teaches the Elephant | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Look for the Missing Skill First | Recall It First | 1 | 8 | Not checked | |
+| 4. Look for the Missing Skill First | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Look for the Missing Skill First | Definition Detective | 1 | 8 | Not checked | |
+| 4. Look for the Missing Skill First | Inside or outside the teacher’s role? | 1 | 24 | Not checked | |
+| 4. Look for the Missing Skill First | Use the idea | 2 | 12 | Not checked | |
+| 4. Look for the Missing Skill First | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Recall It First | 1 | 8 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Definition Detective | 1 | 8 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Where does the evidence stand? | 1 | 24 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Use the idea | 2 | 12 | Not checked | |
+| 5. Tier 1 Supports Help All Students | Weigh the case and decide | 3 | 16 | Not checked | |
 | Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
 | Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
 | Readiness check | Chapter readiness questions | — | 24 | Not checked | |
