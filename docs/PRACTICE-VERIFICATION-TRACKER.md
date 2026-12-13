@@ -10,6 +10,7 @@ Started December 12, 2026; Chapters 21, 23, and 26 added December 13. This file 
 |---|---|---|---|---:|---|
 | 1. The Purpose of Education | Dec 1–12, 2026 (practice-engines #149, #171, #176, #178, #189) | Claude, Dec 1 and Dec 10–11 | Not started | 0 | — |
 | 2. Cognitive Biases | Dec 1–12, 2026 (practice-engines #149, #189) | Claude key review, Dec 12 (5 fixes). The Dec 12 retrieval and aphorism items were written by Claude and not yet reviewed by anyone else | Not started | 0 | — |
+| 3. An Introduction to Empiricism | Dec 13, 2026 (practice-engines PR pending, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
 | 21. How the Brain Learns, Part I | Dec 13, 2026 (practice-engines #198, Learning #273) | Claude, Dec 13 | Not started | 0 | — |
 | 22. How the Brain Learns, Part II | Dec 13, 2026 (practice-engines #199, Learning #274) | Claude, Dec 13 | Not started | 0 | — |
 | 23. Intelligence and IQ | Dec 13, 2026 (practice-engines #196, Learning #271) | Claude, Dec 13 | Not started | 0 | — |
@@ -130,6 +131,36 @@ Flag an item if:
 | Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
 | Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
 | Readiness check | Chapter readiness questions | — | 32 | Not checked | |
+
+### Chapter 3: An Introduction to Empiricism
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. How Do We Know What We Know? | Recall It First | 1 | 8 | Not checked | |
+| 1. How Do We Know What We Know? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. How Do We Know What We Know? | Definition Detective | 1 | 8 | Not checked | |
+| 1. How Do We Know What We Know? | Where does this evidence rank? | 1 | 24 | Not checked | |
+| 1. How Do We Know What We Know? | Use the idea | 2 | 12 | Not checked | |
+| 1. How Do We Know What We Know? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. No Single Approach Captures Everything | Recall It First | 1 | 8 | Not checked | |
+| 2. No Single Approach Captures Everything | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. No Single Approach Captures Everything | Definition Detective | 1 | 8 | Not checked | |
+| 2. No Single Approach Captures Everything | Measurement side or meaning side? | 1 | 24 | Not checked | |
+| 2. No Single Approach Captures Everything | Use the idea | 2 | 12 | Not checked | |
+| 2. No Single Approach Captures Everything | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Recall It First | 1 | 8 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Definition Detective | 1 | 8 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Positive or normative? | 1 | 24 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Use the idea | 2 | 12 | Not checked | |
+| 3. What Evidence Cannot Tell Us | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Recall It First | 1 | 8 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Definition Detective | 1 | 8 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | What is the main threat to this claim? | 1 | 24 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Use the idea | 2 | 12 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Weigh the case and decide | 3 | 16 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
 
 ### Chapter 21: How the Brain Learns, Part I
 
