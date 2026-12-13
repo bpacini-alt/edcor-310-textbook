@@ -1,6 +1,6 @@
 # Practice Verification Tracker (The Science of Learning)
 
-Started December 12, 2026. Chapters 3–8 and 17–26 added December 13, when their concept practice went live for TA review. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
+Started December 12, 2026. Chapters 3–10 and 17–26 added December 13, when their concept practice went live for TA review. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
 
 **Built is not verified.** Every Learning bank so far was written and checked by an AI (Claude, or ChatGPT/Codex for Chapters 17–20). That catches a lot, but the [bank-size standard](https://github.com/bpacini-alt/practice-engines/blob/main/docs/BANK-SIZE-STANDARD.md) asks for an independent pass, and only a person counts: Benjamin, Mayleigh, or a TA. AI review can't check off a row here.
 
@@ -16,6 +16,8 @@ Started December 12, 2026. Chapters 3–8 and 17–26 added December 13, when th
 | 6. Practical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #204) | Claude, Dec 13 | Not started | 0 | — |
 | 7. Mental Health | Dec 13, 2026 (practice-engines #207, Learning #283) | Claude, Dec 13 | Not started | 0 | — |
 | 8. Positive Psychology | Dec 13, 2026 (practice-engines #207, Learning #283) | Claude, Dec 13 | Not started | 0 | — |
+| 9. Parenting | Dec 13, 2026 (practice-engines #208, Learning #284) | Claude, Dec 13 | Not started | 0 | — |
+| 10. Child Development | Dec 13, 2026 (practice-engines #208, Learning #284) | Claude, Dec 13 | Not started | 0 | — |
 | 17. Anthropology & Culture | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 18. Belonging, Social Structure & Tribalism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 19. Extrinsic Motivation & Behaviorism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #195) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
@@ -27,7 +29,7 @@ Started December 12, 2026. Chapters 3–8 and 17–26 added December 13, when th
 | 25. The Research-to-Practice Gap | Dec 12, 2026 (practice-engines #192, Learning #267) | Claude, Dec 12 | Not started | 0 | — |
 | 26. The Grand Adventure, Reprise | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #197) | Claude, Dec 13 | Not started | 0 | — |
 
-Chapters 3–8, 17–23, and 26 have concept practice only for now. Their readiness checks and final reasoning tasks are built but not on the page yet, so they have no readiness row.
+Chapters 3–10, 17–23, and 26 have concept practice only for now. Their readiness checks and final reasoning tasks are built but not on the page yet, so they have no readiness row.
 
 A chapter is **signed off** when every row in its table below is checked and its flags are fixed or closed. Then put the reviewer and date in "Signed off," and update the chapter's Precise Practice cell in the master tracker.
 
@@ -358,6 +360,82 @@ Flag an item if:
 | 5. Building Resilience | Which response is this? | 1 | 24 | Not checked | |
 | 5. Building Resilience | Use the idea | 2 | 12 | Not checked | |
 | 5. Building Resilience | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 9: Parenting
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Parenting Effects | Recall It First | 1 | 8 | Not checked | |
+| 1. Parenting Effects | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Parenting Effects | Definition Detective | 1 | 8 | Not checked | |
+| 1. Parenting Effects | What does this claim do with the genetics evidence? | 1 | 24 | Not checked | |
+| 1. Parenting Effects | Use the idea | 2 | 12 | Not checked | |
+| 1. Parenting Effects | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Prenatal Development | Recall It First | 1 | 8 | Not checked | |
+| 2. Prenatal Development | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Prenatal Development | Definition Detective | 1 | 8 | Not checked | |
+| 2. Prenatal Development | Which idea does this example show? | 1 | 24 | Not checked | |
+| 2. Prenatal Development | Use the idea | 2 | 12 | Not checked | |
+| 2. Prenatal Development | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Parenting Styles and Attachment | Recall It First | 1 | 8 | Not checked | |
+| 3. Parenting Styles and Attachment | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Parenting Styles and Attachment | Definition Detective | 1 | 8 | Not checked | |
+| 3. Parenting Styles and Attachment | Which parenting style is this? | 1 | 24 | Not checked | |
+| 3. Parenting Styles and Attachment | Use the idea | 2 | 12 | Not checked | |
+| 3. Parenting Styles and Attachment | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Childhood Adversity and Resilience | Recall It First | 1 | 8 | Not checked | |
+| 4. Childhood Adversity and Resilience | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Childhood Adversity and Resilience | Definition Detective | 1 | 8 | Not checked | |
+| 4. Childhood Adversity and Resilience | Which kind of experience is this? | 1 | 24 | Not checked | |
+| 4. Childhood Adversity and Resilience | Use the idea | 2 | 12 | Not checked | |
+| 4. Childhood Adversity and Resilience | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Academic Socialization | Recall It First | 1 | 8 | Not checked | |
+| 5. Academic Socialization | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Academic Socialization | Definition Detective | 1 | 8 | Not checked | |
+| 5. Academic Socialization | Which of Epstein’s six types is this? | 1 | 24 | Not checked | |
+| 5. Academic Socialization | Use the idea | 2 | 12 | Not checked | |
+| 5. Academic Socialization | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. Gene–Environment Interaction | Recall It First | 1 | 8 | Not checked | |
+| 6. Gene–Environment Interaction | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. Gene–Environment Interaction | Definition Detective | 1 | 8 | Not checked | |
+| 6. Gene–Environment Interaction | Which idea does this example show? | 1 | 24 | Not checked | |
+| 6. Gene–Environment Interaction | Use the idea | 2 | 12 | Not checked | |
+| 6. Gene–Environment Interaction | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 10: Child Development
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Developmental Frameworks | Recall It First | 1 | 8 | Not checked | |
+| 1. Developmental Frameworks | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Developmental Frameworks | Definition Detective | 1 | 8 | Not checked | |
+| 1. Developmental Frameworks | Which Piagetian stage does this fit best? | 1 | 24 | Not checked | |
+| 1. Developmental Frameworks | Use the idea | 2 | 12 | Not checked | |
+| 1. Developmental Frameworks | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. The Work of Childhood Is Play | Recall It First | 1 | 8 | Not checked | |
+| 2. The Work of Childhood Is Play | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. The Work of Childhood Is Play | Definition Detective | 1 | 8 | Not checked | |
+| 2. The Work of Childhood Is Play | What kind of activity is this? | 1 | 24 | Not checked | |
+| 2. The Work of Childhood Is Play | Use the idea | 2 | 12 | Not checked | |
+| 2. The Work of Childhood Is Play | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Developmentally Appropriate Practice | Recall It First | 1 | 8 | Not checked | |
+| 3. Developmentally Appropriate Practice | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Developmentally Appropriate Practice | Definition Detective | 1 | 8 | Not checked | |
+| 3. Developmentally Appropriate Practice | Which part of executive function does this task overload? | 1 | 24 | Not checked | |
+| 3. Developmentally Appropriate Practice | Use the idea | 2 | 12 | Not checked | |
+| 3. Developmentally Appropriate Practice | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Gender Development | Recall It First | 1 | 8 | Not checked | |
+| 4. Gender Development | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Gender Development | Definition Detective | 1 | 8 | Not checked | |
+| 4. Gender Development | Which of the four concepts does this describe? | 1 | 24 | Not checked | |
+| 4. Gender Development | Use the idea | 2 | 12 | Not checked | |
+| 4. Gender Development | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Supporting Development | Recall It First | 1 | 8 | Not checked | |
+| 5. Supporting Development | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Supporting Development | Definition Detective | 1 | 8 | Not checked | |
+| 5. Supporting Development | Which tool best answers this teacher’s question? | 1 | 24 | Not checked | |
+| 5. Supporting Development | Use the idea | 2 | 12 | Not checked | |
+| 5. Supporting Development | Weigh the case and decide | 3 | 16 | Not checked | |
 
 ### Chapter 17: Anthropology & Culture
 
