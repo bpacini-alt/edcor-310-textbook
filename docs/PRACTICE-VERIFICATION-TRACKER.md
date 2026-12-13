@@ -11,6 +11,7 @@ Started December 12, 2026; Chapters 21, 23, and 26 added December 13. This file 
 | 1. The Purpose of Education | Dec 1–12, 2026 (practice-engines #149, #171, #176, #178, #189) | Claude, Dec 1 and Dec 10–11 | Not started | 0 | — |
 | 2. Cognitive Biases | Dec 1–12, 2026 (practice-engines #149, #189) | Claude key review, Dec 12 (5 fixes). The Dec 12 retrieval and aphorism items were written by Claude and not yet reviewed by anyone else | Not started | 0 | — |
 | 3. An Introduction to Empiricism | Dec 13, 2026 (practice-engines #201, Learning #275) | Claude, Dec 13 | Not started | 0 | — |
+| 4. Evidence-Based Practice | Dec 13, 2026 (practice-engines #202, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
 | 21. How the Brain Learns, Part I | Dec 13, 2026 (practice-engines #198, Learning #273) | Claude, Dec 13 | Not started | 0 | — |
 | 22. How the Brain Learns, Part II | Dec 13, 2026 (practice-engines #199, Learning #274) | Claude, Dec 13 | Not started | 0 | — |
 | 23. Intelligence and IQ | Dec 13, 2026 (practice-engines #196, Learning #271) | Claude, Dec 13 | Not started | 0 | — |
@@ -160,6 +161,48 @@ Flag an item if:
 | 4. Change One Thing; Hold the Rest Constant | What is the main threat to this claim? | 1 | 24 | Not checked | |
 | 4. Change One Thing; Hold the Rest Constant | Use the idea | 2 | 12 | Not checked | |
 | 4. Change One Thing; Hold the Rest Constant | Weigh the case and decide | 3 | 16 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
+
+### Chapter 4: Evidence-Based Practice
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Evidence Informs Judgment; It Does Not Replace It | Recall It First | 1 | 8 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Definition Detective | 1 | 8 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Which leg of the stool is this? | 1 | 24 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Use the idea | 2 | 12 | Not checked | |
+| 1. Evidence Informs Judgment; It Does Not Replace It | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Recall It First | 1 | 8 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Definition Detective | 1 | 8 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Where does it fall in Hattie’s chart? | 1 | 24 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Use the idea | 2 | 12 | Not checked | |
+| 2. How Much Does an Intervention Actually Help? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Recall It First | 1 | 8 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Definition Detective | 1 | 8 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Which source of efficacy is this? | 1 | 24 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Use the idea | 2 | 12 | Not checked | |
+| 3. The Biggest Number Comes with a Catch | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Recall It First | 1 | 8 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Definition Detective | 1 | 8 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Myth, sound finding, or kernel of truth stretched? | 1 | 24 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Use the idea | 2 | 12 | Not checked | |
+| 4. Smart People Can Believe Bad Brain Science | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Reading Is Not Natural | Recall It First | 1 | 8 | Not checked | |
+| 5. Reading Is Not Natural | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Reading Is Not Natural | Definition Detective | 1 | 8 | Not checked | |
+| 5. Reading Is Not Natural | Which reading skill is this? | 1 | 24 | Not checked | |
+| 5. Reading Is Not Natural | Use the idea | 2 | 12 | Not checked | |
+| 5. Reading Is Not Natural | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Recall It First | 1 | 8 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Definition Detective | 1 | 8 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Positive question or normative decision? | 1 | 24 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Use the idea | 2 | 12 | Not checked | |
+| 6. The Positive-to-Normative Bridge | Weigh the case and decide | 3 | 16 | Not checked | |
 | Readiness check | Chapter readiness questions | — | 24 | Not checked | |
 
 ### Chapter 21: How the Brain Learns, Part I
