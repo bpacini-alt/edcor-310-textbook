@@ -12,6 +12,7 @@ Started December 12, 2026; Chapters 21, 23, and 26 added December 13. This file 
 | 2. Cognitive Biases | Dec 1–12, 2026 (practice-engines #149, #189) | Claude key review, Dec 12 (5 fixes). The Dec 12 retrieval and aphorism items were written by Claude and not yet reviewed by anyone else | Not started | 0 | — |
 | 3. An Introduction to Empiricism | Dec 13, 2026 (practice-engines #201, Learning #275) | Claude, Dec 13 | Not started | 0 | — |
 | 4. Evidence-Based Practice | Dec 13, 2026 (practice-engines #202, Learning #276) | Claude, Dec 13 | Not started | 0 | — |
+| 5. Statistical Significance | Dec 13, 2026 (practice-engines #203, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
 | 21. How the Brain Learns, Part I | Dec 13, 2026 (practice-engines #198, Learning #273) | Claude, Dec 13 | Not started | 0 | — |
 | 22. How the Brain Learns, Part II | Dec 13, 2026 (practice-engines #199, Learning #274) | Claude, Dec 13 | Not started | 0 | — |
 | 23. Intelligence and IQ | Dec 13, 2026 (practice-engines #196, Learning #271) | Claude, Dec 13 | Not started | 0 | — |
@@ -203,6 +204,42 @@ Flag an item if:
 | 6. The Positive-to-Normative Bridge | Positive question or normative decision? | 1 | 24 | Not checked | |
 | 6. The Positive-to-Normative Bridge | Use the idea | 2 | 12 | Not checked | |
 | 6. The Positive-to-Normative Bridge | Weigh the case and decide | 3 | 16 | Not checked | |
+| Readiness check | Chapter readiness questions | — | 24 | Not checked | |
+
+### Chapter 5: Statistical Significance
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Preparing for Trial | Recall It First | 1 | 8 | Not checked | |
+| 1. Preparing for Trial | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Preparing for Trial | Definition Detective | 1 | 8 | Not checked | |
+| 1. Preparing for Trial | Null or alternative? | 1 | 24 | Not checked | |
+| 1. Preparing for Trial | Use the idea | 2 | 12 | Not checked | |
+| 1. Preparing for Trial | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. How Spread Out Are the Scores? | Recall It First | 1 | 8 | Not checked | |
+| 2. How Spread Out Are the Scores? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. How Spread Out Are the Scores? | Definition Detective | 1 | 8 | Not checked | |
+| 2. How Spread Out Are the Scores? | How unusual is this score? | 1 | 24 | Not checked | |
+| 2. How Spread Out Are the Scores? | Use the idea | 2 | 12 | Not checked | |
+| 2. How Spread Out Are the Scores? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Recall It First | 1 | 8 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Definition Detective | 1 | 8 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | What is the verdict? (α = .05) | 1 | 24 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Use the idea | 2 | 12 | Not checked | |
+| 3. Is the Evidence Unusual Enough? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. When the Verdict Is Wrong | Recall It First | 1 | 8 | Not checked | |
+| 4. When the Verdict Is Wrong | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. When the Verdict Is Wrong | Definition Detective | 1 | 8 | Not checked | |
+| 4. When the Verdict Is Wrong | Type I, Type II, or a correct verdict? | 1 | 24 | Not checked | |
+| 4. When the Verdict Is Wrong | Use the idea | 2 | 12 | Not checked | |
+| 4. When the Verdict Is Wrong | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. The Replication Crisis | Recall It First | 1 | 8 | Not checked | |
+| 5. The Replication Crisis | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. The Replication Crisis | Definition Detective | 1 | 8 | Not checked | |
+| 5. The Replication Crisis | What is the problem? | 1 | 24 | Not checked | |
+| 5. The Replication Crisis | Use the idea | 2 | 12 | Not checked | |
+| 5. The Replication Crisis | Weigh the case and decide | 3 | 16 | Not checked | |
 | Readiness check | Chapter readiness questions | — | 24 | Not checked | |
 
 ### Chapter 21: How the Brain Learns, Part I
