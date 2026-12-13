@@ -13,7 +13,7 @@ Started December 12, 2026; Chapters 21, 23, and 26 added December 13. This file 
 | 3. An Introduction to Empiricism | Dec 13, 2026 (practice-engines #201, Learning #275) | Claude, Dec 13 | Not started | 0 | — |
 | 4. Evidence-Based Practice | Dec 13, 2026 (practice-engines #202, Learning #276) | Claude, Dec 13 | Not started | 0 | — |
 | 5. Statistical Significance | Dec 13, 2026 (practice-engines #203, Learning #278) | Claude, Dec 13 | Not started | 0 | — |
-| 6. Practical Significance | Dec 13, 2026 (practice-engines #204, Learning PR pending) | Claude, Dec 13 | Not started | 0 | — |
+| 6. Practical Significance | Dec 13, 2026 (practice-engines #204, Learning #279) | Claude, Dec 13 | Not started | 0 | — |
 | 21. How the Brain Learns, Part I | Dec 13, 2026 (practice-engines #198, Learning #273) | Claude, Dec 13 | Not started | 0 | — |
 | 22. How the Brain Learns, Part II | Dec 13, 2026 (practice-engines #199, Learning #274) | Claude, Dec 13 | Not started | 0 | — |
 | 23. Intelligence and IQ | Dec 13, 2026 (practice-engines #196, Learning #271) | Claude, Dec 13 | Not started | 0 | — |
