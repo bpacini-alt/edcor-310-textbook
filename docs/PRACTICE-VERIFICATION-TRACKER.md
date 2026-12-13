@@ -14,8 +14,8 @@ Started December 12, 2026. Chapters 3–8 and 17–26 added December 13, when th
 | 4. Evidence-Based Practice | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #202) | Claude, Dec 13 | Not started | 0 | — |
 | 5. Statistical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #203) | Claude, Dec 13 | Not started | 0 | — |
 | 6. Practical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #204) | Claude, Dec 13 | Not started | 0 | — |
-| 7. Mental Health | Dec 13, 2026 (practice-engines #207, Learning PR for Chapters 7–8) | Claude, Dec 13 | Not started | 0 | — |
-| 8. Positive Psychology | Dec 13, 2026 (practice-engines #207, Learning PR for Chapters 7–8) | Claude, Dec 13 | Not started | 0 | — |
+| 7. Mental Health | Dec 13, 2026 (practice-engines #207, Learning #283) | Claude, Dec 13 | Not started | 0 | — |
+| 8. Positive Psychology | Dec 13, 2026 (practice-engines #207, Learning #283) | Claude, Dec 13 | Not started | 0 | — |
 | 17. Anthropology & Culture | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 18. Belonging, Social Structure & Tribalism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 19. Extrinsic Motivation & Behaviorism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #195) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
