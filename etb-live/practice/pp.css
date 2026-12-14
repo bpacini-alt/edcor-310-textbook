@@ -325,3 +325,20 @@ button.pp-mx-ring { border-radius: 999px; }
 .pp-elimination-feedback li{margin:10px 0;line-height:1.5}
 
 .pp-rule .pp-rule-text{font-size:15px;font-weight:400;color:inherit;margin:0}
+
+/* Blunder or Fact? (renderers/blunder.js) */
+.pp-bf-round { margin: 4px 0 8px; }
+.pp-bf-cue { display: inline-block; font-weight: 750; font-size: 15px; padding: 6px 14px; border-radius: 99px; margin: 2px 0 4px; }
+.pp-bf-cue span { text-transform: uppercase; letter-spacing: .06em; }
+.pp-bf-blunder { background: #fdecec; color: #a33030; border: 2px solid #a33030; }
+.pp-bf-fact { background: #eaf2fa; color: #1a3a5c; border: 2px solid #1a3a5c; }
+.pp-bf-lead { margin: 0 0 6px; font-size: 14px; color: var(--pp-muted); }
+.pp-bf-text { margin: 0; font-size: 17px; line-height: 1.9; }
+.pp-bf-seg { background: #fff; border-bottom: 2px dotted var(--pp-accent); border-radius: 4px; padding: 2px 3px; cursor: pointer; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.pp-bf-seg:hover:not([aria-disabled="true"]) { background: var(--pp-accent-soft); }
+.pp-bf-seg:focus-visible { outline: 3px solid var(--pp-focus); outline-offset: 1px; }
+.pp-bf-seg[aria-disabled="true"] { cursor: default; }
+.pp-bf-seg.pp-bf-miss { background: #eef0f2; border-bottom: 2px dashed var(--pp-muted); color: var(--pp-muted); }
+.pp-bf-seg.pp-bf-hit-blunder { background: #fdecec; border-bottom: 2px solid #a33030; }
+.pp-bf-seg.pp-bf-hit-fact { background: #eaf2fa; border-bottom: 2px solid #1a3a5c; }
+.pp-bf-fixq { margin: 12px 0 4px; }
