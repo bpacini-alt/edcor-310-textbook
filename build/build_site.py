@@ -268,11 +268,18 @@ def page_rating_html(title, source_path):
 
 # Reader chapters on the mastery model, with their practice banks. Keep in step with `chapters` in
 # reader/chapter-mastery.js.
-MASTERY_BANKS = {1: "edcor-310-ch01", 2: "edcor-310-ch02"}
+MASTERY_BANKS = {1: "edcor-310-ch01", 2: "edcor-310-ch02", 3: "edcor-310-ch03",
+                 4: "edcor-310-ch04", 5: "edcor-310-ch05"}
 READER_PILOT = {
     "chapter1.html": (1, "", "/chapter2.html"),
     "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
+    "chapter3.html": (3, "/chapter2.html", "/chapter4.html"),
+    "chapter4.html": (4, "/chapter3.html", "/chapter5.html"),
+    "chapter5.html": (5, "/chapter4.html", "/chapter6.html"),
 }
+# Reader chapters that open without the dark fade. The fade is held until Benjamin has reviewed a
+# chapter and there's nothing left for him to do; then take its number out of this set.
+FADE_HELD = {3, 4, 5}
 
 
 def wrap_chapter_page(title, fragment, nav="", source_path=""):
@@ -290,7 +297,8 @@ def wrap_chapter_page(title, fragment, nav="", source_path=""):
         reader_style = '<link rel="stylesheet" href="/assets/reader.css">\n'
         reader_script = (f'<script src="/assets/reader.js" defer data-book="learning" '
                          f'data-book-title="The Science of Learning" data-chapter="{number}" '
-                         f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"></script>\n')
+                         f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"'
+                         + (' data-dark-opening="off"' if number in FADE_HELD else '') + '></script>\n')
         # Chapters on the mastery model (reader/chapter-mastery.js lists them). Chapter 1 keeps its hand-built quiz.
         if number in MASTERY_BANKS:
             reader_style += '<link rel="stylesheet" href="/assets/chapter-mastery.css">\n'
