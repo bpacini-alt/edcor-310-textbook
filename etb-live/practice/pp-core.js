@@ -260,7 +260,7 @@
   const TIER_LABELS = { 1: "Foundations", 2: "Apply", 3: "AP-style", 4: "Review" };
 
   /* ---------- concept checkpoint ---------- */
-  function mountCheckpoint(rootEl, bank, conceptIndex, store) {
+  function mountCheckpoint(rootEl, bank, conceptIndex, store, activityId) {
     const concept = bank.concepts.find((c) => Number(c.number) === conceptIndex + 1);
     if (!concept) { rootEl.innerHTML = '<div class="pp-panel">This checkpoint isn’t available.</div>'; return; }
     const goals = (bank.settings && bank.settings.goals) || { 1: 10, 2: 5, 3: 3 };
@@ -272,6 +272,11 @@
     const cs = S.concepts[concept.id] = S.concepts[concept.id] || { tier: null, style: {}, counts: {}, mixTurn: {}, act: {} };
     const tiers = [1, 2, 3, 4].filter((t) => concept.activities.some((a) => a.tier === t && PP.renderers[a.type]));
     if (!tiers.includes(cs.tier)) cs.tier = tiers[0];
+    const linkedActivity = concept.activities.find((a) => a.id === activityId && tiers.includes(a.tier) && PP.renderers[a.type]);
+    if (linkedActivity) {
+      cs.tier = linkedActivity.tier;
+      cs.style[linkedActivity.tier] = linkedActivity.id;
+    }
     let cleanup = null;
     const marks = {};
 
@@ -448,7 +453,7 @@
         if (!PP.mountReadiness) throw new Error("Readiness module missing");
         await PP.mountReadiness(rootEl, bank, store);
       } else {
-        mountCheckpoint(rootEl, bank, Number(which) - 1, store);
+        mountCheckpoint(rootEl, bank, Number(which) - 1, store, params.get("activity"));
       }
     } catch (err) {
       rootEl.innerHTML = '<div class="pp-panel"><b>Practice didn’t load.</b><p class="pp-muted">' + esc(err.message) + "</p></div>";
