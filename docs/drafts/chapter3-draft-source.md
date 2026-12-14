@@ -2,6 +2,16 @@
 
 *Complete draft: every section is written out, including the parts kept from the current chapter, so this can go to Pacini as is. Built from the live `etb-live/chapter3.html` (main at #221). Published for review as `chapter3a.html`.*
 
+## Review edits (December 13, 2026)
+
+Benjamin reviewed this draft with Claude and approved these changes, now made in `etb-live/chapter3a.html` (the text below this section is Mayleigh's original draft and isn't updated line by line):
+
+- **Brought up to date with `main`:** the Slinky opening image (#230) sits before the hook, and the concept practice panels (#280) are in place, in the new concept order. Page Concept 3 (Experimental Psychology) opens bank concept 4; page Concept 4 (Positive and Normative Questions) opens bank concept 3. Renumbering the bank to match is a practice-engines change for when this chapter is promoted.
+- **Tightening pass:** the Listen-button word count goes from about 7,730 to about 7,100 (main is about 6,750), so the reading time is back to 40 minutes. Nothing was cut in concept: the cuts are repetition in the six-approaches history, the experiments' framing paragraphs, the three "What later research found" rows, the placebo, evidence-hierarchy, gospel, and bomb paragraphs, and one In the Classroom bullet that repeated another.
+- **Misconception boxes converted** to the December 10 standard: the prose refutes the mistake (correlation and causation now sits in the Correlation section, with the music-lessons example; peer review follows the hierarchy), and a slim, always-open callout follows (Misconception, Fact, Rule of thumb, Practice this). The misconception rounds in the practice still need to be built in practice-engines.
+- **Retrieval Practice boxes stay** until their prompts are harvested into the bank (the standard's step 1), which is a practice-engines change.
+- **Kept for Benjamin's eye:** the hook's new last line in his voice, and the aphorism "Certainty is a feeling. Evidence is a test." (its Learn more already matches Chapters 1–2).
+
 ## Notes for Pacini (read first)
 
 **The argument in one sentence:** Our minds can't reliably tell us what works, so science built an outside check (change one thing, hold the rest constant, and weigh evidence by how well it was built); but evidence can only tell us what *is*, not what we should aim for, so a scholar-practitioner holds both: evidence for what works, and values for what's worth working toward.
