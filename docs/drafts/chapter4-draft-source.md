@@ -2,6 +2,18 @@
 
 *Complete draft: every section is written out, including the parts kept from the current chapter, so this can go to Pacini as is. Built from the live `etb-live/chapter4.html` (main at `836ae4c`). Published for review as `chapter4a.html`.*
 
+## Review edits (December 13, 2026)
+
+Benjamin reviewed this draft with Claude and approved these changes, now made in `etb-live/chapter4a.html` (the text below this section is Mayleigh's original draft and isn't updated line by line):
+
+- **Brought up to date with `main`:** the two Key aphorism cards placed on December 13 (#288), "Under what conditions will this work?" (end of Concept 1) and "Judge outcomes, not intentions." (end of the science-of-reading concept, now Concept 4), are carried over word for word.
+- **Gospel callout trimmed** to the hymn note ("A gospel lens: what is truth?"). The knowing-and-doing point (John 13:17, Luke 12:48) is left to Chapter 25, which makes it with James 1:22. The scripture line in the references is updated.
+- **Misconception boxes converted** to the December 10 standard: the prose refutes each mistake (learning styles beside dual coding; context clues after the Seidenberg/Dehaene box, with the Rayner eye-tracking evidence; morale vs. collective efficacy in Concept 5), and a slim, always-open callout follows (Misconception, Fact, Rule of thumb, Practice this). The misconception rounds in the practice still need to be built in practice-engines.
+- **Retrieval Practice boxes stay** until their prompts are harvested into the bank, which is a practice-engines change.
+- **Practice:** the panels already open the right bank concepts for the new order (page 3 → bank 4, page 4 → bank 5, page 5 → bank 3). Renumbering the bank to match is a practice-engines change for when the chapter is promoted.
+- **Light voice pass:** one line in Concept 6 ("weren’t evil, just human, even ordinary").
+- **Forward pointers** to Chapters 6 and 16 and to schema theory are kept.
+
 ## Notes for Pacini (read first)
 
 **The argument in one sentence:** Strong research on teaching exists, and some of it is clear, but knowing what works doesn't make it happen; evidence-based practice is the discipline of letting good evidence shape judgment, our minds and our institutions resist it, and Mississippi shows the gap can close.
