@@ -183,7 +183,53 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </div>
 
 <!-- CONCEPT 2 -->
-<div class="etb-concept" id="concept-2"><div class="etb-slbl">Major concept 2 · Only what gets noticed can be learned</div><h2>Perception and Attention</h2>
+<!-- PRECISE PRACTICE: concept 1, built by practice-engines/tools/embed_practice.py --><style>
+.etb .pp-panel{border:1px solid #cbdde6;border-top:3px solid #316f86;border-radius:12px;background:#fff;margin:2rem 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.etb .pp-panel>summary{cursor:pointer;list-style:none;padding:13px 15px;display:flex;gap:10px;align-items:baseline;justify-content:space-between}
+.etb .pp-panel>summary::-webkit-details-marker{display:none}
+.etb .pp-panel>summary:focus-visible{outline:3px solid #19759b;outline-offset:2px;border-radius:10px}
+.etb .pp-kicker{font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#316f86;display:block}
+.etb .pp-name{font-size:16px;font-weight:700;color:#1a3a5c}
+.etb .pp-toggle{font-size:13px;font-weight:650;color:#236d87;white-space:nowrap}
+.etb .pp-panel[open] .pp-name{display:none}
+.etb .pp-panel[open] .pp-toggle .pp-show,.etb .pp-panel:not([open]) .pp-toggle .pp-hide{display:none}
+.etb .pp-frame{display:block;width:100%;border:0;height:460px;border-radius:0 0 12px 12px}
+.etb .pp-own{font-size:12.5px;margin:0;padding:6px 15px 12px}.etb .pp-own a{color:#236d87}
+.etb .pp-ready{border:2px solid #1a3a5c;border-radius:12px;background:#fff;margin:2rem 0;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.etb .pp-ready-head{padding:13px 15px 0}
+.etb .pp-ready-head p{margin:4px 0 0;font-size:14px;line-height:1.5;color:#40576a}
+.etb .pp-frq-lock{display:none;border:1px dashed #b7791f;background:#fff8e8;border-radius:10px;padding:12px 14px;margin:1rem 0;font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:#3d3420}
+.etb .pp-frq-lock button{font:inherit;font-weight:650;margin-top:6px;padding:6px 12px;border-radius:8px;border:1px solid #b7791f;background:#fff;color:#6b4a12;cursor:pointer}
+.etb .pp-frq-locked .pp-frq-lock{display:block}
+.etb .pp-frq-locked .etb-frq{display:none}
+.etb .pp-final-task{border:1px solid #b8cfe0;border-radius:12px;padding:1.2rem;margin:1.5rem 0;font:15px/1.7 system-ui,sans-serif}
+.etb .pp-final-task h2{font-size:20px}.etb .pp-final-task summary{cursor:pointer;font-weight:650}
+</style><script>
+(function () {
+  if (window.ppHost) return; window.ppHost = true;
+  var KEY = "pp-frq-open:" + location.pathname;
+  function wrap() { return document.getElementById("pp-frq-wrap"); }
+  function early() { try { return localStorage.getItem(KEY) === "1"; } catch (e) { return false; } }
+  function setLocked(locked) { var w = wrap(); if (w) w.classList.toggle("pp-frq-locked", locked); }
+  var unlocked = false;
+  function init() {
+    setLocked(!(early() || unlocked));
+    var btn = document.getElementById("pp-frq-early");
+    if (btn) btn.addEventListener("click", function () { try { localStorage.setItem(KEY, "1"); } catch (e) {} setLocked(false); });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+  addEventListener("message", function (e) {
+    if (e.origin !== location.origin || !e.data) return;
+    var d = e.data, frames = document.querySelectorAll("iframe.pp-frame"), mine = null;
+    for (var i = 0; i < frames.length; i++) if (frames[i].contentWindow === e.source) mine = frames[i];
+    if (!mine) return;
+    if (d.kind === "etb-precise-height") { var h = Number(d.height); if (h >= 200 && h < 12000) mine.style.height = (h + 8) + "px"; }
+    if (d.kind === "etb-precise-unlock-frq") { unlocked = true; setLocked(false); }
+    if (d.kind === "etb-precise-relock-frq") { unlocked = false; setLocked(!early()); }
+    if (d.kind === "etb-precise-go-frq" && wrap()) { setLocked(false); wrap().scrollIntoView({ behavior: "smooth", block: "start" }); }
+  });
+})();
+</script><details class="pp-panel" data-narrate="skip"><summary><span><span class="pp-kicker">Practice · Concept 1</span><span class="pp-name">Executive Function</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Executive Function" src="practice/precise-practice.html?bank=edcor-310-ch21&amp;embed=1&amp;concept=1" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch21&amp;concept=1" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><div class="etb-concept" id="concept-2"><div class="etb-slbl">Major concept 2 · Only what gets noticed can be learned</div><h2>Perception and Attention</h2>
 <div class="etb-body">
 <p>The brain senses far more than it can use, and attention lets only a small slice through. Right now your eyes are on this page, but your brain is also picking up the sounds around you, the feel of your chair, and maybe a text you haven’t answered. It can’t process all of it, so it picks. Executive function helps decide what gets picked. Keeping your attention on a lesson while ignoring the hallway calls on inhibitory control, the same skill that helps a student wait before blurting out an answer (Diamond, 2013). But attention can also be grabbed without permission, by a slammed door or by hearing your own name.</p>
 </div>
@@ -219,7 +265,7 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </div>
 
 <!-- CONCEPT 3 -->
-<div class="etb-concept" id="concept-3"><div class="etb-slbl">Major concept 3 · Spend working memory on what matters</div><h2>Working Memory and Cognitive Load</h2>
+<!-- PRECISE PRACTICE: concept 2, built by practice-engines/tools/embed_practice.py --><details class="pp-panel" data-narrate="skip"><summary><span><span class="pp-kicker">Practice · Concept 2</span><span class="pp-name">Perception and Attention</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Perception and Attention" src="practice/precise-practice.html?bank=edcor-310-ch21&amp;embed=1&amp;concept=2" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch21&amp;concept=2" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><div class="etb-concept" id="concept-3"><div class="etb-slbl">Major concept 3 · Spend working memory on what matters</div><h2>Working Memory and Cognitive Load</h2>
 <div class="etb-body">
 <p>Once attention lets something in, memory takes over. Information moves through three stores, and each works differently.</p>
 </div>
@@ -272,7 +318,7 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </div>
 
 <!-- CONCEPT 4 -->
-<div class="etb-concept" id="concept-4"><div class="etb-slbl">Major concept 4 · New ideas stick to what students already know</div><h2>Encoding</h2>
+<!-- PRECISE PRACTICE: concept 3, built by practice-engines/tools/embed_practice.py --><details class="pp-panel" data-narrate="skip"><summary><span><span class="pp-kicker">Practice · Concept 3</span><span class="pp-name">Working Memory and Cognitive Load</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Working Memory and Cognitive Load" src="practice/precise-practice.html?bank=edcor-310-ch21&amp;embed=1&amp;concept=3" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch21&amp;concept=3" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><div class="etb-concept" id="concept-4"><div class="etb-slbl">Major concept 4 · New ideas stick to what students already know</div><h2>Encoding</h2>
 <div class="etb-body">
 <p>Memory isn’t only a set of places to hold information. It’s also a set of processes:</p>
 <ul>
@@ -306,7 +352,7 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 </div>
 
 <!-- IN THE CLASSROOM -->
-<div class="etb-applications"><div class="etb-app-header"><span class="etb-app-badge">In the classroom</span><span class="etb-app-title">What this chapter means for your practice</span></div><div class="etb-app-body"><p>The chapter comes down to two questions to ask before any lesson: what will students actually think about, and is there enough working memory space to think about it well?</p></div><ul class="etb-app-list"><li><strong>Protect attention. </strong>Put away what doesn’t need to be visible right now, from phones to last month’s posters, then watch whether students’ focus improves.</li><li><strong>Aim for the right level of challenge. </strong>Too easy leaves attention free to wander. Too hard overwhelms. Demanding but doable holds attention best.</li><li><strong>Reward the steps. </strong>Tie rewards and feedback to steps a student knows how to take, not only to the final result.</li><li><strong>Plan for about four. </strong>Count the new terms and steps in a lesson, and spread them out if there are too many.</li><li><strong>Cut extraneous load ruthlessly. </strong>Remove decorative images, split directions, and fun but off-topic tangents. Offer two or three meaningful choices instead of unlimited ones.</li><li><strong>Put everything in one place. </strong>Labels on the diagram, directions on the page, the example visible while students practice.</li><li><strong>Ask what they’ll think about. </strong>Before any activity, ask what students’ minds will be busy with, and connect new ideas to something they already know.</li></ul></div>
+<!-- PRECISE PRACTICE: concept 4, built by practice-engines/tools/embed_practice.py --><details class="pp-panel" data-narrate="skip"><summary><span><span class="pp-kicker">Practice · Concept 4</span><span class="pp-name">Encoding</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Encoding" src="practice/precise-practice.html?bank=edcor-310-ch21&amp;embed=1&amp;concept=4" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch21&amp;concept=4" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><!-- PRECISE PRACTICE: concept 5, built by practice-engines/tools/embed_practice.py --><details class="pp-panel" data-narrate="skip"><summary><span><span class="pp-kicker">Practice · Whole Chapter</span><span class="pp-name">Key Aphorisms</span></span><span class="pp-toggle"><span class="pp-show">Open practice ▸</span><span class="pp-hide">Close ▴</span></span></summary><iframe class="pp-frame" title="Practice: Key Aphorisms" src="practice/precise-practice.html?bank=edcor-310-ch21&amp;embed=1&amp;concept=5" loading="lazy" sandbox="allow-scripts allow-same-origin"></iframe><p class="pp-own"><a href="practice/precise-practice.html?bank=edcor-310-ch21&amp;concept=5" target="_blank" rel="noopener">Open this practice in its own tab</a></p></details><!-- /PRECISE PRACTICE --><div class="etb-applications"><div class="etb-app-header"><span class="etb-app-badge">In the classroom</span><span class="etb-app-title">What this chapter means for your practice</span></div><div class="etb-app-body"><p>The chapter comes down to two questions to ask before any lesson: what will students actually think about, and is there enough working memory space to think about it well?</p></div><ul class="etb-app-list"><li><strong>Protect attention. </strong>Put away what doesn’t need to be visible right now, from phones to last month’s posters, then watch whether students’ focus improves.</li><li><strong>Aim for the right level of challenge. </strong>Too easy leaves attention free to wander. Too hard overwhelms. Demanding but doable holds attention best.</li><li><strong>Reward the steps. </strong>Tie rewards and feedback to steps a student knows how to take, not only to the final result.</li><li><strong>Plan for about four. </strong>Count the new terms and steps in a lesson, and spread them out if there are too many.</li><li><strong>Cut extraneous load ruthlessly. </strong>Remove decorative images, split directions, and fun but off-topic tangents. Offer two or three meaningful choices instead of unlimited ones.</li><li><strong>Put everything in one place. </strong>Labels on the diagram, directions on the page, the example visible while students practice.</li><li><strong>Ask what they’ll think about. </strong>Before any activity, ask what students’ minds will be busy with, and connect new ideas to something they already know.</li></ul></div>
 
 <!-- SYNTHESIS -->
 <div class="etb-synthesis"><div class="etb-syn-header">Chapter synthesis</div><div class="etb-syn-body">Fryer’s students wanted the reward. What many of them lacked was a set of steps they knew how to take. Executive function is the set of skills that turns a goal into those steps, and teachers can build it.</div><div class="etb-syn-takes">
@@ -386,6 +432,7 @@ body:has(.etb-nav) .etb-ap { bottom: 51px; }
 })();
 </script>
 <script src="/assets/report.js" data-book="EDCOR 310" defer></script>
+<script src="/assets/book-search.js" defer></script>
 <script src="/assets/page-rating.js?v=20261031-2"></script>
 <script src="/assets/etb-audio.js"></script>
 </body>

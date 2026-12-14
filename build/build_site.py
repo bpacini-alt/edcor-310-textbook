@@ -29,6 +29,7 @@ sys.path.insert(0, str(ROOT / "frontmatter"))
 import frontmatter  # noqa: E402  (shared with Econ 150)
 sys.path.insert(0, str(ROOT / "build"))
 import reading_time  # noqa: E402  (shared with Econ 150; sets every "~ N min read")
+import search_index  # noqa: E402  (shared with Econ 150; the full-book search file)
 SRC = ROOT / "etb-live"
 OUT = ROOT / "site"
 
@@ -141,6 +142,7 @@ def front_pages(units, chapters, supplements):
         ],
         "cover": {"src": "/assets/cover.jpg", "width": COVER_SIZE[0], "height": COVER_SIZE[1], "alt": BOOK["cover_alt"]},
         "theme": THEME,
+        "key": "learning",  # the reader's data-book: turns on the Mastery Tracker (/tracker/)
         "stats": f"{len(chapters)} chapters in {len(units)} units · about {hours} hours of reading · free and open",
         "contents_sub": f"{len(chapters)} chapters in {len(units)} units, about {hours} hours of reading",
         "count": str(len(chapters)),
@@ -264,6 +266,15 @@ def page_rating_html(title, source_path):
 <!-- /PAGE RATING -->"""
 
 
+# Reader chapters on the mastery model, with their practice banks. Keep in step with `chapters` in
+# reader/chapter-mastery.js.
+MASTERY_BANKS = {1: "edcor-310-ch01", 2: "edcor-310-ch02"}
+READER_PILOT = {
+    "chapter1.html": (1, "", "/chapter2.html"),
+    "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
+}
+
+
 def wrap_chapter_page(title, fragment, nav="", source_path=""):
     """Wrap a captured EdTechBooks fragment as a complete site page."""
     fragment = fragment.replace(
@@ -272,6 +283,20 @@ def wrap_chapter_page(title, fragment, nav="", source_path=""):
     )
     # Images keep their EdTechBooks paths (/images/content_images/...). The files are
     # in etb-live/images/ and publish_chapters() copies them into site/images/.
+    reader_style = reader_script = ""
+    if source_path in READER_PILOT:
+        number, previous, next_page = READER_PILOT[source_path]
+        short_title = esc(title.split(": ", 1)[-1])
+        reader_style = '<link rel="stylesheet" href="/assets/reader.css">\n'
+        reader_script = (f'<script src="/assets/reader.js" defer data-book="learning" '
+                         f'data-book-title="The Science of Learning" data-chapter="{number}" '
+                         f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"></script>\n')
+        # Chapters on the mastery model (reader/chapter-mastery.js lists them). Chapter 1 keeps its hand-built quiz.
+        if number in MASTERY_BANKS:
+            reader_style += '<link rel="stylesheet" href="/assets/chapter-mastery.css">\n'
+            quiz = '<script src="/assets/chapter1-quiz.js" defer></script>\n' if number == 1 else ''
+            reader_script = (f'<script src="/practice/banks/{MASTERY_BANKS[number]}.js" defer></script>\n'
+                             + quiz + '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
     edit_link = ""
     rating = page_rating_html(title, source_path)
     if source_path and fragment.strip():
@@ -287,7 +312,7 @@ def wrap_chapter_page(title, fragment, nav="", source_path=""):
 <link rel="stylesheet" href="/assets/page-rating.css">
 <link rel="stylesheet" href="/assets/etb-aphorism.css">
 <link rel="stylesheet" href="/assets/etb-captions.css">
-<style>
+{reader_style}{reader_script}<style>
 html {{ background: #f6f7f9; }}
 body {{ margin: 0; }}
 .etb-site-nav {{ background: #fff; border-bottom: 1px solid #e8ebef; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }}
@@ -319,6 +344,7 @@ body {{ margin: 0; }}
 {nav}
 {TIP_JS}
 <script src="/assets/report.js" data-book="EDCOR 310" defer></script>
+<script src="/assets/book-search.js" defer></script>
 <script src="/assets/page-rating.js?v=20261031-2"></script>
 <script src="/assets/etb-audio.js"></script>
 </body>
@@ -354,7 +380,7 @@ def publish_chapters():
     (OUT / "editor").mkdir(parents=True, exist_ok=True)
     shutil.copyfile(ROOT / "editor" / "index.html", OUT / "editor" / "index.html")
 
-    for name in ("reading-ratings-demo.html", "bang-for-buck.html"):
+    for name in ("reading-ratings-demo.html", "bang-for-buck.html", "learning-foundations-demo.html"):
         demo = SRC / name
         if demo.exists():
             shutil.copyfile(demo, OUT / name)
@@ -374,6 +400,14 @@ def publish_chapters():
     (OUT / "assets" / "etb-aphorism.css").write_text((ROOT / "aphorism" / "etb-aphorism.css").read_text(), encoding="utf-8")
     # Image captions and source lines; captions/etb-captions.css is the one place to style them.
     (OUT / "assets" / "etb-captions.css").write_text((ROOT / "captions" / "etb-captions.css").read_text(), encoding="utf-8")
+    for name in ("reader.js", "reader.css", "chapter-statement.css", "chapter1-quiz.js", "chapter-mastery.js", "chapter-mastery.css"):
+        shutil.copyfile(ROOT / "reader" / name, OUT / "assets" / name)
+    # Full-book search; search/ is the one place to edit it (shared with Econ 150).
+    for name in ("book-search.js", "book-search.css"):
+        shutil.copyfile(ROOT / "search" / name, OUT / "assets" / name)
+    # Precise Practice assets come from the draft generated by practice-engines.
+    if (SRC / "practice").is_dir():
+        shutil.copytree(SRC / "practice", OUT / "practice", dirs_exist_ok=True)
     # The chapters' images, copied from EdTechBooks into etb-live/images/ so the site doesn't depend on it.
     if (SRC / "images").is_dir():
         shutil.copytree(SRC / "images", OUT / "images", dirs_exist_ok=True)
@@ -449,6 +483,8 @@ def main():
     publish_workbook()
     publish_chapters()
     publish_drafts()
+    # The full-book search reads site/search-index.json, built from the chapters' current text.
+    search_index.report(search_index.write_index(SRC, OUT / "search-index.json"), OUT / "search-index.json", ROOT, write=True)
     publish_recorded_lectures()
     publish_menu()
     pages = front_pages(units, chapters, supplements)
@@ -458,6 +494,7 @@ def main():
         1,
     )
     for path, content in pages.items():
+        (OUT / path).parent.mkdir(parents=True, exist_ok=True)
         (OUT / path).write_text(content)
     print(f"{len(units)} units, {len(chapters)} chapters, {len(supplements)} supplements")
     for u in units:
