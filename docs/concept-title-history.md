@@ -109,11 +109,11 @@ Every title and eyebrow each numbered concept has used in both books since they 
 
 **Now**
 
-1. **Statistical vs. Practical Significance** · How Guilty?
-2. **Cohen’s d** · Measuring the Difference Between Two Group Averages
-3. **Pearson’s r** · Measuring relationships: how two variables move together.
-4. **Applied Effect Sizes** · Is the juice worth the squeeze?
-5. **The Twin Dangers of Credulity and Cynicism** · You can be too easy—or too hard—to convince.
+1. **Statistical vs. Practical Significance** · How guilty?
+2. **Cohen’s d** · How far apart are the groups?
+3. **Pearson’s r** · When two things move together
+4. **Hattie’s Hinge Point** · Is the juice worth the squeeze?
+5. **Life-Alpha: The Twin Dangers of Credulity and Cynicism** · You can be too easy—or too hard—to convince.
 
 **Earlier wording**
 
@@ -123,6 +123,10 @@ Every title and eyebrow each numbered concept has used in both books since they 
 | 3 | Pearson’s r | Measuring Relationships | 2026-10-20 | 2026-11-17 |
 | 4 | Applied Effect Sizes | Hattie's Hinge Point — The Full Picture | 2026-10-20 | 2026-11-10 |
 | 5 | Scientism and Life-Alpha | Beyond a Reasonable Doubt | 2026-10-20 | 2026-11-10 |
+| 2 | Cohen’s d | Measuring the Difference Between Two Group Averages | 2026-11-17 | 2026-12-15 |
+| 3 | Pearson’s r | Measuring relationships: how two variables move together. | 2026-11-17 | 2026-12-15 |
+| 4 | Applied Effect Sizes | Is the juice worth the squeeze? | 2026-11-10 | 2026-12-15 |
+| 5 | The Twin Dangers of Credulity and Cynicism | You can be too easy—or too hard—to convince. | 2026-11-10 | 2026-12-15 |
 
 ### Chapter 7: Mental Health
 
