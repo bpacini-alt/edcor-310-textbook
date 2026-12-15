@@ -143,7 +143,7 @@ What the standard includes:
 
 #### On hold — Convert Learning Chapters 1–8 to the reader format (recorded December 14, 2026)
 
-**Status: on hold.** Benjamin paused this on December 14, 2026 so the aphorism work could finish first. Pick it up when he says to; start by rechecking this section against `main`, since it is a snapshot.
+**Status: in progress.** Paused earlier on December 14, 2026, then resumed that evening. Done so far: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
 
 **The goal.** Learning Chapters 1–8 should match Chapters 1–2 in every way **except the dark-opening fade**: the new reader format, the Mastery Tracker and progress dashboard, the new Misconception callouts (with "Blunder or Fact?" practice behind each one), and the old Retrieval Practice and misconception boxes folded into the chapter practice and removed from the page. A chapter gets the fade only after Benjamin has personally reviewed the whole chapter. Chapters 1–2 keep theirs.
 
@@ -153,8 +153,8 @@ What the standard includes:
 |---|---|---|---|---|
 | 1 | Yes | 7 / 1 | None | Its "Blunder or Fact?" sets are in practice-engines (#177, merged); page conversion not done |
 | 2 | Yes | 4 / 1 | None | Same |
-| 3 | No | Done | 2 | "Blunder or Fact?" practice live (practice-engines #216, Learning #293, merged December 14) |
-| 4 | No | Done | 3 | Same |
+| 3 | Yes (no fade), Dec 14 | Done | 2 | "Blunder or Fact?" practice live (practice-engines #216, Learning #293, merged December 14) |
+| 4 | Yes (no fade), Dec 14 | Done | 3 | Same |
 | 5 | No | 5 / 1 | None | Revised chapter promoted December 14 (#290, #297); conversion not started |
 | 6 | No | 4 / 2 | None | Retrieval prompts moved into practice in drafts practice-engines #218 / Learning #295; page cleanup and callouts not done |
 | 7 | No | 6 / 0 | None | Same drafts |
@@ -171,7 +171,7 @@ Readiness checks and final reasoning tasks: live for Chapters 1–2; Chapters 3�
 
 **The fade needs a switch first.** `reader/reader.js` runs the dark opening for every chapter in `READER_PILOT` (`build/build_site.py`). Before Chapters 3–8 join, add a per-chapter way to leave the fade off.
 
-**Suggested order:** (1) add the no-fade switch; (2) convert Chapters 1–2's boxes; (3) fix and finish #218 / #295 for Chapters 6–7; (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8; (5) convert Chapter 5; (6) move Chapters 3–8 into the reader format and the Mastery Tracker, each with its Canvas quiz link.
+**Suggested order:** (1) ~~add the no-fade switch~~ done; (1b) ~~Chapters 3–4 into the reader format and Mastery Tracker~~ done; (2) convert Chapters 1–2's boxes; (3) fix and finish #218 / #295 for Chapters 6–7; (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8; (5) convert Chapter 5; (6) move Chapters 3–8 into the reader format and the Mastery Tracker, each with its Canvas quiz link.
 
 **Leave alone for now:** the empty branch `aphorisms/approved-dec14-cards`. Benjamin said to keep it for now.
 
