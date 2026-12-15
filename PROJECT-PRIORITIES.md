@@ -151,8 +151,8 @@ What the standard includes:
 
 | Ch | Reader format + Mastery Tracker | Old boxes still on the page (retrieval / misconception) | Misconception callouts | Notes |
 |---|---|---|---|---|
-| 1 | Yes | 7 / 1 | None | Its "Blunder or Fact?" sets are in practice-engines (#177, merged); page conversion not done |
-| 2 | Yes | 4 / 1 | None | Same |
+| 1 | Yes | Done (Dec 14) | 3 | Its "Blunder or Fact?" sets are in practice-engines (#177, merged); page conversion not done |
+| 2 | Yes | Done (Dec 14) | 4 | Same |
 | 3 | Yes (no fade), Dec 14 | Done | 2 | "Blunder or Fact?" practice live (practice-engines #216, Learning #293, merged December 14) |
 | 4 | Yes (no fade), Dec 14 | Done | 3 | Same |
 | 5 | No | 5 / 1 | None | Revised chapter promoted December 14 (#290, #297); conversion not started |
@@ -171,7 +171,7 @@ Readiness checks and final reasoning tasks: live for Chapters 1–2; Chapters 3�
 
 **The fade needs a switch first.** `reader/reader.js` runs the dark opening for every chapter in `READER_PILOT` (`build/build_site.py`). Before Chapters 3–8 join, add a per-chapter way to leave the fade off.
 
-**Suggested order:** (1) ~~add the no-fade switch~~ done; (1b) ~~Chapters 3–4 into the reader format and Mastery Tracker~~ done; (2) convert Chapters 1–2's boxes; (3) fix and finish #218 / #295 for Chapters 6–7; (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8; (5) convert Chapter 5; (6) move Chapters 3–8 into the reader format and the Mastery Tracker, each with its Canvas quiz link.
+**Suggested order:** (1) ~~add the no-fade switch~~ done; (1b) ~~Chapters 3–4 into the reader format and Mastery Tracker~~ done; (2) ~~convert Chapters 1–2's boxes~~ done December 14 (Learning #303, #304; practice-engines #223); (3) fix and finish #218 / #295 for Chapters 6–7; (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8; (5) convert Chapter 5; (6) move Chapters 3–8 into the reader format and the Mastery Tracker, each with its Canvas quiz link.
 
 **Leave alone for now:** the empty branch `aphorisms/approved-dec14-cards`. Benjamin said to keep it for now.
 
