@@ -143,7 +143,7 @@ What the standard includes:
 
 #### On hold — Convert Learning Chapters 1–8 to the reader format (recorded December 14, 2026)
 
-**Status: in progress.** Paused earlier on December 14, 2026, then resumed that evening. Done so far: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
+**Status: done except Benjamin's calls (December 15, 2026).** Chapters 1–8 are all in the reader format and mastery model; Chapters 5–8 joined December 15 (practice-engines #229, Learning #310, Econ #321). Still open: the Chapter 5 Leader's call box, the Chapter 8 Misconception callouts (both below), and Benjamin's own read-through of Chapters 3–8, after which each one joins `DARK_OPENING`. Earlier: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
 
 **The goal.** Learning Chapters 1–8 should match Chapters 1–2 in every way **except the dark-opening fade**: the new reader format, the Mastery Tracker and progress dashboard, the new Misconception callouts (with "Blunder or Fact?" practice behind each one), and the old Retrieval Practice and misconception boxes folded into the chapter practice and removed from the page. A chapter gets the fade only after Benjamin has personally reviewed the whole chapter. Chapters 1–2 keep theirs.
 
@@ -155,12 +155,12 @@ What the standard includes:
 | 2 | Yes | Done (Dec 14) | 4 | Same |
 | 3 | Yes (no fade), Dec 14 | Done | 2 | "Blunder or Fact?" practice live (practice-engines #216, Learning #293, merged December 14) |
 | 4 | Yes (no fade), Dec 14 | Done | 3 | Same |
-| 5 | Prepared Dec 15 (no fade) | Done except the Leader's call (Dec 14) | 1 | Revised chapter promoted December 14 (#290, #297); conversion not started |
-| 6 | Prepared Dec 15 (no fade) | Done (Dec 14) | 2 | Retrieval prompts moved into practice in drafts practice-engines #218 / Learning #295; page cleanup and callouts not done |
-| 7 | Prepared Dec 15 (no fade) | Done (Dec 14) | None (no old misconception boxes) | Same drafts |
-| 8 | Prepared Dec 15 (no fade) | None | Proposed, not built | Nothing to fold in; add callouts only if the chapter gets misconceptions |
+| 5 | Yes (no fade), Dec 15 | Done except the Leader's call (Dec 14) | 1 | Revised chapter promoted December 14 (#290, #297); conversion not started |
+| 6 | Yes (no fade), Dec 15 | Done (Dec 14) | 2 | Retrieval prompts moved into practice in drafts practice-engines #218 / Learning #295; page cleanup and callouts not done |
+| 7 | Yes (no fade), Dec 15 | Done (Dec 14) | None (no old misconception boxes) | Same drafts |
+| 8 | Yes (no fade), Dec 15 | None | Proposed, not built | Nothing to fold in; add callouts only if the chapter gets misconceptions |
 
-Readiness checks and final reasoning tasks: live for Chapters 1–2; Chapters 3–6 are in held drafts (practice-engines #206, Learning #282); Chapters 7–8 have readiness questions in their banks but no final task yet.
+Readiness checks and final reasoning tasks: live for Chapters 1–8 (3–4 on December 14, 5–8 on December 15). The held drafts (practice-engines #206, Learning #282) now matter only for Chapters 17–26.
 
 **Fixes to make in #218 / #295 before merging** (from Claude's December 14 review):
 - Each "Explain First, Then Choose" activity has only one or two cases; the bank-size standard asks for 8 for a think-first pool. Write more cases or fold them into the Tier 3 mix.
@@ -171,7 +171,7 @@ Readiness checks and final reasoning tasks: live for Chapters 1–2; Chapters 3�
 
 **The fade needs a switch first.** `reader/reader.js` runs the dark opening for every chapter in `READER_PILOT` (`build/build_site.py`). Before Chapters 3–8 join, add a per-chapter way to leave the fade off.
 
-**Suggested order:** (1) ~~add the no-fade switch~~ done; (1b) ~~Chapters 3–4 into the reader format and Mastery Tracker~~ done; (2) ~~convert Chapters 1–2's boxes~~ done December 14 (Learning #303, #304; practice-engines #223); (3) ~~fix and finish #218 / #295 for Chapters 6–7~~ done December 14 (also Chapter 5's boxes: practice-engines #227, Learning #307; its Leader's call box stays pending Benjamin's decision); (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8 — **prepared December 15** (practice-engines #229); (5) ~~convert Chapter 5~~ done December 14; (6) move Chapters 3–8 into the reader format and the Mastery Tracker — 3–4 done December 14; **5–8 prepared December 15, awaiting Benjamin's approval** (Learning #310, Econ #321).
+**Suggested order:** (1) ~~add the no-fade switch~~ done; (1b) ~~Chapters 3–4 into the reader format and Mastery Tracker~~ done; (2) ~~convert Chapters 1–2's boxes~~ done December 14 (Learning #303, #304; practice-engines #223); (3) ~~fix and finish #218 / #295 for Chapters 6–7~~ done December 14 (also Chapter 5's boxes: practice-engines #227, Learning #307; its Leader's call box stays pending Benjamin's decision); (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8 — done December 15 (practice-engines #229); (5) ~~convert Chapter 5~~ done December 14; (6) move Chapters 3–8 into the reader format and the Mastery Tracker — 3–4 done December 14; 5–8 done December 15 (Learning #310, Econ #321).
 
 **Chapter 8 Misconception callouts (proposed December 15, not built).** Chapter 8 has no old boxes, but its prose already refutes a mistake in four concepts. Candidates, one per concept, for Benjamin to choose from:
 - Concept 2 (Critiques): “Staying positive all the time is good for students.” Fact: forced positivity denies real distress and tends to backfire. Rule of thumb: acknowledge the feeling first, then help with the next step.
