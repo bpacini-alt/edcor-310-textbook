@@ -155,10 +155,10 @@ What the standard includes:
 | 2 | Yes | Done (Dec 14) | 4 | Same |
 | 3 | Yes (no fade), Dec 14 | Done | 2 | "Blunder or Fact?" practice live (practice-engines #216, Learning #293, merged December 14) |
 | 4 | Yes (no fade), Dec 14 | Done | 3 | Same |
-| 5 | No | Done except the Leader's call (Dec 14) | 1 | Revised chapter promoted December 14 (#290, #297); conversion not started |
-| 6 | No | Done (Dec 14) | 2 | Retrieval prompts moved into practice in drafts practice-engines #218 / Learning #295; page cleanup and callouts not done |
-| 7 | No | Done (Dec 14) | None (no old misconception boxes) | Same drafts |
-| 8 | No | None | None | Nothing to fold in; add callouts only if the chapter gets misconceptions |
+| 5 | Prepared Dec 15 (no fade) | Done except the Leader's call (Dec 14) | 1 | Revised chapter promoted December 14 (#290, #297); conversion not started |
+| 6 | Prepared Dec 15 (no fade) | Done (Dec 14) | 2 | Retrieval prompts moved into practice in drafts practice-engines #218 / Learning #295; page cleanup and callouts not done |
+| 7 | Prepared Dec 15 (no fade) | Done (Dec 14) | None (no old misconception boxes) | Same drafts |
+| 8 | Prepared Dec 15 (no fade) | None | Proposed, not built | Nothing to fold in; add callouts only if the chapter gets misconceptions |
 
 Readiness checks and final reasoning tasks: live for Chapters 1–2; Chapters 3–6 are in held drafts (practice-engines #206, Learning #282); Chapters 7–8 have readiness questions in their banks but no final task yet.
 
@@ -171,7 +171,14 @@ Readiness checks and final reasoning tasks: live for Chapters 1–2; Chapters 3�
 
 **The fade needs a switch first.** `reader/reader.js` runs the dark opening for every chapter in `READER_PILOT` (`build/build_site.py`). Before Chapters 3–8 join, add a per-chapter way to leave the fade off.
 
-**Suggested order:** (1) ~~add the no-fade switch~~ done; (1b) ~~Chapters 3–4 into the reader format and Mastery Tracker~~ done; (2) ~~convert Chapters 1–2's boxes~~ done December 14 (Learning #303, #304; practice-engines #223); (3) ~~fix and finish #218 / #295 for Chapters 6–7~~ done December 14 (also Chapter 5's boxes: practice-engines #227, Learning #307; its Leader's call box stays pending Benjamin's decision); (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8; (5) convert Chapter 5; (6) move Chapters 3–8 into the reader format and the Mastery Tracker, each with its Canvas quiz link.
+**Suggested order:** (1) ~~add the no-fade switch~~ done; (1b) ~~Chapters 3–4 into the reader format and Mastery Tracker~~ done; (2) ~~convert Chapters 1–2's boxes~~ done December 14 (Learning #303, #304; practice-engines #223); (3) ~~fix and finish #218 / #295 for Chapters 6–7~~ done December 14 (also Chapter 5's boxes: practice-engines #227, Learning #307; its Leader's call box stays pending Benjamin's decision); (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8 — **prepared December 15** (practice-engines #229); (5) ~~convert Chapter 5~~ done December 14; (6) move Chapters 3–8 into the reader format and the Mastery Tracker — 3–4 done December 14; **5–8 prepared December 15, awaiting Benjamin's approval** (Learning #310, Econ #321).
+
+**Chapter 8 Misconception callouts (proposed December 15, not built).** Chapter 8 has no old boxes, but its prose already refutes a mistake in four concepts. Candidates, one per concept, for Benjamin to choose from:
+- Concept 2 (Critiques): “Staying positive all the time is good for students.” Fact: forced positivity denies real distress and tends to backfire. Rule of thumb: acknowledge the feeling first, then help with the next step.
+- Concept 3 (Models of Well-Being): “Well-being means feeling good as much as possible.” Fact: lasting flourishing leans on meaning and engagement, not pleasure alone. Rule of thumb: build in meaning and absorbing work, not just fun.
+- Concept 4 (Happiness Research): “Everyone has a fixed happiness set point, so nothing you do changes it.” Fact: set points differ, can shift, and some events leave lasting change. Rule of thumb: treat well-being as something you build, starting with relationships.
+- Concept 5 (Building Resilience): “A struggling student needs us to lower the bar.” Fact: warmth and challenge are two dials, not a trade-off. Rule of thumb: “I believe you, I am staying with you, and we are still taking the next step.”
+Once Benjamin picks, each gets a Blunder or Fact? set and a Tier 2 fix-it case, as in Chapters 1–2.
 
 **Leave alone for now:** the empty branch `aphorisms/approved-dec14-cards`. Benjamin said to keep it for now.
 
