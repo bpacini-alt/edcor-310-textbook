@@ -35,7 +35,7 @@
       list.forEach(function (el) { io.observe(el); });
     }
     watch(cards, "is-drawn", .3);
-    watch(sketches, "sk-drawn", 1);
+    watch(sketches, "sk-drawn", .6);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
