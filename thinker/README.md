@@ -8,4 +8,6 @@ A Key Thinker card introduces a person the first time a chapter leans on them: w
 
 Which thinkers get a card, and where, is decided in Econ 150's `docs/KEY-THINKER-PROGRAM.md`. A card is earned, never assigned: most chapters have none.
 
+The card is split (Benjamin, December 15, 2026): the portrait, name, big idea, and "How to remember" sketch always show; the honor, facts, and term chips sit behind a **More about …** button (`<details class="etb-thinker-more">`). A line that must stay next to the praise, such as Hattie's weak spot, goes in an always-visible `etb-thinker-catch` line under the idea.
+
 Writing a card: copy an existing one (Chapter 1 has Bloom). Place it right after the paragraph that introduces the person, inside that concept. Keep `data-narrate="skip"` on the `<aside>` so the Listen button and the reading time pass over it. Give each card's sketch its own `id`s (`pencil-<slug>`, `hatch-<slug>`) so two cards on one page don't share them. The design master is Econ 150's `docs/textbook-box-previews/key-thinker-box.html`.
