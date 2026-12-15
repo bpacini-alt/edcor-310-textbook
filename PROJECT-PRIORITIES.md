@@ -141,6 +141,40 @@ What the standard includes:
 
 **Night mode (December 8, 2026).** Chapters set many of their own colors for a white page. In Night mode the reader now checks every piece of chapter text and gives anything below normal reading contrast (4.5:1) a light or dark color to match what's behind it, and table rows lose their white stripes. Practice panels and callout boxes keep their light backgrounds with dark text, which is readable but bright; dark versions of those are a later polish item.
 
+#### On hold — Convert Learning Chapters 1–8 to the reader format (recorded December 14, 2026)
+
+**Status: in progress.** Paused earlier on December 14, 2026, then resumed that evening. Done so far: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
+
+**The goal.** Learning Chapters 1–8 should match Chapters 1–2 in every way **except the dark-opening fade**: the new reader format, the Mastery Tracker and progress dashboard, the new Misconception callouts (with "Blunder or Fact?" practice behind each one), and the old Retrieval Practice and misconception boxes folded into the chapter practice and removed from the page. A chapter gets the fade only after Benjamin has personally reviewed the whole chapter. Chapters 1–2 keep theirs.
+
+**Where things stood on December 14, 2026**
+
+| Ch | Reader format + Mastery Tracker | Old boxes still on the page (retrieval / misconception) | Misconception callouts | Notes |
+|---|---|---|---|---|
+| 1 | Yes | 7 / 1 | None | Its "Blunder or Fact?" sets are in practice-engines (#177, merged); page conversion not done |
+| 2 | Yes | 4 / 1 | None | Same |
+| 3 | Yes (no fade), Dec 14 | Done | 2 | "Blunder or Fact?" practice live (practice-engines #216, Learning #293, merged December 14) |
+| 4 | Yes (no fade), Dec 14 | Done | 3 | Same |
+| 5 | No | 5 / 1 | None | Revised chapter promoted December 14 (#290, #297); conversion not started |
+| 6 | No | 4 / 2 | None | Retrieval prompts moved into practice in drafts practice-engines #218 / Learning #295; page cleanup and callouts not done |
+| 7 | No | 6 / 0 | None | Same drafts |
+| 8 | No | None | None | Nothing to fold in; add callouts only if the chapter gets misconceptions |
+
+Readiness checks and final reasoning tasks: live for Chapters 1–2; Chapters 3–6 are in held drafts (practice-engines #206, Learning #282); Chapters 7–8 have readiness questions in their banks but no final task yet.
+
+**Fixes to make in #218 / #295 before merging** (from Claude's December 14 review):
+- Each "Explain First, Then Choose" activity has only one or two cases; the bank-size standard asks for 8 for a think-first pool. Write more cases or fold them into the Tier 3 mix.
+- In Chapter 7, Concepts 3 and 5, the key is the longest choice (length cue).
+- Plain-language pass on dense options and feedback lines.
+- Chapter 6 absences/GPA case: one distractor is wrong twice over and too easy for Tier 3.
+- #295 is Stage 1 only: it still needs the ten Retrieval Practice boxes removed, the Chapter 6 callouts with their "Practice this" links, the Hattie cautions moved into prose, and a search-index update. Merge #218 before #295.
+
+**The fade needs a switch first.** `reader/reader.js` runs the dark opening for every chapter in `READER_PILOT` (`build/build_site.py`). Before Chapters 3–8 join, add a per-chapter way to leave the fade off.
+
+**Suggested order:** (1) ~~add the no-fade switch~~ done; (1b) ~~Chapters 3–4 into the reader format and Mastery Tracker~~ done; (2) convert Chapters 1–2's boxes; (3) fix and finish #218 / #295 for Chapters 6–7; (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8; (5) convert Chapter 5; (6) move Chapters 3–8 into the reader format and the Mastery Tracker, each with its Canvas quiz link.
+
+**Leave alone for now:** the empty branch `aphorisms/approved-dec14-cards`. Benjamin said to keep it for now.
+
 #### Homework guide in the Progress drawer (December 8, 2026)
 
 The Progress drawer has one guide, **How the Homework Works** (it combined How to Finish the Homework and How to Get a Perfect Score on December 10, 2026). Benjamin's aim: students who optimize for the Canvas score should find that the quickest path to it is the path through learning. The guide says so plainly ("a little preaching goes a long way") and is open about what earns progress. The text lives in `reader/reader.js` (the "Homework guides" block). It must stay true to what the code does, so **change the guide whenever the scoring rules change.**
