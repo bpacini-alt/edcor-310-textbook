@@ -2,6 +2,21 @@
 
 *Complete draft: every section is written out, including the parts kept from the current chapter, so this can go to Pacini as is. Built from the live `etb-live/chapter6.html`, rechecked against main at `c673a80` (the Chapters 5–8 reader conversion, #310). Published for review as `chapter6a.html`.*
 
+## Benjamin's decisions (December 15, 2026)
+
+This draft was adopted as the live Chapter 6 in #315, with these changes from the text below:
+
+- **Hook:** Benjamin's original hook, edited (the "statistical noise" error fixed, the paragraph listing the tools cut because the Big Picture names them). May's Big Picture kept.
+- **Eyebrows:** 1 "How guilty?" (current), 2 "How far apart are the groups?" (May), 3 "When two things move together" (May), 4 and 5 current.
+- **Concept names:** 1, 2, 3 unchanged; 4 "Hattie's Hinge Point"; 5 "Life-Alpha: The Twin Dangers of Credulity and Cynicism" (length to be rechecked in his chapter pass). "Major concept N ·" prefix kept.
+- **Leader's call:** moved off the page into the Chapter 6 practice bank as a Tier 3 case.
+- **Gospel lens callout:** kept; last paragraph replaced with a version that keeps Benjamin's "skeptical of skepticism" point (doctrine check done by Benjamin).
+- **Correlation table:** May's sourced table plus two near-zero rows: growth mindset and achievement (≈ .10, Sisk et al., 2018) and student evaluations of teaching and learning (≈ 0, Uttl et al., 2017).
+- **Paper of the week:** cut (agreed).
+- **Critiques of Hattie:** the also-know pill cut (the summary table does the job); prose tightened; a sentence added explaining why a 0.25 from a large randomized trial can beat a 0.50 from a small study (resolves Kraft's 0.20 "large" vs. the 0.40 hinge point).
+- **Scientism:** May's version, plus "It can also turn into a weapon: a way to win arguments and put people in their place rather than find the truth," and Benjamin's "wonderful, miraculous tool, but it is only a tool."
+- **Kraft's yardsticks, accuracy fixes, and new teaching content** (Figure 6.1, R², floor and ceiling examples, algebra example, vocabulary moves, sources list): approved as drafted.
+
 ## Notes for Pacini (read first)
 
 **The argument in one sentence:** A guilty verdict doesn't tell you the sentence. Once a result is real, effect sizes tell you how big it is, and Hattie's hinge point gives a rough yardstick for whether it's worth the cost. Because every yardstick is imperfect, the last tool is your own judgment: a life-alpha high enough to resist one flashy study and low enough to change your mind when good evidence piles up.
