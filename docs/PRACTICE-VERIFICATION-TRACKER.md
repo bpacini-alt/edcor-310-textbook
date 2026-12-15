@@ -13,7 +13,7 @@ Started December 12, 2026. Chapters 3–10 and 17–26 added December 13, when t
 | 3. An Introduction to Empiricism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #201) | Claude, Dec 13 | Not started | 0 | — |
 | 4. Evidence-Based Practice | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #202) | Claude, Dec 13 | Not started | 0 | — |
 | 5. Statistical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #203) | Claude, Dec 13 | Not started | 0 | — |
-| 6. Practical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #204) | Claude, Dec 13 | Not started | 0 | — |
+| 6. Practical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #204). Revised Dec 15 to match the new chapter (practice-engines #243, Learning #315) | Claude, Dec 13. Dec 15: about 35 items fixed to match the revised chapter and 6 Tier 3 cases added (Mayleigh’s five and the Leader’s call), written by Claude from Mayleigh’s drafts and not yet reviewed by anyone else | Not started | 0 | — |
 | 7. Mental Health | Dec 13, 2026 (practice-engines #207, Learning #283) | Claude, Dec 13 | Not started | 0 | — |
 | 8. Positive Psychology | Dec 13, 2026 (practice-engines #207, Learning #283) | Claude, Dec 13 | Not started | 0 | — |
 | 9. Parenting | Dec 13, 2026 (practice-engines #208, Learning #284) | Claude, Dec 13 | Not started | 0 | — |
@@ -261,31 +261,31 @@ Flag an item if:
 | 1. How Guilty? | Definition Detective | 1 | 8 | Not checked | |
 | 1. How Guilty? | Real? Worth it? | 1 | 24 | Not checked | |
 | 1. How Guilty? | Use the idea | 2 | 12 | Not checked | |
-| 1. How Guilty? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 1. How Guilty? | Weigh the case and decide | 3 | 18 | Not checked | Dec 15: new case L06-C1-CASE-01 (check first) |
 | 2. Cohen’s d | Recall It First | 1 | 8 | Not checked | |
 | 2. Cohen’s d | Think First, Then Choose | 1 | 8 | Not checked | |
 | 2. Cohen’s d | Definition Detective | 1 | 8 | Not checked | |
 | 2. Cohen’s d | What size is this effect? | 1 | 24 | Not checked | |
 | 2. Cohen’s d | Use the idea | 2 | 12 | Not checked | |
-| 2. Cohen’s d | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Cohen’s d | Weigh the case and decide | 3 | 17 | Not checked | Dec 15: new case L06-C2-CASE-01 (check first) |
 | 3. Pearson’s r | Recall It First | 1 | 8 | Not checked | |
 | 3. Pearson’s r | Think First, Then Choose | 1 | 8 | Not checked | |
 | 3. Pearson’s r | Definition Detective | 1 | 8 | Not checked | |
 | 3. Pearson’s r | How strong is this relationship? | 1 | 24 | Not checked | |
 | 3. Pearson’s r | Use the idea | 2 | 12 | Not checked | |
-| 3. Pearson’s r | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Pearson’s r | Weigh the case and decide | 3 | 19 | Not checked | Dec 15: new case L06-C3-CASE-01 (check first) |
 | 4. Is the Juice Worth the Squeeze? | Recall It First | 1 | 8 | Not checked | |
 | 4. Is the Juice Worth the Squeeze? | Think First, Then Choose | 1 | 8 | Not checked | |
 | 4. Is the Juice Worth the Squeeze? | Definition Detective | 1 | 8 | Not checked | |
 | 4. Is the Juice Worth the Squeeze? | Which critique applies? | 1 | 24 | Not checked | |
 | 4. Is the Juice Worth the Squeeze? | Use the idea | 2 | 12 | Not checked | |
-| 4. Is the Juice Worth the Squeeze? | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Is the Juice Worth the Squeeze? | Weigh the case and decide | 3 | 19 | Not checked | Dec 15: new case L06-C4-CASE-01, -02 (check first) |
 | 5. Too Easy or Too Hard to Convince | Recall It First | 1 | 8 | Not checked | |
 | 5. Too Easy or Too Hard to Convince | Think First, Then Choose | 1 | 8 | Not checked | |
 | 5. Too Easy or Too Hard to Convince | Definition Detective | 1 | 8 | Not checked | |
 | 5. Too Easy or Too Hard to Convince | Too easy, too hard, or well calibrated? | 1 | 24 | Not checked | |
 | 5. Too Easy or Too Hard to Convince | Use the idea | 2 | 12 | Not checked | |
-| 5. Too Easy or Too Hard to Convince | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Too Easy or Too Hard to Convince | Weigh the case and decide | 3 | 17 | Not checked | Dec 15: new case L06-C5-CASE-01 (check first) |
 
 ### Chapter 7: Mental Health
 
