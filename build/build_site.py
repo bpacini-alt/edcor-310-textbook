@@ -268,11 +268,16 @@ def page_rating_html(title, source_path):
 
 # Reader chapters on the mastery model, with their practice banks. Keep in step with `chapters` in
 # reader/chapter-mastery.js.
-MASTERY_BANKS = {1: "edcor-310-ch01", 2: "edcor-310-ch02"}
+MASTERY_BANKS = {1: "edcor-310-ch01", 2: "edcor-310-ch02", 3: "edcor-310-ch03", 4: "edcor-310-ch04"}
 READER_PILOT = {
     "chapter1.html": (1, "", "/chapter2.html"),
     "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
+    "chapter3.html": (3, "/chapter2.html", "/chapter4.html"),
+    "chapter4.html": (4, "/chapter3.html", "/chapter5.html"),
 }
+# Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
+# whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.
+DARK_OPENING = {1, 2}
 
 
 def wrap_chapter_page(title, fragment, nav="", source_path=""):
@@ -290,7 +295,8 @@ def wrap_chapter_page(title, fragment, nav="", source_path=""):
         reader_style = '<link rel="stylesheet" href="/assets/reader.css">\n'
         reader_script = (f'<script src="/assets/reader.js" defer data-book="learning" '
                          f'data-book-title="The Science of Learning" data-chapter="{number}" '
-                         f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"></script>\n')
+                         f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"'
+                         + ('' if number in DARK_OPENING else ' data-dark-opening="off"') + '></script>\n')
         # Chapters on the mastery model (reader/chapter-mastery.js lists them). Chapter 1 keeps its hand-built quiz.
         if number in MASTERY_BANKS:
             reader_style += '<link rel="stylesheet" href="/assets/chapter-mastery.css">\n'
