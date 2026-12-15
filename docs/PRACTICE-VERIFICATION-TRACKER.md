@@ -18,6 +18,8 @@ Started December 12, 2026. Chapters 3–10 and 17–26 added December 13, when t
 | 8. Positive Psychology | Dec 13, 2026 (practice-engines #207, Learning #283) | Claude, Dec 13 | Not started | 0 | — |
 | 9. Parenting | Dec 13, 2026 (practice-engines #208, Learning #284) | Claude, Dec 13 | Not started | 0 | — |
 | 10. Child Development | Dec 13, 2026 (practice-engines #208, Learning #284) | Claude, Dec 13 | Not started | 0 | — |
+| 13. Adolescent Development and Moral Foundations | Dec 14, 2026 (practice-engines #210, Learning companion PR) | Claude, Dec 14 | Not started | 0 | — |
+| 14. Identity and Identity Formation | Dec 14, 2026 (practice-engines #210, Learning companion PR) | Claude, Dec 14 | Not started | 0 | — |
 | 17. Anthropology & Culture | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 18. Belonging, Social Structure & Tribalism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 19. Extrinsic Motivation & Behaviorism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #195) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
@@ -436,6 +438,76 @@ Flag an item if:
 | 5. Supporting Development | Which tool best answers this teacher’s question? | 1 | 24 | Not checked | |
 | 5. Supporting Development | Use the idea | 2 | 12 | Not checked | |
 | 5. Supporting Development | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 13: Adolescent Development and Moral Foundations
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Adolescent Egocentrism | Recall It First | 1 | 8 | Not checked | |
+| 1. Adolescent Egocentrism | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Adolescent Egocentrism | Definition Detective | 1 | 8 | Not checked | |
+| 1. Adolescent Egocentrism | Which idea does this example show? | 1 | 24 | Not checked | |
+| 1. Adolescent Egocentrism | Use the idea | 2 | 12 | Not checked | |
+| 1. Adolescent Egocentrism | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Id, Ego, and Superego | Recall It First | 1 | 8 | Not checked | |
+| 2. Id, Ego, and Superego | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Id, Ego, and Superego | Definition Detective | 1 | 8 | Not checked | |
+| 2. Id, Ego, and Superego | Which part of the psyche is speaking? | 1 | 24 | Not checked | |
+| 2. Id, Ego, and Superego | Use the idea | 2 | 12 | Not checked | |
+| 2. Id, Ego, and Superego | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Moral Development I: Kohlberg and Gilligan | Recall It First | 1 | 8 | Not checked | |
+| 3. Moral Development I: Kohlberg and Gilligan | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Moral Development I: Kohlberg and Gilligan | Definition Detective | 1 | 8 | Not checked | |
+| 3. Moral Development I: Kohlberg and Gilligan | Which level of Kohlberg’s reasoning does this show? | 1 | 24 | Not checked | |
+| 3. Moral Development I: Kohlberg and Gilligan | Use the idea | 2 | 12 | Not checked | |
+| 3. Moral Development I: Kohlberg and Gilligan | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Moral Development II: Haidt’s Moral Foundations Theory | Recall It First | 1 | 8 | Not checked | |
+| 4. Moral Development II: Haidt’s Moral Foundations Theory | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Moral Development II: Haidt’s Moral Foundations Theory | Definition Detective | 1 | 8 | Not checked | |
+| 4. Moral Development II: Haidt’s Moral Foundations Theory | Which moral foundation is this reaction mostly drawing on? | 1 | 24 | Not checked | |
+| 4. Moral Development II: Haidt’s Moral Foundations Theory | Use the idea | 2 | 12 | Not checked | |
+| 4. Moral Development II: Haidt’s Moral Foundations Theory | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. The Judgment–Action Gap | Recall It First | 1 | 8 | Not checked | |
+| 5. The Judgment–Action Gap | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. The Judgment–Action Gap | Definition Detective | 1 | 8 | Not checked | |
+| 5. The Judgment–Action Gap | How well is this school practice supported as a way to build character? | 1 | 24 | Not checked | |
+| 5. The Judgment–Action Gap | Use the idea | 2 | 12 | Not checked | |
+| 5. The Judgment–Action Gap | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 14: Identity and Identity Formation
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Erikson’s Psychosocial Stages | Recall It First | 1 | 8 | Not checked | |
+| 1. Erikson’s Psychosocial Stages | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Erikson’s Psychosocial Stages | Definition Detective | 1 | 8 | Not checked | |
+| 1. Erikson’s Psychosocial Stages | Which stretch of Erikson’s stages does this fit best? | 1 | 24 | Not checked | |
+| 1. Erikson’s Psychosocial Stages | Use the idea | 2 | 12 | Not checked | |
+| 1. Erikson’s Psychosocial Stages | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Identity Formation | Recall It First | 1 | 8 | Not checked | |
+| 2. Identity Formation | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Identity Formation | Definition Detective | 1 | 8 | Not checked | |
+| 2. Identity Formation | Which of Marcia’s identity statuses fits best? | 1 | 24 | Not checked | |
+| 2. Identity Formation | Use the idea | 2 | 12 | Not checked | |
+| 2. Identity Formation | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Social Identity | Recall It First | 1 | 8 | Not checked | |
+| 3. Social Identity | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Social Identity | Definition Detective | 1 | 8 | Not checked | |
+| 3. Social Identity | Which teacher stance does this show? | 1 | 24 | Not checked | |
+| 3. Social Identity | Use the idea | 2 | 12 | Not checked | |
+| 3. Social Identity | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Sex, Gender, and Sexuality | Recall It First | 1 | 8 | Not checked | |
+| 4. Sex, Gender, and Sexuality | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Sex, Gender, and Sexuality | Definition Detective | 1 | 8 | Not checked | |
+| 4. Sex, Gender, and Sexuality | Which term does this describe? | 1 | 24 | Not checked | |
+| 4. Sex, Gender, and Sexuality | Use the idea | 2 | 12 | Not checked | |
+| 4. Sex, Gender, and Sexuality | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Altruistic Belonging | Recall It First | 1 | 8 | Not checked | |
+| 5. Altruistic Belonging | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Altruistic Belonging | Definition Detective | 1 | 8 | Not checked | |
+| 5. Altruistic Belonging | What kind of belonging does this classroom experience mostly offer? | 1 | 24 | Not checked | |
+| 5. Altruistic Belonging | Use the idea | 2 | 12 | Not checked | |
+| 5. Altruistic Belonging | Weigh the case and decide | 3 | 16 | Not checked | |
 
 ### Chapter 17: Anthropology & Culture
 
