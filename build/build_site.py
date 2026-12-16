@@ -307,6 +307,10 @@ def wrap_chapter_page(title, fragment, nav="", source_path=""):
             quiz = '<script src="/assets/chapter1-quiz.js" defer></script>\n' if number == 1 else ''
             reader_script = (f'<script src="/practice/banks/{MASTERY_BANKS[number]}.js" defer></script>\n'
                              + quiz + '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
+    # Key Thinker cards: thinker/ is the one place to edit them (shared with Econ 150).
+    if 'class="etb-thinker' in fragment:
+        reader_style += '<link rel="stylesheet" href="/assets/etb-thinker.css">\n'
+        reader_script += '<script src="/assets/etb-thinker.js" defer></script>\n'
     edit_link = ""
     rating = page_rating_html(title, source_path)
     if source_path and fragment.strip():
@@ -408,6 +412,12 @@ def publish_chapters():
     (OUT / "assets" / "etb-aphorism.css").write_text((ROOT / "aphorism" / "etb-aphorism.css").read_text(), encoding="utf-8")
     # Image captions and source lines; captions/etb-captions.css is the one place to style them.
     (OUT / "assets" / "etb-captions.css").write_text((ROOT / "captions" / "etb-captions.css").read_text(), encoding="utf-8")
+    # Key Thinker cards and their portraits; thinker/ is the one place to edit them (shared with Econ 150).
+    for name in ("etb-thinker.css", "etb-thinker.js"):
+        shutil.copyfile(ROOT / "thinker" / name, OUT / "assets" / name)
+    (OUT / "assets" / "thinkers").mkdir(parents=True, exist_ok=True)
+    for portrait in sorted((ROOT / "thinker" / "portraits").glob("*.webp")):
+        shutil.copyfile(portrait, OUT / "assets" / "thinkers" / portrait.name)
     for name in ("reader.js", "reader.css", "chapter-statement.css", "chapter1-quiz.js", "chapter-mastery.js", "chapter-mastery.css"):
         shutil.copyfile(ROOT / "reader" / name, OUT / "assets" / name)
     # Full-book search; search/ is the one place to edit it (shared with Econ 150).
