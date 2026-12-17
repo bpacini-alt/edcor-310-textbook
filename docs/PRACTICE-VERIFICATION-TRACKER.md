@@ -1,6 +1,6 @@
 # Practice Verification Tracker (The Science of Learning)
 
-Started December 12, 2026. Chapters 3–10 and 17–26 added December 13, when their concept practice went live for TA review. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
+Started December 12, 2026. Chapters 3–10 and 17–26 added December 13, when their concept practice went live for TA review. Chapters 11–16 added December 14–16, so every chapter is now listed. This file tracks one thing: whether a person who didn't write a chapter's practice has checked it. The [master chapter quality tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-CHAPTER-QUALITY-TRACKER.md) points here instead of carrying this detail.
 
 **Built is not verified.** Every Learning bank so far was written and checked by an AI (Claude, or ChatGPT/Codex for Chapters 17–20). That catches a lot, but the [bank-size standard](https://github.com/bpacini-alt/practice-engines/blob/main/docs/BANK-SIZE-STANDARD.md) asks for an independent pass, and only a person counts: Benjamin, Mayleigh, or a TA. AI review can't check off a row here.
 
@@ -18,8 +18,12 @@ Started December 12, 2026. Chapters 3–10 and 17–26 added December 13, when t
 | 8. Positive Psychology | Dec 13, 2026 (practice-engines #207, Learning #283) | Claude, Dec 13 | Not started | 0 | — |
 | 9. Parenting | Dec 13, 2026 (practice-engines #208, Learning #284) | Claude, Dec 13 | Not started | 0 | — |
 | 10. Child Development | Dec 13, 2026 (practice-engines #208, Learning #284) | Claude, Dec 13 | Not started | 0 | — |
+| 11. Constructivism | Dec 13, 2026 (practice-engines #209, Learning #285) | ChatGPT (Codex), Dec 13 (audit only; its browser test couldn’t run). Claude browser test, Dec 16: 2,002 checks passed, 0 failed (skips staged and case-grading activities) | Not started | 0 | — |
+| 12. Social Learning Theory | Dec 13, 2026 (practice-engines #209, Learning #285) | ChatGPT (Codex), Dec 13 (audit only; its browser test couldn’t run). Claude browser test, Dec 16: 1,694 checks passed, 0 failed (skips staged and case-grading activities) | Not started | 0 | — |
 | 13. Adolescent Development and Moral Foundations | Dec 14, 2026 (practice-engines #210, Learning companion PR) | Claude, Dec 14 | Not started | 0 | — |
 | 14. Identity and Identity Formation | Dec 14, 2026 (practice-engines #210, Learning companion PR) | Claude, Dec 14 | Not started | 0 | — |
+| 15. Personality Theory | Dec 13, 2026 (practice-engines #211, Learning #286) | ChatGPT (Codex), Dec 13 (audit only; its browser test couldn’t run). Claude browser test, Dec 16: 1,852 checks passed, 0 failed (skips staged and case-grading activities) | Not started | 0 | — |
+| 16. Agency and Self-Belief | Dec 13, 2026 (practice-engines #211, Learning #286) | ChatGPT (Codex), Dec 13 (audit only; its browser test couldn’t run). Claude browser test, Dec 16: 2,002 checks passed, 0 failed (skips staged and case-grading activities) | Not started | 0 | — |
 | 17. Anthropology & Culture | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 18. Belonging, Social Structure & Tribalism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
 | 19. Extrinsic Motivation & Behaviorism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #195) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
@@ -439,6 +443,86 @@ Flag an item if:
 | 5. Supporting Development | Use the idea | 2 | 12 | Not checked | |
 | 5. Supporting Development | Weigh the case and decide | 3 | 16 | Not checked | |
 
+### Chapter 11: Constructivism
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Constructivism | Recall It First | 1 | 8 | Not checked | |
+| 1. Constructivism | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Constructivism | Definition Detective | 1 | 8 | Not checked | |
+| 1. Constructivism | Sort what changed in the schema | 1 | 24 | Not checked | |
+| 1. Constructivism | Use the idea | 2 | 12 | Not checked | |
+| 1. Constructivism | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Prior Knowledge | Recall It First | 1 | 8 | Not checked | |
+| 2. Prior Knowledge | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Prior Knowledge | Definition Detective | 1 | 8 | Not checked | |
+| 2. Prior Knowledge | Sort what the learner brings | 1 | 24 | Not checked | |
+| 2. Prior Knowledge | Use the idea | 2 | 12 | Not checked | |
+| 2. Prior Knowledge | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Conceptual Change | Recall It First | 1 | 8 | Not checked | |
+| 3. Conceptual Change | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Conceptual Change | Definition Detective | 1 | 8 | Not checked | |
+| 3. Conceptual Change | Sort the missing condition | 1 | 24 | Not checked | |
+| 3. Conceptual Change | Use the idea | 2 | 12 | Not checked | |
+| 3. Conceptual Change | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Bruner’s Spiral Curriculum | Recall It First | 1 | 8 | Not checked | |
+| 4. Bruner’s Spiral Curriculum | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Bruner’s Spiral Curriculum | Definition Detective | 1 | 8 | Not checked | |
+| 4. Bruner’s Spiral Curriculum | Sort forms of representation | 1 | 24 | Not checked | |
+| 4. Bruner’s Spiral Curriculum | Use the idea | 2 | 12 | Not checked | |
+| 4. Bruner’s Spiral Curriculum | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Biologically Primary and Secondary Learning | Recall It First | 1 | 8 | Not checked | |
+| 5. Biologically Primary and Secondary Learning | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Biologically Primary and Secondary Learning | Definition Detective | 1 | 8 | Not checked | |
+| 5. Biologically Primary and Secondary Learning | Sort the instructional inference | 1 | 24 | Not checked | |
+| 5. Biologically Primary and Secondary Learning | Use the idea | 2 | 12 | Not checked | |
+| 5. Biologically Primary and Secondary Learning | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. Inquiry vs. Direct Instruction | Recall It First | 1 | 8 | Not checked | |
+| 6. Inquiry vs. Direct Instruction | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. Inquiry vs. Direct Instruction | Definition Detective | 1 | 8 | Not checked | |
+| 6. Inquiry vs. Direct Instruction | Sort the design | 1 | 24 | Not checked | |
+| 6. Inquiry vs. Direct Instruction | Use the idea | 2 | 12 | Not checked | |
+| 6. Inquiry vs. Direct Instruction | Weigh the case and decide | 3 | 16 | Not checked | |
+| 7. Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| 7. Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
+
+### Chapter 12: Social Learning Theory
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Observational Learning | Recall It First | 1 | 8 | Not checked | |
+| 1. Observational Learning | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Observational Learning | Definition Detective | 1 | 8 | Not checked | |
+| 1. Observational Learning | Sort the bottleneck | 1 | 24 | Not checked | |
+| 1. Observational Learning | Use the idea | 2 | 12 | Not checked | |
+| 1. Observational Learning | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Self-Efficacy | Recall It First | 1 | 8 | Not checked | |
+| 2. Self-Efficacy | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Self-Efficacy | Definition Detective | 1 | 8 | Not checked | |
+| 2. Self-Efficacy | Sort the source | 1 | 24 | Not checked | |
+| 2. Self-Efficacy | Use the idea | 2 | 12 | Not checked | |
+| 2. Self-Efficacy | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Mirror Neurons & Social Contagion | Recall It First | 1 | 8 | Not checked | |
+| 3. Mirror Neurons & Social Contagion | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Mirror Neurons & Social Contagion | Definition Detective | 1 | 8 | Not checked | |
+| 3. Mirror Neurons & Social Contagion | Sort the claim | 1 | 24 | Not checked | |
+| 3. Mirror Neurons & Social Contagion | Use the idea | 2 | 12 | Not checked | |
+| 3. Mirror Neurons & Social Contagion | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Ecological Systems Theory | Recall It First | 1 | 8 | Not checked | |
+| 4. Ecological Systems Theory | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Ecological Systems Theory | Definition Detective | 1 | 8 | Not checked | |
+| 4. Ecological Systems Theory | Sort the level in focus | 1 | 24 | Not checked | |
+| 4. Ecological Systems Theory | Use the idea | 2 | 12 | Not checked | |
+| 4. Ecological Systems Theory | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Vygotsky’s Zone of Proximal Development | Recall It First | 1 | 8 | Not checked | |
+| 5. Vygotsky’s Zone of Proximal Development | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Vygotsky’s Zone of Proximal Development | Definition Detective | 1 | 8 | Not checked | |
+| 5. Vygotsky’s Zone of Proximal Development | Sort the fit | 1 | 24 | Not checked | |
+| 5. Vygotsky’s Zone of Proximal Development | Use the idea | 2 | 12 | Not checked | |
+| 5. Vygotsky’s Zone of Proximal Development | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| 6. Key Aphorisms | Where Does the Line Fit? | 2 | 24 | Not checked | |
+
 ### Chapter 13: Adolescent Development and Moral Foundations
 
 | Section | Activity | Tier | Items | Checked by, date | Flags |
@@ -508,6 +592,90 @@ Flag an item if:
 | 5. Altruistic Belonging | What kind of belonging does this classroom experience mostly offer? | 1 | 24 | Not checked | |
 | 5. Altruistic Belonging | Use the idea | 2 | 12 | Not checked | |
 | 5. Altruistic Belonging | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 15: Personality Theory
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Personality Traits | Recall It First | 1 | 8 | Not checked | |
+| 1. Personality Traits | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Personality Traits | Definition Detective | 1 | 8 | Not checked | |
+| 1. Personality Traits | What Would This Evidence Support? | 1 | 24 | Not checked | |
+| 1. Personality Traits | Use the idea | 2 | 12 | Not checked | |
+| 1. Personality Traits | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. The Five-Factor Model | Recall It First | 1 | 8 | Not checked | |
+| 2. The Five-Factor Model | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. The Five-Factor Model | Definition Detective | 1 | 8 | Not checked | |
+| 2. The Five-Factor Model | Identify the Dimension Most Directly Described | 1 | 24 | Not checked | |
+| 2. The Five-Factor Model | Use the idea | 2 | 12 | Not checked | |
+| 2. The Five-Factor Model | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. HEXACO and the Dark Triad | Recall It First | 1 | 8 | Not checked | |
+| 3. HEXACO and the Dark Triad | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. HEXACO and the Dark Triad | Definition Detective | 1 | 8 | Not checked | |
+| 3. HEXACO and the Dark Triad | Which Pattern Does the Case Most Clearly Show? | 1 | 24 | Not checked | |
+| 3. HEXACO and the Dark Triad | Use the idea | 2 | 12 | Not checked | |
+| 3. HEXACO and the Dark Triad | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. The Biological Bases of Personality | Recall It First | 1 | 8 | Not checked | |
+| 4. The Biological Bases of Personality | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. The Biological Bases of Personality | Definition Detective | 1 | 8 | Not checked | |
+| 4. The Biological Bases of Personality | Sort the Evidence | 1 | 24 | Not checked | |
+| 4. The Biological Bases of Personality | Use the idea | 2 | 12 | Not checked | |
+| 4. The Biological Bases of Personality | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Personality Change | Recall It First | 1 | 8 | Not checked | |
+| 5. Personality Change | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Personality Change | Definition Detective | 1 | 8 | Not checked | |
+| 5. Personality Change | What Kind of Evidence Is This? | 1 | 24 | Not checked | |
+| 5. Personality Change | Use the idea | 2 | 12 | Not checked | |
+| 5. Personality Change | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. Personality Science in the Classroom | Recall It First | 1 | 8 | Not checked | |
+| 6. Personality Science in the Classroom | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. Personality Science in the Classroom | Definition Detective | 1 | 8 | Not checked | |
+| 6. Personality Science in the Classroom | Sort the Teacher Move | 1 | 24 | Not checked | |
+| 6. Personality Science in the Classroom | Use the idea | 2 | 12 | Not checked | |
+| 6. Personality Science in the Classroom | Weigh the case and decide | 3 | 16 | Not checked | |
+
+### Chapter 16: Agency and Self-Belief
+
+| Section | Activity | Tier | Items | Checked by, date | Flags |
+|---|---|---:|---:|---|---|
+| 1. Self-Esteem | Recall It First | 1 | 8 | Not checked | |
+| 1. Self-Esteem | Think First, Then Choose | 1 | 8 | Not checked | |
+| 1. Self-Esteem | Definition Detective | 1 | 8 | Not checked | |
+| 1. Self-Esteem | What Is the Evidence About? | 1 | 24 | Not checked | |
+| 1. Self-Esteem | Use the idea | 2 | 12 | Not checked | |
+| 1. Self-Esteem | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. Determinism | Recall It First | 1 | 8 | Not checked | |
+| 2. Determinism | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. Determinism | Definition Detective | 1 | 8 | Not checked | |
+| 2. Determinism | Which Idea Is Most Directly Illustrated? | 1 | 24 | Not checked | |
+| 2. Determinism | Use the idea | 2 | 12 | Not checked | |
+| 2. Determinism | Weigh the case and decide | 3 | 16 | Not checked | |
+| 3. Learned Helplessness | Recall It First | 1 | 8 | Not checked | |
+| 3. Learned Helplessness | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. Learned Helplessness | Definition Detective | 1 | 8 | Not checked | |
+| 3. Learned Helplessness | Sort the Case | 1 | 24 | Not checked | |
+| 3. Learned Helplessness | Use the idea | 2 | 12 | Not checked | |
+| 3. Learned Helplessness | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Attribution | Recall It First | 1 | 8 | Not checked | |
+| 4. Attribution | Think First, Then Choose | 1 | 8 | Not checked | |
+| 4. Attribution | Definition Detective | 1 | 8 | Not checked | |
+| 4. Attribution | Sort the Explanation or Action | 1 | 24 | Not checked | |
+| 4. Attribution | Use the idea | 2 | 12 | Not checked | |
+| 4. Attribution | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. Efficacy Engineering | Recall It First | 1 | 8 | Not checked | |
+| 5. Efficacy Engineering | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. Efficacy Engineering | Definition Detective | 1 | 8 | Not checked | |
+| 5. Efficacy Engineering | Which Design Move Does This Illustrate? | 1 | 24 | Not checked | |
+| 5. Efficacy Engineering | Use the idea | 2 | 12 | Not checked | |
+| 5. Efficacy Engineering | Weigh the case and decide | 3 | 16 | Not checked | |
+| 6. Autonomy Support | Recall It First | 1 | 8 | Not checked | |
+| 6. Autonomy Support | Think First, Then Choose | 1 | 8 | Not checked | |
+| 6. Autonomy Support | Definition Detective | 1 | 8 | Not checked | |
+| 6. Autonomy Support | Classify the Design | 1 | 24 | Not checked | |
+| 6. Autonomy Support | Use the idea | 2 | 12 | Not checked | |
+| 6. Autonomy Support | Weigh the case and decide | 3 | 16 | Not checked | |
+| 7. Key Aphorisms | Which Situations Does the Line Explain? | 1 | 12 | Not checked | |
+| 7. Key Aphorisms | Which Line Explains It? | 2 | 24 | Not checked | |
 
 ### Chapter 17: Anthropology & Culture
 
