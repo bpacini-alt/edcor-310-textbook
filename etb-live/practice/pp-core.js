@@ -452,6 +452,9 @@
       if (which === "ready") {
         if (!PP.mountReadiness) throw new Error("Readiness module missing");
         await PP.mountReadiness(rootEl, bank, store);
+      } else if (which === "review") {
+        if (!PP.mountReview) throw new Error("Review module missing");
+        PP.mountReview(rootEl, bank, store);
       } else {
         mountCheckpoint(rootEl, bank, Number(which) - 1, store);
       }
