@@ -256,6 +256,7 @@
     choice: "Choose the best answer, then check your reasoning.",
     multiselect: "Select every correct option, then check. You need every correct option and no others. Read the feedback before continuing.",
     blunder: "Each sentence holds one blunder and one fact. Tap the part the label asks for.",
+    leaderscall: "You’re in charge of this decision. Work through the three steps, then compare your thinking with how a leader might handle it. Open the worked example whenever you want one.",
     tiles: "Build the statement from the tiles. Use only the tiles that belong; order doesn't matter unless the prompt says so."
   };
   const TIER_LABELS = { 1: "Foundations", 2: "Apply", 3: "AP-style", 4: "Review" };
