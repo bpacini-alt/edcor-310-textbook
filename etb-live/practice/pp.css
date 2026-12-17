@@ -354,3 +354,7 @@ button.pp-mx-ring { border-radius: 999px; }
 .ppr-none .ppr-label { color: var(--pp-muted); font-weight: 400; }
 .ppr-missed { font-size: 13px; padding: 0 2px 9px 14px; border-bottom: 1px solid var(--pp-line); color: var(--pp-muted); }
 .ppr-missed a { color: var(--pp-accent); }
+/* Recall self-check (engine/renderers/recall.js): no exact match, so the student checks their own answer. */
+.pp-feedback.pp-selfcheck { background: var(--pp-warn-soft); border-left-color: #b7791f; }
+.pp-self { border: none; padding: 0; margin: 4px 0 0; }
+.pp-self legend { font-weight: 700; padding: 0; }

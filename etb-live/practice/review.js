@@ -2,11 +2,12 @@
  * Opened with ?concept=review. The bank is a normal precise-practice/1 bank built by
  * tools/build_unit_review.py: one "concept" per chapter, holding that chapter's choice
  * and recall activities (items copied from the chapter banks under their own IDs), each
- * activity carrying source: {chapter, concept, concept_name}. bank.review holds:
+ * activity carrying source: {chapter, concept, concept_name}. Formats: choice, multiselect,
+ * and recall (which self-checks when no accepted answer matches). bank.review holds:
  *   {unit, title, round_size:10, max_recall:3, window:6, link_base:"../", note,
  *    chapters:[{n, chapter, title, page}]}
  *
- * Each question is shown by the chapter's own renderer (choice or recall), one item at a
+ * Each question is shown by the chapter's own renderer (choice, multiselect, or recall), one item at a
  * time. A round has at least one question per chapter; extra slots go to chapters the
  * student is weakest on or hasn't seen. Within a chapter: items missed at least two rounds
  * ago first, then unseen items, then the least recently seen.
@@ -19,6 +20,8 @@
   "use strict";
   const { esc, shuffle } = PP.util;
   const REVIEW_MAX = 200;
+  /* Formats a computer scores cleanly. Recall self-checks when no accepted answer matches. */
+  const REVIEW_TYPES = ["choice", "multiselect", "recall"];
 
   PP.mountReview = (el, bank, store) => {
     const cfg = bank.review || {};
@@ -32,7 +35,7 @@
       const meta = (cfg.chapters || []).find((x) => Number(x.n) === Number(c.number)) || {};
       const entries = [];
       for (const a of c.activities || []) {
-        if ((a.type === "choice" || a.type === "recall") && PP.renderers[a.type]) {
+        if (REVIEW_TYPES.includes(a.type) && PP.renderers[a.type]) {
           for (const it of a.items || []) entries.push({ act: a, item: it });
         }
       }
