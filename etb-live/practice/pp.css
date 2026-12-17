@@ -342,3 +342,19 @@ button.pp-mx-ring { border-radius: 999px; }
 .pp-bf-seg.pp-bf-hit-blunder { background: #fdecec; border-bottom: 2px solid #a33030; }
 .pp-bf-seg.pp-bf-hit-fact { background: #eaf2fa; border-bottom: 2px solid #1a3a5c; }
 .pp-bf-fixq { margin: 12px 0 4px; }
+/* Unit review report (engine/review.js) */
+.ppr-from { margin: 2px 0 8px; }
+.ppr-rows { border-top: 1px solid var(--pp-line); margin: 12px 0 8px; }
+.ppr-row { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; padding: 9px 2px; border-bottom: 1px solid var(--pp-line); font-size: 15px; }
+.ppr-label { font-weight: 700; }
+.ppr-count { font-weight: 400; color: var(--pp-muted); font-size: 13px; }
+.ppr-solid .ppr-label { color: var(--pp-good); }
+.ppr-review .ppr-label { color: #8a5a0b; }
+.ppr-relearn .ppr-label { color: var(--pp-bad); }
+.ppr-none .ppr-label { color: var(--pp-muted); font-weight: 400; }
+.ppr-missed { font-size: 13px; padding: 0 2px 9px 14px; border-bottom: 1px solid var(--pp-line); color: var(--pp-muted); }
+.ppr-missed a { color: var(--pp-accent); }
+/* Recall self-check (engine/renderers/recall.js): no exact match, so the student checks their own answer. */
+.pp-feedback.pp-selfcheck { background: var(--pp-warn-soft); border-left-color: #b7791f; }
+.pp-self { border: none; padding: 0; margin: 4px 0 0; }
+.pp-self legend { font-weight: 700; padding: 0; }

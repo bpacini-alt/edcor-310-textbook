@@ -127,7 +127,7 @@ THEME = {
 }
 
 
-def front_pages(units, chapters, supplements):
+def front_pages(units, chapters, supplements, with_reviews=True):
     hours = round(sum(c["minutes"] for c in chapters) / 60)
     back = []
     back_roman = ["i", "ii", "iii", "iv", "v", "vi", "vii", "viii"]
@@ -158,7 +158,7 @@ def front_pages(units, chapters, supplements):
             "hook": sentences(u["intro"][0], 2) if u["intro"] else "",
             "outcomes": u["outcomes"],
             "chapters": [{"n": str(c["num"]), "t": c["title"], "s": c["sub"], "m": f"{c['minutes']} min", "href": "/" + c["href"]}
-                         for c in u["chapters"]],
+                         for c in u["chapters"]] + (review_rows(u["label"]) if with_reviews else []),
         } for u in units],
         "back_title": "Readings and quick references",
         "back": back,
@@ -377,6 +377,29 @@ DRAFT_BANNER = """<div style="background:#fff8e6;border-bottom:1px solid #e8c96a
 </div>"""
 
 
+# Unit review pages: spiral practice across a unit's chapters. The practice frame is placed by
+# practice-engines/tools/embed_review_page.py. Each page is published at its own address and listed
+# under its unit on the contents page, but it isn't in manifest.json, so it stays out of the
+# Previous / Next sequence. name: (title, unit number, line under the title on the contents page)
+REVIEW_PAGES = {
+    "unit-1-review.html": ("Unit 1 Review", 1, "Spiral practice across Chapters 1–8"),
+}
+
+
+def publish_review_pages():
+    for name, (title, _unit, _sub) in REVIEW_PAGES.items():
+        source = SRC / name
+        if source.exists():
+            page = wrap_chapter_page(title, source.read_text(encoding="utf-8"), nav_bar(None, None))
+            (OUT / name).write_text(page, encoding="utf-8")
+
+
+def review_rows(unit_label):
+    return [{"n": "R", "t": title, "s": sub, "m": "", "href": "/" + name}
+            for name, (title, n, sub) in REVIEW_PAGES.items()
+            if unit_label == f"Unit {n}" and (SRC / name).exists()]
+
+
 def publish_drafts():
     for name, (title, current) in DRAFTS.items():
         source = SRC / name
@@ -501,11 +524,14 @@ def main():
     publish_workbook()
     publish_chapters()
     publish_drafts()
+    publish_review_pages()
     # The full-book search reads site/search-index.json, built from the chapters' current text.
     search_index.report(search_index.write_index(SRC, OUT / "search-index.json"), OUT / "search-index.json", ROOT, write=True)
     publish_recorded_lectures()
     publish_menu()
     pages = front_pages(units, chapters, supplements)
+    # The Mastery Tracker lists chapters only, so it comes from the contents without review pages.
+    pages["tracker/index.html"] = front_pages(units, chapters, supplements, with_reviews=False)["tracker/index.html"]
     pages["index.html"] = pages["index.html"].replace(
         '<div class="fm-actions">',
         '<div class="fm-actions">\n      <a class="fm-btn fm-btn-quiet" href="/downloads/EDCOR310_Workbook.pdf">Download the course workbook</a>',
