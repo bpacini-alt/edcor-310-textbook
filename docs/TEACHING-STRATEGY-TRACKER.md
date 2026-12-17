@@ -15,10 +15,11 @@ A strategy is a concrete instructional move a teacher or teacher candidate can u
 
 ## Strategy entry log
 
-No strategy candidates have been recorded yet. Add one row per strategy as ideas are developed; use a distinct ID for an optional second or third strategy. Update chapter completion in the shared tracker after the strategy is approved, merged into the chapter, and checked on the live page.
+Add one row per strategy as ideas are developed; use a distinct ID for an optional second or third strategy. Update chapter completion in the shared tracker after the strategy is approved, merged into the chapter, and checked on the live page.
 
 | ID | Chapter | Strategy name / teacher move | Learner action and target | Chapter location | Rationale / source | Status | Benjamin’s approval | PR / live check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TS-01-A | 1 | Mastery Learning: teach, check against one standard, teach the gap a new way (correctives) while others do enrichment, check again with a parallel quiz | Students reach a fixed standard; time and teaching vary | End of Concept 3, after the “Mastery Learning in Practice” research box, before practice | Kulik, Kulik & Bangert-Drowns (1990); Slavin (1987); Guskey (2010). Rebuilt from the Dec draft on Dec 17: “Mastery is fixed, but time is variable” (Benjamin’s definition), a classroom example, “Where you’ll see it” (competency-based education/WGU, Khan Academy, standards-based grading, RTI, this book’s practice), and how well it works | Approved wording, in review on preview | Dec 17, 2026 (may tweak later) | Learning PR (this one) |
 
 ### Status guide
 
