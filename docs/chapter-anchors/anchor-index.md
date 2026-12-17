@@ -29,3 +29,14 @@ Read [the shared workflow](../CHAPTER-ANCHOR-WORKFLOW.md), the [cross-book hando
 | [26 · The Grand Adventure, Reprise](../../etb-live/chapter26.html) | [Hercules returns transformed](../../etb-live/images/chapter-anchors/ch01-hercules-return.webp) | Approved reuse of the Chapter 1 asset; opening placement in this standardization PR; [source and approval](ch26-hercules-callback.md) |
 
 The source assets live in `etb-live/images/chapter-anchors/`; the build copies them unchanged to `site/images/chapter-anchors/`. This is an inventory of published anchor assets, not approval of every visual or draft elsewhere in the repository. The study-guide and Chapter 2 notes preserve their original and revision prompts; earlier records may instead reside in their merged PRs and chapter figures.
+
+## Selected, awaiting artwork (December 16, 2026)
+
+Concepts Benjamin chose; no image is approved yet. Each brief has the scene, storyboard, and prompts for Gemini or ChatGPT.
+
+| Chapter | Concept | Brief |
+| --- | --- | --- |
+| 5 · Statistical Significance | The Two-Headed Coin (animated) | [ch05-two-headed-coin.md](ch05-two-headed-coin.md) |
+| 6 · Practical Significance | The Ten-Day Pill, erlotinib (animated) | [ch06-ten-day-pill.md](ch06-ten-day-pill.md) |
+
+Chapters 4, 7, and 8 have proposed options only; see the [cross-book tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/CHAPTER-MENTAL-ANCHOR-TRACKER.md).
