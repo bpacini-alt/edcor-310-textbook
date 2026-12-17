@@ -3,7 +3,7 @@
 - **Book:** Joy of Learning (EDCOR 310)
 - **Chapter:** 6, “Practical Significance”
 - **Anchor:** The Ten-Day Pill
-- **Status:** Concept selected by Benjamin on December 16, 2026 (“erlotinib is perfect”), in place of the juice-press idea. He wants it animated. No image exists yet. Benjamin will generate the artwork with Gemini or ChatGPT; Claude assembles and places it.
+- **Status:** Superseded by Benjamin’s approved [Erlotinib Poster](ch06-erlotinib-poster.md) on December 16, 2026. This document preserves the earlier animated receipt idea; its draft caption and proposed asset names are historical.
 - **Core idea:** A result can be real and still too small to be worth its cost. Statistical significance says an effect is probably real; practical significance asks whether it's big enough to matter.
 - **Chapter source:** `etb-live/chapter6.html`, the opening hook and Concept 1, Statistical vs. Practical Significance (the paragraph beginning “Picture a cancer drug that lengthens patients’ lives … but only by a few days”) and its Key aphorism, “Real is not the same as important.” Reviewed on Learning main `845f229`.
 - **Placement:** Opening image after the title card and before the verdict hook.
