@@ -26,6 +26,28 @@ Approved: 11 guided discovery, 12 worked examples, 23 Direct Instruction, spaced
 - **Ch 26 → metacognition, made concrete**: plan–monitor–evaluate question stems modeled as a think-aloud, a predict-then-check calibration routine, and SRSD as the best-tested full version. Exam wrappers go in "Watch for" (mixed evidence in single courses).
 - **Retrieval in disguise:** Chapter 22 already has a Four Quick Retrieval Routines table (low-stakes quiz, brain dump, teach a spot in the room, Two Things). Chapter 2's box can open with a brain dump and point there. "Five most meaningful things" could become a fifth routine in that table.
 
+## Second pass: easy ideas (December 17, 2026, late)
+
+Benjamin asked to mine Busch & Watson's *The Science of Learning: 99 Studies*, Carl Hendrick (*What Does This Look Like in the Classroom?*, *How Learning Happens*, *How Teaching Happens*), Jamie Clark's *Teaching One-Pagers*, and *Make It Stick* for easy ideas. Brainstorm only.
+
+**Already in the book (prose, no box):** teaching a partner and platypus teaching (Ch 21), teach a spot in the room and the retrieval routines table (Ch 22), peer tutoring mentions (Ch 12, 22), think-pair-share (Ch 11), jigsaw (Ch 4).
+
+**Not yet in the book anywhere:** peer instruction (Mazur), concept attainment / examples and non-examples, overlearning, mini-whiteboards or hinge questions, peer critique (kind, specific, helpful).
+
+| Idea | Source thread | Evidence | Possible home |
+|---|---|---|---|
+| **Concept attainment** (yes/no examples; students infer the rule) | Bruner, Goodnow & Austin (1956); Tennyson & Merrill on matched non-examples | The packaged lesson is lightly tested; its core (well-chosen examples plus near-miss non-examples) has a solid concept-learning literature (e.g., Tennyson 1973, 260 seventh graders) | **Ch 11**, as the concrete form of guided discovery (Bruner is already in the chapter). Also echoes Engelmann (Ch 23) |
+| **Peer instruction** (answer alone, discuss with a neighbor, answer again, teacher explains) | Mazur; Hendrick | Smith et al. (2009, *Science*): discussion helped even when no one in the group knew the answer at first; Smith et al. (2011): discussion plus instructor explanation beat either alone | **Ch 13** (adolescents learn through peers) or Ch 12 |
+| **Peer tutoring** (structured, with question frames; best for review) | EEF Toolkit; Clark (SODOTO: see one, do one, teach one) | EEF: about +5 to +6 months, very low cost; tutors gain too; low attainers gain most; some large UK trials found no effect, so structure and training matter | **Ch 24**, replacing adult tutoring (a classroom move rather than a school program) |
+| **Practice beyond mastery, spread out** | Overlearning research | Driskell, Willis & Copper (1992): moderate benefit (d ≈ .75, 11 cognitive studies). Rohrer et al. (2005) and Rohrer & Taylor (2006): the benefit fades over weeks, and spacing beat extra massed practice for math | Fold into **Ch 22's spaced practice box**: keep practicing past mastery, but spread it out. Or Ch 24 (fluency, automaticity) |
+| **Brain dump, top ten → top five → top three** | Benjamin's own course routine | Retrieval plus elaboration (choosing what matters most) | Ch 2's box example, or a fifth row in Ch 22's routines table |
+| **Predict, then observe** (commit to a prediction before a demo or reading) | *Make It Stick* (generation); prequestion research | To verify (Crouch et al. 2004 on predictions in physics demos; pretesting/prequestion reviews) | **Ch 3** (empiricism: claims meet evidence) |
+| **Check for learning, not engagement** (mini-whiteboards, hinge questions) | Hendrick (instructional illusions); Wiliam in *What Does This Look Like*; Clark | Formative assessment (Black & Wiliam 1998); to verify | **Ch 25** (closing the gap in your own classroom) or Ch 5 (a whole-class sample, not one hand) |
+| **Austin's Butterfly: drafts with kind, specific, helpful peer critique** | Clark's feedback one-pager (Ron Berger) | A famous classroom demonstration; peer assessment meta-analyses are promising (to verify) | **Ch 16** (self-efficacy through visible improvement) |
+| **Planning against the planning fallacy** (plan from past data; if-then plans) | 99 Studies #3 | To verify | Ch 15 |
+| **End on a high note** (peak–end) | 99 Studies #98 | Lab evidence is strong; classroom tests are thin | Ch 8 or Ch 20 (easy idea, flag the evidence) |
+| **Tell the story of an idea** (teach content as a problem with stakes) | *How Teaching Happens* ch. 9; Willingham | To verify | Ch 20 (curiosity) |
+
 ## Chapter matches
 
 | Ch | Chapter | Lead strategy | Evidence | Why it fits | Alternate |
