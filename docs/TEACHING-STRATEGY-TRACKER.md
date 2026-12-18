@@ -76,6 +76,17 @@ Optional strategies need their own learner action and a distinct instructional p
 
 - **All 26 chapters placed (Dec 17, 2026, 11:16 p.m.).** Benjamin: "I think that wraps it all up. We'll build later." Two items still to settle before drafting: the feedback mix (Ch 6 effective feedback and Ch 16 Austin's Butterfly; wise feedback on hold), and source checks (done Dec 18, 2026; see rows). Build each box like TS-01-A.
 
+## Final decisions summary (December 18, 2026)
+
+**Proposed Dec 18, waiting on Benjamin's OK:**
+- Ch 25 exit tickets: frame the box around acting on the data (an exit ticket only helps if it changes tomorrow's lesson). Evidence: formative assessment plus data-based decision making (Jung et al. 2018; later synthesis g = 0.31 for students when teachers had ongoing support).
+- Ch 13 warm demander: build the box on the two tested moves, the wise-feedback note (Yeager et al. 2014: revisions 24% → 64%) and empathic discipline (Okonofua et al. 2016: suspensions 9.6% → 4.8%). Say plainly that the broad idea is correlational (Roorda et al. 2011). Wise feedback appears inside this box, not as its own feedback box.
+- Feeling-of-learning bias (Deslauriers et al. 2019, PNAS): no new box. One or two sentences inside the Ch 2 retrieval box, which already makes the same point (Roediger & Karpicke 2006: restudiers felt more confident and remembered less).
+
+**Prose notes (no boxes):** Ch 3 grading blind (Expectations and Blinding); Ch 21 Principle 2, add that extra massed practice fades unless spaced; Ch 24 Core Knowledge study in Background Knowledge if useful; Ch 25 productive failure vs. cognitive load as a contested-evidence example; active learning (Freeman et al. 2014; Theobald et al. 2020) as a frame, noting that many of the 26 strategies are kinds of active learning.
+
+**Still to decide before drafting:** the feedback mix (Ch 6 effective feedback, Ch 16 Austin's Butterfly).
+
 ## Earlier brainstorm notes (December 17, 2026; superseded by the rows above)
 
 The full brainstorm bank, with an evidence-backed lead pick and an alternate for every chapter (1–26), is in [TEACHING-STRATEGY-BANK.md](TEACHING-STRATEGY-BANK.md). Picks move here only when Benjamin locks them.
