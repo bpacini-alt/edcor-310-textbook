@@ -18,3 +18,7 @@ The poster makes “statistically significant” the large sales claim. Its smal
 > Keep the pharmacist, customer, prescription bottle labeled ERLOTINIB, receipt printer, shelves, lighting, framing, and poster placement exactly as they are. Replace only the words and layout within the poster. Keep “ERLOTINIB + GEMCITABINE” near the top. Make the main triumphant headline exactly “Statistically significant increase in months lived!” in a gold starburst. Below it in comparatively tiny but crisp and readable fine print, exactly: “Median gain: about 10 days.” “2007 estimated added cost: $15,200 per patient.” “Rash and diarrhea were more common.” “$410,000 per life-year gained.” Fictional textbook illustration; the $410,000 is a cost-effectiveness figure, not the customer’s bill. No added props.
 
 The generated lettering was inspected in the approved image. Keep the original PNG unchanged. The earlier [Ten-Day Pill receipt storyboard](ch06-ten-day-pill.md) remains as historical concept work.
+
+## December 17, 2026 revision
+
+The page now uses `ch06-erlotinib-poster.webp` (232 KB, down from 2.2 MB; the poster's fine print was checked at 2× and reads the same). The PNG stays as the archived original.
