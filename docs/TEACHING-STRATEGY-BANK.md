@@ -26,6 +26,20 @@ Approved: 11 guided discovery, 12 worked examples, 23 Direct Instruction, spaced
 - **Ch 26 → metacognition, made concrete**: plan–monitor–evaluate question stems modeled as a think-aloud, a predict-then-check calibration routine, and SRSD as the best-tested full version. Exam wrappers go in "Watch for" (mixed evidence in single courses).
 - **Retrieval in disguise:** Chapter 22 already has a Four Quick Retrieval Routines table (low-stakes quiz, brain dump, teach a spot in the room, Two Things). Chapter 2's box can open with a brain dump and point there. "Five most meaningful things" could become a fifth routine in that table.
 
+## Third pass: cognitive load crowd and earlier scouring (December 17, 2026, late)
+
+**Already in Chapter 21's prose** (five cognitive load principles): cut extraneous load and seductive details, practice beyond mastery (Willingham), how much to teach at once, worked examples (Barbieri 2023), split attention, dual coding. Overlap to manage: the Ch 12 worked-examples box and the Ch 24 practice-beyond-mastery box repeat Ch 21 principles 4 and 2; the boxes should point back to Ch 21 and add the classroom how-to.
+
+| Idea | Evidence | Possible home |
+|---|---|---|
+| Interleaved practice (mix problem types) | Rohrer, Dedrick, Hartwig & Cheung (2020): 787 seventh graders, 54 classes; 61% vs. 38% on an unannounced test a month later, d = 0.83. A Nigerian trial found a short-term gain (0.28 SD) but none on end-of-year tests | Pair with spacing in the Ch 22 box ("spread it out and mix it up") |
+| Prequestions / pretesting (guess before you learn) | Pan & Carpenter (2023) review; St. Hilaire, Chan & Ahn (2023) meta-analysis | Strengthens Ch 3 "predict, then observe" |
+| Productive failure (problem first, then instruction) | Sinha & Kapur (2021): 53 studies, g = 0.36, stronger with high fidelity; but instruction-first did better for grades 2–5 | A contested-evidence example (Ch 25 Settled vs. Contested) or "Watch for" in Ch 20 guided inquiry |
+| Faster read: challenging novels read aloud at pace | Westbrook et al. (2019): 20 teachers, about 365 Year 8 students, 12 weeks; poorer readers gained about 16 months. No no-treatment control | Candidate (low expectations for weak readers); home open |
+| Knowledge-rich curriculum | Grissmer et al. (2023): Core Knowledge charter lotteries, 2,310 students, +16 percentile points in reading; curriculum and charter effects can't be separated | Program-level (like coaching); maybe prose in Ch 24 Background Knowledge |
+| Warm cold call (think time, then call on anyone; no opt-out) | Lemov; classroom studies to verify | Ch 15 (the chapter names "the one who shuts down when called on unexpectedly") |
+| Peer instruction | Smith et al. (2009, 2011) | Displaced from Ch 13 if warm demander goes there; home open |
+
 ## Second pass: easy ideas (December 17, 2026, late)
 
 Benjamin asked to mine Busch & Watson's *The Science of Learning: 99 Studies*, Carl Hendrick (*What Does This Look Like in the Classroom?*, *How Learning Happens*, *How Teaching Happens*), Jamie Clark's *Teaching One-Pagers*, and *Make It Stick* for easy ideas. Brainstorm only.
