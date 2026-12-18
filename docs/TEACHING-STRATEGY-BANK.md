@@ -19,8 +19,8 @@ Evidence strength, as used below: **Strong** = large meta-analyses of experiment
 |---|---|---|---|---|---|
 | 1 | The Purpose of Education | **Mastery learning** (live, Dec 17) | Strong: Kulik, Kulik & Bangert-Drowns (1990), 108 studies | The chapter's own model | — |
 | 2 | Cognitive Biases | **Retrieval practice** (locked Dec 17) | Strong: Dunlosky et al. (2013) high utility; IES (2007) | Rereading *feels* like learning; recall works better. Students feel the bias | Predict–Observe–Explain |
-| 3 | An Introduction to Empiricism | **The fair test (control of variables)**, broadened past science | Strong: Schwichow et al. (2016), 72 interventions | The chapter's experimental logic as a lesson | Claim–Evidence–Reasoning |
-| 4 | Evidence-Based Practice | **Explicit, systematic phonics** | Strong: National Reading Panel (2000) | The chapter's central case; matches the frog reading-lesson opener | Refutation texts (moved to Ch 25 below) |
+| 3 | An Introduction to Empiricism | **The fair test (control of variables)**, broadened past science | Likely strong (to verify): Schwichow et al. (2016) meta-analysis | The chapter's experimental logic as a lesson | Claim–Evidence–Reasoning |
+| 4 | Evidence-Based Practice | **Explicit, systematic phonics** | Strong (to verify figures): National Reading Panel (2000) | The chapter's central case; matches the frog reading-lesson opener | Refutation texts (moved to Ch 25 below) |
 | 5 | Statistical Significance | **Progress monitoring with decision rules** (data-based individualization) | Moderate: Jung et al. (2018), 14 studies; later work on teacher support | Signal vs. noise in everyday teaching: change course on a trend, not one quiz | Simulation-based inference (matches the coin opener) |
 | 6 | Practical Significance | **Effective feedback** (locked Dec 17) | Strong with caveats: Wisniewski, Zierer & Hattie (2020), 435 studies, d = 0.48, very heterogeneous | Cheap, above the hinge point; the chapter's principal example | Contrasting cases |
 | 7 | Mental Health | **Explicit social-emotional skill instruction** (SAFE: sequenced, active, focused, explicit) | Strong: Durlak et al. (2011), 213 programs, 270,034 students, 11-percentile achievement gain | Universal Tier 1: "Nets are greater than poles" in practice. Pair with the chapter's caution that programs must show they work (MYRIAD) | Teach and rehearse a routine |
@@ -48,7 +48,7 @@ Evidence strength, as used below: **Strong** = large meta-analyses of experiment
 
 - Ch 15 (implementation intentions / WOOP) and Ch 20 (autonomy support): no source checked yet.
 - Ch 17 (Good Behavior Game): long-term follow-up figures.
-- Ch 3 and Ch 4: Schwichow et al. (2016) and National Reading Panel figures were checked for the December drafts; recheck exact wording when drafting.
+- Ch 3 (Schwichow et al., 2016) and Ch 4 (National Reading Panel, 2000): not checked in this pass; verify the figures before drafting.
 
 ## Sources checked for this bank (December 17, 2026)
 
