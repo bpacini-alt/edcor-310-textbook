@@ -13,6 +13,19 @@
 
 Evidence strength, as used below: **Strong** = large meta-analyses of experiments or a strong What Works Clearinghouse rating. **Moderate** = a meta-analysis with real caveats, or several good experiments. **Promising** = a few well-designed experiments, or mostly correlational evidence.
 
+## Update after Benjamin's review (December 17, 2026, evening)
+
+Approved: 11 guided discovery, 12 worked examples, 23 Direct Instruction, spaced practice, refutation texts, the Good Behavior Game, metacognition (with specific strategies). Proposed reshuffle, pending his OK:
+
+- **Ch 4 → refutation texts.** Chapter 4 is where conceptual change is first taught (Neuromyths and Conceptual Change; Why Good Evidence Bounces Off), and neuromyths are what refutation texts were built to fix. Phonics stays in Chapter 4's prose without a box.
+- **Ch 25 → instructional coaching** (Chapter 25 has a Coaching and Feedback section). Kraft, Blazar & Hogan (2018).
+- **Ch 19 → the Good Behavior Game.** It already has a green box there, and Chapters 20 and 22 refer back to "the Good Behavior Game from Chapter 19."
+- **Ch 17 → structured academic controversy** (the debate/argument idea): pairs argue one side, switch sides, then write a joint position. Fits the Culture Wars section. Smith, Johnson & Johnson (1981): beat concurrence seeking and individual study on achievement and retention.
+- **Ch 21 → elaboration: explain it to learn it** (learning by teaching, self-explanation). Chapter 21 already has an Explain It to Learn It section.
+- **Ch 22 → spaced practice** (moved from 21; Chapter 22 has the Spaced Practice section). Its ADHD items stay.
+- **Ch 26 → metacognition, made concrete**: plan–monitor–evaluate question stems modeled as a think-aloud, a predict-then-check calibration routine, and SRSD as the best-tested full version. Exam wrappers go in "Watch for" (mixed evidence in single courses).
+- **Retrieval in disguise:** Chapter 22 already has a Four Quick Retrieval Routines table (low-stakes quiz, brain dump, teach a spot in the room, Two Things). Chapter 2's box can open with a brain dump and point there. "Five most meaningful things" could become a fifth routine in that table.
+
 ## Chapter matches
 
 | Ch | Chapter | Lead strategy | Evidence | Why it fits | Alternate |
