@@ -78,8 +78,8 @@ Optional strategies need their own learner action and a distinct instructional p
 
 ## Final decisions summary (December 18, 2026)
 
-**Proposed Dec 18, waiting on Benjamin's OK:**
-- Ch 25 exit tickets: frame the box around acting on the data (an exit ticket only helps if it changes tomorrow's lesson). Evidence: formative assessment plus data-based decision making (Jung et al. 2018; later synthesis g = 0.31 for students when teachers had ongoing support).
+**Approved Dec 18, 2026:**
+- Ch 25 exit tickets, in Benjamin's framing: exit tickets "should be used to improve the quality of teaching, help with reflection, and design interventions for tomorrow's lesson." Not only "how will I teach tomorrow," but building better teaching intuitions about how things worked. Evidence: formative assessment plus data-based decision making (Jung et al. 2018; later synthesis g = 0.31 for students when teachers had ongoing support).
 - Ch 13 warm demander: build the box on the two tested moves, the wise-feedback note (Yeager et al. 2014: revisions 24% → 64%) and empathic discipline (Okonofua et al. 2016: suspensions 9.6% → 4.8%). Say plainly that the broad idea is correlational (Roorda et al. 2011). Wise feedback appears inside this box, not as its own feedback box.
 - Feeling-of-learning bias (Deslauriers et al. 2019, PNAS): no new box. One or two sentences inside the Ch 2 retrieval box, which already makes the same point (Roediger & Karpicke 2006: restudiers felt more confident and remembered less).
 
