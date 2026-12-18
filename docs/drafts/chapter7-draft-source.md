@@ -2,6 +2,8 @@
 
 *Complete draft: every section is written out, including the parts kept from the current chapter, so this can go to Pacini as is. Built from the live `etb-live/chapter7.html` on main at `cc64a6d` (includes the Dec 17 playground anchor). Part 1 (hook, Big Picture, vocabulary, concept titles) builds on the November "Draft 2" doc.*
 
+**Status:** Promoted to the live `etb-live/chapter7.html` on December 18, 2026, after a second round of review that restructured the chapter (history of harm first, crisis cut to about 1,000 words, workout boxes removed). See PR #355. The full draft text below is the pre-restructure version and is kept as a record.
+
 ## Changes after Benjamin's review (Dec 18, 2026)
 
 Made on this branch after Benjamin read the draft; the full draft text below is Mayleigh's version and was not rewritten to match.
