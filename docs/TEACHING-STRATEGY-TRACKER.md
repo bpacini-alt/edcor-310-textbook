@@ -85,7 +85,12 @@ Optional strategies need their own learner action and a distinct instructional p
 
 **Prose notes (no boxes):** Ch 3 grading blind (Expectations and Blinding); Ch 21 Principle 2, add that extra massed practice fades unless spaced; Ch 24 Core Knowledge study in Background Knowledge if useful; Ch 25 productive failure vs. cognitive load as a contested-evidence example; active learning (Freeman et al. 2014; Theobald et al. 2020) as a frame, noting that many of the 26 strategies are kinds of active learning.
 
-**Still to decide before drafting:** the feedback mix (Ch 6 effective feedback, Ch 16 Austin's Butterfly).
+**Feedback mix, approved Dec 18, 2026:** keep both boxes, each with its own job, linked to each other in one line so readers see a thread, not a repeat.
+- Ch 6, what to aim it at: aim feedback at the task and the next step, never at the person. Kluger & DeNisi (1996): average d = .41, but over a third of feedback interventions lowered performance, and effectiveness fell as feedback pulled attention toward the self. Fits the chapter's "averages hide the cases that matter."
+- Ch 13, how to make it trusted: the wise-feedback note inside the warm demander box.
+- Ch 16, what students do with it: lead with drafts and visible improvement (self-efficacy); peer critique is the engine. Double, McGrane & Hopfenbeck (2020), g = 0.31.
+
+**All Teaching Strategy decisions are made.** Next step: build the boxes like TS-01-A.
 
 ## Earlier brainstorm notes (December 17, 2026; superseded by the rows above)
 
