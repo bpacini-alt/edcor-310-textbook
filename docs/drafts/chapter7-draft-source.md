@@ -2,6 +2,24 @@
 
 *Complete draft: every section is written out, including the parts kept from the current chapter, so this can go to Pacini as is. Built from the live `etb-live/chapter7.html` on main at `cc64a6d` (includes the Dec 17 playground anchor). Part 1 (hook, Big Picture, vocabulary, concept titles) builds on the November "Draft 2" doc.*
 
+## Changes after Benjamin's review (Dec 18, 2026)
+
+Made on this branch after Benjamin read the draft; the full draft text below is Mayleigh's version and was not rewritten to match.
+
+- **Holland used once.** Kept the Concept 6 callout (calibrated trust). Cut the Burnout weave (Holland + Mosiah 4:27) so the same talk isn't used twice; the scripture note now lists only Luke 15:4.
+- **Callout's third paragraph cut** ("one apostle's counsel… not a formal doctrinal declaration"). Its last point, that professional help and the Lord's help aren't in competition, now closes the second paragraph.
+- **Hook line restored:** "The young people who know the most about mental health don't seem to be the healthiest, and psychology didn't see it coming."
+- **Concept 1:** the confirmation-bias / scholar-practitioner callback is shortened to two sentences. "That's real good news" → "That's good news."
+- **Restored from the live chapter:** teaching planning tools (checklists, to-do lists, time plans) in the Rewired-childhood row of the teacher-actions table, and a line on choosing a school with an effective principal you can work well with (after the Kraft et al. sentence).
+- **Concept 6 recaps confirmed:** Chapter 4 tells the lobotomy and facilitated-communication stories in full.
+- **Sources finished:**
+  - Foulkes & Stringaris (2023): *BJPsych Bulletin, 47*(5), 267–269, doi:10.1192/bjb.2023.9.
+  - Kreski et al. (2022): full author list.
+  - The Education Week article doesn't state the sample comparison. The sentence now gives the numbers (about 10,700 in 2025; 20,103 in 2023) and cites Brener et al. (2024) for 2023 and Langreo (2026), the Education Week author, for 2025.
+  - FBI: kept the Crime Data Explorer citation (the national trend view is where the early-1990s comparison lives).
+- **Image:** the playground anchor now points at the WebP file that replaced the PNG on main.
+- **Live chapter:** the garbled suicide-safety sentence was fixed on the live page separately (#364), so it doesn't wait for this draft.
+
 ## Notes for Pacini (read first)
 
 **The argument in one sentence:** Psychology is the best tool we have for student mental health, and it's also the field that missed the youth mental health crisis. So a teacher needs calibrated trust: use what the field has earned, question what it only advertises, and know which parts of the work are yours.
