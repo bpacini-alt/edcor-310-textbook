@@ -37,6 +37,8 @@ Optional strategies need their own learner action and a distinct instructional p
 
 ## Still open (December 17, 2026)
 
+The full brainstorm bank, with an evidence-backed lead pick and an alternate for every chapter (1–26), is in [TEACHING-STRATEGY-BANK.md](TEACHING-STRATEGY-BANK.md). Picks move here only when Benjamin locks them.
+
 Benjamin: "Lots of other good ideas here, but none are easy gimmes. We'll keep thinking and massaging." Options considered, with Claude's first pick in bold:
 
 - **Chapter 3:** **the fair test (control of variables), broadened beyond science** (current draft); Claim–Evidence–Reasoning.
