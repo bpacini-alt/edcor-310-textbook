@@ -15,10 +15,10 @@ Evidence strength, as used below: **Strong** = large meta-analyses of experiment
 
 ## Update after Benjamin's review (December 17, 2026, evening)
 
-Approved: 11 guided discovery, 12 worked examples, 23 Direct Instruction, spaced practice, refutation texts, the Good Behavior Game, metacognition (with specific strategies). Proposed reshuffle, pending his OK:
+Approved: 11 guided discovery, 12 worked examples, 23 Direct Instruction, spaced practice, refutation texts, the Good Behavior Game, metacognition (with specific strategies). Placements confirmed the same evening, except Chapter 25 (coaching is on hold: not really a classroom strategy):
 
 - **Ch 4 → refutation texts.** Chapter 4 is where conceptual change is first taught (Neuromyths and Conceptual Change; Why Good Evidence Bounces Off), and neuromyths are what refutation texts were built to fix. Phonics stays in Chapter 4's prose without a box.
-- **Ch 25 → instructional coaching** (Chapter 25 has a Coaching and Feedback section). Kraft, Blazar & Hogan (2018).
+- **Ch 25 → open.** Instructional coaching is on hold; Benjamin doesn't see it as a classroom strategy.
 - **Ch 19 → the Good Behavior Game.** It already has a green box there, and Chapters 20 and 22 refer back to "the Good Behavior Game from Chapter 19."
 - **Ch 17 → structured academic controversy** (the debate/argument idea): pairs argue one side, switch sides, then write a joint position. Fits the Culture Wars section. Smith, Johnson & Johnson (1981): beat concurrence seeking and individual study on achievement and retention.
 - **Ch 21 → elaboration: explain it to learn it** (learning by teaching, self-explanation). Chapter 21 already has an Explain It to Learn It section.
