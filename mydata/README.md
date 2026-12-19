@@ -16,11 +16,15 @@ Nothing is sent anywhere. The progress drawer in each chapter links here too.
 
 Saved items whose names start with `etb:`, `textbook-reader-progress:`, `pp:` (except `pp:session`), or `joy-of-`. Reader settings, audio positions, and open or closed panels stay on each device. Each item belongs to a chapter by its name (`etb:…:<book>:<chapter>`, `textbook-reader-progress:<book>:<chapter>`, or a practice bank named `…ch<chapter>`); anything else is book-wide.
 
-The practice log (`etb:log:<book>:v1`, written by `reader/chapter-mastery.js`) records each answer: time, chapter, concept, tier, question, right, first try, and kind (`p` practice, `q` Practice Quiz, `s` spiral review, `f` written self-check). Combining adds one line per file (kind `i`, chapter `-1`, question `combined file exported <time>`), so the instructor check page can tell older-dated answers that came from another device apart from backdated ones. Those lines don't count as answers or activity.
+The practice log (`etb:log:<book>:v1`, written by `reader/chapter-mastery.js`) records each answer: time, chapter, concept, tier, question, right, first try, and kind (`p` practice, `q` Practice Quiz, `s` spiral review, `f` written self-check). Combining adds one line per file (kind `i`, chapter `-1`, question `combined file exported <time> from device <id>`), so the instructor check page can tell older-dated answers that came from another device apart from backdated ones. Those lines don't count as answers or activity.
 
 ## Weekly submissions
 
 Students upload their file to Canvas weekly (or per unit). Canvas fixes when each file arrived, so the check page can compare a student's files in order: every answer dated before the previous file's export should already be in that file (unless a combine line explains it), and no answer can be dated after its own file's export. Faking a semester at the end becomes impractical, each submission doubles as a backup, and the weekly rhythm encourages spaced practice.
+
+## Device IDs
+
+Each browser gets a random ID (`etb-mydata-device`) the first time My Data opens; it stays through Delete. Exports carry `device` (this browser) and `devices` (this browser plus every device whose file was combined in), and each combine line in the log names the device it came from. The check page uses them, together with the answers' millisecond timestamps, to flag a student whose file includes work from another student's device or answers that also appear in another student's file (a friend's file turned in, or combined in).
 
 ## The seal
 

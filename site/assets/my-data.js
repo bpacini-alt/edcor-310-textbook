@@ -31,6 +31,11 @@
   const VERSION = 1;
   const SALT = 'pacini-textbooks|my-data-seal|v1';
   const NAME_KEY = 'etb-mydata-name'; // remembered on this device; goes into exports, not imported
+  /* A random ID for this browser, made once and kept even through Delete, plus every device whose
+     file has been combined in. Exports carry both, so the check page can see when two students'
+     files include work from the same device (a friend's file turned in or combined). */
+  const DEVICE_KEY = 'etb-mydata-device';
+  const DEVICES_KEY = `etb-mydata-devices:${book}`;
   const LOG_KEY = `etb:log:${book}:v1`;
   const TAINT_KEY = `etb:edited-import:${book}`;
   const LOG_LIMIT = 6000;
@@ -78,6 +83,20 @@
   }
 
   function readTaint() { return parse(localStorage.getItem(TAINT_KEY)); }
+
+  function deviceId() {
+    let id = null;
+    try { id = localStorage.getItem(DEVICE_KEY); } catch { /* storage blocked */ }
+    if (!/^[a-f0-9]{16}$/.test(id || '')) {
+      id = Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(16).padStart(2, '0')).join('');
+      try { localStorage.setItem(DEVICE_KEY, id); } catch { /* storage blocked */ }
+    }
+    return id;
+  }
+  function knownDevices() {
+    const saved = parse(localStorage.getItem(DEVICES_KEY));
+    return [...new Set([deviceId(), ...(Array.isArray(saved) ? saved : [])])].filter(d => /^[a-f0-9]{16}$/.test(d));
+  }
 
   // Chapters as the Mastery Tracker lists them: number and title.
   const chapters = [...document.querySelectorAll('.tk-table tbody tr')]
@@ -190,6 +209,8 @@
       site: location.origin,
       name: name || null,
       exportedAt: new Date().toISOString(),
+      device: deviceId(),
+      devices: knownDevices(),
       readMe: `This file holds your progress in ${bookTitle}. To load it on another device or browser, open the book's Mastery Tracker, go to My Data, and choose Combine progress from a file. If this file is edited by hand, its seal breaks and it shows as edited.`,
       includesEditedImport: readTaint() || null,
       summary: summaryFrom(data, log),
@@ -253,7 +274,9 @@
       for (const [key, value] of Object.entries(file.data || {})) {
         if (typeof value === 'string' && isData(key)) data[key] = value;
       }
-      return {data, log: Array.isArray(file.log?.entries) ? file.log.entries : [], name: file.name || null, exportedAt: file.exportedAt || null};
+      const devices = [file.device, ...(Array.isArray(file.devices) ? file.devices : [])].filter(d => /^[a-f0-9]{16}$/.test(d || ''));
+      return {data, log: Array.isArray(file.log?.entries) ? file.log.entries : [], name: file.name || null, exportedAt: file.exportedAt || null,
+        device: /^[a-f0-9]{16}$/.test(file.device || '') ? file.device : null, devices};
     }).sort((a, b) => (Date.parse(a.exportedAt) || 0) - (Date.parse(b.exportedAt) || 0));
     const data = {};
     const groups = new Set(sources.flatMap(source => Object.keys(source.data).map(groupOf)));
@@ -268,7 +291,7 @@
       Object.assign(data, best);
     }
     const log = sources.reduce((all, source) => mergeLogs(all, source.log), []);
-    return {data, log, sources: sources.map(({name, exportedAt}) => ({name, exportedAt}))};
+    return {data, log, sources: sources.map(({name, exportedAt, device, devices}) => ({name, exportedAt, device, devices}))};
   }
 
   function planImport(combined) {
@@ -307,7 +330,11 @@
     /* A line in the log for each file combined (kind "i", chapter -1), so the instructor check page can
        tell older-dated answers that arrived from another device from backdated ones. */
     const now = Date.now();
-    const marks = plan.sources.map(source => [now, -1, 0, 0, `combined file exported ${source.exportedAt || 'at an unknown time'}`, 0, 0, 'i']);
+    const marks = plan.sources.map(source => [now, -1, 0, 0,
+      `combined file exported ${source.exportedAt || 'at an unknown time'} from device ${source.device || 'unknown'}`, 0, 0, 'i']);
+    const devices = new Set(knownDevices());
+    for (const source of plan.sources) for (const d of source.devices) devices.add(d);
+    localStorage.setItem(DEVICES_KEY, JSON.stringify([...devices]));
     localStorage.setItem(LOG_KEY, JSON.stringify({v: 1, fields: LOG_FIELDS, entries: mergeLogs(plan.mergedLog, marks)}));
     if (edited && !readTaint()) {
       localStorage.setItem(TAINT_KEY, JSON.stringify({since: new Date().toISOString(), reason: edited}));
@@ -466,6 +493,7 @@
         for (const key of Object.keys(readLocal())) localStorage.removeItem(key);
         localStorage.removeItem(LOG_KEY);
         localStorage.removeItem(TAINT_KEY);
+        localStorage.removeItem(DEVICES_KEY);
       } catch { /* storage blocked */ }
       work.replaceChildren();
       say('Deleted. Updating the Mastery Tracker…');
