@@ -90,6 +90,8 @@ After explicit image approval, proceed with the requested placement/PR work. Pre
 
 Use descriptive stable asset filenames, such as `ch02-elephant-rider.png`. Preserve the approved source file by default; do not crop or recompress an approved image silently.
 
+**Serve a WebP display copy (December 17, 2026).** Keep the approved PNG or GIF in the repository as the original, and point the page at a WebP copy with the same name and dimensions: quality 90 for stills, and for animations quality 80–88 with the original frame timings (for long animations, allow sparse keyframes: `kmin=9, kmax=300`). Check any lettering side by side at 2× before filing, and confirm an animation's frame count and timings match. The copy is announced in the PR, so it is never a silent recompression. A 2.5–3 MB opening PNG typically becomes 0.2–0.5 MB. Learning #341 and the matching December 17 PRs in both books converted every existing opening image this way.
+
 Use a semantic `figure` with:
 
 - Descriptive alt text for the visible scene.
@@ -97,6 +99,8 @@ Use a semantic `figure` with:
 - Actual intrinsic width/height and responsive sizing with automatic height.
 - Lazy loading where appropriate.
 - A stable figure ID for direct preview links.
+
+**Opening image, caption, and hook have separate jobs (approved December 17, 2026).** Alt text describes what is visible without repeating the chapter's interpretation. Keep the opening caption short: begin with a bold label, then use a sentence that points to the central question, relationship, or tension. The opening hook tells the story, supplies context and sources, and develops the claim; do not make the caption carry the full narrative or restate the hook. For a task or reveal, the caption may invite a prediction but must not spoil the answer. Supporting figures later in the chapter may need fuller explanatory captions beside the passage they illustrate. Record source and production details in the chapter note, with a student-facing source link in the prose when the story depends on a historical or research account.
 
 **Chapter images for the reader (December 7, 2026; updated December 8).** Every chapter gets one opening image ("Setting out"), placed right after the title card. A second, returning image ("Returning") that shows what the chapter's ideas change is a welcome extra but not required. When a chapter has both, wrap the two figures in one `<div class="etb-mental-anchor-pair">`, opening figure first, as in Learning Chapter 1; the reader shows the first at the top of the chapter and moves the second to just after the hook, where it holds on the dark page while the lights come back up. Without a returning image, the reader goes straight from the hook to the Big Picture. Images should share the chapter's approved style and 16:9 shape, keep the main subject (faces especially) away from the top and bottom edges, and carry short captions that start with a bold label.
 

@@ -1,6 +1,6 @@
 # Learning chapter-anchor approvals
 
-**Last audited on main:** `5ecc2710551ce4b35d3946d5cd4be3167313a84d` (November 23, 2026). Approved images are listed with their placement records; changes in an open PR are not published until that PR merges.
+**Last audited on main:** `32beb2557176306e04f163b5950b1ad0da87d937` (December 17, 2026). Approved images are listed with their placement records; changes in an open PR are not published until that PR merges.
 
 Read [the shared workflow](../CHAPTER-ANCHOR-WORKFLOW.md), the [cross-book handoff](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/CHAPTER-ANCHOR-HANDOFF.md), and the [complete chapter ledger](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/CHAPTER-MENTAL-ANCHOR-TRACKER.md).
 
@@ -12,6 +12,11 @@ Read [the shared workflow](../CHAPTER-ANCHOR-WORKFLOW.md), the [cross-book hando
 | [1 · Purpose of Education](../../etb-live/chapter1.html) | [Hercules departs](../../etb-live/images/chapter-anchors/ch01-hercules-departure.webp) · [Hercules returns](../../etb-live/images/chapter-anchors/ch01-hercules-return.webp) | [PR #155](https://github.com/bpacini-alt/edcor-310-textbook/pull/155) |
 | [2 · Cognitive Biases](../../etb-live/chapter2.html) | [Elephant and rider](../../etb-live/images/chapter-anchors/ch02-elephant-rider.png) | [PR #162](https://github.com/bpacini-alt/edcor-310-textbook/pull/162); [source and prompts](ch02-elephant-rider.md) |
 | [3 · Introduction to Empiricism](../../etb-live/chapter3.html#anchor-slinky-demonstration) | [Slinky demonstration](../../etb-live/images/chapter-anchors/ch03-slinky-demonstration.webp) | Exact illustration approved December 6, 2026; [source and prompt](ch03-slinky-demonstration.md) |
+| [4 · Evidence-Based Practice](../../etb-live/chapter4.html#reading-lesson-at-the-fork) | [The reading lesson at the fork (frog)](../../etb-live/images/chapter-anchors/ch04-reading-lesson-at-the-fork.png) | Exact illustration and caption approved December 17, 2026; [Placement PR #336](https://github.com/bpacini-alt/edcor-310-textbook/pull/336); [source and prompt](ch04-reading-lesson-at-the-fork.md) |
+| [5 · Statistical Significance](../../etb-live/chapter5.html#anchor-two-headed-coin) | [Two-headed coin (animated)](../../etb-live/images/chapter-anchors/ch05-two-headed-coin.gif) | Exact animated revision accepted December 16, 2026; [source and production record](ch05-two-headed-coin.md); placement in companion PR |
+| [6 · Practical Significance](../../etb-live/chapter6.html#anchor-erlotinib-poster) | [Erlotinib poster](../../etb-live/images/chapter-anchors/ch06-erlotinib-poster.png) | Exact illustration approved December 16, 2026; [source and prompts](ch06-erlotinib-poster.md) |
+| [7 · Mental Health](../../etb-live/chapter7.html#playground-risk-competence) | [Playground risk competence](../../etb-live/images/chapter-anchors/ch07-playground-risk-competence.png) | Exact illustration approved December 17, 2026; opening figure plus a callback before “Preserve the Goal and Redesign the Path”; [Placement PR #335](https://github.com/bpacini-alt/edcor-310-textbook/pull/335); [source and prompt](ch07-playground-risk-competence.md) |
+| [8 · Positive Psychology](../../etb-live/chapter8.html#anchor-seligman-nikki-garden) | [Nikki and Seligman in the garden](../../etb-live/images/chapter-anchors/ch08-seligman-nikki-garden.png) | Exact illustration and caption approved December 17, 2026; [source and prompt](ch08-seligman-nikki-garden.md); placement in companion PR |
 | [11 · Constructivism](../../etb-live/chapter11.html) | [Baseball prior-knowledge study](../../etb-live/images/chapter-anchors/ch11-baseball-prior-knowledge.png) | [PR #157](https://github.com/bpacini-alt/edcor-310-textbook/pull/157); keep the study in Chapter 11 |
 | [12 · Social Learning Theory](../../etb-live/chapter12.html) | [Bobo doll](../../etb-live/images/chapter-anchors/ch12-bobo-observational-learning.webp) | [PR #155](https://github.com/bpacini-alt/edcor-310-textbook/pull/155); existing observational-learning illustration |
 | [13 · Adolescent Development &amp; Moral Foundations](../../etb-live/chapter13.html#anchor-third-spray) | [The Third Spray](../../etb-live/images/chapter-anchors/ch13-third-spray.png) | Approved as the current opener December 10, 2026; [source and prompt](ch13-third-spray.md) |
@@ -28,16 +33,6 @@ Read [the shared workflow](../CHAPTER-ANCHOR-WORKFLOW.md), the [cross-book hando
 | [25 · The Research-to-Practice Gap](../../etb-live/chapter25.html) | [Semmelweis washes before the maternity ward](../../etb-live/images/chapter-anchors/ch25-semmelweis-handwashing.png) | [Placement PR #169](https://github.com/bpacini-alt/edcor-310-textbook/pull/169); [Econ tracker/Midas PR #213](https://github.com/bpacini-alt/Econ-150-textbook/pull/213); [source and approval](ch25-semmelweis-handwashing.md) |
 | [26 · The Grand Adventure, Reprise](../../etb-live/chapter26.html) | [Hercules returns transformed](../../etb-live/images/chapter-anchors/ch01-hercules-return.webp) | Approved reuse of the Chapter 1 asset; opening placement in this standardization PR; [source and approval](ch26-hercules-callback.md) |
 
-| [6 · Practical Significance](../../etb-live/chapter6.html#anchor-erlotinib-poster) | [Erlotinib poster](../../etb-live/images/chapter-anchors/ch06-erlotinib-poster.png) | Exact illustration approved December 16, 2026; [source and prompts](ch06-erlotinib-poster.md) |
-
 The source assets live in `etb-live/images/chapter-anchors/`; the build copies them unchanged to `site/images/chapter-anchors/`. This is an inventory of published anchor assets, not approval of every visual or draft elsewhere in the repository. The study-guide and Chapter 2 notes preserve their original and revision prompts; earlier records may instead reside in their merged PRs and chapter figures.
 
-## Selected, awaiting artwork (December 16, 2026)
-
-Concepts Benjamin chose; Chapter 5 still awaits finished artwork. Each brief has the scene, storyboard, and prompts for Gemini or ChatGPT.
-
-| Chapter | Concept | Brief |
-| --- | --- | --- |
-| 5 · Statistical Significance | The Two-Headed Coin (animated) | [ch05-two-headed-coin.md](ch05-two-headed-coin.md) |
-
-Chapters 4, 7, and 8 have proposed options only; see the [cross-book tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/CHAPTER-MENTAL-ANCHOR-TRACKER.md).
+Chapter 8's earlier garden, Above Zero, and barn-raising proposals remain in the [cross-book tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/CHAPTER-MENTAL-ANCHOR-TRACKER.md) as history; the approved Nikki scene supersedes them.

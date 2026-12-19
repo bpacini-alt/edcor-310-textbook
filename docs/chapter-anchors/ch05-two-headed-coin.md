@@ -3,7 +3,7 @@
 - **Book:** Joy of Learning (EDCOR 310)
 - **Chapter:** 5, “Statistical Significance”
 - **Anchor:** The Two-Headed Coin
-- **Status:** Concept selected by Benjamin on December 16, 2026. No image exists yet. Benjamin will generate the artwork with Gemini or ChatGPT. Claude adds the chalk tally and assembles the GIF.
+- **Status:** Animated image with percentage p-values accepted by Benjamin on December 16, 2026. The Chapter 5 placement and blurb are proposed in the companion PR.
 - **Core idea:** A p-value asks how surprising a result would be if nothing were going on. When a result would be very surprising under that assumption (the null hypothesis), we reject the assumption.
 - **Chapter source:** `etb-live/chapter5.html`, Concepts 1 and 3 (Hypothesis Testing; P-Values and Statistical Significance), reviewed on Learning main `845f229`.
 - **Placement:** Opening image after the title card and before the jury hook, like the animated Rubik's Cube in Chapter 22 (still frame for reduced motion, play control if the file is large).
@@ -38,7 +38,7 @@ A teacher or student stands at a classroom chalkboard, flipping a coin. The boar
 
 Hold the last frame about twice as long as the others. A loop of about 8–10 seconds is plenty.
 
-## Production plan (Gemini or ChatGPT)
+## Original production plan (completed with ChatGPT and ImageMagick)
 
 Image generators garble numbers and drift between frames, so split the work:
 
@@ -61,6 +61,12 @@ Suggested file names: `ch05-coin-base.png`, `ch05-coin-face-1.png` … `ch05-coi
 
 > Edit this exact image. The teacher now holds the coin up between thumb and finger toward the viewer, turning it so both faces are visible, and both faces show the same “heads” design (a simple profile portrait, not a real currency). The teacher has an amused, knowing smile. Keep the chalkboard, clothing, lighting, and framing identical. No text.
 
-## Draft caption (needs Benjamin's approval)
+## Final assets and placement
 
-“The Two-Headed Coin: With a fair coin, ten heads in a row happens about once in a thousand tries. When a result would be that surprising if nothing were going on, researchers reject the idea that nothing is going on.”
+The 1200 × 675 GIF has 13 frames and runs for 8.33 seconds on a loop. The chalkboard shows one-sided probabilities for a prespecified heads streak: 50%, 25%, 12.5%, 6.25%, 3.125%, 0.781%, and 0.098% at 1, 2, 3, 4, 5, 7, and 10 heads respectively. The 5% threshold falls between the fourth and fifth heads. The reduced-motion still is the final reveal frame. The text and exact numbers were composited over original generated character frames, rather than left to image generation.
+
+The approved revision was saved as `ch05-two-headed-coin-preview.gif` (Library `libfile_ae468a795fc88191ab203ce4268e3f37`, version 1) and `ch05-two-headed-coin-still.png` (Library `libfile_32bca1aa01248191bce9c8860e828f03`, version 1). Repository copies retain those exact bytes under `etb-live/images/chapter-anchors/`, without the `-preview` suffix. Benjamin called the revised GIF excellent and asked for a blurb beside it in Chapter 5. The opening figure precedes the jury hook; its caption invites the student to watch the p-value fall without spoiling the reveal.
+
+## December 17, 2026 revision
+
+Benjamin approved two changes. The board's middle column now reads **Chance if fair** instead of "Odds if fair", because "1 in 2" is a probability, not odds. The new label is set in DejaVu Sans at the original size and color over board texture from the same frame, in all 13 frames and the still (script: `ch05-relabel-board.py`). The page now uses WebP files: `ch05-two-headed-coin.webp` (animated, 658 KB, frame timings unchanged) and `ch05-two-headed-coin-still.webp` (105 KB). The approved GIF and PNG stay in the repository as the archived originals.
