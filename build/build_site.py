@@ -444,6 +444,9 @@ def publish_chapters():
         shutil.copyfile(portrait, OUT / "assets" / "thinkers" / portrait.name)
     for name in ("reader.js", "reader.css", "chapter-statement.css", "chapter1-quiz.js", "chapter-mastery.js", "chapter-mastery.css"):
         shutil.copyfile(ROOT / "reader" / name, OUT / "assets" / name)
+    # My Data (export, import, delete); mydata/ is the one place to edit it (shared with Econ 150).
+    for name in ("my-data.js", "my-data.css"):
+        shutil.copyfile(ROOT / "mydata" / name, OUT / "assets" / name)
     # Full-book search; search/ is the one place to edit it (shared with Econ 150).
     for name in ("book-search.js", "book-search.css"):
         shutil.copyfile(ROOT / "search" / name, OUT / "assets" / name)
