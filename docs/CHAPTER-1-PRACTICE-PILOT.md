@@ -1,5 +1,7 @@
 # Chapter 1 Practice Pilot
 
+> **Superseded in part (December 19, 2026).** The level rules below (Proficient after two first-try successes; Mastered after two Tier 3 successes) and the quiz design are replaced by "End-of-chapter quizzing and the finish line" in `PROJECT-PRIORITIES.md`. Kept as the record of the pilot.
+
 This pilot runs in the Learning Chapter 1 reader. It uses the existing practice bank and saves evidence on the current browser.
 
 ## Week 1 quiz alignment
