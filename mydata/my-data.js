@@ -2,7 +2,7 @@
 
    Progress lives only in the student's browser. This panel, on the Mastery Tracker page, lets them
      Export  download one file with their progress, a readable summary, the practice log, and a seal
-     Import  bring a file in (from another device, or a backup), merging chapter by chapter
+     Combine bring in one or more files (from another device, or a backup), merging chapter by chapter
      Delete  clear this book's progress from this browser
    Nothing is sent anywhere. Students turn files in through Canvas.
 
@@ -88,6 +88,7 @@
   function groupTime(data, log, group) {
     let latest = 0;
     for (const entry of log) {
+      if (entry[7] === 'i') continue;
       if (group === 'book' || String(entry[1]) === group) latest = Math.max(latest, Number(entry[0]) || 0);
     }
     for (const [key, value] of Object.entries(data)) {
@@ -123,7 +124,8 @@
 
   /* ---------- export ---------- */
 
-  function summaryFrom(data, log) {
+  function summaryFrom(data, allLog) {
+    const log = allLog.filter(entry => entry[7] !== 'i');
     let paninis = 0, complete = 0, mastered = 0, practiceSum = 0, readSum = 0;
     const list = chapters.map(({n, title}) => {
       const sum = parse(data[`etb:summary:${book}:${n}`]);
@@ -188,7 +190,7 @@
       site: location.origin,
       name: name || null,
       exportedAt: new Date().toISOString(),
-      readMe: `This file holds your progress in ${bookTitle}. To load it on another device or browser, open the book's Mastery Tracker, go to My Data, and choose Import. If this file is edited by hand, its seal breaks and it shows as edited.`,
+      readMe: `This file holds your progress in ${bookTitle}. To load it on another device or browser, open the book's Mastery Tracker, go to My Data, and choose Combine progress from a file. If this file is edited by hand, its seal breaks and it shows as edited.`,
       includesEditedImport: readTaint() || null,
       summary: summaryFrom(data, log),
       log: {fields: LOG_FIELDS, entries: log},
@@ -244,14 +246,37 @@
     return merged.slice(-LOG_LIMIT);
   }
 
-  function planImport(file) {
+  // Several files become one: for each chapter, the file with the most recent work for it wins.
+  function combineFiles(files) {
+    const sources = files.map(file => {
+      const data = {};
+      for (const [key, value] of Object.entries(file.data || {})) {
+        if (typeof value === 'string' && isData(key)) data[key] = value;
+      }
+      return {data, log: Array.isArray(file.log?.entries) ? file.log.entries : [], name: file.name || null, exportedAt: file.exportedAt || null};
+    }).sort((a, b) => (Date.parse(a.exportedAt) || 0) - (Date.parse(b.exportedAt) || 0));
+    const data = {};
+    const groups = new Set(sources.flatMap(source => Object.keys(source.data).map(groupOf)));
+    for (const group of groups) {
+      let best = null, bestTime = -1;
+      for (const source of sources) {
+        const part = pick(source.data, group);
+        if (!Object.keys(part).length) continue;
+        const time = groupTime(source.data, source.log, group);
+        if (time >= bestTime) { best = part; bestTime = time; }
+      }
+      Object.assign(data, best);
+    }
+    const log = sources.reduce((all, source) => mergeLogs(all, source.log), []);
+    return {data, log, sources: sources.map(({name, exportedAt}) => ({name, exportedAt}))};
+  }
+
+  function planImport(combined) {
     const local = readLocal();
     const localLog = readLog();
-    const fileData = {};
-    for (const [key, value] of Object.entries(file.data || {})) {
-      if (typeof value === 'string' && isData(key)) fileData[key] = value;
-    }
-    const fileLog = Array.isArray(file.log?.entries) ? file.log.entries : [];
+    const fileData = combined.data;
+    const fileLog = combined.log;
+    const many = combined.sources.length > 1;
     const groups = new Set([...Object.keys(local), ...Object.keys(fileData)].map(groupOf));
     const order = [...chapters.map(c => c.n).filter(n => groups.has(n)),
       ...[...groups].filter(g => g !== 'book' && !chapters.some(c => c.n === g)).sort((a, b) => a - b),
@@ -261,7 +286,7 @@
       const theirs = pick(fileData, group);
       const label = group === 'book' ? 'Book-wide (reading menu and other)' : `Chapter ${group}${titleOf(group) ? ' · ' + titleOf(group) : ''}`;
       if (sameEntries(mine, theirs)) return {group, label, action: 'same'};
-      if (!Object.keys(theirs).length) return {group, label, action: 'keep', why: 'not in the file'};
+      if (!Object.keys(theirs).length) return {group, label, action: 'keep', why: many ? 'not in your files' : 'not in the file'};
       if (!Object.keys(mine).length) return {group, label, action: 'add', theirs};
       const tMine = groupTime(local, localLog, group);
       const tTheirs = groupTime(fileData, fileLog, group);
@@ -269,7 +294,8 @@
       return {group, label, action: 'keep', why: tMine ? 'this device is newer' : 'no dates to compare, so this device’s copy stays', tMine, tTheirs};
     });
     const mergedLog = mergeLogs(localLog, fileLog);
-    return {rows, mergedLog, newLogEntries: mergedLog.length - localLog.length};
+    const newLogEntries = mergedLog.filter(entry => entry[7] !== 'i').length - localLog.filter(entry => entry[7] !== 'i').length;
+    return {rows, mergedLog, newLogEntries, sources: combined.sources, many};
   }
 
   function applyImport(plan, edited) {
@@ -278,7 +304,11 @@
       for (const key of Object.keys(row.mine || {})) if (!(key in row.theirs)) localStorage.removeItem(key);
       for (const [key, value] of Object.entries(row.theirs)) localStorage.setItem(key, value);
     }
-    localStorage.setItem(LOG_KEY, JSON.stringify({v: 1, fields: LOG_FIELDS, entries: plan.mergedLog}));
+    /* A line in the log for each file combined (kind "i", chapter -1), so the instructor check page can
+       tell older-dated answers that arrived from another device from backdated ones. */
+    const now = Date.now();
+    const marks = plan.sources.map(source => [now, -1, 0, 0, `combined file exported ${source.exportedAt || 'at an unknown time'}`, 0, 0, 'i']);
+    localStorage.setItem(LOG_KEY, JSON.stringify({v: 1, fields: LOG_FIELDS, entries: mergeLogs(plan.mergedLog, marks)}));
     if (edited && !readTaint()) {
       localStorage.setItem(TAINT_KEY, JSON.stringify({since: new Date().toISOString(), reason: edited}));
     }
@@ -289,28 +319,24 @@
   const pair = (a, b) => when(a) === when(b) ? [when(a, true), when(b, true)] : [when(a), when(b)];
 
   async function startImport(fileInput) {
-    const chosen = fileInput.files?.[0];
+    const chosen = [...(fileInput.files || [])];
     fileInput.value = '';
-    if (!chosen) return;
+    if (!chosen.length) return;
     say('');
-    let file;
-    try { file = JSON.parse(await chosen.text()); } catch { file = null; }
-    if (!file || file.format !== FORMAT) {
-      say('That file isn’t a progress file from this book. Choose a file you exported from My Data.', true);
-      return;
+    work.replaceChildren();
+    const files = [], problems = [], edited = [];
+    for (const item of chosen) {
+      let file;
+      try { file = JSON.parse(await item.text()); } catch { file = null; }
+      if (!file || file.format !== FORMAT) { problems.push(`“${item.name}” isn’t a progress file from My Data.`); continue; }
+      if (file.book !== book) { problems.push(`“${item.name}” is from ${file.bookTitle || 'another book'}. Open that book’s Mastery Tracker to combine it.`); continue; }
+      if (Number(file.version) > VERSION) { problems.push(`“${item.name}” was made by a newer version of the book. Reload this page and try again.`); continue; }
+      if (!(await sealIntact(file))) edited.push(`“${item.name}” was edited after it was exported (its seal is broken).`);
+      else if (file.includesEditedImport) edited.push(`“${item.name}” already includes an edited import.`);
+      files.push(file);
     }
-    if (file.book !== book) {
-      say(`That file is from ${file.bookTitle || 'another book'}. Open that book’s Mastery Tracker to import it.`, true);
-      return;
-    }
-    if (Number(file.version) > VERSION) {
-      say('That file was made by a newer version of the book. Reload this page and try again.', true);
-      return;
-    }
-    const intact = await sealIntact(file);
-    const edited = !intact ? 'The file’s seal was broken (it was edited after export).'
-      : file.includesEditedImport ? 'The file already included an edited import.' : null;
-    showPreview(planImport(file), edited, file);
+    if (!files.length) { say(problems.join(' '), true); return; }
+    showPreview(planImport(combineFiles(files)), edited.length ? edited.join(' ') : null, problems);
   }
 
   /* ---------- the panel ---------- */
@@ -338,12 +364,12 @@
     try { localStorage.setItem(NAME_KEY, nameInput.value.trim()); } catch { /* storage blocked */ }
   });
 
-  const fileInput = h('input', {type: 'file', accept: '.json,application/json', class: 'md-file', id: 'md-file', tabindex: '-1', 'aria-hidden': 'true'});
+  const fileInput = h('input', {type: 'file', accept: '.json,application/json', multiple: '', class: 'md-file', id: 'md-file', tabindex: '-1', 'aria-hidden': 'true'});
   fileInput.addEventListener('change', () => startImport(fileInput));
 
   const exportButton = h('button', {type: 'button', class: 'md-button md-primary', text: 'Export my progress'});
   exportButton.addEventListener('click', doExport);
-  const importButton = h('button', {type: 'button', class: 'md-button', text: 'Import a progress file'});
+  const importButton = h('button', {type: 'button', class: 'md-button', text: 'Combine progress from a file'});
   importButton.addEventListener('click', () => fileInput.click());
   const deleteButton = h('button', {type: 'button', class: 'md-button md-danger-quiet', text: 'Delete my progress'});
   deleteButton.addEventListener('click', showDelete);
@@ -366,7 +392,7 @@
       h('p', {class: 'md-help', text: 'Added to files you export, so they’re easy to tell apart.'})),
     h('div', {class: 'md-actions'},
       action(exportButton, 'Downloads one file with your progress. Upload it to Canvas when an assignment asks for it, or keep it as a backup.'),
-      action(importButton, 'Brings in progress from a file you exported, for example on another device. You’ll see what will change before anything is saved.'),
+      action(importButton, 'Brings together progress from your phone, laptop, or a backup. Choose one file or several. You’ll see what will change before anything is saved.'),
       action(deleteButton, 'Clears this book’s progress from this browser.')),
     fileInput,
     work,
@@ -382,37 +408,39 @@
     update: 'Will be updated from the file'
   };
 
-  function showPreview(plan, edited, file) {
+  function showPreview(plan, edited, problems) {
     work.replaceChildren();
+    const fromWhere = plan.many ? 'from your files' : 'from the file';
     const changing = plan.rows.filter(row => row.action === 'add' || row.action === 'update');
     const list = h('ul', {class: 'md-plan'});
     for (const row of plan.rows) {
       const [fileTime, deviceTime] = pair(row.tTheirs, row.tMine);
-      const detail = row.action === 'update' ? `the file’s work is newer (${fileTime} vs. ${deviceTime} here)`
+      const detail = row.action === 'update' ? `${plan.many ? 'your files have newer work' : 'the file’s work is newer'} (${fileTime} vs. ${deviceTime} here)`
         : row.action === 'keep' ? row.why : '';
       list.append(h('li', {class: `md-${row.action}`},
         h('span', {class: 'md-plan-label', text: row.label}),
-        h('span', {class: 'md-plan-what', text: outcome[row.action] + (detail ? ` · ${detail}` : '')})));
+        h('span', {class: 'md-plan-what', text: outcome[row.action].replace('from the file', fromWhere) + (detail ? ` · ${detail}` : '')})));
     }
-    const from = [file.name, file.exportedAt ? `exported ${when(Date.parse(file.exportedAt))}` : ''].filter(Boolean).join(', ');
-    const box = h('div', {class: 'md-box', role: 'region', 'aria-label': 'Import preview'},
-      h('h3', {text: 'Here’s what importing will do'}),
-      from ? h('p', {class: 'md-help', text: `File: ${from}`}) : null,
+    const from = plan.sources.map(source => [source.name, source.exportedAt ? `exported ${when(Date.parse(source.exportedAt))}` : ''].filter(Boolean).join(', ') || 'a file').join('; ');
+    const box = h('div', {class: 'md-box', role: 'region', 'aria-label': 'Combine preview'},
+      h('h3', {text: 'Here’s what combining will do'}),
+      h('p', {class: 'md-help', text: `${plan.many ? 'Files' : 'File'}: ${from}`}),
+      problems.length ? h('p', {class: 'md-flag', text: `Left out: ${problems.join(' ')}`}) : null,
       plan.rows.length ? list : h('p', {text: 'The file has no progress in it.'}),
-      plan.newLogEntries > 0 ? h('p', {class: 'md-help', text: `Your practice log will gain ${plan.newLogEntries} answer${plan.newLogEntries === 1 ? '' : 's'} from the file.`}) : null,
-      edited ? h('p', {class: 'md-flag', text: `${edited} If you import it, files you export from this browser will say they include an edited import.`}) : null);
+      plan.newLogEntries > 0 ? h('p', {class: 'md-help', text: `Your practice log will gain ${plan.newLogEntries} answer${plan.newLogEntries === 1 ? '' : 's'} ${fromWhere}.`}) : null,
+      edited ? h('p', {class: 'md-flag', text: `${edited} If you combine it, files you export from this browser will say they include an edited import.`}) : null);
     const cancel = h('button', {type: 'button', class: 'md-button', text: 'Cancel'});
     cancel.addEventListener('click', () => { work.replaceChildren(); say('Nothing was changed.'); });
     if (!changing.length && plan.newLogEntries <= 0) {
-      box.append(h('p', {text: 'Nothing to bring in. This device already has everything in the file.'}), cancel);
+      box.append(h('p', {text: `Nothing to bring in. This device already has everything ${plan.many ? 'in your files' : 'in the file'}.`}), cancel);
       cancel.textContent = 'Close';
     } else {
-      const apply = h('button', {type: 'button', class: 'md-button md-primary', text: edited ? 'Import anyway' : 'Apply these changes'});
+      const apply = h('button', {type: 'button', class: 'md-button md-primary', text: edited ? 'Combine anyway' : 'Apply these changes'});
       apply.addEventListener('click', () => {
         try {
           applyImport(plan, edited);
           work.replaceChildren();
-          say('Imported. Updating the Mastery Tracker…');
+          say('Combined. Updating the Mastery Tracker…');
           setTimeout(() => location.reload(), 600);
         } catch (error) {
           console.error(error);
@@ -456,5 +484,5 @@
   if (location.hash === '#my-data') requestAnimationFrame(() => panel.scrollIntoView({block: 'start'}));
 
   // For tests and the instructor check page.
-  window.ETBMyData = {buildExport, sealOf, sealIntact, canonical, planImport, groupOf};
+  window.ETBMyData = {buildExport, sealOf, sealIntact, canonical, planImport, combineFiles, groupOf};
 })();
