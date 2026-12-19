@@ -157,7 +157,7 @@ What the standard includes:
 | 2 | Yes | Done (Dec 14) | 4 | Same (Learning #304) |
 | 3 | Yes (no fade), Dec 14 | Done | 2 | "Blunder or Fact?" practice live (practice-engines #216, Learning #293, merged December 14) |
 | 4 | Yes (no fade), Dec 14 | Done | 3 | Same |
-| 5 | Yes (no fade), Dec 15 | Done; the Leader's call box stays as an exception (Dec 15) | 1 | Revised chapter promoted December 14 (#290, #297); boxes converted December 14 (practice-engines #227, Learning #307) |
+| 5 | Yes (no fade), Dec 15 | Done; the Leader's call box moved into practice as the Leader's Call worked example (Dec 17) | 1 | Revised chapter promoted December 14 (#290, #297); boxes converted December 14 (practice-engines #227, Learning #307) |
 | 6 | Yes (no fade), Dec 15 | Done (Dec 14) | 2 | Revised chapter live December 15: Mayleigh’s draft (#313) with Benjamin’s review decisions (Learning #315; practice-engines #243). Its Leader’s call went into practice rather than staying on the page. No fade until Benjamin reviews the whole chapter |
 | 7 | Yes (no fade), Dec 15 | Done (Dec 14) | None (no old misconception boxes) | Same drafts |
 | 8 | Yes (no fade), Dec 15 | None | 3 (Concepts 2–4), built Dec 15 | Nothing to fold in; callouts live December 15 (practice-engines #242, Learning #314) |
@@ -175,7 +175,9 @@ Readiness checks and final reasoning tasks: live for Chapters 1–8 (3–4 on De
 
 **Suggested order:** (1) ~~add the no-fade switch~~ done; (1b) ~~Chapters 3–4 into the reader format and Mastery Tracker~~ done; (2) ~~convert Chapters 1–2's boxes~~ done December 14 (Learning #303, #304; practice-engines #223); (3) ~~fix and finish #218 / #295 for Chapters 6–7~~ done December 14 (also Chapter 5's boxes: practice-engines #227, Learning #307; its Leader's call box stays; see below); (4) take the readiness and final-task drafts off hold for 3–6 and build them for 7–8 — done December 15 (practice-engines #229); (5) ~~convert Chapter 5~~ done December 14; (6) move Chapters 3–8 into the reader format and the Mastery Tracker — 3–4 done December 14; 5–8 done December 15 (Learning #310, Econ #321).
 
-**Chapter 5's Leader's call box: an exception worth considering more deeply (Benjamin, December 15, 2026).** The box (end of The Replication Crisis: the vendor's 18-student study at p = .04) stays on the page. It came with Mayleigh's revision and is the only one of its kind. Unlike the Retrieval Practice boxes, it isn't a quiz prompt that practice can replace: it's a worked case with a model answer in a leader's voice ("What's happening," "Which principles apply," "What a leader would do"), and it models the reasoning the chapter's final task then asks students to do on their own. The wording fix was approved and made on December 16 ("Both are understandable. Both are mistakes." → "Both reactions are understandable, and both are mistakes."). Deferred by Benjamin (December 16): whether it becomes a box type for other chapters (if so, a natural place is just before a chapter's final task, where it models the reasoning first). Don't fold it into practice or otherwise edit it until Benjamin decides. (For comparison: Chapter 6's Leader's call, also from Mayleigh's revision, was moved into practice as a Tier 3 case on December 15, because it overlapped the Final Reasoning Task and added reading time; practice-engines #243.)
+**Chapter 5's Leader's call box: an exception worth considering more deeply (Benjamin, December 15, 2026).** The box (end of The Replication Crisis: the vendor's 18-student study at p = .04) stays on the page. It came with Mayleigh's revision and is the only one of its kind. Unlike the Retrieval Practice boxes, it isn't a quiz prompt that practice can replace: it's a worked case with a model answer in a leader's voice ("What's happening," "Which principles apply," "What a leader would do"), and it models the reasoning the chapter's final task then asks students to do on their own. The wording fix was approved and made on December 16 ("Both are understandable. Both are mistakes." → "Both reactions are understandable, and both are mistakes."). Deferred by Benjamin (December 16): whether it becomes a box type for other chapters (if so, a natural place is just before a chapter's final task, where it models the reasoning first). Don't fold it into practice or otherwise edit it until Benjamin decides.
+
+**Decided (Benjamin, December 17, 2026):** no new box type. The Leader's call becomes a standard Tier 3 practice format, the **Leader's Call** ([practice-engines `docs/LEADERS-CALL.md`](https://github.com/bpacini-alt/practice-engines/blob/main/docs/LEADERS-CALL.md)): three graded steps (what's happening, which principles apply, what would you do), a model answer at the end, and a "See a worked example" option, one or two cases per chapter. This box is now Chapter 5's worked example, word for word, and it's off the page. Chapter 5's first graded case is "The routine everyone cites." Next: check Chapter 6's converted case against the format, then write Leader's Calls for Chapters 1–4, 7, and 8. (For comparison: Chapter 6's Leader's call, also from Mayleigh's revision, was moved into practice as a Tier 3 case on December 15, because it overlapped the Final Reasoning Task and added reading time; practice-engines #243.)
 
 **Chapter 8 Misconception callouts (Benjamin chose Concepts 2, 3, and 4 on December 15; built in practice-engines #242 and Learning #314, merged and live December 15).** He left Concept 5 to the prose because Chapter 1 already has that callout ("Expecting less from struggling students is just being realistic"). The original proposal: Chapter 8 has no old boxes, but its prose already refutes a mistake in four concepts. Candidates, one per concept, for Benjamin to choose from:
 - Concept 2 (Critiques): “Staying positive all the time is good for students.” Fact: forced positivity denies real distress and tends to backfire. Rule of thumb: acknowledge the feeling first, then help with the next step.
@@ -205,7 +207,7 @@ The Progress drawer has one guide, **How the Homework Works** (it combined How t
 5. **One rule across both books.** Learning Chapter 1 uses tier levels and Proficient/Mastered; the other chapters use the readiness check. Pick one completion rule, or a clear combination, before the Christmas conversion spreads either.
 6. **Credit in Canvas.** Decide whether finishing the textbook homework earns anything in Canvas, and how it's verified (a low-friction completion code on the honor system, or the sealed My Data progress file uploaded to Canvas).
 
-#### Progress circles, the Mastery Tracker, and how practice counts (decided December 10, 2026; updated the same day)
+#### Progress circles, the Mastery Tracker, and how practice counts (decided December 10, 2026; updated the same day; partly revised December 19, see the next section)
 
 Benjamin worked through a clickable mockup of the progress design with Claude on December 10 (a private design canvas in his Claude account, "Textbook progress: ring, hover, drawer, dashboard"). **Built December 10** on the reader chapters (Learning 1–2, Econ 0–1): the design on all four, the new counting rules and Chapter Quiz rules on Learning 1, and the Mastery Tracker at `/tracker/` in both books (`frontmatter/frontmatter.py`; reads the summaries `reader/reader.js` saves). **Converted December 11:** Learning 2 and Econ 0–1 moved to the mastery model too (no homework is required this semester, so it went ahead before the break), replacing their readiness checks. `reader/chapter-mastery.js` (now identical in both repositories) lists the chapters on the model; Learning 1 keeps its hand-built Practice Quiz, and the others draw ten questions from their bank: one per concept (Tier 3 for a concept already Proficient, otherwise Tier 2), more Tier 3 to fill, mixed with up to three **spiral review** questions from earlier chapters on the model (Learning 2 from Learning 1, Econ 1 from Econ 0). Spiral questions come from concepts already at Proficient or better, longest-unreviewed first, unseen questions first; a first-try right answer moves that concept up a level and a miss moves a Mastered concept back to Proficient. The free-response self-check opens after the quiz. To add a chapter, list it in `chapters` in `reader/chapter-mastery.js` and in the book's build (`MASTERY_BANKS` in `build/build_site.py` or `build/wrap_pages.py`). Not built yet: the custom GPT pilot and the challenge. The Econ tracker lists Chapter 0 in a "Getting Started" panel. It replaces the progress parts of the reader standard above once it is, and it settles items 1, 2, and 5 of "Where we want it to go" for the Learning Chapter 1 mastery model. The readiness-check chapters are set aside for now; Learning Chapter 1 is the working prototype.
 
@@ -236,6 +238,99 @@ Benjamin worked through a clickable mockup of the progress design with Claude on
 **FRQ feedback idea (worth developing; not decided).** Pilot a custom GPT (ChatGPT) for the Learning Chapter 1 FRQ: the student copies a prompt in, gets a score and feedback, and pastes back a code saying whether the answer was wrong, mostly right, or fully right. Judge the pilot on the quality of its feedback. Known limits: an AI-made code can be faked or shared (fine for the honor system, not secure); students can try to talk the grade up, so the rubric lives in the GPT's own instructions and the scale stays at three levels; it needs a ChatGPT account and sends student writing to OpenAI, so the rubric self-check stays as an alternative; the copy-paste steps lose some students. If the feedback is good, a later version could grade inside the book through a Cloudflare Worker that calls an AI model with the rubric (a few cents an answer, no copy-paste, a result the student can't edit).
 
 **When this is built,** rewrite the How the Homework Works guide in `reader/reader.js` to match, and update the Learning Chapter 1 line under "What the guide tells students counts right now."
+
+#### End-of-chapter quizzing and the finish line (decided December 19, 2026)
+
+Benjamin and Claude worked through how the book's practice, the end-of-chapter quiz, and the Canvas quizzes fit together. **Decided.** This revises items 5, 8, 9, and 10 of "How practice counts" above. Not built yet; build it for Winter 2027 in both books' reader chapters (`reader/chapter-mastery.js` and the How the Homework Works guide in `reader/reader.js`).
+
+**What each place is for**
+
+- **The book: engage.** The book's practice makes students engage with, retrieve, and work with the core ideas. It should line up with the Canvas quizzes, but it's interactive practice first, not quiz prep.
+- **Canvas: prepare and check.** Weekly quizzes stay in Canvas, along with a weekly practice of some kind in the quiz's own format.
+- **Class:** Top Hat, the workbook, and discussion.
+- **Winter 2027: book homework counts.** Students do the homework until they get a clear signal that they've finished.
+
+**The ladder**
+
+| Level | Meaning | Look |
+|---|---|---|
+| Familiar | Getting there | Partly filled circle |
+| **Proficient** | **Finished.** The counted minimum, with a check mark | Full circle |
+| Mastered | The concept held up on the mixed end-of-chapter quiz | Blue |
+| Legendary | A written or spoken challenge; requirement not decided | Gold fill and a small trophy |
+
+**Reaching each level**
+
+1. **Proficient comes from concept practice, through a level-up set:** four fresh questions on one concept, mixing tiers (for example, one recall, two application, one Tier 3). **4 of 4** makes the concept Proficient; **3 of 4** makes it Familiar. Replaces "two first-try successes at Tier 2 or above," which a guesser can hit about 1 time in 9. Free practice stays open for engaging with the ideas, but only level-up sets move the circle. Modeled on Khan Academy, where 70–99% on an exercise gives Familiar and 100% gives Proficient. Banks need enough items per concept for several fresh sets.
+2. **One end-of-chapter quiz does two jobs.** Ten questions, including some spiral review.
+   - **Below Proficient, it's a test-out.** A perfect or near-perfect score (10 of 10, or close; exact bar to set) makes every concept Proficient. More useful in Econ than EDCOR, but both books share the code.
+   - **From Proficient, it's the route to Mastered.** Getting a concept's questions right moves it to Mastered.
+   - **Say plainly that it can be gamed:** be finished when you understand, not when you're trying to be finished with homework.
+   - **The last question** is a version of "Do you actually get this?" It earns credit either way (the Top Hat pattern). "Not yet" sends the student back to concept practice.
+3. **Moving down.** A missed quiz question can lower a concept's circle, so Mastered or Legendary takes more work. A student never loses **finished** or its check mark once earned. Practice still never lowers a circle.
+4. **Reading** stays measured by active reading time (a section's circle fills after about a third of its reading time, counted only while the student is scrolling, typing, pointing, touching, or listening), plus the honor-system "I read this." It doesn't count toward finished.
+
+**Paninis**
+
+- **Paninis are energy points:** credit for attempting, nothing more. They never move a circle, and the totals can get ridiculous (a student might finish the course with 814,159). This replaces the per-tier reward for correct answers in item 9 above. Exact earning rule to set.
+- **The Golden Panini is undecided.** It likely goes with Legendary. Candidates Benjamin named:
+  - A **"naivebot"** plugin that questions the student about a concept until they can explain it well.
+  - **FRQs and essays.**
+  - An **oral exam:** mic ready, a random topic from the unit, then explain the key terms, judge a teacher move, and add nuance. Possibly a file students give to any AI, on the honor system, pasting the chat link later as evidence.
+
+  The common problem is grading. Each option likely means building a plugin or tool. Needs development.
+
+**Still open**
+
+- **Spiral review.** Agreed it's needed, but not where it lives. Claude's suggestion, not decided: interleaving in the end-of-chapter quiz; spacing in the Canvas weekly quiz and Top Hat, where retention is actually measured.
+- **FRQs and essays.** Their role and how they're scored. They don't count toward finished until there's a real way to score them.
+- **Getting finished into Canvas.** Per chapter or per week (Canvas works in weeks). For Winter, possibly an honor-system completion code students paste into a weekly Canvas assignment, until sign-in exists.
+- **Names.** Settle once each piece has one job (today: "readiness check," "Practice Quiz," Canvas practice quizzes, the Canvas weekly quiz, and the Top Hat quiz).
+
+#### Idea worth developing soon — Rich assessments: an oral exam and a teachable agent (recorded December 19, 2026; considering for Winter 2027)
+
+Benjamin's brainstorm with Claude, December 19. Nothing here is decided, and none of it blocks the Winter 2027 build of "End-of-chapter quizzing and the finish line" above. Benjamin wants it remembered without getting sidetracked. **He is considering using some of it in Winter 2027.**
+
+**Two separate assessments.** An **oral exam** (AI-graded) and **FRQs and essays** serve different purposes and need different builds, so design them separately. Points and Paninis get decided after.
+
+| | Oral exam | FRQs and essays |
+|---|---|---|
+| What it shows | Explaining on the spot, without notes, and holding up when pushed | A careful argument built with time to think |
+| Natural size | A unit: a random topic from across several chapters | A chapter (short FRQ) or a unit or exam (essay) |
+| Weak spot | Setup friction: mic, accounts, privacy | Writing done at home is easy to hand off to an AI |
+
+**Potentials: the oral exam**
+
+- **The task:** a random topic from the unit. The student explains the key terms, judges a teacher move, and adds nuance. Lean: once per unit.
+- **Where it lives:** possibly on the Canvas side, required and graded. A solid performance earns the A; a **Golden Panino** marks something beyond that, a distinction, not a requirement.
+- **Capture:** a live AI voice conversation is expensive. Speaking, then grading the transcript as text, is cheap. Options:
+  - **Zoom.** A solo cloud recording with camera on and screen shared. The student reads each prompt aloud, then answers, so the transcript stands on its own. BYU-Idaho cloud recordings go to My Media (Kaltura). Zoom's own transcripts need a Business, Education, or Enterprise license with audio transcription turned on. **First step: test a student-style account,** or ask IT, to see whether students can get a transcript.
+  - **A page on Benjamin's site.** It shows a random prompt only after the student starts, runs a timer, and turns speech into text for free using the browser's built-in speech recognition (Chrome, Edge, Safari; not Firefox).
+  - **Both together:** the page randomizes and transcribes, and Zoom adds video for spot-checks.
+- **Follow-ups:** a recording can't ask follow-up questions, and those are what make oral exams hard to fake. A cheap fix is a second round: an AI reads round one's transcript, asks one or two follow-ups aimed at whatever was thin, and the student records answers right away.
+- **Grading:** an AI grades the transcript against a rubric, and Benjamin or a TA spot-checks a few. A version that needs no build: one file with the rubric and the moves, which students take to any AI, pasting the chat link back as evidence (honor system).
+- **Open:** whether video evidence matters. If it does, Zoom stays and the transcript test comes first. If honor plus a transcript is enough, the page alone is simpler.
+
+**Potentials: the teachable agent ("naivebot," in the spirit of Betty's Brain)**
+
+- **The idea:** students teach a bot that's generally knowledgeable but knows none of the book's core concepts until taught, until it can answer quiz questions. Possibly a **group teach** where everyone contributes. A redo starts over from scratch, so students rebuild the explanation instead of patching it. Could replace or extend the in-class "teaches."
+- **Evidence:** Betty's Brain (Stanford and Vanderbilt) found the **protégé effect**: students worked harder to learn for an agent they were teaching than for themselves (Chase, Chin, Oppezzo, & Schwartz, 2009). Preparing to teach plus actually teaching produced the most long-term learning (Fiorella & Mayer, 2014). Teaching with no back-and-forth has mixed results, and the naivebot is interactive.
+- **Design notes:**
+  - **Split the bot in two** so its ignorance is real. One half chats and asks naive questions. A fresh test-taker sees only the group's teaching transcript and must say "nobody taught me that" when the transcript doesn't cover something.
+  - **Test it on unseen questions** from the bank, leaning toward application items, so students can't just teach "if they ask X, say B."
+  - **A no-paste rule,** or a check for long copied passages.
+  - **Misconception twist:** the bot arrives holding the chapter's misconception, and students have to talk it out of it. This uses the book's misconception callouts.
+  - **Rotating roles** in a group (teacher, questioner, checker), so contributions are visible.
+  - **Typed, not spoken,** to keep it cheap. One student types while the group talks.
+  - **Needs a small tool** on Benjamin's site (like the Report a problem worker) calling an AI model, likely a few cents per session. A prompt pasted into ChatGPT can't hide the quiz questions or enforce starting over.
+- **Open:** what it is in the course: the in-class teaches, an alternative to the oral exam, or the Golden Panino challenge.
+
+**Potentials: FRQs and essays**
+
+- Because writing at home is easy to hand off to an AI, graded writing may belong in class or on exams. The book's chapter FRQ could stay ungraded, self-checked practice.
+- **Open:** whether the book's FRQ is the same thing as the graded essays or practice for them; where graded writing happens.
+
+**If any of this is used in Winter 2027,** the oral exam is the likeliest candidate: it can run on a prompt file and transcripts with no build. The teachable agent needs a tool built first.
 
 #### Priority — Challenge mode and the Panini party (recorded December 10, 2026)
 
