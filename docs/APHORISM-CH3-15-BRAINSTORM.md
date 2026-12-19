@@ -2,6 +2,7 @@
 
 **Status:** Draft working list — *all candidates are proposals and require verification against live chapter files before publishing.*\
 **Tracker staleness note:** The author suspects some of these chapters may **already have strong aphorisms** that haven't been reflected in the cross-book tracker yet. Counts below come from `Econ-150-textbook/docs/APHORISM-COVERAGE-TRACKER.md` (Nov 18, 2026 baseline for Ch. 3–19) and `edcor-310-textbook/docs/APHORISM-BANK.md`—both may be behind the live site.\
+**Live check (Dec 19, 2026):** Checked against the chapter files, and the suspicion was right. Ch. 3–9, 11, 12, 14, and 15 already have live cards; **only Ch. 10 and 13 have none.** Full list of live lines: the [coverage tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/APHORISM-COVERAGE-TRACKER.md) (EDCOR 3–15 section). Collisions: Box's "All models are wrong, but some are useful" is already live in **Ch. 3**; Cohen's title "The Earth Is Round (p < .05)" is already live in **Ch. 5**; the Ch. 15 live card is "You're unique, like everyone else" (not "Feeling seen…," which isn't on the page). The tables below are kept as originally drafted.\
 **Overlap warnings:** Skip **Richard Feynman**'s *“The first principle is that you must not fool yourself...”* (**Ch. 25** already placed it). Check **Jonathan Haidt** saturation before using him in Ch. 13 or 14 (**Ch. 2** already placed *“Reason is the press secretary of the emotions.”*), and avoid over-stacking **Gordon Allport** or **Erik Erikson** across adjacent chapters.
 
 ---
