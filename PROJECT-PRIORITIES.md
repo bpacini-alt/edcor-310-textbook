@@ -284,7 +284,7 @@ Benjamin and Claude worked through how the book's practice, the end-of-chapter q
 
 - **Spiral review.** Agreed it's needed, but not where it lives. Claude's suggestion, not decided: interleaving in the end-of-chapter quiz; spacing in the Canvas weekly quiz and Top Hat, where retention is actually measured.
 - **FRQs and essays.** Their role and how they're scored. They don't count toward finished until there's a real way to score them.
-- **Getting finished into Canvas.** Per chapter or per week (Canvas works in weeks). For Winter, possibly an honor-system completion code students paste into a weekly Canvas assignment, until sign-in exists.
+- **Getting finished into Canvas.** Per chapter or per week (Canvas works in weeks). For Winter: students upload their sealed My Data progress file to a weekly Canvas assignment, and Benjamin or a TA checks a class's files at benjaminpacini.com/check/.
 - **Names.** Settle once each piece has one job (today: "readiness check," "Practice Quiz," Canvas practice quizzes, the Canvas weekly quiz, and the Top Hat quiz).
 
 #### Idea worth developing soon — Rich assessments: an oral exam and a teachable agent (recorded December 19, 2026; considering for Winter 2027)
@@ -918,7 +918,7 @@ A student dashboard could eventually show a student's own progress, but that is 
 
 **What happened (December 2026):** the sign-in experiment was built on benjaminpacini.com (Google sign-in for `@byui.edu`, a student record, a hidden test page at `/signin/test/`, privacy and terms pages). BYU-Idaho's Google settings block outside sites from signing in (`admin_policy_enforced`), and IT declined to approve it because of FERPA: they want student data tied to a system the university has a contract with. The sign-in stays live but unused, and the Google project is kept, in case IT approves later.
 
-**Current direction: students keep their own data (My Data).** Progress stays in the student's browser. The **My Data** panel on the Mastery Tracker page exports one sealed file (summary, practice log, progress), imports a file with a chapter-by-chapter merge, and deletes. Students turn files in through Canvas, which keeps student data in the university's own system. See `mydata/README.md`. Still to come: an instructor check page at benjaminpacini.com/check/ (drag in a class's files; shows sealed or edited, chapter progress, Paninis, last activity) and the matching Econ 150 version. Ready for Winter 2027.
+**Current direction: students keep their own data (My Data, live in both books December 2026).** Progress stays in the student's browser. The **My Data** panel on the Mastery Tracker page exports one sealed file (summary, practice log, progress), combines one or more files chapter by chapter, and deletes. Students upload their file to a weekly Canvas assignment, which keeps student data in the university's own system. Benjamin and TAs check a class's files at benjaminpacini.com/check/: seals, week-to-week consistency, answers or devices shared between students, and work from before the semester. See `mydata/README.md`.
 
 ### Playful fluency-drill arcade mode (recorded November 2, 2026)
 
