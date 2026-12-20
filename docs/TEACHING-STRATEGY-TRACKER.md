@@ -19,7 +19,7 @@ Add one row per strategy as ideas are developed; use a distinct ID for an option
 
 | ID | Chapter | Strategy name / teacher move | Learner action and target | Chapter location | Rationale / source | Status | Benjamin’s approval | PR / live check |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| TS-01-A | 1 | Mastery Learning: teach, check against one standard, teach the gap a new way (correctives) while others do enrichment, check again with a parallel quiz | Students reach a fixed standard; time and teaching vary | End of Concept 3, after the “Mastery Learning in Practice” research box, before practice | Kulik, Kulik & Bangert-Drowns (1990); Slavin (1987); Guskey (2010). Rebuilt from the Dec draft on Dec 17: “Mastery is fixed, but time is variable” (Benjamin’s definition), a classroom example, “Where you’ll see it” (competency-based education/WGU, Khan Academy, standards-based grading, RTI, this book’s practice), and how well it works | Approved wording, in review on preview | Dec 17, 2026 (may tweak later) | Learning PR (this one) |
+| TS-01-A | 1 | Mastery Learning: teach, check against one standard, teach the gap a new way (correctives) while others do enrichment, check again with a parallel quiz | Students reach a fixed standard; time and teaching vary | End of Concept 3, before practice (the old research box is now inside it) | Kulik, Kulik & Bangert-Drowns (1990); Slavin (1987); Guskey (2010). Rebuilt from the Dec draft on Dec 17: “Mastery is fixed, but time is variable” (Benjamin’s definition), a classroom example, “Where you’ll see it” (competency-based education/WGU, Khan Academy, standards-based grading, RTI, this book’s practice), and how well it works | Verified: compact template, live Dec 18, 2026 (#365; the old “Mastery Learning in Practice” box folded in as the “two-sigma problem today” dropdown) | Dec 17, 2026 (may tweak later) | Learning #365 (box), #367 (calibration fixes); live check Dec 18, 2026 |
 | TS-02-A | 2 | Retrieval practice: students recall before they reread | Rereading feels like learning; recalling works better. Students feel the bias the chapter describes | End of Concept 3 (Learning Science and Intuitions), after the Go Deeper box, before practice; refers back to Concept 2’s rereading example | Roediger & Karpicke (2006, *Psychological Science*): restudying won at 5 minutes; testing won after 2 days and 1 week (61% vs. 40% recalled at 1 week), even though restudiers felt more confident. Verified Dec 18, 2026 | Built Dec 19, 2026 like TS-01-A (Strong evidence); in review on preview. Includes the Deslauriers et al. (2019) feeling-of-learning sentence and a pointer to Chapter 22’s routines | Dec 17, 2026 | Learning PR (strategy boxes 2–4) |
 | TS-06-A | 6 | Effective feedback: specific, task-focused, tells students what to do next | Cheap and well above the hinge point; the chapter’s own principal example | To set (Concept 1 or Hattie’s Hinge Point) | Wisniewski, Zierer & Hattie (2020): 435 studies, d = 0.48, very heterogeneous. Kluger & DeNisi (1996): 607 effect sizes, average d = .41, but over a third of feedback interventions lowered performance. Verified Dec 18, 2026 | Picked Dec 17, 2026; build like TS-01-A | Dec 17, 2026 | — |
 | TS-20-A | 20 | Guided discovery/inquiry: students explore a task with prompts, feedback, worked examples, or a request to explain, not on their own | Students build the idea themselves, with guidance | Benjamin asked Dec 17 whether it could go in Ch 20. Frame through self-determination theory: inquiry feeds autonomy and curiosity; guidance protects competence | Alfieri et al. (2011), 164 studies: unassisted discovery loses to explicit teaching; guided discovery beats it | Locked for Ch 20 Dec 17, 2026; build like TS-01-A | Dec 17, 2026 | — |
@@ -75,6 +75,21 @@ Optional strategies need their own learner action and a distinct instructional p
 - **Cognitive load overlap plan (approved Dec 17):** Ch 21 stays the home of cognitive load theory; its five principles stay as prose. No box elsewhere restates them. Ch 12's worked-examples box takes the social-learning angle (live modeling, then fading: I do, we do, you do) and points back to Ch 21. Practice beyond mastery stays in Ch 21's Principle 2 (add the caveat that extra massed practice fades unless it's spaced) and shows up in Ch 22's box, which becomes "spread it out and mix it up" (spacing plus interleaving). That frees Ch 24's box for the knowledge-rich curriculum.
 
 - **All 26 chapters placed (Dec 17, 2026, 11:16 p.m.).** Benjamin: "I think that wraps it all up. We'll build later." Two items still to settle before drafting: the feedback mix (Ch 6 effective feedback and Ch 16 Austin's Butterfly; wise feedback on hold), and source checks (done Dec 18, 2026; see rows). Build each box like TS-01-A.
+
+## Box template (approved December 18, 2026; built first on Chapter 1)
+
+Every Teaching Strategy box follows the compact template Benjamin approved on Chapter 1 (Learning #365). Build the rest "like TS-01-A" in this form:
+
+1. **Strategy:** the name, a one-line deck (Chapter 1: "Mastery is fixed, but time is variable."), and two or three sentences on what it is and where it came from.
+2. **Evidence:** a pill naming the level, plus a five-level scale with a marker: **Preliminary · Promising · Moderate · Strong · Settled.** "Settled" exists so that "Strong" isn't read as bulletproof.
+3. **Folding sections** (closed by default):
+   - **How well it works:** the effect sizes and what they mean, in plain words.
+   - **Putting it into practice:** the steps and the nuance, ending with **Watch for**.
+   - **Research and resources:** the key studies, with links, plus one or two good outside resources.
+4. **Keep it short.** No animations. Video links go in the chapter's video cards, not the box.
+5. **Chapter 1 is the one exception:** an extra dropdown, "The two-sigma problem today," which holds the old research box.
+
+The styles currently live in Chapter 1's style block (`.etb-teaching-strategy`). Moving them to a shared stylesheet is a later task.
 
 ## Final decisions summary (December 18, 2026)
 
