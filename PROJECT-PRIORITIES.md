@@ -651,6 +651,8 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 ### Found October 23, 2026 (high: fix now)
 
+**Open close-out decision (December 21, 2026).** At a later stewardship pass, choose **keep, archive, or drop** for each of the three items below: Econ 150 Chapter 13 figure shapes; Chapters 13–14 title-card labels in both books (and Econ’s Canvas course-card subtitle); and the old Google Site image archive. No choice has been made yet.
+
 1. **Econ 150 Chapter 13 missing figure shapes (High).** The former hold for Econ PRs #40 and #55 is cleared: both closed without merge on October 31, 2026. Recheck the current Chapter 13 source to confirm which chart shapes still lack width or height, then size each from points already drawn in its figure and compare the rendered result with its caption. Chapter 11's two drag-the-curve homework graphs contain size-less shapes, but the homework code redraws them when the page loads, so they need no fix.
 
 2. **Remaining unit-label decisions.** Recheck the title-card labels for Chapters 13 and 14 in both books. The previous editorial and practice drafts closed without merge on October 31, 2026 (EDCOR 310 #34 and #53; Econ 150 #40 and #55), so review the current chapter text directly. Econ 150's Canvas course card also still says "Tradeoffs" and should match the approved subtitle, "The Science of Choice, **Incentives**, and Human Flourishing."
