@@ -295,7 +295,7 @@ Benjamin and Claude worked through how the book's practice, the end-of-chapter q
 These don't block the Winter 2027 build (on the Winter 2027 punchlist), but they shape everything after it:
 
 - **Spiral review:** where it lives. Claude's suggestion, not decided: interleaving in the end-of-chapter quiz; spacing in the Canvas weekly quiz and Top Hat.
-- **FRQs and essays:** their role, how they're scored, and whether the book's FRQ is practice for the graded essays.
+- **FRQs and essays (updated December 21, 2026):** the paired chapter-level formats are **Read the Research** and **Read the Evidence**. Read the Research has an approved fixed 10-point authoring standard, with approval required for each scenario and scoring guide. The Chapter 19 Read the Evidence scenario and key are saved in `docs/READ-THE-EVIDENCE-CH19-DRAFT.md` for Benjamin's review. **Next:** revise that scenario with Benjamin, then develop the Read the Evidence standard and sample items across achievement, growth, behavior, attendance, retention, student work, and occasional school staffing or turnover data. Leave the existing Read the Research PRs #227 and practice-engines #169 as drafts. Before building these formats into chapter practice, check where they fit in the current mastery flow and pilot timing and scorer agreement. Their relationship to graded essays and the grading arrangement for essays remain open.
 - **Legendary:** what it requires (candidates: the oral exam, the naivebot, FRQs and essays; see "Rich assessments" below).
 - **Names:** one name per job, once each piece has one ("readiness check," "Practice Quiz," Canvas practice quizzes, the Canvas weekly quiz, and the Top Hat quiz today).
 
@@ -308,7 +308,7 @@ Chapter 1 is at 88.75 out of 90 (see the chapter quality tracker). Finishing it 
 - [ ] **Benjamin's sign-off.**
 - [ ] **Keyboard access for the "Also know" terms** (the last rubric point). Fix it once in the shared code so every chapter gets it.
 
-**Harvest later:** Learning #282 (closed December 20, 2026; branch kept) holds a final reasoning task for Chapters 3–6 and 17–26. Mine them as FRQ practice once the FRQ's role is settled.
+**Harvest later:** Learning #282 (closed December 20, 2026; branch kept) holds a final reasoning task for Chapters 3–6 and 17–26. After the Read the Research and Read the Evidence formats are reviewed, screen those tasks against the two formats and develop suitable ones as chapter-level scenario candidates.
 
 **Later, recorded December 20, 2026:**
 
