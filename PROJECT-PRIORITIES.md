@@ -304,7 +304,7 @@ These don't block the Winter 2027 build (on the Winter 2027 punchlist), but they
 Chapter 1 is at 88.75 out of 90 (see the chapter quality tracker). Finishing it gives the rest of the book a working prototype to copy. Left:
 
 - [ ] **Independent practice check** (a TA job; `docs/PRACTICE-VERIFICATION-TRACKER.md`).
-- [ ] **Canvas crosswalk:** line up the chapter with the Week 1 Canvas banks.
+- [x] **Canvas crosswalk:** verified December 21, 2026. The [Chapters 1–2 quiz alignment crosswalk](https://github.com/bpacini-alt/practice-engines/blob/main/docs/blueprints/edcor-310-ch01-02-quiz-alignment.json) maps all 79 current Week 1 items to the taught Chapter 1–2 content; all 211 unique linked practice items are present in the current chapter banks.
 - [ ] **Benjamin's sign-off.**
 - [ ] **Keyboard access for the "Also know" terms** (the last rubric point). Fix it once in the shared code so every chapter gets it.
 
