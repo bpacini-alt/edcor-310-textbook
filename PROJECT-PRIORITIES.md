@@ -308,7 +308,7 @@ Chapter 1 is at 88.75 out of 90 (see the chapter quality tracker). Finishing it 
 - [ ] **Benjamin's sign-off.**
 - [ ] **Keyboard access for the "Also know" terms** (the last rubric point). Fix it once in the shared code so every chapter gets it.
 
-**Harvest later:** Learning #282 (closed December 20, 2026; branch kept) holds a final reasoning task for Chapters 3–6 and 17–26. Mine them as FRQ practice once the FRQ's role is settled.
+**Harvest later:** Learning #282 (closed December 20, 2026; branch kept) holds a final reasoning task for Chapters 3–6 and 17–26. After the Read the Research and Read the Evidence formats are reviewed, screen those tasks against the two formats and develop suitable ones as chapter-level scenario candidates.
 
 **Later, recorded December 20, 2026:**
 
