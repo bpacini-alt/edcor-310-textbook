@@ -39,3 +39,8 @@ The Chapter 19 Read the Evidence draft applies Chapter 19's instruction on model
 
 Benjamin's earlier data-family discussion included achievement and growth, behavior, attendance, delayed checks, student work, school-level patterns, and occasional turnover data. Those are candidates for the Read the Evidence sequence. The ordering and reusable prompt remain open.
 
+
+
+### 2026-12-21 · Record the active branch status
+
+The Chapter 19 draft branch, PR #383, now holds this running record and the Read the Evidence item. Read the Research PR #227 and its Practice Engines companion #169 remain open drafts. GitHub currently reports #227 as blocked, so reconcile its branch with current `main` before moving it forward. The separate Practice Engines priorities PR #261 remains a draft and records the pilot next steps.
