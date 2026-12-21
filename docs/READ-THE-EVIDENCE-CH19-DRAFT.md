@@ -2,7 +2,7 @@
 
 ## Chapter 19 · Did Teaching the Warm-Up Routine Change Start-of-Class Behavior?
 
-**Draft scenario for review with Benjamin.** This fictional ten-point free-response item applies Chapter 19's guidance on teaching routines, observing behavior, and using specific praise. Allow **10–15 minutes**. Short answers and bullets are fine.
+**Draft scenario for review with Benjamin.** This fictional ten-point free-response item applies Chapter 19's guidance on teaching routines, observing behavior, and using specific praise. Allow **10–15 minutes**. Short answers and bullets are fine. For cross-scenario decisions and follow-up notes, use the [append-only FRQ design record](FRQ-DESIGN-NOTES.md).
 
 Ms. Lee wants more of her seventh graders to start the warm-up within two minutes. She also hopes fewer students will call out. In Week 1, she posted the steps for getting started. In Week 2, she demonstrated the steps and had students practice them. The same five students were away at band rehearsal during each Week 2 warm-up.
 
