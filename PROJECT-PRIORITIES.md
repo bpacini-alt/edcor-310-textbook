@@ -657,6 +657,7 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 ### Found October 23, 2026 (high: fix now)
 
 1. **Econ 150 Chapter 13 missing figure shapes (High).** Fifteen shapes in the callback-rate, earnings-by-education, and pay-gap charts still have no width or height. They were left alone because open drafts edit Chapter 13 (Econ 150 #40 and #55). Fix them once those drafts are merged or closed: size each shape from points already drawn in its figure, then render and compare with the caption. Chapter 11's two drag-the-curve homework graphs contain size-less shapes, but the homework code redraws those graphs when the page loads, so they need no fix.
+   **Done December 22, 2026:** Econ #378 merged; the 15 bars now draw.
 
 2. **Remaining unit-label decisions.** Chapters 13 and 14 in both books still need their title-card labels settled: EDCOR 310 in its next Chapters 13–14 pass (see Deferred structural revisions), Econ 150 after its current drafts (#40 and #55). Econ 150's Canvas course card also still says "Tradeoffs" and should match the approved subtitle, "The Science of Choice, **Incentives**, and Human Flourishing."
 
@@ -780,6 +781,11 @@ Benjamin and Claude rewrote Chapter 16 as **Agency and Self-Belief · What Actua
 
 ### Both books: "Worth remembering" aphorism boxes (recorded October 24, 2026)
 
+**Archived December 22, 2026 (Benjamin, close-out).** Superseded: the boxes are now **Key aphorism** cards, with no recap lists, and that work lives in the cross-book aphorism program (`docs/APHORISM-EDITORIAL-PROGRAM.md` and `docs/APHORISM-CANDIDATE-BANK.md` in Econ 150). The old record is kept below for history.
+
+<details>
+<summary>Old record (October 24 to December 6, 2026)</summary>
+
 **Benjamin's view:** a clever turn of phrase makes a real difference to what students remember. Each chapter's big ideas should get a short, memorable line, shown in a "Worth remembering" box right where the idea is taught, with a recap of all of them after the chapter synthesis.
 
 **The model:** EDCOR 310 Chapter 11 (Constructivism), added in EDCOR 310 pull request #35. It has six aphorisms, such as "Your brain thinks in examples, not definitions" and "To change a mind, change the schema," each with a one- or two-sentence follow-up, and a recap of all six at the end. The look is the `etb-aphorism` style, which for now lives only in Chapter 11's own style block.
@@ -797,6 +803,8 @@ Benjamin and Claude rewrote Chapter 16 as **Agency and Self-Belief · What Actua
 **Update, November 15, 2026 (Benjamin):** the label is **Key aphorism** everywhere (**Key aphorisms** for a recap list of several), replacing "Worth remembering" in Chapters 16–19 and "A principle worth keeping" in Chapter 24. Step 1 is done in both books: the box styles live in `aphorism/etb-aphorism.css`, shared and linked by each build, and `aphorism/check_aphorisms.py` warns about wrong labels, recaps that don't match their cards, and leftover per-chapter styles. The cross-book program in the Econ 150 repository is the record of approved lines. Benjamin will review all current aphorisms with Claude next.
 
 **Update, December 6, 2026 (Benjamin):** Keep the individual **Key aphorism** cards; do not add a separate end-of-chapter **Key aphorisms** recap list. This supersedes the earlier direction to add recap lists after the chapter synthesis. Existing recap lists are being removed, with Learning Chapters 1–2 held for Benjamin's follow-up.
+
+</details>
 
 ### Both books: Read answers aloud after a pause (recorded October 28, 2026)
 
