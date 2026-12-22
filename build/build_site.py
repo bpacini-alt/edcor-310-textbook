@@ -278,8 +278,6 @@ READER_PILOT = {
     "chapter6.html": (6, "/chapter5.html", "/chapter7.html"),
     "chapter7.html": (7, "/chapter6.html", "/chapter8.html"),
     "chapter8.html": (8, "/chapter7.html", "/chapter9.html"),
-    # Review draft of Chapter 8, shown in the same reader. Remove with its DRAFTS entry.
-    "chapter8a.html": (8, "/chapter7.html", "/chapter9.html"),
 }
 # Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
 # whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.
@@ -376,7 +374,6 @@ body {{ margin: 0; }}
 # Share the link directly. When a draft is approved, it replaces its chapter's file and
 # its entry here is removed.
 DRAFTS = {
-    "chapter8a.html": ("Chapter 8: Positive Psychology (revision draft)", "chapter8.html"),
 }
 
 DRAFT_BANNER = """<div style="background:#fff8e6;border-bottom:1px solid #e8c96a;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;color:#5a3d00;">
