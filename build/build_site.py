@@ -284,8 +284,11 @@ READER_PILOT = {
 DARK_OPENING = {1, 2}
 
 
-def wrap_chapter_page(title, fragment, nav="", source_path=""):
-    """Wrap a captured EdTechBooks fragment as a complete site page."""
+def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
+    """Wrap a captured EdTechBooks fragment as a complete site page.
+
+    reader_path turns on the reader for a review draft, without the Edit link or page rating.
+    """
     fragment = fragment.replace(
         "https://books.byui.edu/science_of_learning/sup1",
         "/sup1.html",
@@ -293,8 +296,8 @@ def wrap_chapter_page(title, fragment, nav="", source_path=""):
     # Images keep their EdTechBooks paths (/images/content_images/...). The files are
     # in etb-live/images/ and publish_chapters() copies them into site/images/.
     reader_style = reader_script = ""
-    if source_path in READER_PILOT:
-        number, previous, next_page = READER_PILOT[source_path]
+    if (reader_path or source_path) in READER_PILOT:
+        number, previous, next_page = READER_PILOT[reader_path or source_path]
         short_title = esc(title.split(": ", 1)[-1])
         reader_style = '<link rel="stylesheet" href="/assets/reader.css">\n'
         reader_script = (f'<script src="/assets/reader.js" defer data-book="learning" '
@@ -407,7 +410,7 @@ def publish_drafts():
         if not source.exists():
             continue
         fragment = DRAFT_BANNER.format(current=esc(current)) + source.read_text(encoding="utf-8")
-        page = wrap_chapter_page(title, fragment, nav_bar(None, None))
+        page = wrap_chapter_page(title, fragment, nav_bar(None, None), reader_path=name)
         page = page.replace('<meta name="viewport"', '<meta name="robots" content="noindex">\n<meta name="viewport"', 1)
         (OUT / name).write_text(page, encoding="utf-8")
 

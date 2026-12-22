@@ -151,11 +151,11 @@ Every title and eyebrow each numbered concept has used in both books since they 
 
 **Now**
 
-1. **Positive Psychology** · What helps a life go well?
+1. **Positive Psychology** · A healthy life is more than the absence of illness
 2. **Critiques of Positive Psychology** · When optimism outruns the evidence
-3. **Models of Well-Being** · Pleasure, purpose, and flourishing
+3. **Models of Well-Being** · Meaning outlasts pleasure
 4. **What Happiness Research Finds** · The long view favors connection
-5. **Building Resilience** · Support without surrendering the challenge
+5. **The Resilience Model** · Support without surrendering the challenge
 
 **Earlier wording**
 
@@ -166,6 +166,9 @@ Every title and eyebrow each numbered concept has used in both books since they 
 | 3 | Types of Happiness | Hedonic, Eudaimonic, and PERMA | 2026-10-20 | 2026-12-05 |
 | 4 | Happiness In Brief | Crash Course in Happiness Research | 2026-10-20 | 2026-12-05 |
 | 5 | The Resilience Approach | Challenge vs. Rescue | 2026-10-20 | 2026-12-05 |
+| 1 | Positive Psychology | What helps a life go well? | 2026-12-05 | 2026-12-22 |
+| 3 | Models of Well-Being | Pleasure, purpose, and flourishing | 2026-12-05 | 2026-12-22 |
+| 5 | Building Resilience | Support without surrendering the challenge | 2026-12-05 | 2026-12-22 |
 
 ### Chapter 9: Parenting
 
