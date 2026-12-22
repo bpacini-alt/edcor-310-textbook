@@ -162,7 +162,7 @@ What the standard includes:
 | 5 | Yes (no fade), Dec 15 | Done; the Leader's call box moved into practice as the Leader's Call worked example (Dec 17) | 1 | Revised chapter promoted December 14 (#290, #297); boxes converted December 14 (practice-engines #227, Learning #307) |
 | 6 | Yes (no fade), Dec 15 | Done (Dec 14) | 2 | Revised chapter live December 15: Mayleigh’s draft (#313) with Benjamin’s review decisions (Learning #315; practice-engines #243). Its Leader’s call went into practice rather than staying on the page. No fade until Benjamin reviews the whole chapter |
 | 7 | Yes (no fade), Dec 15 | Done (Dec 14) | None (no old misconception boxes) | Same drafts |
-| 8 | Yes (no fade), Dec 15 | None | 3 (Concepts 2–4), built Dec 15 | Nothing to fold in; callouts live December 15 (practice-engines #242, Learning #314) |
+| 8 | Yes (no fade), Dec 15 | None | 3 (Concepts 2–4), built Dec 15 | Nothing to fold in; callouts live December 15 (practice-engines #242, Learning #314). **Rewritten chapter approved by Benjamin and live December 22** (Learning #388), with matching practice (practice-engines #264, Learning #390). Left for Chapter 8: (1) the fade, which Benjamin wants off until the practice is sorted; (2) the Leader’s Call; (3) Canvas: item e310-0291 states a gratitude effect size (d ≈ 0.20–0.34) the chapter no longer gives, and the feedback on proposed item e310-1218 still says “barely happier” and “doesn’t survive scrutiny” (change only with Benjamin’s approval); (4) the Canvas crosswalk; (5) an independent check of the practice |
 
 Readiness checks and final reasoning tasks: live for Chapters 1–8 (3–4 on December 14, 5–8 on December 15). The held drafts (practice-engines #206, Learning #282) now matter only for Chapters 17–26.
 
