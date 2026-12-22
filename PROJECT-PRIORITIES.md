@@ -76,10 +76,6 @@ Keep routine branch cleanup report-first and approval-gated. Enable automatic de
 
 When Claude or another collaborator has recently worked in the repository, first inspect the current state and recent history before cleaning up. Do not mistake unfamiliarity for obsolescence, and do not delete work simply because it is not part of the current preferred workflow.
 
-### Repair before Chapter 7's practice is next rebuilt (recorded December 22, 2026)
-
-Chapter 7's page (`etb-live/chapter7.html`) lost its hidden `PRECISE PRACTICE` comments when the December revision was promoted. The page works for students, but running `embed_practice.py edcor-310-ch07` adds a second copy of every practice panel. Put the comments back first. Until then, keep only the bank file from that command and restore the page. It is the only numbered chapter with this problem.
-
 ### Deferred course-source work:
 
 - **EDCOR 310 Top Hat quiz sources (recorded November 10, 2026):** Benjamin is gathering the EDCOR 310 quizzes and practice quizzes. When they arrive, add them to the EDCOR 310 sources table in `READING-CHECK-QUIZ-QTI-WORKFLOW.md` (in both repositories) so slots 7–9 of the class quiz can draw on them. Until then, EDCOR quizzes use the chapters and the concept banks in `practice-engines/legacy/edcor-310/supporting/`.
