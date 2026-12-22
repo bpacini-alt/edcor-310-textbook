@@ -272,7 +272,6 @@ MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in range(1, 9)}
 READER_PILOT = {
     "chapter1.html": (1, "", "/chapter2.html"),
     "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
-    "chapter2a.html": (2, "/chapter1.html", "/chapter3.html"),  # review draft
     "chapter3.html": (3, "/chapter2.html", "/chapter4.html"),
     "chapter4.html": (4, "/chapter3.html", "/chapter5.html"),
     "chapter5.html": (5, "/chapter4.html", "/chapter6.html"),
@@ -375,7 +374,6 @@ body {{ margin: 0; }}
 # Share the link directly. When a draft is approved, it replaces its chapter's file and
 # its entry here is removed.
 DRAFTS = {
-    "chapter2a.html": ("Chapter 2: Cognitive Biases (draft for review)", "chapter2.html"),
 }
 
 DRAFT_BANNER = """<div style="background:#fff8e6;border-bottom:1px solid #e8c96a;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;color:#5a3d00;">
