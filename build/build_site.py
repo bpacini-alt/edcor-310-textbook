@@ -272,6 +272,7 @@ MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in range(1, 9)}
 READER_PILOT = {
     "chapter1.html": (1, "", "/chapter2.html"),
     "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
+    "chapter2a.html": (2, "/chapter1.html", "/chapter3.html"),  # review draft
     "chapter3.html": (3, "/chapter2.html", "/chapter4.html"),
     "chapter4.html": (4, "/chapter3.html", "/chapter5.html"),
     "chapter5.html": (5, "/chapter4.html", "/chapter6.html"),
