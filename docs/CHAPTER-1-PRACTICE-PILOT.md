@@ -15,7 +15,7 @@ The [Week 1 Quiz in Canvas](https://byui.instructure.com/courses/423438/modules/
 | Hold an ambitious goal, identify usable support, and judge what the work shows about rigor | Chapter 1 High Expectations, Antifragility, and Teleology and Rigor cases |
 | Use relevant subject knowledge to reason about evidence | Chapter 1 Domain-Specific Knowledge cases |
 | Apply dual-process theory and biases, judge when intuitions are trustworthy, and explain affective formation | [Chapter 2 concept practice](https://learning.benjaminpacini.com/chapter2#practice) |
-| Recognize evidence and value claims, research attributions, and neuromyths in the current course scope | [Chapter 2's Week 1 bridge](https://learning.benjaminpacini.com/chapter2#week1-quiz-bridge) and its linked concept practice |
+| Recognize evidence and value claims, research attributions, and neuromyths in the current course scope | Woven into [Chapter 2](https://learning.benjaminpacini.com/chapter2)'s concepts and their practice since December 22, 2026 (the separate Week 1 section is gone; brain myths are at [#brain-myths](https://learning.benjaminpacini.com/chapter2#brain-myths)) |
 
 Chapter 1 prepares students for its part of the weekly quiz. The current Canvas banks emphasize Bloom and learning domains and give mastery and expectations narrower coverage. Antifragility and domain-specific knowledge are chapter goals with little direct assessment in the current graded banks. Chapter 2 practice and the bridge cover targets outside Chapter 1. Review the draft replacements in practice-engines #167 before proposing changes to the graded quiz.
 
