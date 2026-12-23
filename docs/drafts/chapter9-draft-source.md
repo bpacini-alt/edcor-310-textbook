@@ -94,7 +94,7 @@
 
 **Flags**
 - **[DOCTRINE CHECK? Concept 3, Family Proclamation.]** The quoted line matches the Church newsroom text. The callout reasons that the duty doesn't depend on a research result. Please confirm you're comfortable with that reasoning.
-- **[DOCTRINE CHECK? Concept 6, Elder Hunter, October 1983.]** The quoted phrase matches the official page. The rest is paraphrased, so please read it against the talk.
+- **[DOCTRINE CHECK? Concept 6, Elder Hunter, October 1983.]** The passage is now quoted in full, at Mayleigh's request, and was checked word for word against the official page. One sentence after it is still a paraphrase.
 - **[SUPPLEMENT? Epigenetics, Ch. 9 (and any chapter that mentions trauma "changing DNA").]** Students will hear big claims about it, and the chapter only has room for a table row.
 - **Mandated reporting:** Concept 4 now says teachers must report suspected abuse. The live chapter never mentioned it. *(added)*
 - **Practice bank (`edcor-310-ch09`), action needed:**
@@ -577,7 +577,11 @@ That's where you come in. When economists followed more than a million children 
 
 ▸ Gospel note (etb-note etb-gospel-note) · label: A gospel lens: what makes a successful parent *(new; approved Dec 22; see flags)*
 
-Parents of a struggling child often ask what they did wrong. In the October 1983 general conference, Elder Howard W. Hunter spoke to them. "A successful parent is one who has loved, one who has sacrificed," he said, and he added caring, teaching, and serving a child's needs to the list. He told parents who had done these things that they may be successful even if a child has gone astray. He also taught that each child is unique, and that once parents have taught correct principles, the final responsibility rests with the child (Hunter, 1983).
+Parents of a struggling child often ask what they did wrong. In the October 1983 general conference, Elder Howard W. Hunter of the Quorum of the Twelve Apostles spoke to them:
+
+> A successful parent is one who has loved, one who has sacrificed, and one who has cared for, taught, and ministered to the needs of a child. If you have done all of these and your child is still wayward or troublesome or worldly, it could well be that you are, nevertheless, a successful parent. Perhaps there are children who have come into the world that would challenge any set of parents under any set of circumstances. Likewise, perhaps there are others who would bless the lives of, and be a joy to, almost any father or mother. (Hunter, 1983)
+
+He also taught that each child is unique, and that once parents have taught correct principles, the final responsibility rests with the child.
 
 This is one apostle's counsel to parents. It wasn't meant as a finding about genetics, and it doesn't need one to support it. What it offers a future teacher is a way to speak to a worried mother or father. You can take their influence seriously without handing them all the blame.
 
