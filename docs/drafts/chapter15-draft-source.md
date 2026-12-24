@@ -63,7 +63,7 @@
 - **[DOCTRINE CHECK? Concept 5, Oaks (2000).]** The quoted words match the talk on the Church's website. The note says that he was speaking of conversion, not personality scores. The sentences after the quotation are ours. Mayleigh has read it and is comfortable with it.
 - **Second key aphorism?** "Feeling seen is not the same as being measured" is on the To Review list for this chapter. It would fit at the end of Concept 1, but that concept already has one.
 - **Source check (Dec 24):**
-  - *Read closely:* Forer (1949), Hudson et al. (2019), and the relevant parts of Roberts et al. (2007) and Cipriani et al. (2018).
+  - *Specific claims checked against the full text:* Forer (1949), Hudson et al. (2019), and the relevant parts of Roberts et al. (2007) and Cipriani et al. (2018).
   - *Confirmed from abstracts or summaries:* Ashton et al., Impett et al., Jonason et al., McCrae & Costa, Reinhardt et al., and Soto et al. (2011). Schwaba et al. (2026) was checked through the University of Bristol's summary, not the paper.
   - *Forer's average:* the paper prints a table of ratings and doesn't state 4.26 in its text. The figure comes from later accounts.
   - *Still open:* Bess & Harvey (2002), which I know only through other authors; Pittenger (2005); Poropat; Gurven et al.; the pages for Wacker & Smillie; the article number for Hudson (2021); and the full author list for Schwaba et al. The claim that researchers disagree about antidepressants in milder cases has no citation yet, because Cipriani et al. didn't report on it.
