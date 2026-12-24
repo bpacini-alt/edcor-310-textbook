@@ -23,6 +23,14 @@ Use this when a revised chapter comes in as a pull request, before it replaces t
 
 12. Reader format, Mastery Tracker, Big Picture banner, shared boxes and tables, Misconception callouts with practice behind them, a final reasoning task, a source list, and a Key Thinker card if one is planned. The dark opening waits until Benjamin has read the whole chapter.
 
+## Standard pieces (from Benjamin's Chapter 9 and 11 notes, December 24, 2026)
+
+- **Opening image caption:** one bold sentence, then one or two plain ones, 40 words at most. Study details belong in the chapter. (Proposed; older captions run from 9 to about 80 words.)
+- **Big Picture:** one bold sentence with the thesis, then about 100 words on what the chapter argues, ending with “The chapter works through N ideas: …” (Chapters 1–3, 10 and 11 do this; Chapter 9’s draft doesn’t yet.)
+- **Vocabulary:** six cards. Every term this chapter introduces also gets an "Also know" pill, including terms folded into a card.
+- **Quotations:** a quotation set apart from the prose uses `<blockquote class="etb-quote">`, with the name in bold and the source and year after it. (Proposed; Chapter 11's draft is the model. If approved, move the style into the shared stylesheet.)
+- **Aphorism practice** goes in the concept that teaches the line, with no separate whole-chapter panel.
+
 ## Before it goes live
 
 13. **Practice first.** Fix the practice items the new text contradicts, and merge practice-engines before the textbook.
