@@ -32,7 +32,7 @@
 - **Both of your approved aphorism cards** (#407) are in Concept 5.
 - **Note boxes became prose,** following your #405 edits. That covers "Audience Capture," "In the classroom" (Freud), and "Kohlberg + Gilligan together."
 - **Two new studies:** friends and risk-taking (Concept 1) and children who were lied to (Concept 5). The second is the most direct evidence I found for "caught."
-- **New pieces:** the warm demander box, a gospel note, a Final Reasoning Task, and a source list. The live chapter has no sources. A Readiness Check still needs to be built.
+- **New pieces:** the warm demander box, a gospel note, a Final Reasoning Task, and a source list. The live chapter has no sources. The Readiness Check uses the 24 questions already in your Chapter 13 bank, which weren't on the live page. Finishing it opens the Final Reasoning Task, as in Chapters 1–8.
 
 **Accuracy fixes**
 - **Imaginary audience:** no longer "unique to adolescence" or caused by abstract thinking.
@@ -57,6 +57,7 @@
 *Personal fable and risk.* The live chapter says the fable explains a great deal of teenage risk-taking. The research points somewhere else: teenagers tend to overestimate risks, and they often take them for the reward or because friends are there (Reyna & Farley, 2006; Gardner & Steinberg, 2005). The chapter still teaches "that won't happen to me" as part of the fable, so items about a student who feels exempt are fine as they are. Items that say the fable *causes* risky behavior need to change.
 
 - **Exam (Canvas), e310-0549:** the keyed answer is "Engaging in dangerous activities without considering the risks." Suggested key: "Being sure that the usual rules and risks don't apply to you."
+- **Readiness Check, before this goes live:** R-08 ("The prefrontal cortex matures in the mid-twenties"), R-12 (which appeal reaches him best), and R-15 (which register is she using) match the old text. Suggested R-08 answer: "The prefrontal cortex keeps maturing into the twenties." R-15 could be retired. Details are in the table below.
 - **Practice bank:** TH-02 (what the fable "short-circuits"), TH-04 and T2-03 (why lectures fail), and T3-03 ("the fable resists fear"). Lectures fall short mostly because teenagers already know the risks.
 - **No change needed:** e310-0550, e310-0552, T2-02, R-03, and the sorting cards.
 
@@ -74,7 +75,7 @@ New material with no items yet: friends and risk-taking, the warm demander, the 
 
 **Flags**
 - **[DOCTRINE CHECK? Concept 5, John 13:15, 17.]** Mayleigh has read this and thinks it works. The wording matches the Church's website, as read by an automated tool.
-- **Opening image caption:** it explains the imaginary audience before the story starts. Could it just describe the scene?
+- **Opening image caption:** unchanged. Mayleigh wants the teaching to stay in the mental anchor (Dec 24).
 - **Wise feedback numbers:** the strategy tracker says 24% to 64%. The paper's raw figures are 27% and 64%, for the 22 African American students only.
 - **Empathic discipline:** a larger 2022 study found a smaller overall drop that wasn't statistically significant, with clear benefits for some groups. The box reports both.
 - **No citation yet:** the statement that empathy comes more easily for people like us.
@@ -98,7 +99,7 @@ New material with no items yet: friends and risk-taking, the warm demander, the 
 - Title: Adolescent Development & Moral Foundations
 - Subtitle: The Joys of Axe Body Spray
 - Meta: Chapter 13 · reading time set by the build
-- Opening image: The third spray *(kept; its caption names the imaginary audience before the text does, see flags)*
+- Opening image: The third spray *(kept, with its caption)*
 
 ## ▸ Hook *(story only)*
 
@@ -531,7 +532,7 @@ A teacher can build all three. She might misread a word herself, laugh, and fix 
 - In discussions, make honest uncertainty safer than a perfect answer, so that students think instead of performing.
 - Plan for students to *do* the good, as well as hear about it. Your example and their practice will teach more than the assembly or the poster.
 
-## ▸ Readiness check *(needs to be built; the format matches Chapters 1–8)*
+## ▸ Readiness check *(new on the page; uses the bank's existing questions, L13-R-01 to R-24; same format as Chapters 1–8)*
 
 ## ▸ Final Reasoning Task · Thirty Laughing Faces (etb-frq pp-final-task) *(new; includes the leadership element)*
 
