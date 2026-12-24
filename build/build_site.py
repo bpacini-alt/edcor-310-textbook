@@ -279,9 +279,9 @@ READER_PILOT = {
     "chapter7.html": (7, "/chapter6.html", "/chapter8.html"),
     "chapter8.html": (8, "/chapter7.html", "/chapter9.html"),
     # Review drafts, shown in the format they would go live in. Rename these to chapterN.html on approval.
-    "chapter9a.html": (9, "/chapter8.html", "/chapter10a.html"),
-    "chapter10a.html": (10, "/chapter9a.html", "/chapter11a.html"),
-    "chapter11a.html": (11, "/chapter10a.html", "/chapter12.html"),
+    "chapter9a.html": (9, "/chapter8.html", "/chapter10.html"),
+    "chapter11a.html": (11, "/chapter10.html", "/chapter12.html"),
+    "chapter10.html": (10, "/chapter9.html", "/chapter11.html"),
 }
 # Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
 # whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.
@@ -380,7 +380,6 @@ body {{ margin: 0; }}
 # its entry here is removed.
 DRAFTS = {
     "chapter9a.html": ("The Great Parenting Debate (draft for review)", "chapter9.html"),
-    "chapter10a.html": ("Child Development (draft for review)", "chapter10.html"),
     "chapter11a.html": ("Constructivism (draft for review)", "chapter11.html"),
 }
 
