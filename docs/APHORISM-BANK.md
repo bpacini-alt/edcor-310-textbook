@@ -13,15 +13,15 @@ Chapters 10 and 13 were the only two without a live card. Nothing below is in a 
 **Approved by Benjamin**
 
 - **Chapter 13, Concept 5:** “We become just by doing just acts.” Aristotle, *Nicomachean Ethics*, Book II, ch. 1 (Ross translation; wording checked). Suggested spot: the “Habit and self-regulation” lever.
-- **Chapter 13, Concept 5:** “Morality is caught more than taught.” Already the concept's eyebrow and thesis. Benjamin's idea, still a “maybe”: Lickona underneath, from *Educating for Character* (1991), p. 51: “knowing the good, desiring the good, and doing the good.” (Page confirmed in two secondary sources.)
+- **Chapter 13, Concept 5:** “Morality is caught more than taught.” Already the concept's eyebrow and thesis. Lickona goes underneath, from *Educating for Character* (1991), p. 51: “knowing the good, desiring the good, and doing the good.” (Page confirmed in two secondary sources.)
 - **Chapter 12, Observational Learning:** James Baldwin's line on children, elders and imitation, from “Fifth Avenue, Uptown,” *Esquire*, July 1960, reprinted in *Nobody Knows My Name* (1961). Exact wording: https://wist.info/baldwin-james/1232
 
-**Benjamin loves these; placement proposed, not yet approved**
+**Also approved, with these placements**
 
 - **Chapter 10, Concept 5:** “‘That’s normal for his age’ is an explanation. You still need a plan.” From Mayleigh's draft (#403, #405).
 - **Chapter 10, Concept 1:** “Don’t pull up the roots to check on the flower.” Suggested spot: after the gardener paragraph. The Big Picture already uses the image. Check whether it echoes an older saying before treating it as original.
 - **Chapter 12, Zone of Proximal Development:** Vygotsky, “What a child can do in cooperation today, he can do alone tomorrow.” This short wording is confirmed only on quotation sites; find the page. The concept's opening paragraph already has the longer version from *Mind in Society* (1978), p. 87, so the card should replace that sentence, not repeat it. If the short wording can't be sourced, use the p. 87 one.
-- **Chapter 9, revised draft, on one caring adult:** Bronfenbrenner, “Somebody’s got to be crazy about that kid.” Better sourced than “Every child needs at least one adult who is irrationally crazy about him or her,” which was found only on quotation sites and course notes. Original source still to find. Chapter 12's prose already mentions the line and would point back to it.
+- **Chapter 9, revised draft, “The Other Side of the Table”:** “Every child needs at least one adult who is irrationally crazy about him or her.” Benjamin chose this wording as the stronger one, **labeled as a paraphrase** of Urie Bronfenbrenner, because it was found only on quotation sites and course notes. Don't present it as a direct quotation. The Learn more toggle can give the better-documented “Somebody’s got to be crazy about that kid” (original source still to find). Chapter 12's prose already mentions that line and can point back to Chapter 9.
 
 **Parked:** Stuart Shanker, “See a child differently and you see a different child” (*Reframed*); Vygotsky, “a head taller than himself”; David Elkind, “Development is not and should not be a race”; “‘Not yet’ doesn’t mean ‘not capable.’”; Haidt, “Morality binds and blinds.”
 
