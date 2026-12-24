@@ -44,7 +44,7 @@
 
 **Accuracy fixes, Concepts 5 and 6**
 - **"The most important window":** no source, and the data are awkward for it. The largest changes come between 20 and 40 (Roberts et al., 2006), and conscientiousness dips on the way into adolescence (Soto et al., 2011). The lines about habits being "etched" into a brain that's building its "final architecture" are gone too.
-- **Hudson's research:** now cited, with its limits. Conscientiousness grew in people who hadn't chosen it, but emotional stability didn't (Hudson, 2021). People who didn't finish their challenges slipped slightly (Hudson et al., 2019).
+- **Hudson's research:** now cited, with its limits. Conscientiousness grew in people who hadn't chosen it, but emotional stability didn't (Hudson, 2021). Signing up for challenges without finishing them didn't help (Hudson et al., 2019).
 - **Trait table:** a new column lists other explanations for each behavior, and the text says that matching a trait to a teaching move is mostly judgment.
 - **"Lower cortisol":** the classroom advice now rests on stress and relationships, without the hormone.
 
@@ -62,10 +62,13 @@
 - **[DOCTRINE CHECK? Concept 1, patriarchal blessings.]** The quoted sentence matches the Church's Topics and Questions page. Mayleigh approved explaining the subtitle (Dec 24). Please check the tone, since it explains a joke about something sacred.
 - **[DOCTRINE CHECK? Concept 5, Oaks (2000).]** The quoted words match the talk on the Church's website. The note says that he was speaking of conversion, not personality scores. The sentences after the quotation are ours. Mayleigh has read it and is comfortable with it.
 - **Second key aphorism?** "Feeling seen is not the same as being measured" is on the To Review list for this chapter. It would fit at the end of Concept 1, but that concept already has one.
-- **Sources checked only at the abstract or summary level:** Forer, Pittenger, McCrae & Costa, Poropat, Gurven et al., Soto, and Impett et al. For Bess & Harvey (2002) I confirmed only the citation, and Roberts et al. (2007) is from memory. Both need to be read.
-- **Concepts 3 and 4, sources:** checked at the abstract level or through publisher pages. The sentences on short-term relationships, on many genes with tiny effects, and on antidepressant trials (Cipriani et al., 2018) come from my own knowledge and need a check.
+- **Source check (Dec 24):**
+  - *Read closely:* Forer (1949), Hudson et al. (2019), and the relevant parts of Roberts et al. (2007) and Cipriani et al. (2018).
+  - *Confirmed from abstracts or summaries:* Ashton et al., Impett et al., Jonason et al., McCrae & Costa, Reinhardt et al., and Soto et al. (2011). Schwaba et al. (2026) was checked through the University of Bristol's summary, not the paper.
+  - *Forer's average:* the paper prints a table of ratings and doesn't state 4.26 in its text. The figure comes from later accounts.
+  - *Still open:* Bess & Harvey (2002), which I know only through other authors; Pittenger (2005); Poropat; Gurven et al.; the pages for Wacker & Smillie; the article number for Hudson (2021); and the full author list for Schwaba et al. The claim that researchers disagree about antidepressants in milder cases has no citation yet, because Cipriani et al. didn't report on it.
+  - *Changed after reading:* Forer is "a psychologist," the students no longer "read quietly," and the Hudson box no longer says that an unfinished goal does harm. The authors call that idea speculative.
 - **Practice bank (`edcor-310-ch15`):** I skimmed the Concept 3 items, and they fit this draft. Concept 4 items still need to be read against it. In Concepts 5 and 6, the Recall items ask for terms that the live page and this draft don't name: rank-order stability, mean-level change, generalization, person–environment fit, flexible grouping, and multi-source observation. Mayleigh would rather change the items than add vocabulary (Dec 24). The draft does explain the ideas behind the first two in plain words.
-- **Hudson et al. (2019):** the finding about unfinished challenges came from the abstract. Read the paper before this goes live.
 
 **Reading level (rough Flesch-Kincaid, prose only):** Big Picture 9.0, Concept 1 7.9, Concept 2 7.8, Concept 3 8.0, Concept 4 8.6, Concept 5 8.1, Concept 6 8.3, synthesis 7.8. The hook is 5.8 because it's a short scene. The live sections ran from 11.5 to 16.6. No em dashes in the prose.
 
@@ -86,17 +89,15 @@
 
 ## ▸ Hook *(new; story only)*
 
-In 1948, a psychology professor named Bertram Forer gave his students a personality test. A week later, he handed each of them a typed sketch of their personality with their own name at the top.
+In 1948, a psychologist named Bertram Forer gave the students in his introductory psychology class a personality test. A week later, he handed each of them a typed sketch of their personality with their own name at the top.
 
-The students read them quietly. "You have a great need for other people to like and admire you." "At times you have serious doubts as to whether you have made the right decision or done the right thing."
+The sketches said things like this: "You have a great need for other people to like and admire you." "At times you have serious doubts as to whether you have made the right decision or done the right thing."
 
 Forer asked them to rate how well the sketch described them, from 0 to 5. The class average was 4.26. Only then did they find out what he had done.
 
 Every student had been given the same sketch. Forer had put it together mostly from an astrology book he found at a newsstand.
 
 If a description can feel that accurate and mean nothing, how would you ever know when one is real?
-
-*(Check before publishing: the wording of the two sketch lines against Forer, 1949.)*
 
 ## ▸ The Big Picture (Chapter Statement) *(rewritten)*
 
@@ -172,7 +173,7 @@ The Myers-Briggs Type Indicator (MBTI) struggles here. In some studies, as many 
 
 ### They Treat a Dimmer Like a Light Switch
 
-Most of the people who switched types in five weeks probably changed very little as people. Scores on traits like extraversion pile up in the middle, the way heights do (Bess & Harvey, 2002). The MBTI draws a line through that crowded middle and calls everyone on one side an introvert and everyone on the other side an extravert.
+Most of the people who switched types in five weeks probably changed very little as people. Scores on traits like extraversion pile up in the middle, the way heights do (Bess & Harvey, 2002), and researchers have found no sign of two separate kinds of people (McCrae & Costa, 1989). The MBTI draws a line through that crowded middle and calls everyone on one side an introvert and everyone on the other side an extravert.
 
 Picture two students who score 49 and 51 out of 100 on extraversion. They're nearly identical, but the test gives them opposite labels, while a third student who scores 95 gets the same label as the 51. If the first student happens to have a slightly more social week before she retakes the test, she'll cross the line and receive a new type. The test had useful information about where she stood, and it traded that information for a letter.
 
@@ -321,7 +322,7 @@ You might expect agreeableness to cover honesty already, since both sound like b
 
 Those two qualities often go together, but they can come apart. A blunt student who argues with everyone may be the one who returns the extra change. A charming student whom everyone likes may be quietly putting his name on other people's work. In the studies with dice and coins, agreeableness told researchers very little about cheating once they knew a person's Honesty-Humility.
 
-The same pattern appears in school. In a study of 311 German university students, those lower in Honesty-Humility reported more academic cheating (Reinhardt et al., 2022). That's a link and not a rule, since plenty of students who score low don't cheat, and some who score high do.
+The same pattern appears in school. In a study of 311 German university students, those lower in Honesty-Humility reported more academic cheating (Reinhardt et al., 2023). That's a link and not a rule, since plenty of students who score low don't cheat, and some who score high do.
 
 ### The Dark Triad *(new heading)*
 
@@ -338,7 +339,7 @@ At the low end of Honesty-Humility, researchers find three traits that tend to t
 
 These are ranges, like the other traits in this chapter. Researchers use the words to describe tendencies in ordinary adults, so a high score isn't a clinical diagnosis.
 
-These traits can pay off for a while. Confidence and a taste for risk help people win attention, and sometimes promotions. People who score high on them also tend to prefer short-term romantic relationships. Over a longer period the costs show up. A review of 245 samples of workers found that all three traits were linked to harmful behavior on the job, such as stealing or mistreating coworkers. Two of them, Machiavellianism and psychopathy, were also linked to slightly worse job performance (O'Boyle et al., 2012). It's less a story about evil than about playing for the wrong time horizon. A person can win nearly every single exchange and still run out of people who trust him.
+These traits can pay off for a while. Confidence and a taste for risk help people win attention, and sometimes promotions. People who score high on them also tend to be more drawn to short-term relationships, a link that's stronger in men (Jonason et al., 2009). Over a longer period the costs show up. A review of 245 samples of workers found that all three traits were linked to harmful behavior on the job, such as stealing or mistreating coworkers. Two of them, Machiavellianism and psychopathy, were also linked to slightly worse job performance (O'Boyle et al., 2012). It's less a story about evil than about playing for the wrong time horizon. A person can win nearly every single exchange and still run out of people who trust him.
 
 ### What This Means in a Classroom *(was a callout; now prose)*
 
@@ -367,7 +368,7 @@ The best evidence comes from comparing twins and other relatives. If identical t
 
 It's easy to misread that number. It doesn't mean that 40% of a student's shyness came from her genes, because heritability describes a group and can't be divided up inside one person. It also doesn't mean that personality is fixed. The same review linked the other 60% to the environment, which includes everything from friendships to illnesses to schools, along with some error in the measurements.
 
-No one has found a gene for honesty or a gene for worry, either. Traits like these seem to involve a very large number of genes, each with a tiny effect.
+No one has found a gene for honesty or a gene for worry, either. A study of more than a million people linked the Big Five to over 1,200 places in our DNA, each with only a tiny effect (Schwaba et al., 2026).
 
 ### The Trouble With Chemical Explanations *(new heading)*
 
@@ -388,7 +389,7 @@ The brain isn't a chemistry set in which a person low on X simply needs more X. 
 
 If you take medication for depression, anxiety, or any other condition, keep taking it. Nothing in this section is an argument against it. If you have questions about a medication, take them to the person who prescribed it before you change anything, because stopping suddenly can be harmful.
 
-Our point is a narrow one, about explanations. In clinical trials, antidepressants work better than a placebo (Cipriani et al., 2018). The average benefit is modest, some people benefit a great deal, and researchers disagree about how much the drugs help in milder cases. For years the public was told that these medicines correct a shortage of serotonin. That explanation turned out to be too simple, and scientists are still working out why the drugs help. A treatment can work before anyone knows why. Being curious about how it works is different from rejecting it, and we want no part of the idea that psychiatry is a conspiracy. Take your meds. Stay curious about the science.
+Our point is a narrow one, about explanations. In clinical trials with adults, most lasting about eight weeks, antidepressants worked better than a placebo (Cipriani et al., 2018). The average benefit is modest, some people benefit a great deal, and researchers disagree about how much the drugs help in milder cases. For years the public was told that these medicines correct a shortage of serotonin. That explanation turned out to be too simple, and scientists are still working out why the drugs help. A treatment can work before anyone knows why. Being curious about how it works is different from rejecting it, and we want no part of the idea that psychiatry is a conspiracy. Take your meds. Stay curious about the science.
 
 ### A Brain Still Being Wired *(new heading)*
 
@@ -447,11 +448,11 @@ The psychologist Nathan Hudson has tested a simpler method, which is to have peo
 
 In one set of experiments, college students were assigned a trait to work on, whether or not it was the one they wanted to change. Conscientiousness grew even among students who hadn't chosen it, as long as they did the tasks. Emotional stability improved only for students who wanted to work on it.
 
-In an earlier study, students picked their own challenges. The more of them they completed, the more they changed. Students who accepted challenges and didn't finish them tended to move slightly in the wrong direction.
+In an earlier study, students picked their own challenges. For most traits, students who completed more challenges changed more, though the shifts were small. Signing up for challenges didn't help by itself. Among students who finished the same number, those who had taken on more tended to slip slightly in the wrong direction.
 
-*Keep in mind:* These were college students rating themselves over about four months. We don't know how long the changes last, or whether the same approach works with children.
+*Keep in mind:* These were college students rating themselves over about four months. In the earlier study, students chose how many challenges to do, so it can't prove that the challenges caused the change. We don't know how long the changes last, or whether the same approach works with children.
 
-These findings suggest two things to try. Organization can probably be practiced as part of ordinary class routines, even by students who aren't excited about it. And the size of the goal matters, because a goal that a student doesn't finish may do more harm than no goal at all. "Turn in every assignment this quarter" sounds inspiring. "Write tomorrow's homework in your planner before you leave this room" can be finished today, and again tomorrow.
+These findings suggest two things to try. Organization can probably be practiced as part of ordinary class routines, even by students who aren't excited about it. And the size of the goal matters, because setting a goal does little unless the student finishes it. "Turn in every assignment this quarter" sounds inspiring. "Write tomorrow's homework in your planner before you leave this room" can be finished today, and again tomorrow.
 
 Is a student who does that for a semester changing her personality, or just building a habit? Nobody can say for certain, which is the open question in this section's title. For a teacher, the answer may not matter much. A habit that she still uses next year, in a class where nobody reminds her, is worth having either way.
 
@@ -624,29 +625,31 @@ How would you know when a description of a person is real? You'd test it. Forer'
 
 ## ▸ Sources behind the chapter (collapsed, `data-narrate="skip"`)
 
-Ashton, M. C., Lee, K., Perugini, M., Szarota, P., de Vries, R. E., Di Blas, L., Boies, K., & De Raad, B. (2004). A six-factor structure of personality-descriptive adjectives: Solutions from psycholexical studies in seven languages. *Journal of Personality and Social Psychology, 86*(2), 356–366. https://doi.org/10.1037/0022-3514.86.2.356 *(DOI to confirm)*
+Ashton, M. C., Lee, K., Perugini, M., Szarota, P., de Vries, R. E., Di Blas, L., Boies, K., & De Raad, B. (2004). A six-factor structure of personality-descriptive adjectives: Solutions from psycholexical studies in seven languages. *Journal of Personality and Social Psychology, 86*(2), 356–366. https://doi.org/10.1037/0022-3514.86.2.356
 
 Bess, T. L., & Harvey, R. J. (2002). Bimodal score distributions and the Myers-Briggs Type Indicator: Fact or artifact? *Journal of Personality Assessment, 78*, 176–186.
 
 The Church of Jesus Christ of Latter-day Saints. (2025). Patriarchal blessing. In *Topics and questions*. https://www.churchofjesuschrist.org/study/manual/gospel-topics/patriarchal-blessings?lang=eng
 
-Cipriani, A., Furukawa, T. A., Salanti, G., Chaimani, A., Atkinson, L. Z., Ogawa, Y., Leucht, S., Ruhe, H. G., Turner, E. H., Higgins, J. P. T., Egger, M., Takeshima, N., Hayasaka, Y., Imai, H., Shinohara, K., Tajika, A., Ioannidis, J. P. A., & Geddes, J. R. (2018). Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: A systematic review and network meta-analysis. *The Lancet, 391*(10128), 1357–1366. *(for the medication note; to confirm)*
+Cipriani, A., Furukawa, T. A., Salanti, G., Chaimani, A., Atkinson, L. Z., Ogawa, Y., Leucht, S., Ruhe, H. G., Turner, E. H., Higgins, J. P. T., Egger, M., Takeshima, N., Hayasaka, Y., Imai, H., Shinohara, K., Tajika, A., Ioannidis, J. P. A., & Geddes, J. R. (2018). Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: A systematic review and network meta-analysis. *The Lancet, 391*(10128), 1357–1366. https://doi.org/10.1016/S0140-6736(17)32802-7
 
 Dallimore, E. J., Hertenstein, J. H., & Platt, M. B. (2013). Impact of cold-calling on student voluntary participation. *Journal of Management Education, 37*(3), 305–341. https://doi.org/10.1177/1052562912446067
 
 Declerck, C. H., Boone, C., Pauwels, L., Vogt, B., & Fehr, E. (2020). A registered replication study on oxytocin and trust. *Nature Human Behaviour, 4*(6), 646–655. https://doi.org/10.1038/s41562-020-0878-x
 
-Forer, B. R. (1949). The fallacy of personal validation: A classroom demonstration of gullibility. *Journal of Abnormal and Social Psychology, 44*, 118–123.
+Forer, B. R. (1949). The fallacy of personal validation: A classroom demonstration of gullibility. *Journal of Abnormal and Social Psychology, 44*(1), 118–123. https://doi.org/10.1037/h0059240
 
 Gurven, M., von Rueden, C., Massenkoff, M., Kaplan, H., & Lero Vie, M. (2013). How universal is the Big Five? Testing the five-factor model of personality variation among forager-farmers in the Bolivian Amazon. *Journal of Personality and Social Psychology, 104*(2), 354–370. https://doi.org/10.1037/a0030841
 
 Heck, D. W., Thielmann, I., Moshagen, M., & Hilbig, B. E. (2018). Who lies? A large-scale reanalysis linking basic personality traits to unethical decision making. *Judgment and Decision Making, 13*(4), 356–371.
 
-Hudson, N. W. (2021). Does successfully changing personality traits via intervention require that participants be autonomously motivated to change? *Journal of Research in Personality, 95*, Article 104160. *(volume and article number to confirm)*
+Hudson, N. W. (2021). Does successfully changing personality traits via intervention require that participants be autonomously motivated to change? *Journal of Research in Personality, 95*, Article 104160. *(article number still to confirm)*
 
-Hudson, N. W., Briley, D. A., Chopik, W. J., & Derringer, J. (2019). You have to follow through: Attaining behavioral change goals predicts volitional personality change. *Journal of Personality and Social Psychology, 117*(4), 839–857. *(issue and pages to confirm)*
+Hudson, N. W., Briley, D. A., Chopik, W. J., & Derringer, J. (2019). You have to follow through: Attaining behavioral change goals predicts volitional personality change. *Journal of Personality and Social Psychology, 117*(4), 839–857.
 
-Impett, E. A., Park, H. G., & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. *Current Directions in Psychological Science, 33*(2), 87–92. https://doi.org/10.1177/09637214231217663 *(volume and pages to confirm)*
+Impett, E. A., Park, H. G., & Muise, A. (2024). Popular psychology through a scientific lens: Evaluating love languages from a relationship science perspective. *Current Directions in Psychological Science, 33*(2), 87–92. https://doi.org/10.1177/09637214231217663
+
+Jonason, P. K., Li, N. P., Webster, G. D., & Schmitt, D. P. (2009). The Dark Triad: Facilitating a short-term mating strategy in men. *European Journal of Personality, 23*(1), 5–18. https://doi.org/10.1002/per.698
 
 McCrae, R. R., & Costa, P. T., Jr. (1989). Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality. *Journal of Personality, 57*(1), 17–40. https://doi.org/10.1111/j.1467-6494.1989.tb00759.x
 
@@ -660,9 +663,9 @@ Pittenger, D. J. (2005). Cautionary comments regarding the Myers-Briggs Type Ind
 
 Poropat, A. E. (2009). A meta-analysis of the five-factor model of personality and academic performance. *Psychological Bulletin, 135*(2), 322–338. https://doi.org/10.1037/a0014996
 
-Reinhardt, N., Trnka, L.-M., & Reinhard, M.-A. (2022). The correlation of honesty-humility and learning goals with academic cheating. *Social Psychology of Education*. https://doi.org/10.1007/s11218-022-09742-2 *(volume and pages to add)*
+Reinhardt, N., Trnka, L.-M., & Reinhard, M.-A. (2023). The correlation of honesty-humility and learning goals with academic cheating. *Social Psychology of Education, 26*(1), 211–226. https://doi.org/10.1007/s11218-022-09742-2
 
-Roberts, B. W., Kuncel, N. R., Shiner, R., Caspi, A., & Goldberg, L. R. (2007). The power of personality. *Perspectives on Psychological Science, 2*(4), 313–345. *(for the trait table; to confirm)*
+Roberts, B. W., Kuncel, N. R., Shiner, R., Caspi, A., & Goldberg, L. R. (2007). The power of personality: The comparative validity of personality traits, socioeconomic status, and cognitive ability for predicting important life outcomes. *Perspectives on Psychological Science, 2*(4), 313–345. https://doi.org/10.1111/j.1745-6916.2007.00047.x
 
 Roberts, B. W., Luo, J., Briley, D. A., Chow, P. I., Su, R., & Hill, P. L. (2017). A systematic review of personality trait change through intervention. *Psychological Bulletin, 143*(2), 117–141. https://doi.org/10.1037/bul0000088
 
@@ -670,11 +673,13 @@ Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level 
 
 Roorda, D. L., Koomen, H. M. Y., Spilt, J. L., & Oort, F. J. (2011). The influence of affective teacher–student relationships on students' school engagement and achievement: A meta-analytic approach. *Review of Educational Research, 81*(4), 493–529. https://doi.org/10.3102/0034654311421793
 
+Schwaba, T., et al. (2026). Robust inference and correlates from genetic associations with personality. *Nature*. https://doi.org/10.1038/s41586-026-10992-9 *(full author list, volume, and pages to add)*
+
 Shields, G. S., Sazma, M. A., & Yonelinas, A. P. (2016). The effects of acute stress on core executive functions: A meta-analysis and comparison with cortisol. *Neuroscience & Biobehavioral Reviews, 68*, 651–668. https://doi.org/10.1016/j.neubiorev.2016.06.038
 
 Soto, C. J. (2019). How replicable are links between personality traits and consequential life outcomes? The Life Outcomes of Personality Replication Project. *Psychological Science, 30*(5), 711–727. https://doi.org/10.1177/0956797619831612
 
-Soto, C. J., John, O. P., Gosling, S. D., & Potter, J. (2011). Age differences in personality traits from 10 to 65: Big Five domains and facets in a large cross-sectional sample. *Journal of Personality and Social Psychology, 100*(2), 330–348. *(volume and pages to confirm)*
+Soto, C. J., John, O. P., Gosling, S. D., & Potter, J. (2011). Age differences in personality traits from 10 to 65: Big Five domains and facets in a large cross-sectional sample. *Journal of Personality and Social Psychology, 100*(2), 330–348.
 
 Vukasović, T., & Bratko, D. (2015). Heritability of personality: A meta-analysis of behavior genetic studies. *Psychological Bulletin, 141*(4), 769–785. https://doi.org/10.1037/bul0000017
 
