@@ -27,7 +27,7 @@ Approved by Benjamin December 24, 2026, and placed in the live chapters in the p
 
 **Baldwin, December 24:** the Chapter 12 card now carries his full sentence, supplied by Benjamin, in place of the half-paraphrase.
 
-**Chapters 9–13 are about to be replaced by review drafts.** Checked December 24: the Chapter 9 draft (#405) and Chapter 13 draft (#410) have their new cards. Chapter 10's draft (#405) still needs the roots card, and Chapter 12's (#409) needs the Baldwin and Vygotsky cards. All five drafts need the card format above. Copy the cards from the live chapters before a draft goes live. The live roots (10), Vygotsky (12) and Aristotle (13) cards were revised later that day, so the Aristotle card in #410 is an older version.
+**Review drafts, checked December 24 at noon:** the revised Chapter 10 is live with both of its cards. The Chapter 12 (#409) and Chapter 13 (#410) drafts now carry the live cards word for word. The Chapter 9 draft (#405) has its new card, but its cards and Chapter 11’s still need the format above. If a live card changes before a draft goes live, copy the change into the draft.
 
 | Ch. | Line | Placement | Source |
 |---|---|---|---|
