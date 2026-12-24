@@ -45,6 +45,8 @@
       bank: 'edcor-310-ch08',
       canvas: {label: 'Week 4 Quiz in Canvas', href: 'https://byui.instructure.com/courses/423438/modules/items/45051594'}
     },
+    'learning:9': {bank: 'edcor-310-ch09'},
+    'learning:10': {bank: 'edcor-310-ch10'},
     'econ:0': {bank: 'econ-150-ch00'},
     'econ:1': {bank: 'econ-150-ch01'}
   };
