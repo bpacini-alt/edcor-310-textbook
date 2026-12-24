@@ -8,7 +8,7 @@ Aphorisms are load-bearing sentences: they compress a chapter’s central insigh
 
 ## One format for every card, December 24, 2026
 
-Benjamin's direction: every card has a short explanation and a **Learn more**, "even if it's one of our own phrases." All 58 cards in Learning now follow it, and new cards should too.
+Benjamin's direction: every card has a short explanation and a **Learn more**, "even if it's one of our own phrases." Every card in Learning now has both, and new cards should follow the format below. (Chapter 3's three cards, revised the same day in #412, use “Its limit” in place of “Why it matters.”)
 
 1. **Label:** Key aphorism
 2. **The line**
