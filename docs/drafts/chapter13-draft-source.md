@@ -1,6 +1,6 @@
 # Chapter 13 revision draft: Adolescent Development & Moral Foundations
 
-*Complete first draft, Dec 24, 2026, now also built as a page (`etb-live/chapter13a.html`, not yet pushed). Mayleigh has approved the argument and the five decisions below. The full page hasn't had her line-by-line read yet. Built from the live `etb-live/chapter13.html`, unchanged on main as of `a657f25`. The full audit is in `claude/chapter13-revision-plan.md`.*
+*Complete draft, Dec 24, 2026. Mayleigh has approved the argument and the decisions below, and asked for it to be submitted for Pacini's review (pull request #410). The review page is `etb-live/chapter13a.html`. Built from the live `etb-live/chapter13.html`, unchanged on main as of `a657f25`. The full audit is in `claude/chapter13-revision-plan.md`.*
 
 ## Notes for Pacini (read first)
 
