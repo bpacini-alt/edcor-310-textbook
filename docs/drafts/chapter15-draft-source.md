@@ -40,7 +40,7 @@
 - **Oxytocin:** a large replication, run partly by the original authors, found no effect on trust (Declerck et al., 2020). The case for warm classrooms now rests on Roorda et al. (2011), as in Chapter 13.
 - **Cortisol:** "cannot access" is now "has a harder time." Stress works through more than cortisol (Shields et al., 2016).
 - **Age 25:** now "well into the twenties," to match Chapters 13 and 21.
-- **SSRIs:** the live note suggests that they mainly help in severe depression. Researchers disagree about that, so the draft says they disagree.
+- **SSRIs:** the live note suggests that they mainly help in severe depression. The draft leaves the question out, because we had no source for it (Mayleigh approved the cut, Dec 24). "Some people benefit a great deal" came out for the same reason.
 
 **Accuracy fixes, Concepts 5 and 6**
 - **"The most important window":** no source, and the data are awkward for it. The largest changes come between 20 and 40 (Roberts et al., 2006), and conscientiousness dips on the way into adolescence (Soto et al., 2011). The lines about habits being "etched" into a brain that's building its "final architecture" are gone too.
@@ -64,9 +64,11 @@
 - **Second key aphorism?** "Feeling seen is not the same as being measured" is on the To Review list for this chapter. It would fit at the end of Concept 1, but that concept already has one.
 - **Source check (Dec 24):**
   - *Specific claims checked against the full text:* Forer (1949), Hudson et al. (2019), and the relevant parts of Roberts et al. (2007) and Cipriani et al. (2018).
-  - *Confirmed from abstracts or summaries:* Ashton et al., Impett et al., Jonason et al., McCrae & Costa, Reinhardt et al., and Soto et al. (2011). Schwaba et al. (2026) was checked through the University of Bristol's summary, not the paper.
+  - *Confirmed from abstracts or summaries:* Ashton et al., Impett et al., Jonason et al., McCrae & Costa, Reinhardt et al., and Soto et al. (2011). Schwaba et al. (2026) was checked through the University of Bristol's summary and the publisher's record, not the full paper.
   - *Forer's average:* the paper prints a table of ratings and doesn't state 4.26 in its text. The figure comes from later accounts.
-  - *Still open:* Bess & Harvey (2002), which I know only through other authors; Pittenger (2005); Poropat; Gurven et al.; the pages for Wacker & Smillie; the article number for Hudson (2021); and the full author list for Schwaba et al. The claim that researchers disagree about antidepressants in milder cases has no citation yet, because Cipriani et al. didn't report on it.
+  - *Also checked against the full text:* Poropat (2009) and Gurven et al. (2013). No wording changed.
+  - *Bess & Harvey (2002):* the abstract supports our sentence. In about 12,000 people, MBTI scores piled up in the middle.
+  - *Still open:* Pittenger (2005). The claim that half got a different type after five weeks matches a passage quoted from page 214, but I couldn't open the article. It needs a library copy.
   - *Changed after reading:* Forer is "a psychologist," the students no longer "read quietly," and the Hudson box no longer says that an unfinished goal does harm. The authors call that idea speculative.
 - **Practice bank (`edcor-310-ch15`):** I skimmed the Concept 3 items, and they fit this draft. Concept 4 items still need to be read against it. In Concepts 5 and 6, the Recall items ask for terms that the live page and this draft don't name: rank-order stability, mean-level change, generalization, person–environment fit, flexible grouping, and multi-source observation. Mayleigh would rather change the items than add vocabulary (Dec 24). The draft does explain the ideas behind the first two in plain words.
 
@@ -389,7 +391,7 @@ The brain isn't a chemistry set in which a person low on X simply needs more X. 
 
 If you take medication for depression, anxiety, or any other condition, keep taking it. Nothing in this section is an argument against it. If you have questions about a medication, take them to the person who prescribed it before you change anything, because stopping suddenly can be harmful.
 
-Our point is a narrow one, about explanations. In clinical trials with adults, most lasting about eight weeks, antidepressants worked better than a placebo (Cipriani et al., 2018). The average benefit is modest, some people benefit a great deal, and researchers disagree about how much the drugs help in milder cases. For years the public was told that these medicines correct a shortage of serotonin. That explanation turned out to be too simple, and scientists are still working out why the drugs help. A treatment can work before anyone knows why. Being curious about how it works is different from rejecting it, and we want no part of the idea that psychiatry is a conspiracy. Take your meds. Stay curious about the science.
+Our point is a narrow one, about explanations. In clinical trials with adults, most lasting about eight weeks, antidepressants worked better than a placebo (Cipriani et al., 2018). The average benefit is modest, and an average can't tell you how much any one person is helped. For years the public was told that these medicines correct a shortage of serotonin. That explanation turned out to be too simple, and scientists are still working out why the drugs help. A treatment can work before anyone knows why. Being curious about how it works is different from rejecting it, and we want no part of the idea that psychiatry is a conspiracy. Take your meds. Stay curious about the science.
 
 ### A Brain Still Being Wired *(new heading)*
 
@@ -627,7 +629,7 @@ How would you know when a description of a person is real? You'd test it. Forer'
 
 Ashton, M. C., Lee, K., Perugini, M., Szarota, P., de Vries, R. E., Di Blas, L., Boies, K., & De Raad, B. (2004). A six-factor structure of personality-descriptive adjectives: Solutions from psycholexical studies in seven languages. *Journal of Personality and Social Psychology, 86*(2), 356–366. https://doi.org/10.1037/0022-3514.86.2.356
 
-Bess, T. L., & Harvey, R. J. (2002). Bimodal score distributions and the Myers-Briggs Type Indicator: Fact or artifact? *Journal of Personality Assessment, 78*, 176–186.
+Bess, T. L., & Harvey, R. J. (2002). Bimodal score distributions and the Myers-Briggs Type Indicator: Fact or artifact? *Journal of Personality Assessment, 78*(1), 176–186. https://doi.org/10.1207/S15327752JPA7801_11
 
 The Church of Jesus Christ of Latter-day Saints. (2025). Patriarchal blessing. In *Topics and questions*. https://www.churchofjesuschrist.org/study/manual/gospel-topics/patriarchal-blessings?lang=eng
 
@@ -643,7 +645,7 @@ Gurven, M., von Rueden, C., Massenkoff, M., Kaplan, H., & Lero Vie, M. (2013). H
 
 Heck, D. W., Thielmann, I., Moshagen, M., & Hilbig, B. E. (2018). Who lies? A large-scale reanalysis linking basic personality traits to unethical decision making. *Judgment and Decision Making, 13*(4), 356–371.
 
-Hudson, N. W. (2021). Does successfully changing personality traits via intervention require that participants be autonomously motivated to change? *Journal of Research in Personality, 95*, Article 104160. *(article number still to confirm)*
+Hudson, N. W. (2021). Does successfully changing personality traits via intervention require that participants be autonomously motivated to change? *Journal of Research in Personality, 95*, Article 104160. https://doi.org/10.1016/j.jrp.2021.104160
 
 Hudson, N. W., Briley, D. A., Chopik, W. J., & Derringer, J. (2019). You have to follow through: Attaining behavioral change goals predicts volitional personality change. *Journal of Personality and Social Psychology, 117*(4), 839–857.
 
@@ -673,7 +675,7 @@ Roberts, B. W., Walton, K. E., & Viechtbauer, W. (2006). Patterns of mean-level 
 
 Roorda, D. L., Koomen, H. M. Y., Spilt, J. L., & Oort, F. J. (2011). The influence of affective teacher–student relationships on students' school engagement and achievement: A meta-analytic approach. *Review of Educational Research, 81*(4), 493–529. https://doi.org/10.3102/0034654311421793
 
-Schwaba, T., et al. (2026). Robust inference and correlates from genetic associations with personality. *Nature*. https://doi.org/10.1038/s41586-026-10992-9 *(full author list, volume, and pages to add)*
+Schwaba, T., Clapp Sullivan, M. L., Akingbuwa, W. A., Ilves, K., Tanksley, P. T., Williams, C. M., Dragostinov, Y., Mallard, T. T., Tubbs, J. D., Liao, W., Ackerman, L. S., Fealy, J. C. M., Hemani, G., de la Fuente, J., Davey Smith, G., Gupta, P., Stein, M. B., Gelernter, J., Levey, D. F., . . . Tucker-Drob, E. M. (2026). Robust inference and correlates from genetic associations with personality. *Nature, 658*, 1226–1236. https://doi.org/10.1038/s41586-026-10992-9
 
 Shields, G. S., Sazma, M. A., & Yonelinas, A. P. (2016). The effects of acute stress on core executive functions: A meta-analysis and comparison with cortisol. *Neuroscience & Biobehavioral Reviews, 68*, 651–668. https://doi.org/10.1016/j.neubiorev.2016.06.038
 
@@ -683,4 +685,4 @@ Soto, C. J., John, O. P., Gosling, S. D., & Potter, J. (2011). Age differences i
 
 Vukasović, T., & Bratko, D. (2015). Heritability of personality: A meta-analysis of behavior genetic studies. *Psychological Bulletin, 141*(4), 769–785. https://doi.org/10.1037/bul0000017
 
-Wacker, J., & Smillie, L. D. (2015). Trait extraversion and dopamine function. *Social and Personality Psychology Compass, 9*(6). https://doi.org/10.1111/spc3.12175 *(pages to add)*
+Wacker, J., & Smillie, L. D. (2015). Trait extraversion and dopamine function. *Social and Personality Psychology Compass, 9*(6), 225–238. https://doi.org/10.1111/spc3.12175
