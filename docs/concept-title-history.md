@@ -53,9 +53,10 @@ Every title and eyebrow each numbered concept has used in both books since they 
 **Now**
 
 1. **Empirical Epistemology** · How do we know what we know?
-2. **Six Approaches to Psychology** · No single approach captures everything.
-3. **Positive and Normative Questions** · What evidence cannot tell us
+2. **Positive and Normative Questions** · What is, and what ought to be
+3. **Six Approaches to Psychology** · No single approach captures everything.
 4. **Experimental Psychology** · Change One Thing; Hold the Rest Constant
+5. **The Limits of Empiricism** · What evidence cannot tell us
 
 **Earlier wording**
 
@@ -64,6 +65,7 @@ Every title and eyebrow each numbered concept has used in both books since they 
 | 1 | Empirical Epistemology | Following the weight of the evidence | 2026-10-20 | 2026-11-10 |
 | 2 | Approaches to Psychology | Measurement and meaning | 2026-10-20 | 2026-11-10 |
 | 4 | Experimental Psychology | A machine for finding truth | 2026-10-20 | 2026-11-17 |
+| — | Positive and Normative Questions | What evidence cannot tell us | 2026-10-20 | 2026-12-24 |
 
 ### Chapter 4: Evidence-Based Practice
 
