@@ -104,53 +104,7 @@
 
 ---
 
-## Images for Pacini
-
-*Four images, in order of importance. Scene briefs follow `docs/CHAPTER-ANCHOR-WORKFLOW.md`. All are in the Joy of Learning style: bright, warm, realistic cartoon, painterly texture, natural faces, no text in the image. Nothing has been generated or approved yet.*
-
-### Image 1 · Opening anchor: "Crumbs on his chin"
-- **Chapter idea:** Behavior that looks like bad character is often a skill still being built.
-- **Scene:** A four-year-old boy stands in a kitchen or preschool snack area and looks up at an adult with complete, wide-eyed confidence. Cookie crumbs are all over his chin and shirt. An open cookie jar sits behind him. The adult has crouched to his level and looks amused and thoughtful, not angry.
-- **How it maps:** The boy's confidence is theory of mind at work, because he's thinking about what the adult doesn't know. The crumbs are what's still unfinished. The adult is asking, "What's still being built?"
-- **Avoid:** Making lying look cute and harmless, or making the child look sneaky or bad. The adult should look ready to teach.
-- **Placement:** Opening figure, right after the title card.
-- **Caption (draft):** **Is something wrong with him, or is something not finished yet?** A four-year-old's confident lie is a sign that his mind is growing. He still needs someone to teach him honesty.
-- **Alt text (draft):** A preschool boy with cookie crumbs on his chin looks up confidently at an adult crouched beside him. An open cookie jar sits on the counter behind him.
-- **Prompt (starter):** Landscape editorial illustration for a college educational psychology textbook, bright warm painterly realistic cartoon. A four-year-old boy with crumbs on his chin and shirt looks up with total, sincere confidence at an adult crouched at his eye level. An open cookie jar on the counter behind him. The adult's expression is warm, amused, and thoughtful. Clear focus on the two faces and the crumbs, readable at thumbnail size, soft daylight, breathing room for a 16:9 banner. No text, logos, speech bubbles, scolding, or exaggerated expressions.
-
-### Image 2 · Concept 1: "The two glasses"
-- **Idea:** Conservation. An amount stays the same even when it looks different.
-- **Scene:** A five-year-old at a small table points confidently at a tall, thin glass of orange juice. Beside it is an empty short, wide glass, and next to that a second short, wide glass that is still full. An adult holds back and watches with interest.
-- **How it maps:** The full short glass shows how much juice there was at the start. The child is judging by height.
-- **Avoid:** Juice levels that don't match. The tall glass has to look like it could hold the same amount as the short one. This is the detail most likely to come out wrong, so please check it closely.
-- **Placement:** Right after the three examples (object permanence, egocentrism, conservation). It also matches the "How to remember" line on the Piaget card.
-- **Caption (draft):** **Which glass has more?** The juice from one short glass was poured into the tall one. Many five-year-olds point to the tall glass.
-- **Alt text (draft):** A young child points to a tall, thin glass of juice. Beside it are an empty short, wide glass and a matching short glass that is still full.
-- **Prompt (starter):** Landscape illustration, bright warm painterly realistic cartoon. A five-year-old girl at a low table points confidently at a tall narrow glass of orange juice. Next to it, one empty short wide glass and one identical short wide glass filled with orange juice. The liquid in the tall glass is higher but clearly the same total amount. An adult sits back and watches with curiosity. Simple background, focus on the three glasses and the child's pointing hand. No text or labels.
-
-### Image 3 · Concept 2: "The bear is scared of the doctor"
-- **Idea:** Pretend play lets children practice seeing through someone else's eyes.
-- **Scene:** Three or four preschoolers run a pretend hospital in a classroom corner. One child in an oversized white coat holds a toy stethoscope. Another gently holds a stuffed bear's paw and speaks to it to comfort it.
-- **How it maps:** The child comforting the bear is imagining a feeling that isn't her own.
-- **Avoid:** A teacher directing the scene, or gender-typed roles. Consider a girl as the doctor and a boy comforting the bear, which also sets up Concept 4 without saying so.
-- **Placement:** After the paragraphs on dramatic and risky play.
-- **Caption (draft):** **The bear isn't really scared.** To comfort him, a child has to imagine a feeling that isn't his own.
-- **Alt text (draft):** Preschoolers play hospital. A boy holds a stuffed bear's paw to comfort it while a girl in a large white coat listens with a toy stethoscope.
-- **Prompt (starter):** Landscape illustration, bright warm painterly realistic cartoon. Preschool classroom dress-up corner set up as a hospital. A four-year-old boy tenderly holds the paw of a stuffed bear on a small cot and leans close to reassure it. A four-year-old girl in an oversized white coat listens to the bear's chest with a toy stethoscope. One or two other children nearby with bandages. Absorbed, sincere expressions, no adult directing. No text, logos, or real medical brands.
-
-### Image 4 · Concept 3: "The balance scale, three ways" *(better as a drawn SVG than a generated image, because it needs an equation)*
-- **Idea:** The CRA sequence. The object, the picture, and the symbols all show the same thing.
-- **What it shows:** Three panels, left to right. (1) A real balance scale: a small closed bag and 4 blocks on one side, 9 blocks on the other, perfectly level. (2) A simple line drawing of the same scale. (3) The equation *x* + 4 = 9. A thin line connects the bag, the drawn bag, and the *x*.
-- **Avoid:** A tilted scale, or the wrong number of blocks. The bag stands for 5.
-- **Placement:** After the CRA paragraphs, just before the four mismatches.
-- **Caption (draft):** **One idea, three forms.** The bag, the drawing, and the *x* all stand for the same unknown number.
-- **Alt text (draft):** Three panels showing the same problem. First, a balance scale with a bag and 4 blocks on one side and 9 blocks on the other. Second, a drawing of that scale. Third, the equation x plus 4 equals 9.
-
-**Two cautions**
-- Please don't use *Bluey* characters or anything that looks like them for the "Baby Race" passage. They're copyrighted. It works fine without an image.
-- Chapter 7 already has a playground image about risk, so I left risky play without one.
-
----
+**Images:** no new images to make (Mayleigh, Dec 24). The chapter keeps the Piaget card and the balance-scale drawing in Concept 3, which is already on the page.
 
 **Reading level (rough Flesch-Kincaid, prose only):** hook 4.4, Big Picture 7.2, Concepts 1–5: 6.8, 7.5, 7.0, 7.5, 5.7. The live concepts ran about 10 to 13. No em dashes in student text.
 
@@ -252,8 +206,6 @@ On Piaget's account, growing up involves more than adding facts. The way a child
 - **Conservation** {tip: "The understanding that an amount stays the same even when it looks different."}.
   Pour juice from a short, wide glass into a tall, thin one, and a five-year-old will often insist that the tall glass holds more. He watched you pour it, and nothing was added. But he judges by the feature that stands out most, which is height, so what looks like more is more.
 
-▸ Figure · The two-glasses task *(new image; see Image 2 in the notes)*
-
 Children also fill gaps in their understanding with explanations of their own. Ask a four-year-old why the moon follows the car, and you may hear that it wants to come home with us. This is called
 **confabulatory reasoning** {tip: "Making up a creative explanation to fill a gap in understanding, and believing it."}.
 The child isn't lying, and she isn't being silly. She has taken a real question seriously and answered it with the tools she has. Teachers should listen closely to answers like this one, because they reveal what a child can't yet work out better than a right answer reveals what she can.
@@ -350,8 +302,6 @@ and it makes heavy demands. The children have to agree on a story, remember who 
 **Risky play** {tip: "Exciting play with some challenge, uncertainty, or chance of a minor injury, such as climbing or roughhousing."}
 offers a different kind of practice. A child halfway up a tree has to decide whether the next branch will hold and whether she can get back down. Norwegian researcher Ellen Sandseter identified six forms of it: heights, speed, dangerous tools, dangerous elements such as fire or water, rough-and-tumble play, and wandering off alone. It's also a good example of `antifragility` {tip: "Nassim Taleb's term for things that grow stronger because of stress, not just in spite of it."}, the idea that some things grow stronger because of stress. A child who never faces a small risk gets little practice in judging one. That doesn't make every danger useful. The risk has to be one the child can see and handle, with adults removing the hazards she can't.
 
-▸ Figure · The bear at the hospital *(new image; see Image 3 in the notes)*
-
 ### How Strong Is the Evidence? *(new heading; replaces "not seriously contested")*
 
 There's good reason to value play, and there's less proof of its effects than its supporters often claim. A `scholar-practitioner` {tip: "A professional who joins careful use of research evidence with skilled professional practice."}, someone who joins research evidence with professional skill, should be able to say both.
@@ -444,7 +394,7 @@ builds a bridge between the two. Students start with concrete objects, move to p
 
 The evidence for CRA is encouraging, and it is strongest in one area: teaching math to students with learning disabilities, where a review found enough good research to call it evidence-based (Bouck et al., 2018). The studies tend to be small, and most of them are about math. In other subjects, or with students who already know a topic well, a different order may work just as well. What seems to matter most is that students see how the object, the picture, and the symbol all show the same thing. A student who puts the blocks away and starts over with the numbers has done two lessons that never met.
 
-▸ Figure · The balance scale, three ways *(new; see Image 4 in the notes)*
+▸ Figure · The balance scale, three ways *(new; already drawn on the page)*
 
 ### Four Classic Mismatches *(heading shortened from "The Appraisal Matrix: Four Classic Developmental Mismatches")*
 
