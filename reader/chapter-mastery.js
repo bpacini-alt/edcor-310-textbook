@@ -47,6 +47,7 @@
     },
     'learning:9': {bank: 'edcor-310-ch09'},
     'learning:10': {bank: 'edcor-310-ch10'},
+    'learning:12': {bank: 'edcor-310-ch12'},
     'econ:0': {bank: 'econ-150-ch00'},
     'econ:1': {bank: 'econ-150-ch01'}
   };

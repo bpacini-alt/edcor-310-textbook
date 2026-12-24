@@ -268,7 +268,7 @@ def page_rating_html(title, source_path):
 
 # Reader chapters on the mastery model, with their practice banks. Keep in step with `chapters` in
 # reader/chapter-mastery.js.
-MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in range(1, 11)}
+MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in (*range(1, 11), 12)}
 READER_PILOT = {
     "chapter1.html": (1, "", "/chapter2.html"),
     "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
@@ -280,6 +280,7 @@ READER_PILOT = {
     "chapter8.html": (8, "/chapter7.html", "/chapter9.html"),
     "chapter9.html": (9, "/chapter8.html", "/chapter10.html"),
     "chapter10.html": (10, "/chapter9.html", "/chapter11.html"),
+    "chapter12a.html": (12, "/chapter11.html", "/chapter13.html"),
 }
 # Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
 # whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.
@@ -377,6 +378,7 @@ body {{ margin: 0; }}
 # Share the link directly. When a draft is approved, it replaces its chapter's file and
 # its entry here is removed.
 DRAFTS = {
+    "chapter12a.html": ("Social Learning Theory (draft for review)", "chapter12.html"),
 }
 
 DRAFT_BANNER = """<div style="background:#fff8e6;border-bottom:1px solid #e8c96a;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;color:#5a3d00;">
