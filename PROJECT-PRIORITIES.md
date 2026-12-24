@@ -756,6 +756,17 @@ Benjamin will do one more pass on Chapters 13 and 14 later; it isn't scheduled y
 
 **Status:** Deferred until Benjamin is ready for the pass.
 
+### EDCOR 310: Chapter 10 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benjamin's notes, is the live chapter. Benjamin chose to put the text up first and do the practice later.
+
+1. **Cover the practice carefully (Benjamin, December 24).** The practice on the page still follows the old text. About 30 Tier 2 and Tier 3 questions contradict it or test something it cut, and so do the ones on the three executive function skills, which are now taught in Chapter 21. None of the 80 Tier 3 questions asks for real judgment. **Do this before students are assigned Chapter 10 (Week 5).** Next action: work through the list in practice-engines, `docs/ta-projects/practice-quality/chapters/ch10.md`, starting with the questions that contradict the chapter.
+2. **Two Week 5 quiz items** (`e310-1612` and `e310-1613` in practice-engines #273) quote the old roots line. Change them to Elder Maxwell's before they go into Canvas.
+3. **Check Benjamin's Chapter 10 slides, Top Hat quiz and workbook page** against the new text.
+4. **Chapter 11 has the other half of one change.** Piaget's "Every time we teach a child something" line moved to its discovery learning section, in the draft in #405.
+5. **Copy the new `learning:10` line in `reader/chapter-mastery.js` to Econ 150,** along with the lines for Chapters 9 and 11 when they go live.
+6. **The dark opening is off** until Benjamin says the chapter is ready for it.
+
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
 
 The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These items are still open:
