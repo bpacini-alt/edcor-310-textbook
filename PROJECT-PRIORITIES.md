@@ -756,6 +756,17 @@ Benjamin will do one more pass on Chapters 13 and 14 later; it isn't scheduled y
 
 **Status:** Deferred until Benjamin is ready for the pass.
 
+### EDCOR 310: Chapter 9 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 9, built on Mayleigh's draft (#401) with Benjamin's notes, has five concepts instead of six. Its practice was matched to the new text in practice-engines.
+
+1. **Opening image.** Chapter 9 has never had one. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
+2. **Blunder or Fact? sets** for the two Misconception callouts (attachment styles and involved families). Until then, "Practice this" opens the concept's practice.
+3. **Judge the Tier 2 and Tier 3 questions** one by one: practice-engines, `docs/ta-projects/practice-quality/chapters/ch09.md`.
+4. **Check Benjamin's Chapter 9 slides, Top Hat quiz and workbook page** against the new text. Epstein's six types and Lorenz are gone.
+5. **Copy the `learning:9` line in `reader/chapter-mastery.js` to Econ 150,** along with the one for Chapter 10.
+6. **The dark opening is off** until Benjamin says the chapter is ready for it.
+
 ### EDCOR 310: Chapter 10 follow-ups (recorded December 24, 2026)
 
 The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benjamin's notes, is the live chapter. Benjamin chose to put the text up first and do the practice later.
@@ -766,6 +777,16 @@ The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benj
 4. **Chapter 11 has the other half of one change.** Piaget's "Every time we teach a child something" line moved to its discovery learning section, in the draft in #405.
 5. **Copy the new `learning:10` line in `reader/chapter-mastery.js` to Econ 150,** along with the lines for Chapters 9 and 11 when they go live.
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
+
+### EDCOR 310: Chapter 12 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 12, built on Mayleigh's draft (#409), is the live chapter. Benjamin approved it December 24, including the paragraph on suicide and self-harm, the reading of 3 Nephi 27:21, and the two strategy ratings (Worked Examples, Strong for math; Think-Alouds, Promising). Its practice changes went in with practice-engines #276.
+
+1. **Reader format and Mastery Tracker.** The chapter still uses the older page layout. Add it to `READER_PILOT` and `MASTERY_BANKS`, as with Chapters 9 and 10. Its 24 readiness questions show up then. Mayleigh hasn't reviewed them yet.
+2. **Check the Week 6 Canvas items** against the new text. Nobody has compared them.
+3. **Citations to confirm:** *r* = .33 for Rosenthal & Rubin (1978); AAP (2026), Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976). Most studies were checked only at the abstract or summary level.
+4. **Move the whole-chapter aphorism practice** into the concepts that teach each line, and add practice for the Baldwin and Vygotsky lines.
+5. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text.
 
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
 
