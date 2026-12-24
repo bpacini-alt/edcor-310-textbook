@@ -6,22 +6,38 @@ Aphorisms are load-bearing sentences: they compress a chapter’s central insigh
 
 > **November 15, 2026:** the label is now **Key aphorism** (or **Key aphorisms** for a recap list), book-wide. Box styles live in `aphorism/etb-aphorism.css`; see AGENTS.md. The cross-book aphorism program and 52-chapter tracker in the Econ 150 repository (`docs/APHORISM-EDITORIAL-PROGRAM.md`, `docs/APHORISM-CANDIDATE-BANK.md`) is the official record; this file will be folded into it once Econ 150 pull request #178 is settled.
 
-## Chapters 9, 10, 12 and 13: picks and placements, December 24, 2026
+## One format for every card, December 24, 2026
 
-Chapters 10 and 13 were the only two without a live card. Nothing below is in a chapter yet. The cross-book record in Econ 150 still needs a matching update.
+Benjamin's direction: every card has a short explanation and a **Learn more**, "even if it's one of our own phrases." Every card in Learning now has both, and new cards should follow the format below. (Chapter 3's three cards, revised the same day in #412, use “Its limit” in place of “Why it matters.”)
 
-**Approved by Benjamin**
+1. **Label:** Key aphorism
+2. **The line**
+3. **Short explanation:** one or two short sentences. If the line is someone else's, start with the name ("Daniel Willingham."). Titles, dates and pages go in Learn more.
+4. **Learn more**, collapsed, as a list with these labels in this order:
+   - **Source:** the work, with a link and page when we have them. Say when a line is adapted or paraphrased. For our own lines, write "Written for this book."
+   - **Meaning:** what the line says, in plain words.
+   - **Why it matters:** what a teacher does with it.
+   - **Keep in mind** (only when needed): where the line stops being true.
 
-- **Chapter 13, Concept 5:** “We become just by doing just acts.” Aristotle, *Nicomachean Ethics*, Book II, ch. 1 (Ross translation; wording checked). Suggested spot: the “Habit and self-regulation” lever.
-- **Chapter 13, Concept 5:** “Morality is caught more than taught.” Already the concept's eyebrow and thesis. Lickona goes underneath, from *Educating for Character* (1991), p. 51: “knowing the good, desiring the good, and doing the good.” (Page confirmed in two secondary sources.)
-- **Chapter 12, Observational Learning:** James Baldwin's line on children, elders and imitation, from “Fifth Avenue, Uptown,” *Esquire*, July 1960, reprinted in *Nobody Knows My Name* (1961). Exact wording: https://wist.info/baldwin-james/1232
+Each card has an id (`aph-learningNN-name`), and its Learn more has the same id plus `-about`. This replaces older notes below that say a card needs no Learn more. Econ 150 hasn't been changed to match.
 
-**Also approved, with these placements**
+## Chapters 9, 10, 12 and 13: seven new cards, December 24, 2026
 
-- **Chapter 10, Concept 5:** “‘That’s normal for his age’ is an explanation. You still need a plan.” From Mayleigh's draft (#403, #405).
-- **Chapter 10, Concept 1:** “Don’t pull up the roots to check on the flower.” Suggested spot: after the gardener paragraph. The Big Picture already uses the image. Check whether it echoes an older saying before treating it as original.
-- **Chapter 12, Zone of Proximal Development:** Vygotsky, “What a child can do in cooperation today, he can do alone tomorrow.” This short wording is confirmed only on quotation sites; find the page. The concept's opening paragraph already has the longer version from *Mind in Society* (1978), p. 87, so the card should replace that sentence, not repeat it. If the short wording can't be sourced, use the p. 87 one.
-- **Chapter 9, revised draft, “The Other Side of the Table”:** “Every child needs at least one adult who is irrationally crazy about him or her.” Benjamin chose this wording as the stronger one, **labeled as a paraphrase** of Urie Bronfenbrenner, because it was found only on quotation sites and course notes. Don't present it as a direct quotation. The Learn more toggle can give the better-documented “Somebody’s got to be crazy about that kid” (original source still to find). Chapter 12's prose already mentions that line and can point back to Chapter 9.
+Approved by Benjamin December 24, 2026, and placed in the live chapters in the pull request that updates this note. Every chapter now has at least one card. Published in [#407](https://github.com/bpacini-alt/edcor-310-textbook/pull/407); the Maxwell, Vygotsky and Aristotle cards were revised in [#415](https://github.com/bpacini-alt/edcor-310-textbook/pull/415). The cross-book record in Econ 150 was updated the same day.
+
+**Baldwin, December 24:** the Chapter 12 card now carries his full sentence, supplied by Benjamin, in place of the half-paraphrase.
+
+**Review drafts, December 24:** the revised Chapters 9, 10, 12 and 13 are live with their cards. Chapter 11’s draft (#405) still needs the format above. If a live card changes before a draft goes live, copy the change into the draft.
+
+| Ch. | Line | Placement | Source |
+|---|---|---|---|
+| 9 | Every child needs at least one adult who is irrationally crazy about him or her. | Concept 4, after “Teachers are PACE factors” | **Paraphrase** of Urie Bronfenbrenner, Benjamin's choice of wording. Documented version: “Somebody’s got to be crazy about that kid,” quoted without a source by the National Scientific Council on the Developing Child (2004), p. 1. |
+| 10 | Patience stoutly resists pulling up the daisies to see how the roots are doing. (Replaced “Don’t pull up the roots to check on the flower,” December 24) | Concept 1, after the gardener paragraph | Neal A. Maxwell, “Patience,” BYU devotional, November 27, 1979 (wording checked). Not original to him: the image appears in *The Parlor Gardener* (Boston, 1861). |
+| 10 | “That’s normal for his age” is an explanation. You still need a plan. | End of Concept 5 | Mayleigh's draft (#403) |
+| 12 | Children have never been very good at listening to their elders, but they have never failed to imitate them. | Observational Learning, after the 1961 Bobo doll study | James Baldwin, “Fifth Avenue, Uptown,” *Esquire*, July 1960; reprinted in *Nobody Knows My Name* (1961). |
+| 12 | What the child can do in cooperation today he can do alone tomorrow. | Zone of Proximal Development, after the definition | Vygotsky, *Thought and Language* (1962 translation), p. 104; 1986 edition, p. 188. Pages confirmed in secondary sources. Replaces the longer *Mind in Society* version that was in the prose. |
+| 13 | Morality is caught more than taught. | Concept 5, after the thesis | Common saying. Lickona goes underneath: *Educating for Character* (1991), p. 51. |
+| 13 | We become just by doing just acts. | Concept 5, after the six levers | Aristotle, *Nicomachean Ethics*, Book II, ch. 1 (Ross) |
 
 **Parked:** Stuart Shanker, “See a child differently and you see a different child” (*Reframed*); Vygotsky, “a head taller than himself”; David Elkind, “Development is not and should not be a race”; “‘Not yet’ doesn’t mean ‘not capable.’”; Haidt, “Morality binds and blinds.”
 
@@ -65,7 +81,7 @@ When a good aphorism does not fit the current chapter, keep it here with a note 
 
 - Put each aphorism card inside the chapter prose, after students have encountered the idea it condenses. Do not place one in a title card or at the beginning of a chapter before the relevant explanation.
 - Use the live Chapter 11 card structure: a label, one aphorism line, and a short explanatory subtext. For this placement pass, use **Key aphorism** as the label.
-- When a source, fuller meaning, or qualification needs more room, put it in a collapsed **Learn more** toggle inside the card, as its last child: `<details class="etb-aphorism-more" id="aph-…-about" data-narrate="skip"><summary>Learn more</summary><div class="etb-aphorism-more-body"><p>…</p></div></details>`. Benjamin adopted this on November 27, 2026, replacing the separate **About the Aphorism** accordion so the context can't drift away from its line. Chapters that still have separate boxes keep them until the chapter is next revised; convert them then, not in a sweep. The full rule is in the Econ 150 repository's `docs/APHORISM-EDITORIAL-PROGRAM.md`.
+- Every card also has a collapsed **Learn more** toggle inside it, as its last child, in the format above ("One format for every card"): `<details class="etb-aphorism-more" id="aph-…-about" data-narrate="skip"><summary>Learn more</summary><div class="etb-aphorism-more-body"><ul><li><strong>Source: </strong>…</li><li><strong>Meaning: </strong>…</li><li><strong>Why it matters: </strong>…</li></ul></div></details>`.
 
 ## Current Chapter 11 aphorisms
 

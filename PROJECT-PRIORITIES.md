@@ -757,6 +757,49 @@ Benjamin will do one more pass on Chapters 13 and 14 later; it isn't scheduled y
 
 **Status:** Deferred until Benjamin is ready for the pass.
 
+### EDCOR 310: Chapter 9 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 9, built on Mayleigh's draft (#401) with Benjamin's notes, has five concepts instead of six. Its practice was matched to the new text in practice-engines.
+
+1. **Opening image.** Chapter 9 has never had one. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
+2. **Blunder or Fact? sets** for the two Misconception callouts (attachment styles and involved families). Until then, "Practice this" opens the concept's practice.
+3. **Judge the Tier 2 and Tier 3 questions** one by one: practice-engines, `docs/ta-projects/practice-quality/chapters/ch09.md`.
+4. **Check Benjamin's Chapter 9 slides, Top Hat quiz and workbook page** against the new text. Epstein's six types and Lorenz are gone.
+5. **Copy the `learning:9` line in `reader/chapter-mastery.js` to Econ 150,** along with the one for Chapter 10.
+6. **The dark opening is off** until Benjamin says the chapter is ready for it.
+
+### EDCOR 310: Chapter 10 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benjamin's notes, is the live chapter. Benjamin chose to put the text up first and do the practice later.
+
+1. **Cover the practice carefully (Benjamin, December 24).** The practice on the page still follows the old text. About 30 Tier 2 and Tier 3 questions contradict it or test something it cut, and so do the ones on the three executive function skills, which are now taught in Chapter 21. None of the 80 Tier 3 questions asks for real judgment. **Do this before students are assigned Chapter 10 (Week 5).** Next action: work through the list in practice-engines, `docs/ta-projects/practice-quality/chapters/ch10.md`, starting with the questions that contradict the chapter.
+2. **Two Week 5 quiz items** (`e310-1612` and `e310-1613` in practice-engines #273) quote the old roots line. Change them to Elder Maxwell's before they go into Canvas.
+3. **Check Benjamin's Chapter 10 slides, Top Hat quiz and workbook page** against the new text.
+4. **Chapter 11 has the other half of one change.** Piaget's "Every time we teach a child something" line moved to its discovery learning section, in the draft in #405.
+5. **Copy the new `learning:10` line in `reader/chapter-mastery.js` to Econ 150,** along with the lines for Chapters 9 and 11 when they go live.
+6. **The dark opening is off** until Benjamin says the chapter is ready for it.
+
+### EDCOR 310: Chapter 12 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 12, built on Mayleigh's draft (#409), is the live chapter. Benjamin approved it December 24, including the paragraph on suicide and self-harm, the reading of 3 Nephi 27:21, and the two strategy ratings (Worked Examples, Strong for math; Think-Alouds, Promising). Its practice changes went in with practice-engines #276.
+
+1. **Reader format and Mastery Tracker.** The chapter still uses the older page layout. Add it to `READER_PILOT` and `MASTERY_BANKS`, as with Chapters 9 and 10. Its 24 readiness questions show up then. Mayleigh hasn't reviewed them yet.
+2. **Check the Week 6 Canvas items** against the new text. Nobody has compared them.
+3. **Citations to confirm:** *r* = .33 for Rosenthal & Rubin (1978); AAP (2026), Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976). Most studies were checked only at the abstract or summary level.
+4. **Move the whole-chapter aphorism practice** into the concepts that teach each line, and add practice for the Baldwin and Vygotsky lines.
+5. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text.
+
+### EDCOR 310: Chapter 13 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 13, built on Mayleigh's draft (#410), is the live chapter. Benjamin approved it December 24, including the use of John 13:15, 17. Readiness questions R-08, R-12 and R-15 were corrected first (practice-engines #293).
+
+1. **Fix the practice questions that contradict the new text.** The list, by question ID, is in #410 under "Practice bank." The main ones: the personal fable no longer explains most teenage risk-taking, 25 is a rough guide, and matching appeals to stages is only a guess. **Do this before students are assigned Chapter 13 (Week 7).**
+2. **Canvas exam item `e310-0549`** needs a new answer: "Being sure that the usual rules and risks don't apply to you." Do this before the Week 7 quiz opens.
+3. **Reader format and Mastery Tracker.** The chapter still uses the older page layout. Add it to `READER_PILOT` and `MASTERY_BANKS`, as with Chapters 9 and 10.
+4. **Citations to confirm** are marked in `docs/drafts/chapter13-draft-source.md`. The statement that empathy comes more easily for people like us has no citation yet. The strategy tracker's 24% to 64% for wise feedback should be 27% to 64%, for the 22 African American students only.
+5. **Add practice for the two aphorism lines,** in Concept 5.
+6. **Check Benjamin's Chapter 13 slides, Top Hat quiz and workbook page** against the new text.
+
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
 
 The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These items are still open:
