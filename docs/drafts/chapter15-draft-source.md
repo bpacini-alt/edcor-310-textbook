@@ -66,7 +66,7 @@
   - *Specific claims checked against the full text:* Forer (1949), Hudson et al. (2019), and the relevant parts of Roberts et al. (2007) and Cipriani et al. (2018).
   - *Confirmed from abstracts or summaries:* Ashton et al., Impett et al., Jonason et al., McCrae & Costa, Reinhardt et al., and Soto et al. (2011). Schwaba et al. (2026) was checked through the University of Bristol's summary and the publisher's record, not the full paper.
   - *Forer's average:* the paper prints a table of ratings and doesn't state 4.26 in its text. The figure comes from later accounts.
-  - *Also checked against the full text:* Poropat (2009) and Gurven et al. (2013). No wording changed.
+  - *Also checked against the full text:* Poropat (2009) and Gurven et al. (2013). Concept 2 now has a short paragraph on elementary students, from Poropat's table for primary schools (8 studies, about 3,200 students; Mayleigh approved it Dec 24).
   - *Bess & Harvey (2002):* the abstract supports our sentence. In about 12,000 people, MBTI scores piled up in the middle.
   - *Still open:* Pittenger (2005). The claim that half got a different type after five weeks matches a passage quoted from page 214, but I couldn't open the article. It needs a library copy.
   - *Changed after reading:* Forer is "a psychologist," the students no longer "read quietly," and the Hudson box no longer says that an unfinished goal does harm. The authors call that idea speculative.
@@ -275,7 +275,9 @@ The fourth row matters most. The psychologist Christopher Soto (2019) repeated 7
 
 ### The Trait Teachers Should Know Best *(new heading)*
 
-Of the five, conscientiousness deserves the most attention from teachers, because it's the strongest personality predictor of grades. A review that combined studies with samples of up to 70,000 students found that its link to grades was mostly separate from intelligence. In college, once researchers accounted for students' high school grades, conscientiousness told them about as much as intelligence did (Poropat, 2009).
+Of the five, conscientiousness deserves the most attention from teachers, because, overall, it's the strongest personality predictor of grades. A review that combined studies with samples of up to 70,000 students found that its link to grades was mostly separate from intelligence. In college, once researchers accounted for students' high school grades, conscientiousness told them about as much as intelligence did (Poropat, 2009).
+
+Elementary school looks different. In the few studies done there, intelligence was a much stronger predictor of grades than any personality trait, and agreeableness mattered about as much as conscientiousness did (Poropat, 2009).
 
 You've probably seen this for yourself. One student understands everything in class but turns in only half of the work. Another student needs more time to understand the material, but she writes down every deadline and starts early, and she often ends up with the better grade.
 
