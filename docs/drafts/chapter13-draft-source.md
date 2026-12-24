@@ -29,7 +29,7 @@
 - **The Heinz story is now told.** The live chapter mentions it only in parentheses.
 - **One example runs through all six Kohlberg stages:** why a student shouldn't laugh.
 - **The six levers are now a table** that says how strong the evidence is for each.
-- **Both of your approved aphorism cards** (#407) are in Concept 5.
+- **Both of your approved aphorism cards** are in Concept 5, updated December 24 to match the live chapter (#415).
 - **Note boxes became prose,** following your #405 edits. That covers "Audience Capture," "In the classroom" (Freud), and "Kohlberg + Gilligan together."
 - **Two new studies:** friends and risk-taking (Concept 1) and children who were lied to (Concept 5). The second is the most direct evidence I found for "caught."
 - **New pieces:** the warm demander box, a gospel note, a Final Reasoning Task, and a source list. The live chapter has no sources. The Readiness Check uses the 24 questions already in your Chapter 13 bank, which weren't on the live page. Finishing it opens the Final Reasoning Task, as in Chapters 1–8.
