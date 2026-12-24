@@ -778,6 +778,16 @@ The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benj
 5. **Copy the new `learning:10` line in `reader/chapter-mastery.js` to Econ 150,** along with the lines for Chapters 9 and 11 when they go live.
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
+### EDCOR 310: Chapter 12 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 12, built on Mayleigh's draft (#409), is the live chapter. Benjamin approved it December 24, including the paragraph on suicide and self-harm, the reading of 3 Nephi 27:21, and the two strategy ratings (Worked Examples, Strong for math; Think-Alouds, Promising). Its practice changes went in with practice-engines #276.
+
+1. **Reader format and Mastery Tracker.** The chapter still uses the older page layout. Add it to `READER_PILOT` and `MASTERY_BANKS`, as with Chapters 9 and 10. Its 24 readiness questions show up then. Mayleigh hasn't reviewed them yet.
+2. **Check the Week 6 Canvas items** against the new text. Nobody has compared them.
+3. **Citations to confirm:** *r* = .33 for Rosenthal & Rubin (1978); AAP (2026), Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976). Most studies were checked only at the abstract or summary level.
+4. **Move the whole-chapter aphorism practice** into the concepts that teach each line, and add practice for the Baldwin and Vygotsky lines.
+5. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text.
+
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
 
 The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These items are still open:
