@@ -6,6 +6,21 @@ Aphorisms are load-bearing sentences: they compress a chapter’s central insigh
 
 > **November 15, 2026:** the label is now **Key aphorism** (or **Key aphorisms** for a recap list), book-wide. Box styles live in `aphorism/etb-aphorism.css`; see AGENTS.md. The cross-book aphorism program and 52-chapter tracker in the Econ 150 repository (`docs/APHORISM-EDITORIAL-PROGRAM.md`, `docs/APHORISM-CANDIDATE-BANK.md`) is the official record; this file will be folded into it once Econ 150 pull request #178 is settled.
 
+## One format for every card, December 24, 2026
+
+Benjamin's direction: every card has a short explanation and a **Learn more**, "even if it's one of our own phrases." All 58 cards in Learning now follow it, and new cards should too.
+
+1. **Label:** Key aphorism
+2. **The line**
+3. **Short explanation:** one or two short sentences. If the line is someone else's, start with the name ("Daniel Willingham."). Titles, dates and pages go in Learn more.
+4. **Learn more**, collapsed, as a list with these labels in this order:
+   - **Source:** the work, with a link and page when we have them. Say when a line is adapted or paraphrased. For our own lines, write "Written for this book."
+   - **Meaning:** what the line says, in plain words.
+   - **Why it matters:** what a teacher does with it.
+   - **Keep in mind** (only when needed): where the line stops being true.
+
+Each card has an id (`aph-learningNN-name`), and its Learn more has the same id plus `-about`. This replaces older notes below that say a card needs no Learn more. Econ 150 hasn't been changed to match.
+
 ## Chapters 9, 10, 12 and 13: seven new cards, December 24, 2026
 
 Approved by Benjamin December 24, 2026, and placed in the live chapters in the pull request that updates this note. Every chapter now has at least one card. The cross-book record in Econ 150 still needs a matching update.
@@ -64,7 +79,7 @@ When a good aphorism does not fit the current chapter, keep it here with a note 
 
 - Put each aphorism card inside the chapter prose, after students have encountered the idea it condenses. Do not place one in a title card or at the beginning of a chapter before the relevant explanation.
 - Use the live Chapter 11 card structure: a label, one aphorism line, and a short explanatory subtext. For this placement pass, use **Key aphorism** as the label.
-- When a source, fuller meaning, or qualification needs more room, put it in a collapsed **Learn more** toggle inside the card, as its last child: `<details class="etb-aphorism-more" id="aph-…-about" data-narrate="skip"><summary>Learn more</summary><div class="etb-aphorism-more-body"><p>…</p></div></details>`. Benjamin adopted this on November 27, 2026, replacing the separate **About the Aphorism** accordion so the context can't drift away from its line. Chapters that still have separate boxes keep them until the chapter is next revised; convert them then, not in a sweep. The full rule is in the Econ 150 repository's `docs/APHORISM-EDITORIAL-PROGRAM.md`.
+- Every card also has a collapsed **Learn more** toggle inside it, as its last child, in the format above ("One format for every card"): `<details class="etb-aphorism-more" id="aph-…-about" data-narrate="skip"><summary>Learn more</summary><div class="etb-aphorism-more-body"><ul><li><strong>Source: </strong>…</li><li><strong>Meaning: </strong>…</li><li><strong>Why it matters: </strong>…</li></ul></div></details>`.
 
 ## Current Chapter 11 aphorisms
 
