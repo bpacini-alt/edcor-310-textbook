@@ -76,6 +76,7 @@ New material with no items yet: friends and risk-taking, the warm demander, the 
 **Flags**
 - **[DOCTRINE CHECK? Concept 5, John 13:15, 17.]** Mayleigh has read this and thinks it works. The wording matches the Church's website, as read by an automated tool.
 - **Opening image caption:** unchanged. Mayleigh wants the teaching to stay in the mental anchor (Dec 24).
+- **Broken video on the live page:** "Are teenagers just the worst?" (Concept 1) points to a YouTube video that's no longer available (6dsDNHMNc8M). This draft uses the copy on your channel, VXux-TpOYFA. The live Chapter 13 needs the same fix.
 - **Wise feedback numbers:** the strategy tracker says 24% to 64%. The paper's raw figures are 27% and 64%, for the 22 African American students only.
 - **Empathic discipline:** a larger 2022 study found a smaller overall drop that wasn't statistically significant, with clear benefits for some groups. The box reports both.
 - **No citation yet:** the statement that empathy comes more easily for people like us.
@@ -215,7 +216,7 @@ Researchers gave 306 people a driving game in which going farther earned more po
 
 Consider what that means for the back row in first period. The audience at the mirror was imaginary, but the audience in class was real, and it was already laughing. You may recall `social contagion` {tip: "The spread of behaviors, feelings, or ideas from person to person through a group."}, the way behaviors and feelings spread through a group. By the time the laugh reached the boy, joining in was the easiest thing in the world.
 
-▸ Research Side-Quest video · Are teenagers just the worst? *(kept; the link to Chapter 3 comes out)*
+▸ Research Side-Quest video · Are teenagers just the worst? *(kept; the link to Chapter 3 comes out, and the video link is updated)*
 
 ### When the Audience Is Real *(was a note box; now prose)*
 
