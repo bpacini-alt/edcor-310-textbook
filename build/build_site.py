@@ -306,12 +306,11 @@ def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
                          f'data-book-title="The Science of Learning" data-chapter="{number}" '
                          f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"'
                          + ('' if number in DARK_OPENING else ' data-dark-opening="off"') + '></script>\n')
-        # Chapters on the mastery model (reader/chapter-mastery.js lists them). Chapter 1 keeps its hand-built quiz.
+        # Chapters on the mastery model (reader/chapter-mastery.js lists them).
         if number in MASTERY_BANKS:
             reader_style += '<link rel="stylesheet" href="/assets/chapter-mastery.css">\n'
-            quiz = '<script src="/assets/chapter1-quiz.js" defer></script>\n' if number == 1 else ''
             reader_script = (f'<script src="/practice/banks/{MASTERY_BANKS[number]}.js" defer></script>\n'
-                             + quiz + '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
+                             + '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
     # Key Thinker cards: thinker/ is the one place to edit them (shared with Econ 150).
     if 'class="etb-thinker' in fragment:
         reader_style += '<link rel="stylesheet" href="/assets/etb-thinker.css">\n'
