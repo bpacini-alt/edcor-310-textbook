@@ -28,9 +28,10 @@
 - **Hook is story only.** The roommate study moved to Concept 3, where the live chapter explained it a second time.
 - **Behaviorism is introduced fairly.** Students don't meet it until Unit 3, so Concept 1 now defines it in a sentence and says that Bandura added to it. The live text introduced it as the theory he showed was "too simple."
 - **Bronfenbrenner's five systems are now one table with one child running through it.** Two new paragraphs cover his later work on everyday interactions.
+- **No note boxes.** The three in the first version are now prose, to match Pacini's Chapter 9–11 versions.
 - **Concept 5 has two strategy boxes and the scripts table, down from four boxes.** Scaffolding and the more knowledgeable other are now taught in the prose.
 - **Worked examples box (TS-12-A)** is built on the live scaffolding box's essay example, which was already an "I do, we do, you do" sequence.
-- **New closing piece:** a Final Reasoning Task with a leadership role. A Readiness Check still needs to be built.
+- **New closing piece:** a Final Reasoning Task with a leadership role. Its 24 readiness questions are in practice-engines #276.
 - **New sources list.** The live chapter has none.
 
 **Accuracy fixes**
@@ -54,16 +55,16 @@
 - *Names:* "Vicarious Learning" is now "Vicarious Experiences," and "Physiological States" is now "Physical and Emotional States," to match Chapter 4. The older name for the last one appears once, because the practice bank uses it. "Sociocultural theory" is now "social constructivism," to match Chapter 11.
 
 **Flags**
-- **[DOCTRINE CHECK? Concept 1, 3 Nephi 27:21.]** The verse is a commandment to the Savior's disciples. The callout says that, and says it isn't about how observational learning works.
+- **[DOCTRINE CHECK? Concept 1, 3 Nephi 27:21.]** The verse is a commandment to the Savior's disciples. Please confirm the reading. The caveat came out on Dec 24 to match Pacini's Chapter 9–11 versions.
 - **Pygmalion:** Chapter 1 sends readers here for the details, so the box stays.
 - **Vygotsky key thinker card:** its term list says "Sociocultural Theory." Change it to match if you like. The card itself is unchanged.
 - **Not confirmed:** the *r* = .33 from Rosenthal & Rubin (1978) and the Jussim & Harber (2005) summary are carried over from the live chapter. The review itself is confirmed, but I couldn't confirm the number. The sentence on self-harm and disordered eating has no citation of its own.
 - **Checked only at the abstract or summary level:** the other studies cited here. Read the papers before this goes live.
 - **The Vygotsky quotation** is confirmed, but sources disagree on the page (81 or 87). Check it in *Mind in Society*.
-- **Practice bank (`edcor-310-ch12`):** L12-C2-RC-06 accepts only "physiological" answers. Add "physical and emotional states." L12-C2-TH-03, TH-04, and TH-05 offer "vicarious learning" and "physiological state" as choices, and the chapter now says "vicarious experiences" and "physical and emotional states."
+- **Practice bank (`edcor-310-ch12`):** the readiness questions and the renamed self-efficacy terms are in practice-engines #276.
 - **Aphorism cards in #407 (Baldwin and Vygotsky):** they were added to the live chapter after this draft was approved, so they aren't in it. Carry them over before this goes live. The Vygotsky card replaces the quotation in Concept 5's definition of the zone.
 - **Chapter 13** opens by recalling how "a shrug, a tone, a habit" travels from person to person. That still matches.
-- **Strategy box ratings:** Worked Examples is set to Strong for math, following Chapter 21. Think-Alouds has no rating, because I haven't checked its evidence. Please set one.
+- **Strategy box ratings:** Worked Examples is set to Strong for math, following Chapter 21. Think-Alouds is set to Promising: two small reading studies support it (Bereiter & Bird, 1985; Baumann et al., 1992), and modeling worked only when the strategy was also explained. Please confirm both.
 
 **Images:** none added. The chapter keeps its Bobo doll opening image and both key thinker cards.
 
@@ -212,7 +213,7 @@ Students learn more than what we teach; they learn what we model.
 
 Near the end of His ministry among the Nephites, the Savior told His disciples what He expected of them: "for the works which ye have seen me do that shall ye also do" (3 Nephi 27:21). He didn't point them only to His words. They had watched Him heal the sick, pray, and bless children one by one (3 Nephi 17), and He told them to do what they had seen.
 
-*Teaching in the Savior's Way* asks teachers to emphasize the example of Jesus Christ, whatever topic they're teaching (The Church of Jesus Christ of Latter-day Saints, 2022). This verse is a commandment to disciples. It isn't a statement about how observational learning works, and Bandura's research doesn't depend on it. For a teacher who is also a disciple, it does raise a question worth keeping: what have my students seen me do?
+*Teaching in the Savior's Way* asks teachers to emphasize the example of Jesus Christ, whatever topic they're teaching (The Church of Jesus Christ of Latter-day Saints, 2022). For a teacher who is also a disciple, that raises a question worth keeping: what have my students seen me do?
 
 ▸ *(back to body text)*
 
@@ -327,23 +328,17 @@ Teachers are part of this, in both directions. In a study of 69 teachers and mor
 
 None of this means that you must be cheerful every day. Students can also learn a great deal from watching an adult have a hard morning and handle it well. But how you carry your stress is part of what you teach, and taking care of it is part of the job.
 
-▸ Note box (etb-note) · label: Classroom reality *(kept; reworded)*
-
 One student's panic can spread quickly when no one steps in. Calm can spread too. So can curiosity, and so can the habit of saying, "Okay, what do we know so far?" A teacher can't stop feelings from moving through a room, but she can add something steady for students to pick up.
-
-▸ *(back to body text)*
 
 ### When What Spreads Is Dangerous *(new heading)*
 
 Some of what spreads is serious. Suicide can occur in clusters among young people, and the way it's covered in the media can play a part (Gould & Lake, 2013). Researchers have raised similar concerns about self-harm and disordered eating. Learning by observation may be one reason. If you ever have a concern like this about a student, stay with the student, keep the conversation calm and private, and go to your school counselor or administrator right away. With the rest of the class, follow your school's plan, and don't share or repeat details.
 
-▸ Note box (etb-note) · label: Models in their pockets *(kept; was "Social media as a social contagion vector"; now sourced)*
+### Models in Their Pockets *(new heading; was a note box, "Social media as a social contagion vector"; now sourced)*
 
 Bandura's children watched one adult for a few minutes. Your students can watch thousands of strangers a week, and what they see isn't a random sample. In one experiment, Twitter's system for ranking posts showed people more emotional and angry content than they would have seen in a simple time-ordered feed (Milli et al., 2025).
 
 You don't need to panic about screens to take this seriously. In 2026, the American Academy of Pediatrics moved away from relying on screen time limits alone and toward asking what children are watching, how it's designed, and who is there to talk about it. Those are observational learning questions: who are the models, and what are they modeling?
-
-▸ *(back to body text)*
 
 Phones are only one way that the outside world gets into a classroom. Every student who walks in has been watching, copying, and catching things for years before you met.
 
@@ -390,13 +385,9 @@ Most of these layers are beyond your control. You can't change her mother's shif
 
 In his later work, Bronfenbrenner gave teachers a reason to think otherwise. He came to believe that the real engine of development is close to the child: regular, back-and-forth interactions with people and activities that continue over time and slowly grow more complex. The outer layers matter largely because of what they do to those interactions (Tudge et al., 2009). Reading together every night is one of those interactions, and so are the ten minutes a teacher spends with the same student every day for a year.
 
-▸ Note box (etb-note) · label: One steady adult *(kept; was "What teachers can control — and what that's worth")*
-
 Bronfenbrenner is often quoted as saying that every child needs somebody who is crazy about them. Some of the best evidence for that idea comes from another researcher. Emmy Werner followed nearly 700 children born on the Hawaiian island of Kauai in 1955. About 200 of them grew up facing serious risks, such as poverty and conflict at home, and a third of those children became capable, caring adults anyway.
 
 What was different about them? Several things, but one stood out. Every one of them had been able to form a close bond with at least one caregiver early in life, and many described a favorite teacher who became a role model, a friend, and someone to confide in (Werner, 1993). The study can't prove that those relationships caused the good outcomes. It does suggest what one steady adult might be worth. For some of your students, that adult may be you.
-
-▸ *(back to body text)*
 
 A close relationship gives you influence. It doesn't tell you what to do with it once Ruby sits down beside you with a book that's a little too hard.
 
@@ -468,9 +459,13 @@ Some supports should stay. Glasses aren't a scaffold, and neither is a wheelchai
 
 *The teacher says out loud what a skilled person is thinking.*
 
-Much of what experts do is invisible. A student can watch you read all day and never see the moment when you notice that you're confused, so say it out loud: "Wait, I lost track of who 'he' is. Let me go back a sentence." You're modeling a habit of mind. Then have students try it with a partner before they do it silently on their own.
+Much of what experts do is invisible. A student can watch you read all day and never see the moment when you notice that you're confused, so say it out loud: "Wait, I lost track of who 'he' is. Let me go back a sentence." You're modeling a habit of mind. Name the strategy, explain when it helps, and have students try it with a partner before they do it silently on their own.
 
 In the opening story, one roommate passed along a habit of thought by talking in the dark. A think-aloud uses the same path and sends something better down it.
+
+*The evidence:* Promising. In a study of 80 seventh and eighth graders, reading comprehension improved when teachers thought aloud and also explained the strategies they were using. Thinking aloud without the explanation didn't help (Bereiter & Bird, 1985). In a second study, 66 fourth graders were randomly assigned to groups, and those taught to think aloud got better at noticing when they were confused (Baumann et al., 1992).
+
+*Keep in mind:* Both studies were small, and both were about reading.
 
 ▸ *(back to body text)*
 
@@ -514,7 +509,7 @@ The script is a starting point. The goal is a student who understands why the wo
 - When a student struggles, look at the whole map before you judge. Ask what the student is dealing with, and then teach.
 - Plan how each scaffold will come down before you put it up. If a student still needs it, that tells you what to teach next.
 
-## ▸ Readiness check *(needs to be built: Chapter 12 doesn't have one yet; the format matches Chapters 1–8)*
+## ▸ Readiness check *(24 questions, in the practice bank; the reader format shows them)*
 
 ## ▸ Final Reasoning Task · The Tense Room (etb-frq pp-final-task) *(new; includes the leadership element)*
 
@@ -607,6 +602,10 @@ Bandura, A. (1997). *Self-efficacy: The exercise of control*. W. H. Freeman.
 Bandura, A., Ross, D., & Ross, S. A. (1961). Transmission of aggression through imitation of aggressive models. *Journal of Abnormal and Social Psychology, 63*(3), 575–582. https://doi.org/10.1037/h0045925
 
 Barbieri, C. A., Miller-Cotto, D., Clerjuste, S. N., & Chawla, K. (2023). A meta-analysis of the worked examples effect on mathematics performance. *Educational Psychology Review, 35*, Article 11.
+
+Baumann, J. F., Seifert-Kessell, N., & Jones, L. A. (1992). Effect of think-aloud instruction on elementary students' comprehension monitoring abilities. *Journal of Reading Behavior, 24*(2), 143–172. https://doi.org/10.1080/10862969209547770
+
+Bereiter, C., & Bird, M. (1985). Use of thinking aloud in identification and teaching of reading comprehension strategies. *Cognition and Instruction, 2*(2), 131–156. https://doi.org/10.1207/s1532690xci0202_2
 
 *The Book of Mormon: Another testament of Jesus Christ*. (2013). The Church of Jesus Christ of Latter-day Saints. https://www.churchofjesuschrist.org/study/scriptures/bofm/3-ne/27 
 
