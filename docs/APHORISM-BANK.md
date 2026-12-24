@@ -25,12 +25,12 @@ Each card has an id (`aph-learningNN-name`), and its Learn more has the same id 
 
 Approved by Benjamin December 24, 2026, and placed in the live chapters in the pull request that updates this note. Every chapter now has at least one card. The cross-book record in Econ 150 still needs a matching update.
 
-**Chapters 9–13 are about to be replaced by review drafts.** Checked December 24: the Chapter 9 draft (#405) and Chapter 13 draft (#410) have their new cards. Chapter 10's draft (#405) still needs the roots card, and Chapter 12's (#409) needs the Baldwin and Vygotsky cards. All five drafts need the card format above. Copy the cards from the live chapters before a draft goes live.
+**Chapters 9–13 are about to be replaced by review drafts.** Checked December 24: the Chapter 9 draft (#405) and Chapter 13 draft (#410) have their new cards. Chapter 10's draft (#405) still needs the roots card, and Chapter 12's (#409) needs the Baldwin and Vygotsky cards. All five drafts need the card format above. Copy the cards from the live chapters before a draft goes live. The live roots (10), Vygotsky (12) and Aristotle (13) cards were revised later that day, so the Aristotle card in #410 is an older version.
 
 | Ch. | Line | Placement | Source |
 |---|---|---|---|
 | 9 | Every child needs at least one adult who is irrationally crazy about him or her. | Concept 4, after “Teachers are PACE factors” | **Paraphrase** of Urie Bronfenbrenner, Benjamin's choice of wording. Documented version: “Somebody’s got to be crazy about that kid,” quoted without a source by the National Scientific Council on the Developing Child (2004), p. 1. |
-| 10 | Don’t pull up the roots to check on the flower. | Concept 1, after the gardener paragraph | Old gardening image; earliest version found so far is *The Parlor Gardener* (Boston, 1861). |
+| 10 | Patience stoutly resists pulling up the daisies to see how the roots are doing. (Replaced “Don’t pull up the roots to check on the flower,” December 24) | Concept 1, after the gardener paragraph | Neal A. Maxwell, “Patience,” BYU devotional, November 27, 1979 (wording checked). Not original to him: the image appears in *The Parlor Gardener* (Boston, 1861). |
 | 10 | “That’s normal for his age” is an explanation. You still need a plan. | End of Concept 5 | Mayleigh's draft (#403) |
 | 12 | Children aren’t very good at listening to their elders, but “they have never failed to imitate them.” | Observational Learning, after the 1961 Bobo doll study | James Baldwin, “Fifth Avenue, Uptown,” *Esquire*, July 1960; reprinted in *Nobody Knows My Name* (1961). First half paraphrased. |
 | 12 | What the child can do in cooperation today he can do alone tomorrow. | Zone of Proximal Development, after the definition | Vygotsky, *Thought and Language* (1962 translation), p. 104; 1986 edition, p. 188. Pages confirmed in secondary sources. Replaces the longer *Mind in Society* version that was in the prose. |
