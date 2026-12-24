@@ -279,7 +279,7 @@ Of the five, conscientiousness deserves the most attention from teachers, becaus
 
 Elementary school looks different. In the few studies done there, intelligence was a much stronger predictor of grades than any personality trait, and agreeableness mattered about as much as conscientiousness did (Poropat, 2009).
 
-You've probably seen this for yourself. One student understands everything in class but turns in only half of the work. Another student needs more time to understand the material, but she writes down every deadline and starts early, and she often ends up with the better grade.
+You've probably seen the difference conscientiousness makes. One student understands everything in class but turns in only half of the work. Another student needs more time to understand the material, but she writes down every deadline and starts early, and she often ends up with the better grade.
 
 This is why teaching students to plan, organize, and follow through is worth class time. Those skills help students show what they know. Whether practicing them can also change the underlying trait is a separate question, and the answer comes later in this chapter.
 
