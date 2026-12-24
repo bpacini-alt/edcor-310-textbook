@@ -377,6 +377,7 @@ body {{ margin: 0; }}
 DRAFTS = {
     "chapter9a.html": ("The Great Parenting Debate (draft for review)", "chapter9.html"),
     "chapter10a.html": ("Child Development (draft for review)", "chapter10.html"),
+    "chapter11a.html": ("Constructivism (draft for review)", "chapter11.html"),
 }
 
 DRAFT_BANNER = """<div style="background:#fff8e6;border-bottom:1px solid #e8c96a;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;color:#5a3d00;">
