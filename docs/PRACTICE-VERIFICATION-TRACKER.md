@@ -10,7 +10,7 @@ Started December 12, 2026. Chapters 3–10 and 17–26 added December 13, when t
 |---|---|---|---|---:|---|
 | 1. The Purpose of Education | Dec 1–13, 2026 (practice-engines #149, #171, #176, #178, #189, #205; Learning #280) | Claude, Dec 1 and Dec 10–11. Recall and think-first pools filled out by ChatGPT (Codex), Dec 13 | Not started | 0 | — |
 | 2. Cognitive Biases | Dec 1–12, 2026 (practice-engines #149, #189) | Claude key review, Dec 12 (5 fixes). The Dec 12 retrieval and aphorism items were written by Claude and not yet reviewed by anyone else | Not started | 0 | — |
-| 3. An Introduction to Empiricism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #201) | Claude, Dec 13 | Not started | 0 | — |
+| 3. An Introduction to Empiricism | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #201). Revised Dec 24 for the five-concept chapter (practice-engines #277) | Claude, Dec 13. Dec 24: Benjamin found Tier 3 too weak; a rewrite for Concepts 1–4 is next in line (practice-engines `docs/PRIORITIES.md`) | Not started | 0 | — |
 | 4. Evidence-Based Practice | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #202) | Claude, Dec 13 | Not started | 0 | — |
 | 5. Statistical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #203) | Claude, Dec 13 | Not started | 0 | — |
 | 6. Practical Significance | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #204). Revised Dec 15 to match the new chapter (practice-engines #243, Learning #315) | Claude, Dec 13. Dec 15: about 35 items fixed to match the revised chapter and 6 Tier 3 cases added (Mayleigh’s five and the Leader’s call), written by Claude from Mayleigh’s drafts and not yet reviewed by anyone else | Not started | 0 | — |
@@ -158,27 +158,50 @@ Flag an item if:
 | 1. How Do We Know What We Know? | Recall It First | 1 | 8 | Not checked | |
 | 1. How Do We Know What We Know? | Think First, Then Choose | 1 | 8 | Not checked | |
 | 1. How Do We Know What We Know? | Definition Detective | 1 | 8 | Not checked | |
-| 1. How Do We Know What We Know? | Where does this evidence rank? | 1 | 24 | Not checked | |
+| 1. How Do We Know What We Know? | Could this claim be tested? | 1 | 24 | Not checked | |
 | 1. How Do We Know What We Know? | Use the idea | 2 | 12 | Not checked | |
 | 1. How Do We Know What We Know? | Weigh the case and decide | 3 | 16 | Not checked | |
-| 2. No Single Approach Captures Everything | Recall It First | 1 | 8 | Not checked | |
-| 2. No Single Approach Captures Everything | Think First, Then Choose | 1 | 8 | Not checked | |
-| 2. No Single Approach Captures Everything | Definition Detective | 1 | 8 | Not checked | |
-| 2. No Single Approach Captures Everything | Measurement side or meaning side? | 1 | 24 | Not checked | |
-| 2. No Single Approach Captures Everything | Use the idea | 2 | 12 | Not checked | |
-| 2. No Single Approach Captures Everything | Weigh the case and decide | 3 | 16 | Not checked | |
-| 3. What Evidence Cannot Tell Us | Recall It First | 1 | 8 | Not checked | |
-| 3. What Evidence Cannot Tell Us | Think First, Then Choose | 1 | 8 | Not checked | |
-| 3. What Evidence Cannot Tell Us | Definition Detective | 1 | 8 | Not checked | |
-| 3. What Evidence Cannot Tell Us | Positive or normative? | 1 | 24 | Not checked | |
-| 3. What Evidence Cannot Tell Us | Use the idea | 2 | 12 | Not checked | |
-| 3. What Evidence Cannot Tell Us | Weigh the case and decide | 3 | 16 | Not checked | |
-| 4. Change One Thing; Hold the Rest Constant | Recall It First | 1 | 8 | Not checked | |
-| 4. Change One Thing; Hold the Rest Constant | Think First, Then Choose | 1 | 8 | Not checked | |
-| 4. Change One Thing; Hold the Rest Constant | Definition Detective | 1 | 8 | Not checked | |
+| 1. How Do We Know What We Know? | Choose the Next Evidence Check | 2 | 12 | Not checked | |
+| 1. How Do We Know What We Know? | Grade the proposed plans | 3 | 1 | Not checked | |
+| 1. How Do We Know What We Know? | Decide what the evidence supports | 3 | 1 | Not checked | |
+| 2. What Is, and What Ought to Be | Recall It First | 1 | 8 | Not checked | |
+| 2. What Is, and What Ought to Be | Think First, Then Choose | 1 | 8 | Not checked | |
+| 2. What Is, and What Ought to Be | Definition Detective | 1 | 8 | Not checked | |
+| 2. What Is, and What Ought to Be | Positive or normative? | 1 | 24 | Not checked | |
+| 2. What Is, and What Ought to Be | Use the idea | 2 | 12 | Not checked | |
+| 2. What Is, and What Ought to Be | Weigh the case and decide | 3 | 16 | Not checked | |
+| 2. What Is, and What Ought to Be | Sort Evidence and Value Premises | 2 | 12 | Not checked | |
+| 2. What Is, and What Ought to Be | Grade the proposed plans | 3 | 1 | Not checked | |
+| 2. What Is, and What Ought to Be | Decide what the evidence supports | 3 | 1 | Not checked | |
+| 3. No Single Approach Captures Everything | Recall It First | 1 | 8 | Not checked | |
+| 3. No Single Approach Captures Everything | Think First, Then Choose | 1 | 8 | Not checked | |
+| 3. No Single Approach Captures Everything | Definition Detective | 1 | 8 | Not checked | |
+| 3. No Single Approach Captures Everything | Measurement side or meaning side? | 1 | 24 | Not checked | |
+| 3. No Single Approach Captures Everything | Use the idea | 2 | 12 | Not checked | |
+| 3. No Single Approach Captures Everything | Weigh the case and decide | 3 | 17 | Not checked | |
+| 3. No Single Approach Captures Everything | Match the Question to a Lens | 2 | 12 | Not checked | |
+| 3. No Single Approach Captures Everything | Grade the proposed plans | 3 | 1 | Not checked | |
+| 3. No Single Approach Captures Everything | Decide what the evidence supports | 3 | 1 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Recall It First | 1 | 13 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Think First, Then Choose | 1 | 13 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Blunder or Fact? | 1 | 8 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Definition Detective | 1 | 12 | Not checked | |
 | 4. Change One Thing; Hold the Rest Constant | What is the main threat to this claim? | 1 | 24 | Not checked | |
-| 4. Change One Thing; Hold the Rest Constant | Use the idea | 2 | 12 | Not checked | |
-| 4. Change One Thing; Hold the Rest Constant | Weigh the case and decide | 3 | 16 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Where does this evidence rank? | 1 | 24 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Use the idea | 2 | 19 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Weigh the case and decide | 3 | 34 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Match the Design Problem to Its Fix | 2 | 12 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Grade the proposed plans | 3 | 1 | Not checked | |
+| 4. Change One Thing; Hold the Rest Constant | Decide what the evidence supports | 3 | 1 | Not checked | |
+| 5. What Evidence Cannot Tell Us | Recall It First | 1 | 8 | Not checked | |
+| 5. What Evidence Cannot Tell Us | Think First, Then Choose | 1 | 8 | Not checked | |
+| 5. What Evidence Cannot Tell Us | Definition Detective | 1 | 8 | Not checked | |
+| 5. What Evidence Cannot Tell Us | Which Limit Is Showing? | 1 | 24 | Not checked | |
+| 5. What Evidence Cannot Tell Us | Use the idea | 2 | 12 | Not checked | |
+| 5. What Evidence Cannot Tell Us | Weigh the case and decide | 3 | 16 | Not checked | |
+| 5. What Evidence Cannot Tell Us | Which Half Is at Work? | 2 | 12 | Not checked | |
+| 5. What Evidence Cannot Tell Us | Grade the proposed plans | 3 | 1 | Not checked | |
+| 5. What Evidence Cannot Tell Us | Decide what the evidence supports | 3 | 1 | Not checked | |
 
 ### Chapter 4: Evidence-Based Practice
 
