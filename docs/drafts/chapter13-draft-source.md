@@ -236,7 +236,7 @@ If students feel unique, put that feeling to work. A long lecture about future d
 
 A warm demander shows students real care and expects a great deal of them at the same time. It resembles authoritative parenting, which joins warmth with firm expectations. It suits adolescents well, because they're quick to notice whether an adult respects them.
 
-*Evidence rating:* Promising *(please confirm)*
+*Evidence rating:* Promising *(confirmed by Mayleigh, Dec 24)*
 
 *How well it works.* The whole approach hasn't been tested as a package. A review of 99 studies found that students with better teacher relationships tend to be more engaged and learn more (Roorda et al., 2011). Those studies are correlational, so they can't show what caused what. Two smaller moves have been tested in experiments with middle schoolers.
 
