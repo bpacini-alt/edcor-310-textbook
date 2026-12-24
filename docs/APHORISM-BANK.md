@@ -23,7 +23,9 @@ Each card has an id (`aph-learningNN-name`), and its Learn more has the same id 
 
 ## Chapters 9, 10, 12 and 13: seven new cards, December 24, 2026
 
-Approved by Benjamin December 24, 2026, and placed in the live chapters in the pull request that updates this note. Every chapter now has at least one card. The cross-book record in Econ 150 still needs a matching update.
+Approved by Benjamin December 24, 2026, and placed in the live chapters in the pull request that updates this note. Every chapter now has at least one card. Published in [#407](https://github.com/bpacini-alt/edcor-310-textbook/pull/407); the Maxwell, Vygotsky and Aristotle cards were revised in [#415](https://github.com/bpacini-alt/edcor-310-textbook/pull/415). The cross-book record in Econ 150 was updated the same day.
+
+**Still to do:** Benjamin approved using Baldwin’s [full sentence](https://wist.info/baldwin-james/1232) on the Chapter 12 card. When it goes in, change “Adapted from James Baldwin” to “James Baldwin” and remove the note that the first half is paraphrased.
 
 **Chapters 9–13 are about to be replaced by review drafts.** Checked December 24: the Chapter 9 draft (#405) and Chapter 13 draft (#410) have their new cards. Chapter 10's draft (#405) still needs the roots card, and Chapter 12's (#409) needs the Baldwin and Vygotsky cards. All five drafts need the card format above. Copy the cards from the live chapters before a draft goes live. The live roots (10), Vygotsky (12) and Aristotle (13) cards were revised later that day, so the Aristotle card in #410 is an older version.
 
