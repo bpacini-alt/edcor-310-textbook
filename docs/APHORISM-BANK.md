@@ -27,7 +27,7 @@ Approved by Benjamin December 24, 2026, and placed in the live chapters in the p
 
 **Baldwin, December 24:** the Chapter 12 card now carries his full sentence, supplied by Benjamin, in place of the half-paraphrase.
 
-**Review drafts, December 24:** the revised Chapters 9, 10 and 12 are live with their cards. The Chapter 13 draft (#410) carries the live cards word for word. Chapter 11’s draft (#405) still needs the format above.
+**Review drafts, December 24:** the revised Chapters 9, 10, 12 and 13 are live with their cards. Chapter 11’s draft (#405) still needs the format above. If a live card changes before a draft goes live, copy the change into the draft.
 
 | Ch. | Line | Placement | Source |
 |---|---|---|---|
