@@ -60,9 +60,9 @@
 - **Vygotsky key thinker card:** its term list says "Sociocultural Theory." Change it to match if you like. The card itself is unchanged.
 - **Not confirmed:** the *r* = .33 from Rosenthal & Rubin (1978) and the Jussim & Harber (2005) summary are carried over from the live chapter. The review itself is confirmed, but I couldn't confirm the number. The sentence on self-harm and disordered eating has no citation of its own.
 - **Checked only at the abstract or summary level:** the other studies cited here. Read the papers before this goes live.
-- **The Vygotsky quotation** is confirmed, but sources disagree on the page (81 or 87). Check it in *Mind in Society*.
+- **The Vygotsky quotation** from *Mind in Society* is gone. The aphorism card uses the wording from *Thought and Language* (1962, p. 104) instead; that page is confirmed in secondary sources.
 - **Practice bank (`edcor-310-ch12`):** the readiness questions and the renamed self-efficacy terms are in practice-engines #276.
-- **Aphorism cards in #407 (Baldwin and Vygotsky):** they were added to the live chapter after this draft was approved, so they aren't in it. Carry them over before this goes live. The Vygotsky card replaces the quotation in Concept 5's definition of the zone.
+- **Aphorism cards:** done December 24. The Baldwin and Vygotsky cards are now in this draft, copied from the live chapter.
 - **Chapter 13** opens by recalling how "a shrug, a tone, a habit" travels from person to person. That still matches.
 - **Strategy box ratings:** Worked Examples is set to Strong for math, following Chapter 21. Think-Alouds is set to Promising: two small reading studies support it (Bereiter & Bird, 1985; Baumann et al., 1992), and modeling worked only when the strategy was also explained. Please confirm both.
 
@@ -167,6 +167,10 @@ The adult in these
 was doing what psychologists call
 **modeling** {tip: "Showing how something is done so that others can learn it by watching."},
 or showing how something is done so that others can learn it by watching.
+
+▸ Key aphorism (etb-aphorism) *(copied from the live chapter Dec 24)*
+
+Children have never been very good at listening to their elders, but they have never failed to imitate them.
 
 ### Learning That Doesn't Show *(new heading)*
 
@@ -410,7 +414,12 @@ Suppose two students score the same on a reading test when they work alone. Then
 
 Vygotsky said no. A test of what students can do alone shows only what they've already learned. He was more interested in the
 **zone of proximal development** {tip: "Lev Vygotsky's term for the space between what a learner can do alone and what the learner can do with skilled help."},
-or ZPD, the space between what a learner can do alone and what the learner can do with skilled help. "What a child can do with assistance today," he wrote, "she will be able to do by herself tomorrow" (Vygotsky, 1978, p. 87).
+or ZPD, the space between what a learner can do alone and what the learner can do with skilled help.
+
+▸ Key aphorism (etb-aphorism) *(copied from the live chapter Dec 24; replaces the quotation that was here)*
+
+What the child can do in cooperation today he can do alone tomorrow.
+
 
 ▸ Table (etb-table) *(new; replaces a paragraph)*
 
