@@ -756,6 +756,17 @@ Benjamin will do one more pass on Chapters 13 and 14 later; it isn't scheduled y
 
 **Status:** Deferred until Benjamin is ready for the pass.
 
+### EDCOR 310: Chapter 9 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 9, built on Mayleigh's draft (#401) with Benjamin's notes, has five concepts instead of six. Its practice was matched to the new text in practice-engines.
+
+1. **Opening image.** Chapter 9 has never had one. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
+2. **Blunder or Fact? sets** for the two Misconception callouts (attachment styles and involved families). Until then, "Practice this" opens the concept's practice.
+3. **Judge the Tier 2 and Tier 3 questions** one by one: practice-engines, `docs/ta-projects/practice-quality/chapters/ch09.md`.
+4. **Check Benjamin's Chapter 9 slides, Top Hat quiz and workbook page** against the new text. Epstein's six types and Lorenz are gone.
+5. **Copy the `learning:9` line in `reader/chapter-mastery.js` to Econ 150,** along with the one for Chapter 10.
+6. **The dark opening is off** until Benjamin says the chapter is ready for it.
+
 ### EDCOR 310: Chapter 10 follow-ups (recorded December 24, 2026)
 
 The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benjamin's notes, is the live chapter. Benjamin chose to put the text up first and do the practice later.
