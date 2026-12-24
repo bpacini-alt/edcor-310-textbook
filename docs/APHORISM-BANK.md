@@ -25,7 +25,7 @@ Each card has an id (`aph-learningNN-name`), and its Learn more has the same id 
 
 Approved by Benjamin December 24, 2026, and placed in the live chapters in the pull request that updates this note. Every chapter now has at least one card. The cross-book record in Econ 150 still needs a matching update.
 
-**Chapters 9 and 10 are about to be replaced by the drafts in #405.** Those drafts don't have these cards: Chapter 9's draft needs the Bronfenbrenner card (“The Other Side of the Table”), and Chapter 10's needs the roots card (it already has the plan line). Carry them over before the drafts go live.
+**Chapters 9–13 are about to be replaced by review drafts.** Checked December 24: the Chapter 9 draft (#405) and Chapter 13 draft (#410) have their new cards. Chapter 10's draft (#405) still needs the roots card, and Chapter 12's (#409) needs the Baldwin and Vygotsky cards. All five drafts need the card format above. Copy the cards from the live chapters before a draft goes live.
 
 | Ch. | Line | Placement | Source |
 |---|---|---|---|
