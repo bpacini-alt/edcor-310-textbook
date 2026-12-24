@@ -1,5 +1,7 @@
 # Chapter 14 revision draft: Identity and Belonging
 
+> **This is Mayleigh's draft as she submitted it (#413).** The recommended version built on it is the page itself, `etb-live/chapter14a.html`, on `draft/ch14-recommended`. Where the two differ, the page is current. The pull request lists what changed and why.
+
 *Complete draft, Dec 24, 2026, approved by Mayleigh for Pacini's review. The review page is `etb-live/chapter14a.html`. Built from the live `etb-live/chapter14.html`, unchanged on main as of `e068ae5`. Chapters 12 and 13 are also in review (#409, #410), so check the opening of Concept 1 against the end of Chapter 13 once that's settled.*
 
 ## Notes for Pacini (read first)
