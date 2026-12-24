@@ -268,7 +268,7 @@ def page_rating_html(title, source_path):
 
 # Reader chapters on the mastery model, with their practice banks. Keep in step with `chapters` in
 # reader/chapter-mastery.js.
-MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in range(1, 11)}
+MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in (*range(1, 11), 15)}
 READER_PILOT = {
     "chapter1.html": (1, "", "/chapter2.html"),
     "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
@@ -280,6 +280,7 @@ READER_PILOT = {
     "chapter8.html": (8, "/chapter7.html", "/chapter9.html"),
     "chapter9.html": (9, "/chapter8.html", "/chapter10.html"),
     "chapter10.html": (10, "/chapter9.html", "/chapter11.html"),
+    "chapter15a.html": (15, "/chapter14.html", "/chapter16.html"),
 }
 # Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
 # whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.

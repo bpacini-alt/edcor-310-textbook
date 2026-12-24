@@ -2,6 +2,15 @@
 
 *Complete draft, approved by Mayleigh Dec 24, 2026. The review page is `etb-live/chapter15a.html`. Built from the live `etb-live/chapter15.html` at `b4f0331`. The full audit is in `claude/chapter15-revision-plan.md`.*
 
+## Second pass (December 24, 2026)
+
+The review page `etb-live/chapter15a.html` now goes past this source. Built on Mayleigh's draft, checked against the live chapter and `docs/REWRITTEN-CHAPTER-REVIEW.md`. Where the two differ, the page is current.
+
+- **Restored from the live chapter:** the Disney princess line, "wherever you were in your life when you clicked submit," the on-ramp and the mirror and the scale (useful vs. valid), "horoscopes with better branding" in the Big Picture, WEIRD samples, predictive validity, trait anxiety (Chapter 7), "administrative trivia," optimizing for the wrong time horizon, "the mechanism came after the molecule," "not a personality editor," the swimming pool, "personality is not fate," navel-gazing, and the short "how to read it" lines in the Concept 6 table.
+- **Platform:** reader format with the Mastery Tracker (dark opening off), six vocabulary cards, note boxes folded into prose, the shared classroom box, one Misconception callout (Concept 5), and two folding sections in the strategy box.
+- **Gospel lenses:** shorter, with the caveats out.
+- **New sources:** Bühler et al. (2024), from the abstract; López-Muñoz & Alamo (2009), from the abstract and opening page.
+
 ## Notes for Pacini (read first)
 
 **The argument in one sentence:** Personality is real and can be measured, but a good measurement describes a person as they are now, so teachers can use it to choose support and never to decide who a student is.
