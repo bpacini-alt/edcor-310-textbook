@@ -791,14 +791,15 @@ The revised Chapter 12, built on Mayleigh's draft (#409), is the live chapter. B
 
 ### EDCOR 310: Chapter 13 follow-ups (recorded December 24, 2026)
 
-The revised Chapter 13, built on Mayleigh's draft (#410), is the live chapter. Benjamin approved it December 24, including the use of John 13:15, 17. Readiness questions R-08, R-12 and R-15 were corrected first (practice-engines #293).
+The revised Chapter 13, built on Mayleigh's draft (#410), went live December 24. A second pass restored lines from the earlier chapter, moved it to the reader format with the Mastery Tracker, matched the practice to the text, and added Blunder or Fact? sets for its two Misconception callouts.
 
-1. **Fix the practice questions that contradict the new text.** The list, by question ID, is in #410 under "Practice bank." The main ones: the personal fable no longer explains most teenage risk-taking, 25 is a rough guide, and matching appeals to stages is only a guess. **Do this before students are assigned Chapter 13 (Week 7).**
-2. **Canvas exam item `e310-0549`** needs a new answer: "Being sure that the usual rules and risks don't apply to you." Do this before the Week 7 quiz opens.
-3. **Reader format and Mastery Tracker.** The chapter still uses the older page layout. Add it to `READER_PILOT` and `MASTERY_BANKS`, as with Chapters 9 and 10.
-4. **Citations to confirm** are marked in `docs/drafts/chapter13-draft-source.md`. The statement that empathy comes more easily for people like us has no citation yet. The strategy tracker's 24% to 64% for wise feedback should be 27% to 64%, for the 22 African American students only.
-5. **Add practice for the two aphorism lines,** in Concept 5.
-6. **Check Benjamin's Chapter 13 slides, Top Hat quiz and workbook page** against the new text.
+1. **Canvas exam item `e310-0549`** needs a new answer: "Being sure that the usual rules and risks don't apply to you." Do this before the Week 7 quiz opens.
+2. **Add practice for the two aphorism lines,** in Concept 5.
+3. **Sources.** Most were checked only through abstracts or summaries. The Freud and Narvaez entries, and the Inhelder and Piaget (1958) line in Concept 1, still need checking against the books.
+4. **Strategy tracker:** wise feedback should read 27% to 64%, for the 22 African American students only, instead of 24% to 64%.
+5. **Check Benjamin's Chapter 13 slides, Top Hat quiz and workbook page** against the new text.
+6. **Copy the `learning:13` line in `reader/chapter-mastery.js` to Econ 150.**
+7. **Chapters 9 and 12:** each "Major Concept" label sits above the previous concept's practice panel instead of its own heading. `embed_practice.py` now places panels correctly, so embedding those chapters again fixes it.
 
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
 
