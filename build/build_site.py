@@ -286,6 +286,24 @@ READER_PILOT = {
 DARK_OPENING = {1, 2}
 
 
+LEGENDARY_BANKS = {("learning", "1"): "edcor-310-unit1-legendary"}
+
+
+def legendary_bank(book, unit):
+    """The unit's Legendary bank. Runs open when every concept it lists is Mastered, so stop the build if its
+    chapters don't match the practice banks the book publishes."""
+    def bank(name):
+        text = (SRC / "practice" / "banks" / f"{name}.js").read_text(encoding="utf-8")
+        return json.JSONDecoder().raw_decode(text, text.index("]=") + 2)[0]
+    name = LEGENDARY_BANKS[book, unit]
+    for chapter in bank(name)["chapters"]:
+        concepts = [int(c["number"]) for c in bank(chapter["bank"])["concepts"]]
+        if concepts != chapter["concepts"]:
+            raise SystemExit(f"Chapter {chapter['n']}'s practice has concepts {concepts}, but {name}.js lists "
+                             f"{chapter['concepts']}. Run practice-engines/tools/build_legendary.py, then build again.")
+    return name
+
+
 def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
     """Wrap a captured EdTechBooks fragment as a complete site page.
 
@@ -315,6 +333,12 @@ def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
     if 'class="etb-thinker' in fragment:
         reader_style += '<link rel="stylesheet" href="/assets/etb-thinker.css">\n'
         reader_script += '<script src="/assets/etb-thinker.js" defer></script>\n'
+    # Legendary runs on a unit review page: legendary/ is the one place to edit them.
+    match = re.search(r'<section id="legendary" data-book="([a-z]+)" data-unit="(\d+)"', fragment)
+    if match:
+        reader_style += '<link rel="stylesheet" href="/assets/etb-legendary.css">\n'
+        reader_script += (f'<script src="/practice/banks/{legendary_bank(*match.groups())}.js" defer></script>\n'
+                          '<script src="/assets/etb-legendary.js" defer></script>\n')
     edit_link = ""
     rating = page_rating_html(title, source_path)
     if source_path and fragment.strip():
@@ -439,6 +463,8 @@ def publish_chapters():
     (OUT / "assets" / "page-rating.css").write_text((ROOT / "feedback" / "page-rating.css").read_text(), encoding="utf-8")
     # Key aphorism boxes; aphorism/etb-aphorism.css is the one place to style them (shared with Econ 150).
     (OUT / "assets" / "etb-aphorism.css").write_text((ROOT / "aphorism" / "etb-aphorism.css").read_text(), encoding="utf-8")
+    for ext in ("js", "css"):  # Legendary runs; legendary/ is the one place to edit them
+        (OUT / "assets" / f"etb-legendary.{ext}").write_text((ROOT / "legendary" / f"etb-legendary.{ext}").read_text(encoding="utf-8"), encoding="utf-8")
     # The box family; boxes/etb-boxes.css is the one place to style it (shared with Econ 150).
     (OUT / "assets" / "etb-boxes.css").write_text((ROOT / "boxes" / "etb-boxes.css").read_text(encoding="utf-8"), encoding="utf-8")
     # Image captions and source lines; captions/etb-captions.css is the one place to style them.
