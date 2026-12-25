@@ -13,3 +13,7 @@
   - She now sits behind a solid desk. In the original, the desk faded out under her and she seemed to float.
 - **The bubble line is ours,** not a quote from Forer’s students.
 - **When the new Chapter 15 (#416) goes live:** carry this figure and its `<style>` block into the new page, or the image will disappear. That version opens with Forer’s classroom, so the image fits it even better.
+
+## Approved classroom cut
+
+Benjamin approved `ch15-classroom-cut.gif` on December 25, 2026. The revised close-up softens the student’s expression. The wide shot places her among her classmates, with seven replies appearing one at a time and a four-second final hold. The chapter uses the animated WebP and its last frame for reduced motion. The updated caption briefly explains Forer’s classroom demonstration.
