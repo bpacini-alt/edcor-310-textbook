@@ -4,7 +4,11 @@
    unit's chapters. Runs open once every concept in the unit is Mastered, and stay open. A run is for one
    chapter: nine Tier 3 questions mixed across the unit, then one Tier 4 case from that chapter. The nine have to
    be perfect (the run ends at the first miss, with the explanation), and the case needs 9 of its 10 points.
-   A medal is permanent.
+   A medal is permanent. Chapters can be done in any order.
+
+   Between the nine and the case comes the boss intro (Benjamin approved it December 24, 2026). About one run in
+   four, the ninth right answer first pretends to be wrong. That only ever happens on a right answer to the last
+   question. A real miss shows the right answer immediately, so nobody waits for a joke that isn't coming.
 
    The cases, chapters, and concept numbers come from practice/banks/<unit bank>.js (window.PP_LEGENDARY), built by
    practice-engines/tools/build_legendary.py. The Tier 3 questions come from the chapter banks.
@@ -27,6 +31,22 @@
 
   const runLength = 9;
   const casePass = 9;
+  const jokeOdds = 1 / 4;
+  const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // The boss intro's last line. One is picked at random.
+  const sendOffs = [
+    'May your p-values be small and your courage statistically significant.',
+    'Text your mother. Tell her you were brave.',
+    'Many have entered. Most of them needed a snack afterward.',
+    'Somewhere, a tiny violin is warming up. Prove it wrong.',
+    'Your group project partners can’t help you now. To be fair, they never could.',
+    'May your first instinct be right, and may you leave it alone.',
+    'Breathe in. Breathe out. Stop rereading this sentence.',
+    'If you fail, we’ll tell people it was the Wi-Fi.',
+    'Somewhere, a freshman is telling your story by candlelight.',
+    'Your ancestors are watching. They have notes.',
+    'You trained for this. Or you clicked really fast. We’re about to find out.'
+  ];
   const trying = new URLSearchParams(location.search).get('try') === '1';
   const medalKey = n => `etb:legendary:${book}:${n}`;
   const unitsKey = `etb:legendary-units:${book}`;
@@ -66,6 +86,10 @@
     const levels = read(masteryKey(chapter.n))?.levels || {};
     return chapter.concepts.filter(concept => levels[concept] === 4).length;
   }
+  const proficientIn = chapter => {
+    const levels = read(masteryKey(chapter.n))?.levels || {};
+    return chapter.concepts.every(concept => levels[concept] >= 3);
+  };
   const hasMedal = n => trying ? Boolean(tried[n]) : Boolean(read(medalKey(n))?.earned);
   function isOpen() {
     if (trying) return true;
@@ -201,7 +225,7 @@
       const body = [medal(chapter), el('span', {class: 'lg-name'}, el('b', {text: `Chapter ${chapter.n}`}), el('span', {text: chapter.title}), el('i', {text: detail}))];
       list.append(el('li', {}, open
         ? el('button', {type: 'button', class: 'lg-chapter', on: {click: () => intro(chapter)}}, ...body)
-        : el('a', {class: 'lg-chapter', href: `/chapter${chapter.n}#practice`}, ...body)));
+        : el('a', {class: 'lg-chapter', href: `/chapter${chapter.n}#${proficientIn(chapter) ? 'chapter-practice-quiz' : 'practice'}`}, ...body)));
     }
     show(title, el('p', {class: 'lg-lead', text: 'The hardest medal in the book. It doesn’t count toward your homework, and most runs won’t make it.'}),
       el('p', {class: 'lg-status', text: status}), list,
@@ -249,7 +273,7 @@
   }
 
   function question() {
-    if (run.at >= runLength) { theCase(); return; }
+    if (run.at >= runLength) { if (run.met) theCase(); else boss(); return; }
     const {chapter, id, order} = run.questions[run.at];
     const found = tierThree(chapterOf(chapter)).find(entry => entry.item.id === id);
     if (!found) { run = null; saveRun(); board(true); return; } // the question was removed from its bank
@@ -270,9 +294,25 @@
       if (right) {
         run.at++;
         saveRun();
-        const next = button(run.at < runLength ? 'Next question' : 'Go to the case', question);
-        actions.replaceWith(el('div', {class: 'lg-feedback', 'data-right': 'true', role: 'status'}, el('b', {text: 'Correct.'}), el('p', {text: item.why || ''})), el('div', {class: 'lg-actions'}, next));
-        next.focus();
+        const last = run.at === runLength;
+        const reveal = joked => {
+          const next = button(last ? 'Go to the case' : 'Next question', question);
+          const words = joked ? [el('b', {class: 'lg-joke', text: 'Nah, jk bro. You’re killing it.'}), el('p', {text: `Nine for nine. ${item.why || ''}`})]
+            : [el('b', {text: last ? 'Correct. That’s nine for nine.' : 'Correct.'}), el('p', {text: item.why || ''})];
+          feedback.dataset.right = 'true';
+          feedback.replaceChildren(...words);
+          feedback.after(el('div', {class: 'lg-actions'}, next));
+          next.focus();
+        };
+        const feedback = el('div', {class: 'lg-feedback', role: 'status'});
+        actions.replaceWith(feedback);
+        // Trying the page out, the first run always gets the joke, so it's easy to see.
+        const joke = last && (trying && !tried.joke || Math.random() < jokeOdds);
+        if (!joke) { reveal(false); return; }
+        tried.joke = true;
+        feedback.dataset.right = 'false';
+        feedback.append(el('b', {text: 'Ooh. Not quite.'}), el('p', {text: 'The run ends here. You got 8 right before this one.'}));
+        setTimeout(() => { if (feedback.isConnected) reveal(true); }, 2200);
         return;
       }
       const n = run.chapter;
@@ -293,6 +333,42 @@
   // Keep the last case ID so the next run in the same chapter can use a different one.
   function saveRunEnd() {
     try { sessionStorage.removeItem(runKey); } catch { /* nothing saved */ }
+  }
+
+  /* ---------- the boss intro ---------- */
+
+  // A full-screen dialog. The motion is all in the stylesheet, and every animation runs from hidden to the
+  // finished screen, so with motion off (or after Skip) the finished screen is simply there.
+  function boss() {
+    const begin = button('Begin the case', () => dialog.close());
+    const skip = el('button', {type: 'button', class: 'lg-skip', text: 'Skip', on: {click: () => {
+      dialog.classList.add('lg-still');
+      skip.hidden = true;
+      begin.focus();
+    }}});
+    const title = el('h3', {id: 'lg-boss-title', class: 'lg-boss-title', tabindex: '-1', text: 'The Ultimate Challenge of Legendary Epicness'});
+    const cupBox = el('div', {class: 'lg-boss-cup', 'aria-hidden': 'true'});
+    cupBox.innerHTML = `<span></span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round">${cup}</svg>`;
+    const dialog = el('dialog', {class: 'lg-boss', 'aria-labelledby': 'lg-boss-title'},
+      el('div', {class: 'lg-fuse', 'aria-hidden': 'true'}, ...Array.from({length: runLength}, () => el('i'))),
+      el('div', {class: 'lg-embers', 'aria-hidden': 'true'}, ...Array.from({length: 10}, () => el('i'))),
+      el('div', {class: 'lg-boss-in'}, cupBox, el('p', {class: 'lg-b1', text: 'Nine down.'}), el('p', {class: 'lg-b2', text: 'One case left.'}), title,
+        el('p', {class: 'lg-b3', text: `In order to succeed, you will have to get ${casePass}/10 correct on the final scenario.`}),
+        el('p', {class: 'lg-b4', text: sendOffs[Math.floor(Math.random() * sendOffs.length)]}),
+        el('div', {class: 'lg-b5'}, begin)),
+      skip);
+    if (calm()) { dialog.classList.add('lg-still'); skip.hidden = true; }
+    else setTimeout(() => { skip.hidden = true; if (document.activeElement === document.body || document.activeElement === skip) begin.focus(); }, 6400);
+    dialog.addEventListener('close', () => {
+      dialog.remove();
+      if (!run) return;
+      run.met = true;
+      saveRun();
+      theCase();
+    });
+    root.append(dialog);
+    dialog.showModal();
+    title.focus();
   }
 
   /* ---------- the case ---------- */
