@@ -789,6 +789,15 @@ The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benj
 5. **Copy the new `learning:10` line in `reader/chapter-mastery.js` to Econ 150,** along with the lines for Chapters 9 and 11 when they go live.
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
+### EDCOR 310: Chapter 11 follow-ups (recorded December 24, 2026)
+
+The revised Chapter 11 is built on Mayleigh's draft (#404) with two rounds of Benjamin's notes. Its practice has Best Example First, Blunder or Fact? and readiness questions (practice-engines #285).
+
+1. **Judge the older Tier 2 and Tier 3 questions** one by one: practice-engines, `docs/ta-projects/practice-quality/chapters/ch11.md`. The new questions need a person's review too.
+2. **Check Benjamin's Chapter 11 slides, Top Hat quiz and workbook page** against the new text.
+3. **More Research Side-Quests.** Benjamin loves them. Two that would fit here: whether kids learn more by discovering, and why the first example sticks.
+4. **The dark opening is off** until Benjamin says the chapter is ready for it.
+
 ### EDCOR 310: Chapter 12 follow-ups (recorded December 24, 2026)
 
 The revised Chapter 12, built on Mayleigh's draft (#409), is the live chapter. Benjamin approved it December 24, including the paragraph on suicide and self-harm, the reading of 3 Nephi 27:21, and the two strategy ratings (Worked Examples, Strong for math; Think-Alouds, Promising). Its practice changes went in with practice-engines #276.
