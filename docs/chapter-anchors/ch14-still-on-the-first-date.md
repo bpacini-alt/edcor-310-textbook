@@ -1,6 +1,14 @@
-# Learning 14: Still on the First Date (idea developed, image not made yet)
+# Learning 14: Still on the First Date
 
-**Status, December 24, 2026, 10 PM:** Benjamin asked for a dating comparison built on the optimizer and satisficer idea. Claude wrote the scene and the prompts below. **Benjamin hasn't approved them yet,** and no image exists. The chat is "Textbook image ideas."
+**Status, December 24, 2026, 11 PM:** Benjamin supplied the finished animation and asked to put the image in by itself. This PR places it at the opening of the **live** Chapter 14. Merging is his approval of the image, caption and placement. No chapter text changes.
+
+- **What was made:** five frames, not the four planned below. The left table has someone new every time. The right table has a first date, then meets a second man in frame 2 and stays with him, sharing dessert in frame 5. The friends in the plan were left out.
+- **Files:** `ch14-still-on-the-first-date.gif` is the original as supplied (440 × 440; 1.2 seconds a frame, 2.4 on the last; loops). The `.webp` is the display copy with the same frames and timing. It fills in 135 stray see-through pixels in frame 1 that showed as white specks. The `-still` files are the last frame, for readers who have reduced motion turned on.
+- **Caption on the live page:** "**Still on the first date.** Both of them started by looking around. Only one of them stopped." The planned question, "Who do you think ends up happier?", is held back because the live chapter never answers it. The new Chapter 14 (#423) does, with Schwartz et al. (2011).
+- **Mapping:** the left table is a search that never ends. The right table is exploring and then committing, which is Marcia's **achievement**, not foreclosure (the supplied file was named `Marcia_foreclosure_vs_moratorium.gif`). Don't label it foreclosure.
+- **When #423 goes live:** carry this figure and its `<style>` block into the new page, or the image will disappear. Then decide on the "happier" question, the hook line, and whether Nora moves to Concept 1.
+
+The rest of this note is the plan as written before the image was made.
 
 - **What students should take away (Benjamin):** explore some, but identity comes partly from commitment.
 - **Replaces two earlier ideas:** Nora's crossed-out card, and a dinner-menu version that risked saying "just get hitched."
