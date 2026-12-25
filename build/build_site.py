@@ -268,20 +268,14 @@ def page_rating_html(title, source_path):
 
 # Reader chapters on the mastery model, with their practice banks. Keep in step with `chapters` in
 # reader/chapter-mastery.js.
-MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in (*range(1, 11), 12)}
+LAST_READER_CHAPTER = 26
+MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in range(1, LAST_READER_CHAPTER + 1)}
 READER_PILOT = {
-    "chapter1.html": (1, "", "/chapter2.html"),
-    "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
-    "chapter3.html": (3, "/chapter2.html", "/chapter4.html"),
-    "chapter4.html": (4, "/chapter3.html", "/chapter5.html"),
-    "chapter5.html": (5, "/chapter4.html", "/chapter6.html"),
-    "chapter6.html": (6, "/chapter5.html", "/chapter7.html"),
-    "chapter7.html": (7, "/chapter6.html", "/chapter8.html"),
-    "chapter8.html": (8, "/chapter7.html", "/chapter9.html"),
-    "chapter9.html": (9, "/chapter8.html", "/chapter10.html"),
-    "chapter10.html": (10, "/chapter9.html", "/chapter11.html"),
-    "chapter12a.html": (12, "/chapter11.html", "/chapter13.html"),
+    f"chapter{n}.html": (n, f"/chapter{n - 1}.html" if n > 1 else "",
+                         f"/chapter{n + 1}.html" if n < LAST_READER_CHAPTER else "")
+    for n in range(1, LAST_READER_CHAPTER + 1)
 }
+READER_PILOT["chapter12a.html"] = (12, "/chapter11.html", "/chapter13.html")
 # Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
 # whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.
 DARK_OPENING = {1, 2}
@@ -307,12 +301,11 @@ def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
                          f'data-book-title="The Science of Learning" data-chapter="{number}" '
                          f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"'
                          + ('' if number in DARK_OPENING else ' data-dark-opening="off"') + '></script>\n')
-        # Chapters on the mastery model (reader/chapter-mastery.js lists them). Chapter 1 keeps its hand-built quiz.
+        # Chapters on the mastery model (reader/chapter-mastery.js lists them).
         if number in MASTERY_BANKS:
             reader_style += '<link rel="stylesheet" href="/assets/chapter-mastery.css">\n'
-            quiz = '<script src="/assets/chapter1-quiz.js" defer></script>\n' if number == 1 else ''
             reader_script = (f'<script src="/practice/banks/{MASTERY_BANKS[number]}.js" defer></script>\n'
-                             + quiz + '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
+                             + '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
     # Key Thinker cards: thinker/ is the one place to edit them (shared with Econ 150).
     if 'class="etb-thinker' in fragment:
         reader_style += '<link rel="stylesheet" href="/assets/etb-thinker.css">\n'

@@ -295,7 +295,7 @@
     empty.textContent = 'Use the self-checks in the chapter.';
     practiceList.append(empty);
   }
-  const frq = chapter.querySelector('#pp-frq-wrap, .etb-frq');
+  const frq = (chapter.querySelector('#pp-frq-wrap') || chapter.querySelector('.etb-frq'));
   if (frq) {
     frq.id ||= 'free-response';
     frq.classList.add('read-anchor');
@@ -988,7 +988,16 @@
   const intro = sections.filter(section => !/^concept-\d+$/.test(section.id));
   const rows = [];
   if (intro.length) rows.push({name: intro.length > 1 ? 'Opening & Big Picture' : intro[0].link.textContent.trim(), sections: intro, href: '#' + intro[0].id});
-  for (const section of sections.filter(section => /^concept-\d+$/.test(section.id))) {
+  // A section's practice is the first practice panel after it and before the next section. Some sections have
+  // none, and practice numbers don't always match section numbers (Econ 0, 19, and 20).
+  const practiceFor = new Map();
+  const conceptSections = sections.filter(section => /^concept-\d+$/.test(section.id));
+  for (const panel of chapter.querySelectorAll('details.pp-panel')) {
+    const number = Number(new URL(panel.querySelector('iframe')?.getAttribute('src') || '', location.href).searchParams.get('concept'));
+    const owner = conceptSections.filter(({node}) => node.compareDocumentPosition(panel) & Node.DOCUMENT_POSITION_FOLLOWING).pop();
+    if (number && owner && !practiceFor.has(owner.id)) practiceFor.set(owner.id, number);
+  }
+  for (const section of conceptSections) {
     rows.push({name: section.link.textContent.trim().replace(/^\d+\.\s*/, ''), sections: [section], href: '#' + section.id, number: Number(section.id.split('-')[1])});
   }
   for (const row of rows) {
@@ -1001,7 +1010,7 @@
     const practiceButton = el('button', {type: 'button', class: 'ring-btn'});
     row.practiceRing = makeRing(40, 4.5);
     practiceButton.append(row.practiceRing.svg);
-    if (row.number) practiceButton.addEventListener('click', () => row.openPractice?.());
+    if (practiceFor.has(row.sections[0].id)) practiceButton.addEventListener('click', () => row.openPractice?.());
     const practiceSlot = el('span', {class: 'ring-slot'});
     practiceSlot.append(practiceButton);
     const readButton = el('button', {type: 'button', class: 'ring-btn'});
@@ -1051,6 +1060,7 @@
   if (endCard.previousElementSibling?.classList.contains('after-hook')) endCard.classList.add('after-hook');
   const quizAnchor = document.getElementById('chapter-practice-quiz');
   if (quizAnchor) endCard.querySelector('.read-end-go').href = '#chapter-practice-quiz';
+  if (script?.dataset.next) endCard.querySelector('.read-end-actions').append(el('a', {class: 'read-end-next', href: script.dataset.next}, 'Next chapter →'));
 
   function readingTotals() {
     const done = sections.filter(isRead).length;
@@ -1159,14 +1169,14 @@
     if (!mode) { guides.replaceChildren(); return; }
     const steps = mode === 'mastery' ? `<ol>
 <li><b>Read the chapter.</b> Each concept’s reading circle fills as you read. If you read a section somewhere else, mark it read.</li>
-<li><b>Practice each concept.</b> Tier 1 can fill a concept’s circle two thirds of the way (Familiar). Two first-try right answers at Tier 2 or 3 fill it (Proficient, green).</li>
+<li><b>Practice each concept.</b> Get four new questions right in a row, with at least one from Tier 2 and one from Tier 3, and the concept is Proficient (green). A miss starts the count over.</li>
 <li><b>Homework is complete when every concept is Proficient.</b> Every circle is green.</li>
-<li><b>Take the Practice Quiz.</b> Each concept you get right on the first try moves up one level. It’s the fastest way up, and the only way to Mastered (blue). Each new try favors questions you haven’t seen.</li>
+<li><b>Take the Practice Quiz.</b> It’s ten Tier 3 questions. Get 9 or 10 right, and every Proficient concept becomes Mastered (blue), except one you missed. Each new try favors questions you haven’t seen.</li>
 <li><b>Write the free-response answer and finish its self-check.</b> The chapter counts as mastered when every concept is Mastered and the self-check is done.</li></ol>
 <h4>What Counts</h4><ul>
-<li><b>First tries on new questions.</b> Getting one right after a miss, or answering one you’ve already gotten right, still helps you learn, but it doesn’t move your circle.</li>
-<li><b>Harder questions.</b> Tier 1 stops at Familiar. Tier 2 and 3, and the mixed questions on the Practice Quiz, are the fast way up.</li>
-<li><b>Nothing you practice can lower a circle.</b> A wrong answer costs nothing.</li></ul>` : `<ol>
+<li><b>First tries on new questions.</b> Trying a question again still helps you learn, but it doesn’t add to your count or break it.</li>
+<li><b>Harder questions.</b> Tier 1 alone can’t make a concept Proficient. Move up to Tiers 2 and 3 when Tier 1 feels easy.</li>
+<li><b>You keep what you earn.</b> A wrong answer can start your count over, but it never lowers a level.</li></ul>` : `<ol>
 <li><b>Read the chapter.</b> Each concept’s reading circle fills as you read. If you read a section somewhere else, mark it read.</li>
 <li><b>Practice each concept.</b> Each concept’s practice suggests how many questions to do at each tier. Move up a tier when the one you’re on feels easy.</li>
 <li><b>Pass the readiness check near the end of the chapter.</b> Get ${need} right in a row, and after each one, say honestly whether you could explain it without looking. A miss or a “Not yet” starts the count over.</li>
@@ -1181,7 +1191,8 @@
 
   // Practice as the drawer shows it. Every mode returns the same shape:
   // {mode, share 0–1, tone, status, done, next: {label, go} | null, concepts: Map(number → {share, tone, label, open})}
-  const levelTones = ['none', 'started', 'familiar', 'proficient', 'mastered'];
+  // By level number; level 1 is retired (see chapter-mastery.js).
+  const levelTones = ['none', 'none', 'started', 'proficient', 'mastered'];
   function practiceFromMastery(snap) {
     const concepts = new Map();
     let total = 0;
@@ -1196,12 +1207,12 @@
     const top = allMastered ? 4 : Math.min(3, Math.max(0, ...snap.concepts.map(concept => concept.level)));
     const statusText = snap.mastered ? 'Chapter mastered'
       : allMastered ? 'Every concept Mastered · finish the free-response self-check'
-      : snap.homeworkComplete ? 'Homework complete · the Practice Quiz takes concepts to Mastered'
+      : snap.homeworkComplete ? 'Homework complete · pass the Practice Quiz to reach Mastered'
       : `Homework in progress · ${ready} of ${snap.concepts.length} concepts proficient`;
     let next = null;
     const behind = snap.concepts.find(concept => concept.level < 3);
     const quiz = document.getElementById('chapter-practice-quiz');
-    const frq = document.querySelector('#pp-frq-wrap, .etb-frq');
+    const frq = (document.querySelector('#pp-frq-wrap') || document.querySelector('.etb-frq'));
     if (behind) next = {label: `Next up: ${behind.name} practice →`, go: () => goPractice(behind.number)};
     else if (!allMastered && quiz) next = {label: 'Next up: the Practice Quiz →', go: () => { setSheet(window.matchMedia('(min-width: 1280px)').matches); location.hash = 'chapter-practice-quiz'; }};
     else if (snap.frq && !snap.frqDone && frq) next = {label: 'Next up: the free-response self-check →', go: () => { setSheet(window.matchMedia('(min-width: 1280px)').matches); location.hash = frq.id || 'free-response'; }};
@@ -1278,7 +1289,7 @@
       : ready.unlocked ? 'Readiness check passed · the final reasoning task is open'
       : ready.started || ready.streak ? `Readiness check: ${ready.streak || 0} of ${need} in a row`
       : `Readiness check not started · suggested practice ${percent}% done`;
-    const frq = document.querySelector('#pp-frq-wrap, .etb-frq');
+    const frq = (document.querySelector('#pp-frq-wrap') || document.querySelector('.etb-frq'));
     let next = null;
     if (ready.unlocked && frq) next = {label: 'Next up: the final reasoning task →', go: () => { setSheet(window.matchMedia('(min-width: 1280px)').matches); location.hash = frq.id || 'free-response'; }};
     else if (hasReady && !ready.unlocked && (ready.started || ready.streak || !first)) next = {label: 'Next up: the readiness check →', go: () => openPanelFor(readyFrame())};
@@ -1326,7 +1337,7 @@
     progressButton.setAttribute('aria-label', `Your progress: ${ringLabel}`);
     progressButton.title = `Your progress: ${ringLabel}`;
     for (const row of rows) {
-      const concept = row.number ? practice.concepts.get(row.number) : null;
+      const concept = practice.concepts.get(practiceFor.get(row.sections[0].id)) || null;
       row.practiceButton.hidden = !concept;
       row.practiceLabel = concept ? concept.label : '';
       if (concept) {
@@ -1341,7 +1352,7 @@
     if (guideMode !== practice.mode) {
       guideMode = practice.mode;
       key.innerHTML = practice.mode === 'mastery'
-        ? ['none|Not started', 'started|Practiced', 'familiar|Familiar', 'proficient|Proficient', 'mastered|Mastered'].map(item => `<span data-tone="${item.split('|')[0]}">${item.split('|')[1]}</span>`).join('')
+        ? ['none|Not Practiced', 'started|Practiced', 'proficient|Proficient', 'mastered|Mastered'].map(item => `<span data-tone="${item.split('|')[0]}">${item.split('|')[1]}</span>`).join('')
         : ['none|Not started', 'started|In progress', 'proficient|Suggested practice done'].map(item => `<span data-tone="${item.split('|')[0]}">${item.split('|')[1]}</span>`).join('');
       writeGuides(practice.mode === 'mastery' ? 'mastery' : practice.mode === 'readiness' ? 'readiness' : null, practice.need);
     }
@@ -1449,12 +1460,44 @@
   }, 1000);
   addEventListener('pagehide', () => { write(readingKey, reading); saveSummary(); });
 
+  /* ── Chapter pill: Previous / this chapter / Next (December 24, 2026) ──
+     Hidden while the reader scrolls down, so it never sits on the text being read. It comes back on
+     scrolling up and at the bottom of the page. It stays away from the title card, the dark opening,
+     the Practice and Resources tabs, and anything open on top. See docs/CHAPTER-NAVIGATION-STANDARD.md. */
+  const pill = el('nav', {class: 'chapter-pill', 'aria-label': 'Previous and next chapter'});
+  const {previous: previousUrl, next: nextUrl} = script?.dataset || {};
+  if (previousUrl) pill.append(el('a', {href: previousUrl, 'aria-label': 'Previous chapter'}, '‹ Previous'));
+  pill.append(el('span', {}, /^\d+$/.test(chapterNumber) ? `Chapter ${chapterNumber}` : 'Introduction'));
+  if (nextUrl) pill.append(el('a', {href: nextUrl, 'aria-label': 'Next chapter'}, 'Next ›'));
+  if (previousUrl || nextUrl) document.body.append(pill);
+  const titleCard = chapter.querySelector('.etb-title-card');
+  const smallScreen = matchMedia('(max-width: 850px)');
+  let pillY = scrollY;
+  let pillWanted = false;
+  function placePill() {
+    const atEnd = innerHeight + scrollY >= document.documentElement.scrollHeight - 48;
+    if (atEnd || scrollY < pillY - 12) pillWanted = true;
+    else if (scrollY > pillY + 6) pillWanted = false;
+    if (Math.abs(scrollY - pillY) > 12 || (scrollY > pillY + 6)) pillY = scrollY;
+    const blocked = chapter.hidden || titleCard.getBoundingClientRect().bottom > 0
+      || 'dark' in root.dataset || 'staged' in root.dataset
+      || !sheet.hidden || !practiceSheet.hidden || header.classList.contains('more-open')
+      || (smallScreen.matches && !outline.hidden) || document.querySelector('dialog[open]');
+    // Sit just above the audio player when it is open.
+    const player = document.querySelector('.etb-ap.is-open');
+    pill.style.setProperty('--pill-lift', `${player ? player.offsetHeight : 0}px`);
+    pill.classList.toggle('is-shown', !blocked && (pillWanted || pill.contains(document.activeElement)));
+  }
+  // Opening a sheet, the outline, a dialog, or the audio player changes the page without a scroll.
+  new MutationObserver(records => { if (records.some(record => !pill.contains(record.target))) paint(); })
+    .observe(document.body, {subtree: true, attributes: true, attributeFilter: ['hidden', 'open', 'class']});
+
   /* ── Wire up ─────────────────────────────────────────────────────── */
   let pending = false;
   function paint() {
     if (pending) return;
     pending = true;
-    requestAnimationFrame(() => { pending = false; sequence(); follow(); tuck(); });
+    requestAnimationFrame(() => { pending = false; sequence(); follow(); tuck(); placePill(); });
   }
   addEventListener('scroll', paint, {passive: true});
   addEventListener('resize', paint);
