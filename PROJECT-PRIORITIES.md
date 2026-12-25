@@ -145,7 +145,9 @@ What the standard includes:
 
 **Night mode (December 8, 2026).** Chapters set many of their own colors for a white page. In Night mode the reader now checks every piece of chapter text and gives anything below normal reading contrast (4.5:1) a light or dark color to match what's behind it, and table rows lose their white stripes. Practice panels and callout boxes keep their light backgrounds with dark text, which is readable but bright; dark versions of those are a later polish item.
 
-#### On hold — Convert Learning Chapters 1–8 to the reader format (recorded December 14, 2026)
+#### Done — Convert Learning to the reader format (recorded December 14, 2026; finished December 24)
+
+**Update December 24, 2026: every chapter, 1–26, is in the reader with the Mastery Tracker** (#438; Econ #396). Only Chapters 1 and 2 have the dark opening. The other chapters get it after Benjamin reads the whole chapter. Old Retrieval Practice and misconception boxes are still on the page in Chapters 14–26, and come off as each is revised. To undo the conversion, revert #438 or lower `LAST_READER_CHAPTER` in `build/build_site.py`. The rest of this section is history.
 
 **Status: done except Benjamin's read-throughs (updated December 16, 2026).** Chapters 1–8 are all in the reader format and mastery model; Chapters 5–8 joined December 15 (practice-engines #229, Learning #310, Econ #321). Chapter 8's three Misconception callouts are merged and live (practice-engines #242, Learning #314). On December 16 Claude checked the live Chapters 5–8: each has the reader with no fade, the Big Picture banner, the Mastery Tracker (Week 3 Quiz link for 5–6, Week 4 for 7–8), and the final reasoning task, plus the callouts (Ch 5: 1, Ch 6: 2, Ch 8: 3). Still open: Benjamin's own read-through of Chapters 3–8, after which each one joins `DARK_OPENING`. Earlier: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
 
@@ -273,6 +275,16 @@ Benjamin's design, worked out with Claude. **This replaces the ladder table and 
    - Learning Chapter 1's hand-built quiz (`reader/chapter1-quiz.js`, which mixed Tiers 1–3) is no longer loaded, since the quiz is now all Tier 3. The file is kept until Benjamin says to delete it.
 2. A Legendary pilot on Learning Unit 1. Its review page (`/unit-1-review`) already mixes Chapters 1–8 but isn't connected to the mastery circles. It needs a Legendary run mode, that connection, the unlock, a way to show Tier 4 cases, and the trophy.
 3. Other units as their chapters join the mastery model (Learning 1–8 and Econ 0–1 so far).
+
+**Late December 24: what Benjamin added after trying the idea.** The pilot is built and not merged (Learning #425, Econ #392, practice-engines #299). Hold all three until these are settled, because they change how a run works. Every chapter in both books is on the mastery model now.
+
+- **Unlock ladder (Benjamin's proposal; he asked for thoughts):** concept practice opens after reading the concept; chapter practice after reading the chapter; the mastery challenge, at the bottom of the chapter, once every concept is Proficient; Legendary once all eight chapters in the unit are Mastered, then one chapter at a time.
+- **The key to the mastery challenge** is a question to the student: "Do you feel ready to show your mastery?" Claude suggested also asking students to predict their score, then showing both numbers. Not decided.
+- **A boss battle** before Legendary's last question. Benjamin loves the mock-up, including an occasional fake "wrong" that turns out to be a joke. He wants send-off lines that are funny and never sacrilegious.
+- **Dropped:** one 20-question challenge for the whole unit. The Unit 1 Review stays open to everyone for exam prep.
+- **Two questions for Benjamin:** (1) Are soft reading locks okay, with an "I've already read it" button? Claude recommends them over hard locks. (2) Can students take the eight Legendary challenges in any order? Claude says yes.
+
+**Next action:** Benjamin answers those two, then Claude builds the unlocks and the boss battle together and sends one preview.
 
 #### End-of-chapter quizzing and the finish line (decided December 19, 2026)
 
@@ -717,6 +729,18 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 ### Waiting on Benjamin's review (recorded October 29, 2026)
 
+**Learning chapters waiting for Benjamin (updated December 24, 2026, 10 PM).** Chapters 9, 10 and 11 are live and approved. Read these in this order; each has a preview link in its pull request.
+
+| Chapter | Pull request | What to decide |
+|---|---|---|
+| 15 | [#416](https://github.com/bpacini-alt/edcor-310-textbook/pull/416) (Claude's version, built on Mayleigh's draft) | Is the tone right in "About That Subtitle"? Should "Feeling seen is not the same as being measured" be a second Key Aphorism (Claude says yes)? Approve? **The live page still says conscientiousness is "stronger than IQ"; this version corrects it.** Three Week 8 quiz questions (0019, 0045, 0047) would need to match. |
+| 14 | [#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423), built on [#413](https://github.com/bpacini-alt/edcor-310-textbook/pull/413) | Does Nora work as the hook? Should Concept 4 stay in your first person? Approve "Take the group seriously. Never mistake it for the person." as a Key Aphorism? About 27 practice questions need fixing once the wording is approved. |
+| 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
+| 12, close read | [#422](https://github.com/bpacini-alt/edcor-310-textbook/pull/422) with practice-engines [#297](https://github.com/bpacini-alt/practice-engines/pull/297) | The chapter is live. Should Mirror Neurons be a pill instead of a card? Keep both strategy boxes in Concept 5? |
+| 16–20 | [#430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430), [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–15. |
+
+**Before any of 12–15 goes live:** #422, #423, #424 and #416 were built before the whole book moved to the reader (#438), and each now conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. The chapter itself doesn't conflict.
+
 These items are paused on purpose. Each needs a careful read or a decision, not a quick merge. Leave the pull requests open. Don't close, rewrite, or work around them.
 
 1. **EDCOR 310 Chapters 13–14: moved to "Deferred structural revisions" (November 2, 2026).** Pull requests #34 (editorial pass) and #53 (practice bank) were closed without merging on October 31. What they and the reader reports settled is now under "EDCOR 310: Next pass on Chapters 13–14" below.
@@ -765,28 +789,28 @@ Benjamin will do one more pass on Chapters 13 and 14 later; it isn't scheduled y
 3. **Reuse from the closed drafts, if wanted.** #34's readable red/green comment shows every proposed Chapter 13–14 edit (separating empirical findings from interpretive frameworks, labeling the author's faith perspective, trimming about 1,500 words). #53 held provisional practice questions for both chapters. Both branches still exist; start from current `main` and copy what's useful.
 4. **Settle the Chapters 13–14 title-card labels** (see "Remaining unit-label decisions" under Known problems).
 
-**Status:** Deferred until Benjamin is ready for the pass.
+**Status (December 24, 2026):** mostly overtaken. Chapter 13's revision is live, and Chapter 14's new version ([#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423)) answers items 1 and 2: it opens with one student and keeps the Church citations and "where I teach." The title-card labels (item 4) were settled December 22. What's left is Benjamin's decision on the Chapter 14 hook. Archive this section once Chapter 14 goes live.
 
 ### EDCOR 310: Chapter 9 follow-ups (recorded December 24, 2026)
 
 The revised Chapter 9, built on Mayleigh's draft (#401) with Benjamin's notes, has five concepts instead of six. Its practice was matched to the new text in practice-engines.
 
-1. **Opening image.** Chapter 9 has never had one. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
+1. **Opening image.** Chapter 9 has never had one. The Jim twins idea is selected, with details to check first. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
 2. **Blunder or Fact? sets** for the two Misconception callouts (attachment styles and involved families). Until then, "Practice this" opens the concept's practice.
-3. **Judge the Tier 2 and Tier 3 questions** one by one: practice-engines, `docs/ta-projects/practice-quality/chapters/ch09.md`.
+3. **Tier 2 and Tier 3 practice:** rewritten December 24 and waiting for Benjamin (practice-engines [#308](https://github.com/bpacini-alt/practice-engines/pull/308), then [#435](https://github.com/bpacini-alt/edcor-310-textbook/pull/435)). It still needs a sharpening round.
 4. **Check Benjamin's Chapter 9 slides, Top Hat quiz and workbook page** against the new text. Epstein's six types and Lorenz are gone.
-5. **Copy the `learning:9` line in `reader/chapter-mastery.js` to Econ 150,** along with the one for Chapter 10.
+5. ~~Copy the `learning:9` line to Econ 150.~~ Done December 24; the shared reader files are identical in both books.
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
 ### EDCOR 310: Chapter 10 follow-ups (recorded December 24, 2026)
 
 The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benjamin's notes, is the live chapter. Benjamin chose to put the text up first and do the practice later.
 
-1. **Cover the practice carefully (Benjamin, December 24).** The practice on the page still follows the old text. About 30 Tier 2 and Tier 3 questions contradict it or test something it cut, and so do the ones on the three executive function skills, which are now taught in Chapter 21. None of the 80 Tier 3 questions asks for real judgment. **Do this before students are assigned Chapter 10 (Week 5).** Next action: work through the list in practice-engines, `docs/ta-projects/practice-quality/chapters/ch10.md`, starting with the questions that contradict the chapter.
-2. **Two Week 5 quiz items** (`e310-1612` and `e310-1613` in practice-engines #273) quote the old roots line. Change them to Elder Maxwell's before they go into Canvas.
+1. **Practice: rewritten December 24, waiting for Benjamin** (practice-engines [#301](https://github.com/bpacini-alt/practice-engines/pull/301), then [#428](https://github.com/bpacini-alt/edcor-310-textbook/pull/428)). **Until both merge, about 30 questions on the live page contradict the chapter. Merge before students are assigned Chapter 10 (Week 5).** It still needs a sharpening round. One wording question for Benjamin: the practice uses "guided play," and the chapter never defines it. Claude recommends adding a sentence.
+2. ~~Two Week 5 quiz items with the old roots line.~~ Done December 24; both now quote Elder Maxwell.
 3. **Check Benjamin's Chapter 10 slides, Top Hat quiz and workbook page** against the new text.
 4. **Chapter 11 has the other half of one change.** Piaget's "Every time we teach a child something" line moved to its discovery learning section, which is now live.
-5. **Copy the new `learning:10` line in `reader/chapter-mastery.js` to Econ 150,** along with the lines for Chapters 9 and 11 when they go live.
+5. ~~Copy the `learning:10` line to Econ 150.~~ Done December 24.
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
 ### EDCOR 310: Chapter 11 follow-ups (recorded December 24, 2026)
@@ -795,7 +819,7 @@ The revised Chapter 11 is built on Mayleigh's draft (#404) with two rounds of Be
 
 1. **Judge the older Tier 2 and Tier 3 questions** one by one: practice-engines, `docs/ta-projects/practice-quality/chapters/ch11.md`. The new questions need a person's review too.
 2. **Check Benjamin's Chapter 11 slides, Top Hat quiz and workbook page** against the new text.
-3. **Recheck the Week 6 quiz items** against the live chapter before students take them. They're prepared in practice-engines #273. Next action: ask Claude for the recheck when a TA is assigned Week 6.
+3. **Recheck the Week 6 quiz items** against the live chapter before students take them. They went into Canvas on December 24, shortly before the revised Chapter 11 went live, so they were checked against the older text. A quick search found the key terms still match. Next action: ask Claude to read them one by one.
 4. **More Research Side-Quests.** Benjamin loves them. Two that would fit here: whether kids learn more by discovering, and why the first example sticks.
 5. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
@@ -803,19 +827,19 @@ The revised Chapter 11 is built on Mayleigh's draft (#404) with two rounds of Be
 
 The revised Chapter 12, built on Mayleigh's draft (#409), is the live chapter. Benjamin approved it December 24, including the paragraph on suicide and self-harm, the reading of 3 Nephi 27:21, and the two strategy ratings (Worked Examples, Strong for math; Think-Alouds, Promising). Its practice changes went in with practice-engines #276.
 
-1. **Reader format and Mastery Tracker.** The chapter still uses the older page layout. Add it to `READER_PILOT` and `MASTERY_BANKS`, as with Chapters 9 and 10. Its 24 readiness questions show up then. Mayleigh hasn't reviewed them yet.
-2. **Check the Week 6 Canvas items** against the new text. Nobody has compared them.
+1. ~~Reader format and Mastery Tracker.~~ Done December 24 (#438). Mayleigh hasn't reviewed the 24 readiness questions yet.
+2. ~~Check the Week 6 Canvas items.~~ Done December 24, against the live chapter. Check again if #422 changes the wording.
 3. **Citations to confirm:** *r* = .33 for Rosenthal & Rubin (1978); AAP (2026), Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976). Most studies were checked only at the abstract or summary level.
-4. **Move the whole-chapter aphorism practice** into the concepts that teach each line, and add practice for the Baldwin and Vygotsky lines.
+4. **Aphorism practice:** #422 and practice-engines [#297](https://github.com/bpacini-alt/practice-engines/pull/297) move it into Concept 1. Practice for the Baldwin and Vygotsky lines still needs writing.
 5. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text.
 
 ### EDCOR 310: Chapter 13 follow-ups (recorded December 24, 2026)
 
 The revised Chapter 13, built on Mayleigh's draft (#410), is the live chapter. Benjamin approved it December 24, including the use of John 13:15, 17. Readiness questions R-08, R-12 and R-15 were corrected first (practice-engines #293).
 
-1. **Fix the practice questions that contradict the new text.** The list, by question ID, is in #410 under "Practice bank." The main ones: the personal fable no longer explains most teenage risk-taking, 25 is a rough guide, and matching appeals to stages is only a guess. **Do this before students are assigned Chapter 13 (Week 7).**
-2. **Canvas exam item `e310-0549`** needs a new answer: "Being sure that the usual rules and risks don't apply to you." Do this before the Week 7 quiz opens.
-3. **Reader format and Mastery Tracker.** The chapter still uses the older page layout. Add it to `READER_PILOT` and `MASTERY_BANKS`, as with Chapters 9 and 10.
+1. **Practice that contradicts the new text:** rewritten December 24 for the second-pass chapter, waiting for Benjamin (#424, #436; practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298), [#309](https://github.com/bpacini-alt/practice-engines/pull/309)). **Until then, the live page still has the old questions. Settle this before students are assigned Chapter 13 (Week 7).**
+2. ~~Canvas item `e310-0549`.~~ Fixed in Canvas December 24.
+3. ~~Reader format and Mastery Tracker.~~ Done December 24 (#438).
 4. **Citations to confirm** are marked in `docs/drafts/chapter13-draft-source.md`. The statement that empathy comes more easily for people like us has no citation yet. The strategy tracker's 24% to 64% for wise feedback should be 27% to 64%, for the 22 African American students only.
 5. **Add practice for the two aphorism lines,** in Concept 5.
 6. **Check Benjamin's Chapter 13 slides, Top Hat quiz and workbook page** against the new text.
@@ -854,7 +878,7 @@ Quizzes pair Chapters 21 and 22, so the moves between the two chapters don't cha
 
 - **Chapter 22 hook: done November 27, 2026.** Miller stays, now with his idea of chunks and a Rubik’s Cube paragraph that sets up long-term memory. The old “Four slots isn’t much room…” paragraph was cut because cognitive load now lives in Chapter 21.
 - **Course materials keyed to concept numbers:** Canvas item-bank concept labels and slides for both chapters.
-- **Aphorism bank (Econ 150 repository): recorded November 27, 2026 in [Econ #240](https://github.com/bpacini-alt/Econ-150-textbook/pull/240), pending merge.** Chapter 21 now holds "Clear their path, but make them climb." (Concept 3) and "Memory is the residue of thought." (Concept 4). Chapter 22 holds "The brain is not designed for thinking…" (Concept 3), "Kids do well if they can." (Concept 4), and "Lend them your systems until they can run their own." (Concept 5). "Practice until you are perfect…" is in Chapter 21, Concept 3, Principle 2.
+- **Aphorism bank (Econ 150 repository): merged November 27, 2026 in [Econ #240](https://github.com/bpacini-alt/Econ-150-textbook/pull/240).** Chapter 21 now holds "Clear their path, but make them climb." (Concept 3) and "Memory is the residue of thought." (Concept 4). Chapter 22 holds "The brain is not designed for thinking…" (Concept 3), "Kids do well if they can." (Concept 4), and "Lend them your systems until they can run their own." (Concept 5). "Practice until you are perfect…" is in Chapter 21, Concept 3, Principle 2.
 - **Cross-book anchor ledger (Econ 150 repository):** the selective-attention images stay in Chapter 21, Concept 2. Chapter 22's new anchor is the animated Rubik's Cube solve (`ch22-rubiks-cube-solve.gif`, with a still for reduced motion). Its generation prompt still needs to be recorded in `docs/chapter-anchors/ch22-rubiks-cube-solve.md`.
 - **Chapter 22 recorded audio** (`audio/ch22/`, a preview only, not live) was made from the old text. Regenerate it when narration reaches Chapter 22.
 - **Practice sort** (intrinsic vs. extraneous load) for Chapter 21, Concept 3, during the practice-items work.
