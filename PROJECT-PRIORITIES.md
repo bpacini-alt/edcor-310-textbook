@@ -785,7 +785,7 @@ The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benj
 1. **Cover the practice carefully (Benjamin, December 24).** The practice on the page still follows the old text. About 30 Tier 2 and Tier 3 questions contradict it or test something it cut, and so do the ones on the three executive function skills, which are now taught in Chapter 21. None of the 80 Tier 3 questions asks for real judgment. **Do this before students are assigned Chapter 10 (Week 5).** Next action: work through the list in practice-engines, `docs/ta-projects/practice-quality/chapters/ch10.md`, starting with the questions that contradict the chapter.
 2. **Two Week 5 quiz items** (`e310-1612` and `e310-1613` in practice-engines #273) quote the old roots line. Change them to Elder Maxwell's before they go into Canvas.
 3. **Check Benjamin's Chapter 10 slides, Top Hat quiz and workbook page** against the new text.
-4. **Chapter 11 has the other half of one change.** Piaget's "Every time we teach a child something" line moved to its discovery learning section, in the draft in #405.
+4. **Chapter 11 has the other half of one change.** Piaget's "Every time we teach a child something" line moved to its discovery learning section, which is now live.
 5. **Copy the new `learning:10` line in `reader/chapter-mastery.js` to Econ 150,** along with the lines for Chapters 9 and 11 when they go live.
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
@@ -795,8 +795,9 @@ The revised Chapter 11 is built on Mayleigh's draft (#404) with two rounds of Be
 
 1. **Judge the older Tier 2 and Tier 3 questions** one by one: practice-engines, `docs/ta-projects/practice-quality/chapters/ch11.md`. The new questions need a person's review too.
 2. **Check Benjamin's Chapter 11 slides, Top Hat quiz and workbook page** against the new text.
-3. **More Research Side-Quests.** Benjamin loves them. Two that would fit here: whether kids learn more by discovering, and why the first example sticks.
-4. **The dark opening is off** until Benjamin says the chapter is ready for it.
+3. **Recheck the Week 6 quiz items** against the live chapter before students take them. They're prepared in practice-engines #273. Next action: ask Claude for the recheck when a TA is assigned Week 6.
+4. **More Research Side-Quests.** Benjamin loves them. Two that would fit here: whether kids learn more by discovering, and why the first example sticks.
+5. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
 ### EDCOR 310: Chapter 12 follow-ups (recorded December 24, 2026)
 
