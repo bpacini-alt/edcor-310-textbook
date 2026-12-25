@@ -1,6 +1,6 @@
 # Learning 15: It Knows Me So Well (animated)
 
-**Status, December 25, 2026:** Benjamin supplied the animation, reviewed the revised version (“This is great!”), and asked for one fix, her desk. Placed at the opening of the live Chapter 15 in a pull request for his preview.
+**Status:** approved and live, December 25, 2026 ([PR #445](https://github.com/bpacini-alt/edcor-310-textbook/pull/445)). Benjamin supplied the animation and approved the revised version and caption.
 
 - **What it shows:** the Barnum (Forer) effect. One student is thrilled with her personality page: “It knows me so well!” The view cuts to the whole class, and the same line pops up over seven more students.
 - **Caption:** “**It knows me so well!** How could one page describe everyone in the room?” The chapter answers it in Concept 1, where it describes Forer’s 1949 study.
