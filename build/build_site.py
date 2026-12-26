@@ -334,8 +334,10 @@ def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
     # Legendary runs on a unit review page: legendary/ is the one place to edit them.
     match = re.search(r'<section id="legendary" data-book="([a-z]+)" data-unit="(\d+)"', fragment)
     if match:
-        reader_style += '<link rel="stylesheet" href="/assets/etb-legendary.css">\n'
+        reader_style += ('<link rel="stylesheet" href="/assets/etb-panini.css">\n'
+                         '<link rel="stylesheet" href="/assets/etb-legendary.css">\n')
         reader_script += (f'<script src="/practice/banks/{legendary_bank(*match.groups())}.js" defer></script>\n'
+                          '<script src="/assets/etb-panini.js" defer></script>\n'
                           '<script src="/assets/etb-legendary.js" defer></script>\n')
     edit_link = ""
     rating = page_rating_html(title, source_path)
