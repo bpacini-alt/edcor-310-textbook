@@ -1,6 +1,6 @@
 # Learning 15: It Knows Me So Well (animated)
 
-**Status:** the chalkboard version was approved by Benjamin on December 25, 2026, and is in [PR #448](https://github.com/bpacini-alt/edcor-310-textbook/pull/448). It goes live when that merges. It replaces the first version ([PR #445](https://github.com/bpacini-alt/edcor-310-textbook/pull/445)).
+**Status:** the chalkboard version is approved and live, December 25, 2026 ([PR #448](https://github.com/bpacini-alt/edcor-310-textbook/pull/448)). It replaces the first version ([PR #445](https://github.com/bpacini-alt/edcor-310-textbook/pull/445)).
 
 - **What it shows:** the Barnum (Forer) effect. A chalkboard reads “Dr. Forer’s Personality Assessment.” Eight students read their pages, and one after another each says, “It knows me so well!”
 - **Caption:** “**It knows me so well!** The students said the results described them very well. Dr. Forer had given every one of them the same page.” The picture sets up the puzzle and the caption gives the reveal, as Benjamin asked.
