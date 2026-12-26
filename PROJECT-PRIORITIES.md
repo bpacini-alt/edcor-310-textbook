@@ -891,6 +891,30 @@ Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replace
 - **Class slides.** Benjamin's Google Slides, outside the repositories.
 - **Still open in the chapters:** the doctrine checks flagged in the review notes (James 1:22, D&C 88:118, Elder Maxwell's "hyphenated words" quote, *Teaching in the Savior's Way*, Luke 22:32, D&C 88:78 and 50:22), the Learn More videos (Chapter 25's are all Hattie; one Chapter 26 video is about teacher expectations), and the references marked "confirm" in the review notes.
 
+### EDCOR 310: Chapter 16 follow-ups (recorded December 25, 2026)
+
+**Status:** Postponed by Benjamin on December 25, 2026, until he goes through the whole chapter. Look at all of this together then. The recommendations are Claude's; Benjamin hasn't decided any of them.
+
+**Opening images**
+
+- **The pair no longer sits side by side.** In the reader, the mastery tracker opens the chapter and the 70% worksheet falls below it at half width. Final approval of the pair is still pending from November 24.
+- **Recommended opener: the 70% worksheet,** because its "Believe in Yourself" posters match the hook. Suggested caption: "**Believe in yourself.** What would actually help her believe it?"
+- **Recommended for the tracker: move it to Concept 5,** beside the paragraph on making each student's own progress visible. That paragraph cuts against using a public chart as the chapter's answer. Suggested caption: "**Whose progress?** She can see how far she has come. What does the same chart tell the student with one dot?"
+- **Fix the worksheet art either way.** It says 70%, but only 20 of the 100 answers are circled. One circled answer is right (9 × 9 = 81), and several wrong ones aren't circled (such as 3 × 3 = 12). The alt text says "roughly thirty." It may be possible to re-letter it without new art; this hasn't been tried.
+
+**Mayleigh's revision draft ([PR #430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430))**
+
+- **Errors on the live page that the draft fixes:** the closing says that in Burger's 2009 study one person "quietly hesitated," but that person refused to go on; and Concept 6 paraphrases 2 Nephi 2:13 as "no meaningful choice."
+- **Benjamin's calls:**
+  - Rate Austin's Butterfly "Promising"? (Recommended: yes.)
+  - Take out the "Chapter X" mentions? (Recommended: yes; the ideas are restated in place.)
+  - Cut the Milgram paragraph from the closing? (Recommended: yes.)
+  - Cut "line upon line" (2 Nephi 28:30) from Concept 6? (No recommendation.)
+  - Read the new Final Reasoning Task, "The Confidence Wall." It's the largest addition.
+  - Draft the Readiness Check questions. The page doesn't show the check yet.
+- **Before it goes live:** the draft was built on the old page format, so move it into the reader format and fold its Retrieval Practice boxes into the practice. Carry over any image changes made above.
+- **Still open in the draft:** a citation for the link between an internal locus of control and persistence.
+
 ### EDCOR 310: Chapter 16 rewrite (recorded October 30, 2026)
 
 Benjamin and Claude rewrote Chapter 16 as **Agency and Self-Belief · What Actually Builds It?** (rev. 4, October 30), opening with the self-esteem movement, around six concepts: Self-Esteem, Determinism, Learned Helplessness, Attribution (which now includes feedback and praise), Efficacy Engineering, and Autonomy Support. It replaced the old Chapter 16 ("Agency vs. Determinism") on October 30, after Mayleigh's review.
