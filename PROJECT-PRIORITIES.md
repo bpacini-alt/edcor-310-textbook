@@ -827,7 +827,7 @@ The revised Chapter 11 is built on Mayleigh's draft (#404) with two rounds of Be
 Chapter 12 is final. Benjamin approved Mayleigh's revision (#409) on December 24 and the second version, with his notes, on December 25 (#422, with practice-engines #297). The Week 6 Canvas items were checked against the final text.
 
 1. **A TA should check the new practice** before students are assigned Chapter 12 (Week 6): 50 questions on games, heroes, "I do, we do, you do," think-alouds, and the Baldwin and Vygotsky lines. Claude wrote them, and no one else has checked them. Mayleigh hasn't reviewed the 24 readiness questions yet either.
-2. **Canvas item `e310-0487`** counts scaffolding as a key concept in Vygotsky's theory. The chapter credits the term to Wood, Bruner and Ross (1976). Decide whether to reword it.
+2. **Canvas item `e310-0487`** counts scaffolding as a key concept in Vygotsky's theory. The chapter credits the term to Wood, Bruner and Ross (1976). Benjamin wants it fixed the next time someone is in Canvas; the suggested wording is in practice-engines `docs/PRIORITIES.md`, under "Canvas banks: what's left."
 3. **Citations:** the studies on video games and heroes were checked mostly at the abstract or summary level. Still to confirm: Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976).
 4. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text. The table of four processes is gone, and there are new sections on video games and heroes.
 
