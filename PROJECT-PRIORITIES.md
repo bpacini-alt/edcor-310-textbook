@@ -147,7 +147,7 @@ What the standard includes:
 
 #### Done — Convert Learning to the reader format (recorded December 14, 2026; finished December 24)
 
-**Update December 24, 2026: every chapter, 1–26, is in the reader with the Mastery Tracker** (#438; Econ #396). Only Chapters 1 and 2 have the dark opening. The other chapters get it after Benjamin reads the whole chapter. Old Retrieval Practice and misconception boxes are still on the page in Chapters 14–26. Moving them into practice is built but paused and unfinished ([#442](https://github.com/bpacini-alt/edcor-310-textbook/pull/442), with practice-engines [#313](https://github.com/bpacini-alt/practice-engines/pull/313)); don't merge it yet. Finish it alongside the new versions of Chapters 14–20, which replace the same pages. To undo the conversion, revert #438 or lower `LAST_READER_CHAPTER` in `build/build_site.py`. The rest of this section is history.
+**Update December 24, 2026: every chapter, 1–26, is in the reader with the Mastery Tracker** (#438; Econ #396). Only Chapters 1 and 2 have the dark opening. The other chapters get it after Benjamin reads the whole chapter. Old Retrieval Practice and misconception boxes in Chapters 14–26 moved into practice December 25 ([#442](https://github.com/bpacini-alt/edcor-310-textbook/pull/442)). The new versions of Chapters 14–20 replace the same pages, so check their practice and callouts against the new text when each one is approved. To undo the conversion, revert #438 or lower `LAST_READER_CHAPTER` in `build/build_site.py`. The rest of this section is history.
 
 **Status: done except Benjamin's read-throughs (updated December 16, 2026).** Chapters 1–8 are all in the reader format and mastery model; Chapters 5–8 joined December 15 (practice-engines #229, Learning #310, Econ #321). Chapter 8's three Misconception callouts are merged and live (practice-engines #242, Learning #314). On December 16 Claude checked the live Chapters 5–8: each has the reader with no fade, the Big Picture banner, the Mastery Tracker (Week 3 Quiz link for 5–6, Week 4 for 7–8), and the final reasoning task, plus the callouts (Ch 5: 1, Ch 6: 2, Ch 8: 3). Still open: Benjamin's own read-through of Chapters 3–8, after which each one joins `DARK_OPENING`. Earlier: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
 
@@ -287,6 +287,10 @@ Benjamin's design, worked out with Claude. **This replaces the ladder table and 
 - **Considered and dropped:** a 20-question Unit Challenge. The Unit 1 Review stays open to everyone for exam prep.
 
 **Panini:** the plan is in the private practice-engines repository (`docs/PANINI-PLAN.md`). This repository is public, so keep the details out of it.
+
+**Deferred December 26, but important: check the Tier 3 labels.** In a quick sample, about 4 in 10 Tier 3 questions looked like Tier 2 or lower, and the Mastery Challenge is supposed to be all Tier 3. Come back to it as soon as this work is live. Details are in practice-engines, `docs/PRIORITIES.md`.
+
+**Decided December 26:** nothing here goes live until the ladder, Legendary, the panini, and the end of the chapter all work together.
 
 **Also decided December 25:** Econ gets Legendary runs, the trackers, and Tier 4 and Tier 5 items too. Econ Unit 1's Legendary runs are drafted: nine cases (Chapters 0–8), on a new `/unit-1-review` page. The tracker already works in both books. What Tier 5 does in the books is still open.
 
