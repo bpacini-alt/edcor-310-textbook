@@ -736,10 +736,9 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 | 15 | [#416](https://github.com/bpacini-alt/edcor-310-textbook/pull/416) (Claude's version, built on Mayleigh's draft) | Is the tone right in "About That Subtitle"? Should "Feeling seen is not the same as being measured" be a second Key Aphorism (Claude says yes)? Approve? **The live page still says conscientiousness is "stronger than IQ"; this version corrects it.** Three Week 8 quiz questions (0019, 0045, 0047) would need to match. |
 | 14 | [#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423), built on [#413](https://github.com/bpacini-alt/edcor-310-textbook/pull/413) | Does Nora work as the hook, or should the new image idea open the chapter ([Still on the First Date](docs/chapter-anchors/ch14-still-on-the-first-date.md))? Settle that first. Should Concept 4 stay in your first person? Approve "Take the group seriously. Never mistake it for the person." as a Key Aphorism? About 27 practice questions need fixing once the wording is approved. |
 | 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
-| 12, close read | [#422](https://github.com/bpacini-alt/edcor-310-textbook/pull/422) with practice-engines [#297](https://github.com/bpacini-alt/practice-engines/pull/297) | The chapter is live. Benjamin’s December 25 notes are in the draft. Approve the new sections on video games and heroes, and the text as a whole? |
 | 16–20 | [#430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430), [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–15. |
 
-**Before any of 12–15 goes live:** #422, #423, #424 and #416 were built before the whole book moved to the reader (#438), and each now conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. The chapter itself doesn't conflict.
+**Before any of 13–15 goes live:** #423, #424 and #416 were built before the whole book moved to the reader (#438), and each now conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. The chapter itself doesn't conflict.
 
 These items are paused on purpose. Each needs a careful read or a decision, not a quick merge. Leave the pull requests open. Don't close, rewrite, or work around them.
 
@@ -823,16 +822,14 @@ The revised Chapter 11 is built on Mayleigh's draft (#404) with two rounds of Be
 4. **More Research Side-Quests.** Benjamin loves them. Two that would fit here: whether kids learn more by discovering, and why the first example sticks.
 5. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
-### EDCOR 310: Chapter 12 follow-ups (recorded December 24, 2026)
+### EDCOR 310: Chapter 12 follow-ups (updated December 25, 2026)
 
-The revised Chapter 12, built on Mayleigh's draft (#409), is the live chapter. Benjamin approved it December 24, including the paragraph on suicide and self-harm, the reading of 3 Nephi 27:21, and the two strategy ratings (Worked Examples, Strong for math; Think-Alouds, Promising). Its practice changes went in with practice-engines #276.
+Chapter 12 is final. Benjamin approved Mayleigh's revision (#409) on December 24 and the second version, with his notes, on December 25 (#422, with practice-engines #297). The Week 6 Canvas items were checked against the final text.
 
-1. ~~Reader format and Mastery Tracker.~~ Done December 24 (#438). Mayleigh hasn't reviewed the 24 readiness questions yet.
-2. ~~Check the Week 6 Canvas items.~~ Done December 24, against the live chapter. Check again if #422 changes the wording.
-3. **Citations to confirm:** *r* = .33 for Rosenthal & Rubin (1978); AAP (2026), Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976). Most studies were checked only at the abstract or summary level.
-4. **Aphorism practice:** #422 and practice-engines [#297](https://github.com/bpacini-alt/practice-engines/pull/297) move it into Concept 1. Practice for the Baldwin and Vygotsky lines still needs writing.
-5. **Practice for the December 25 changes, once #422 is approved:** new questions on video games (Concept 3) and heroes as symbolic models (Concept 3). Questions on attention, retention, reproduction and motivation still fit, because the chapter keeps the four terms in one paragraph.
-6. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text.
+1. **A TA should check the new practice** before students are assigned Chapter 12 (Week 6): 50 questions on games, heroes, "I do, we do, you do," think-alouds, and the Baldwin and Vygotsky lines. Claude wrote them, and no one else has checked them. Mayleigh hasn't reviewed the 24 readiness questions yet either.
+2. **Canvas item `e310-0487`** counts scaffolding as a key concept in Vygotsky's theory. The chapter credits the term to Wood, Bruner and Ross (1976). Decide whether to reword it.
+3. **Citations:** the studies on video games and heroes were checked mostly at the abstract or summary level. Still to confirm: Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976).
+4. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text. The table of four processes is gone, and there are new sections on video games and heroes.
 
 ### EDCOR 310: Chapter 13 follow-ups (recorded December 24, 2026)
 
