@@ -551,6 +551,15 @@ def publish_workbook():
     shutil.copyfile(source, destination)
 
 
+def add_panini(path, book, page):
+    """Load the purple panini (panini/) on a page that isn't a chapter. Econ 150's build/wrap_pages.py has the same."""
+    html = path.read_text(encoding="utf-8")
+    if "etb-purple.js" not in html:
+        tags = ('<link rel="stylesheet" href="/assets/etb-panini.css">\n'
+                f'<script src="/assets/etb-purple.js" defer data-book="{book}" data-page="{page}"></script>\n')
+        path.write_text(html.replace("</head>", tags + "</head>", 1), encoding="utf-8")
+
+
 def main():
     # Reading times first: rewrite any title card whose "~ N min read" no longer fits the chapter,
     # so the chapters and the contents page agree. The rule is in build/reading_time.py.
@@ -583,6 +592,10 @@ def main():
         print(f"  {u['label']}: {u['name']} | {chapter_range(u)} | {len(u['outcomes'])} outcomes | intro paras {len(u['intro'])}")
     # Warnings only: aphorism labels, recaps that don't match their cards, and leftover per-chapter aphorism styles.
     subprocess.run([sys.executable, str(ROOT / "aphorism" / "check_aphorisms.py"), str(SRC)], check=False)
+    # The pages outside the chapters get panini too (the tracker loads its own; see frontmatter/frontmatter.py).
+    for name, page in (("joy-of-learning.html", "joy"), ("about.html", "about"), ("contents/index.html", "contents"),
+                       ("how-to-get-the-most-out-of-this-book.html", "howto"), ("recorded-lectures.html", "lectures")):
+        add_panini(OUT / name, "learning", page)
 
 
 if __name__ == "__main__":
