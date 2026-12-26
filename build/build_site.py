@@ -313,7 +313,8 @@ def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
     if (reader_path or source_path) in READER_PILOT:
         number, previous, next_page = READER_PILOT[reader_path or source_path]
         short_title = esc(title.split(": ", 1)[-1])
-        reader_style = '<link rel="stylesheet" href="/assets/reader.css">\n'
+        reader_style = ('<link rel="stylesheet" href="/assets/reader.css">\n'
+                        '<link rel="stylesheet" href="/assets/etb-panini.css">\n')
         reader_script = (f'<script src="/assets/reader.js" defer data-book="learning" '
                          f'data-book-title="The Science of Learning" data-chapter="{number}" '
                          f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"'
@@ -323,6 +324,8 @@ def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
             reader_style += '<link rel="stylesheet" href="/assets/chapter-mastery.css">\n'
             reader_script = (f'<script src="/practice/banks/{MASTERY_BANKS[number]}.js" defer></script>\n'
                              + '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
+        # Pacini's Deli: panini/ is the one place to edit it (shared with Econ 150).
+        reader_script += '<script src="/assets/etb-panini.js" defer></script>\n'
     # Key Thinker cards: thinker/ is the one place to edit them (shared with Econ 150).
     if 'class="etb-thinker' in fragment:
         reader_style += '<link rel="stylesheet" href="/assets/etb-thinker.css">\n'
@@ -457,7 +460,8 @@ def publish_chapters():
     (OUT / "assets" / "page-rating.css").write_text((ROOT / "feedback" / "page-rating.css").read_text(), encoding="utf-8")
     # Key aphorism boxes; aphorism/etb-aphorism.css is the one place to style them (shared with Econ 150).
     (OUT / "assets" / "etb-aphorism.css").write_text((ROOT / "aphorism" / "etb-aphorism.css").read_text(), encoding="utf-8")
-    for ext in ("js", "css"):  # Legendary runs; legendary/ is the one place to edit them
+    for ext in ("js", "css"):  # Legendary runs and Pacini's Deli; edit them in legendary/ and panini/
+        (OUT / "assets" / f"etb-panini.{ext}").write_text((ROOT / "panini" / f"etb-panini.{ext}").read_text(encoding="utf-8"), encoding="utf-8")
         (OUT / "assets" / f"etb-legendary.{ext}").write_text((ROOT / "legendary" / f"etb-legendary.{ext}").read_text(encoding="utf-8"), encoding="utf-8")
     # The box family; boxes/etb-boxes.css is the one place to style it (shared with Econ 150).
     (OUT / "assets" / "etb-boxes.css").write_text((ROOT / "boxes" / "etb-boxes.css").read_text(encoding="utf-8"), encoding="utf-8")

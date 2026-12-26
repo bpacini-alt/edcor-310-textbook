@@ -59,6 +59,13 @@
 #legendary .lg-scene { margin: 0 0 1.5rem; padding: 1rem 1.2rem; background: #f6f8fa; border-radius: 10px; }
 #legendary .lg-scene > :last-child { margin-bottom: 0; }
 #legendary .lg-scene ul { margin: 0; padding-left: 1.2rem; }
+#legendary .lg-graph { margin: 1rem 0 0; }
+#legendary .lg-graph > svg { display: block; width: 100%; height: auto; background: #fff; border-radius: 8px; font: 14px system-ui, -apple-system, "Segoe UI", sans-serif; fill: #33424f; }
+#legendary .lg-grid { fill: none; stroke: #e3e8ec; }
+#legendary .lg-axis { fill: none; stroke: #55636f; stroke-width: 1.5; }
+#legendary .lg-label { font-weight: 650; }
+#legendary .lg-graph figcaption { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; margin-top: .6rem; font-size: 14px; }
+#legendary .lg-graph figcaption svg { width: 34px; height: 8px; margin-right: .45rem; vertical-align: middle; }
 #legendary .lg-step { padding: 1.1rem 0; }
 #legendary .lg-line { padding: 0 0 .9rem; }
 #legendary .lg-line p { margin: 0 0 .45rem; }
@@ -135,4 +142,6 @@
 @media (max-width: 600px) {
   #legendary { padding: 1.4rem 1.1rem 1.6rem; }
   #legendary .lg-board { grid-template-columns: 1fr; }
+  #legendary .lg-graph > svg { font-size: 18px; }
+  #legendary .lg-scene { padding-inline: .7rem; }
 }

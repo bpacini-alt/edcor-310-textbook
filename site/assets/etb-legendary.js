@@ -57,6 +57,8 @@
 
   const read = key => { try { return JSON.parse(localStorage.getItem(key)); } catch { return null; } };
   const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); } catch { /* storage blocked */ } };
+  // Each book names its chapter pages its own way.
+  const chapterPage = n => book === 'econ' ? `/Chapter${n}` : `/chapter${n}`;
   const chapterOf = n => data.chapters.find(chapter => chapter.n === Number(n));
 
   function el(tag, props = {}, ...children) {
@@ -225,7 +227,7 @@
       const body = [medal(chapter), el('span', {class: 'lg-name'}, el('b', {text: `Chapter ${chapter.n}`}), el('span', {text: chapter.title}), el('i', {text: detail}))];
       list.append(el('li', {}, open
         ? el('button', {type: 'button', class: 'lg-chapter', on: {click: () => intro(chapter)}}, ...body)
-        : el('a', {class: 'lg-chapter', href: `/chapter${chapter.n}#${proficientIn(chapter) ? 'chapter-practice-quiz' : 'practice'}`}, ...body)));
+        : el('a', {class: 'lg-chapter', href: `${chapterPage(chapter.n)}#${proficientIn(chapter) ? 'chapter-practice-quiz' : 'practice'}`}, ...body)));
     }
     show(title, el('p', {class: 'lg-lead', text: 'The hardest medal in the book. It doesn’t count toward your homework, and most runs won’t make it.'}),
       el('p', {class: 'lg-status', text: status}), list,
@@ -323,7 +325,7 @@
       actions.replaceWith(el('div', {class: 'lg-feedback', 'data-right': 'false'}, title,
         el('p', {text: `You got ${reached} right before this one.`}),
         el('p', {}, el('b', {text: 'Best answer: '}), item.options[item.answer]), el('p', {text: item.why || ''}),
-        el('p', {}, el('a', {href: `/chapter${where.n}#concept-${concept}`, text: `Review this idea in Chapter ${where.n}`}))),
+        el('p', {}, el('a', {href: `${chapterPage(where.n)}#concept-${concept}`, text: `Review this idea in Chapter ${where.n}`}))),
         el('div', {class: 'lg-actions'}, button('Try another run', () => intro(chapterOf(n))), button('Back to the medals', () => board(true), true)));
       title.focus();
     });
@@ -372,6 +374,31 @@
   }
 
   /* ---------- the case ---------- */
+
+  // A line graph for a case (practice-engines' "graph" field). The alt text carries the same numbers.
+  function graph({x, y, lines, alt}) {
+    const [width, height, left, top, right, bottom] = [560, 380, 68, 14, 14, 50];
+    const px = v => left + v / x.max * (width - left - right);
+    const py = v => height - bottom - v / y.max * (height - top - bottom);
+    const figure = el('figure', {class: 'lg-graph'});
+    const parts = [];
+    for (let v = 0; v <= x.max; v += x.step) parts.push(`<path class="lg-grid" d="M${px(v)} ${top}V${height - bottom}"/><text x="${px(v)}" y="${height - bottom + 18}" text-anchor="middle">${v}</text>`);
+    for (let v = 0; v <= y.max; v += y.step) parts.push(`<path class="lg-grid" d="M${left} ${py(v)}H${width - right}"/><text x="${left - 8}" y="${py(v) + 5}" text-anchor="end">${v}</text>`);
+    parts.push(`<path class="lg-axis" d="M${left} ${top}V${height - bottom}H${width - right}"/>`);
+    lines.forEach((line, i) => parts.push(`<path d="M${px(line.from[0])} ${py(line.from[1])}L${px(line.to[0])} ${py(line.to[1])}" fill="none" stroke="${line.color}" stroke-width="3" stroke-dasharray="${['none', '10 5', '3 4'][i]}"/>`));
+    parts.push(`<text class="lg-label" x="${(left + width - right) / 2}" y="${height - 8}" text-anchor="middle">${x.label}</text>`,
+      `<text class="lg-label" transform="translate(15 ${(top + height - bottom) / 2}) rotate(-90)" text-anchor="middle">${y.label}</text>`);
+    figure.innerHTML = `<svg viewBox="0 0 ${width} ${height}" role="img">${parts.join('')}</svg>`;
+    figure.firstChild.setAttribute('aria-label', alt);
+    const key = el('figcaption', {'aria-hidden': 'true'});
+    lines.forEach((line, i) => {
+      const item = el('span', {text: line.name});
+      item.insertAdjacentHTML('afterbegin', `<svg viewBox="0 0 34 8"><path d="M0 4h34" stroke="${line.color}" stroke-width="3" stroke-dasharray="${['none', '10 5', '3 4'][i]}"/></svg>`);
+      key.append(item);
+    });
+    figure.append(key);
+    return figure;
+  }
 
   const caseTests = item => `This case tests ${item.tests}.`;
 
@@ -445,7 +472,8 @@
     const chapter = chapterOf(run.chapter);
     const h = heading(`The case: ${item.title}`);
     const scene = el('div', {class: 'lg-scene'}, ...item.scenario.map(text => el('p', {text})),
-      item.data ? el('ul', {}, ...item.data.map(text => el('li', {text}))) : null);
+      item.data ? el('ul', {}, ...item.data.map(text => el('li', {text}))) : null,
+      item.graph ? graph(item.graph) : null);
     const steps = item.steps.map((step, k) => stepFields(step, k, run.orders[k]));
     const notice = el('p', {role: 'status', class: 'lg-notice'});
     const actions = el('div', {class: 'lg-actions'}, el('button', {type: 'submit', class: 'lg-go', text: 'Lock in the case'}), quit());
@@ -472,7 +500,7 @@
       steps.forEach((box, k) => { box.disabled = true; box.append(stepFeedback(item.steps[k], k, answers, shares[k])); });
       const title = heading(passed ? `Chapter ${chapter.n} is Legendary` : `${points(total)} of 10 points`);
       const result = el('div', {class: `lg-result${passed ? ' lg-won' : ''}`}, medal(chapter, true), title,
-        el('p', {text: passed ? `Nine for nine, and ${points(total)} of 10 on the case. This medal is yours for good.`
+        el('p', {text: passed ? `Nine for nine, and ${points(total)} of 10 on the case. This medal is yours for good. There’s a golden panino waiting in Pacini’s Deli.`
           : `You went nine for nine, but the case needs ${casePass} of 10. Read the feedback below, then try again.`}),
         el('div', {class: 'lg-actions'}, passed ? null : button('Try another run', () => intro(chapter)), button('Back to the medals', () => board(true), !passed)));
       actions.remove();
