@@ -280,6 +280,24 @@ READER_PILOT = {
 DARK_OPENING = {1, 2}
 
 
+LEGENDARY_BANKS = {("learning", "1"): "edcor-310-unit1-legendary"}
+
+
+def legendary_bank(book, unit):
+    """The unit's Legendary bank. Runs open when every concept it lists is Mastered, so stop the build if its
+    chapters don't match the practice banks the book publishes."""
+    def bank(name):
+        text = (SRC / "practice" / "banks" / f"{name}.js").read_text(encoding="utf-8")
+        return json.JSONDecoder().raw_decode(text, text.index("]=") + 2)[0]
+    name = LEGENDARY_BANKS[book, unit]
+    for chapter in bank(name)["chapters"]:
+        concepts = [int(c["number"]) for c in bank(chapter["bank"])["concepts"]]
+        if concepts != chapter["concepts"]:
+            raise SystemExit(f"Chapter {chapter['n']}'s practice has concepts {concepts}, but {name}.js lists "
+                             f"{chapter['concepts']}. Run practice-engines/tools/build_legendary.py, then build again.")
+    return name
+
+
 def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
     """Wrap a captured EdTechBooks fragment as a complete site page.
 
@@ -295,7 +313,8 @@ def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
     if (reader_path or source_path) in READER_PILOT:
         number, previous, next_page = READER_PILOT[reader_path or source_path]
         short_title = esc(title.split(": ", 1)[-1])
-        reader_style = '<link rel="stylesheet" href="/assets/reader.css">\n'
+        reader_style = ('<link rel="stylesheet" href="/assets/reader.css">\n'
+                        '<link rel="stylesheet" href="/assets/etb-panini.css">\n')
         reader_script = (f'<script src="/assets/reader.js" defer data-book="learning" '
                          f'data-book-title="The Science of Learning" data-chapter="{number}" '
                          f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"'
@@ -305,10 +324,19 @@ def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
             reader_style += '<link rel="stylesheet" href="/assets/chapter-mastery.css">\n'
             reader_script = (f'<script src="/practice/banks/{MASTERY_BANKS[number]}.js" defer></script>\n'
                              + '<script src="/assets/chapter-mastery.js" defer></script>\n' + reader_script)
+        # Pacini's Deli: panini/ is the one place to edit it (shared with Econ 150).
+        reader_script += ('<script src="/assets/etb-panini.js" defer></script>\n'
+                          '<script src="/assets/etb-purple.js" defer></script>\n')
     # Key Thinker cards: thinker/ is the one place to edit them (shared with Econ 150).
     if 'class="etb-thinker' in fragment:
         reader_style += '<link rel="stylesheet" href="/assets/etb-thinker.css">\n'
         reader_script += '<script src="/assets/etb-thinker.js" defer></script>\n'
+    # Legendary runs on a unit review page: legendary/ is the one place to edit them.
+    match = re.search(r'<section id="legendary" data-book="([a-z]+)" data-unit="(\d+)"', fragment)
+    if match:
+        reader_style += '<link rel="stylesheet" href="/assets/etb-legendary.css">\n'
+        reader_script += (f'<script src="/practice/banks/{legendary_bank(*match.groups())}.js" defer></script>\n'
+                          '<script src="/assets/etb-legendary.js" defer></script>\n')
     edit_link = ""
     rating = page_rating_html(title, source_path)
     if source_path and fragment.strip():
@@ -433,6 +461,11 @@ def publish_chapters():
     (OUT / "assets" / "page-rating.css").write_text((ROOT / "feedback" / "page-rating.css").read_text(), encoding="utf-8")
     # Key aphorism boxes; aphorism/etb-aphorism.css is the one place to style them (shared with Econ 150).
     (OUT / "assets" / "etb-aphorism.css").write_text((ROOT / "aphorism" / "etb-aphorism.css").read_text(), encoding="utf-8")
+    # Built by practice-engines/tools/build_purple.py. Never edited here.
+    (OUT / "assets" / "etb-purple.js").write_text((ROOT / "panini" / "etb-purple.js").read_text(encoding="utf-8"), encoding="utf-8")
+    for ext in ("js", "css"):  # Legendary runs and Pacini's Deli; edit them in legendary/ and panini/
+        (OUT / "assets" / f"etb-panini.{ext}").write_text((ROOT / "panini" / f"etb-panini.{ext}").read_text(encoding="utf-8"), encoding="utf-8")
+        (OUT / "assets" / f"etb-legendary.{ext}").write_text((ROOT / "legendary" / f"etb-legendary.{ext}").read_text(encoding="utf-8"), encoding="utf-8")
     # The box family; boxes/etb-boxes.css is the one place to style it (shared with Econ 150).
     (OUT / "assets" / "etb-boxes.css").write_text((ROOT / "boxes" / "etb-boxes.css").read_text(encoding="utf-8"), encoding="utf-8")
     # Image captions and source lines; captions/etb-captions.css is the one place to style them.
@@ -518,6 +551,15 @@ def publish_workbook():
     shutil.copyfile(source, destination)
 
 
+def add_panini(path, book, page):
+    """Load the purple panini (panini/) on a page that isn't a chapter. Econ 150's build/wrap_pages.py has the same."""
+    html = path.read_text(encoding="utf-8")
+    if "etb-purple.js" not in html:
+        tags = ('<link rel="stylesheet" href="/assets/etb-panini.css">\n'
+                f'<script src="/assets/etb-purple.js" defer data-book="{book}" data-page="{page}"></script>\n')
+        path.write_text(html.replace("</head>", tags + "</head>", 1), encoding="utf-8")
+
+
 def main():
     # Reading times first: rewrite any title card whose "~ N min read" no longer fits the chapter,
     # so the chapters and the contents page agree. The rule is in build/reading_time.py.
@@ -550,6 +592,10 @@ def main():
         print(f"  {u['label']}: {u['name']} | {chapter_range(u)} | {len(u['outcomes'])} outcomes | intro paras {len(u['intro'])}")
     # Warnings only: aphorism labels, recaps that don't match their cards, and leftover per-chapter aphorism styles.
     subprocess.run([sys.executable, str(ROOT / "aphorism" / "check_aphorisms.py"), str(SRC)], check=False)
+    # The pages outside the chapters get panini too (the tracker loads its own; see frontmatter/frontmatter.py).
+    for name, page in (("joy-of-learning.html", "joy"), ("about.html", "about"), ("contents/index.html", "contents"),
+                       ("how-to-get-the-most-out-of-this-book.html", "howto"), ("recorded-lectures.html", "lectures")):
+        add_panini(OUT / name, "learning", page)
 
 
 if __name__ == "__main__":
