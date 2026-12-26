@@ -147,7 +147,7 @@ What the standard includes:
 
 #### Done — Convert Learning to the reader format (recorded December 14, 2026; finished December 24)
 
-**Update December 24, 2026: every chapter, 1–26, is in the reader with the Mastery Tracker** (#438; Econ #396). Only Chapters 1 and 2 have the dark opening. The other chapters get it after Benjamin reads the whole chapter. Old Retrieval Practice and misconception boxes are still on the page in Chapters 14–26, and come off as each is revised. To undo the conversion, revert #438 or lower `LAST_READER_CHAPTER` in `build/build_site.py`. The rest of this section is history.
+**Update December 24, 2026: every chapter, 1–26, is in the reader with the Mastery Tracker** (#438; Econ #396). Only Chapters 1 and 2 have the dark opening. The other chapters get it after Benjamin reads the whole chapter. Old Retrieval Practice and misconception boxes are still on the page in Chapters 14–26. Moving them into practice is built but paused and unfinished ([#442](https://github.com/bpacini-alt/edcor-310-textbook/pull/442), with practice-engines [#313](https://github.com/bpacini-alt/practice-engines/pull/313)); don't merge it yet. Finish it alongside the new versions of Chapters 14–20, which replace the same pages. To undo the conversion, revert #438 or lower `LAST_READER_CHAPTER` in `build/build_site.py`. The rest of this section is history.
 
 **Status: done except Benjamin's read-throughs (updated December 16, 2026).** Chapters 1–8 are all in the reader format and mastery model; Chapters 5–8 joined December 15 (practice-engines #229, Learning #310, Econ #321). Chapter 8's three Misconception callouts are merged and live (practice-engines #242, Learning #314). On December 16 Claude checked the live Chapters 5–8: each has the reader with no fade, the Big Picture banner, the Mastery Tracker (Week 3 Quiz link for 5–6, Week 4 for 7–8), and the final reasoning task, plus the callouts (Ch 5: 1, Ch 6: 2, Ch 8: 3). Still open: Benjamin's own read-through of Chapters 3–8, after which each one joins `DARK_OPENING`. Earlier: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
 
@@ -764,10 +764,9 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 | 15 | [#416](https://github.com/bpacini-alt/edcor-310-textbook/pull/416) (Claude's version, built on Mayleigh's draft) | Is the tone right in "About That Subtitle"? Should "Feeling seen is not the same as being measured" be a second Key Aphorism (Claude says yes)? Approve? **The live page still says conscientiousness is "stronger than IQ"; this version corrects it.** Three Week 8 quiz questions (0019, 0045, 0047) would need to match. |
 | 14 | [#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423), built on [#413](https://github.com/bpacini-alt/edcor-310-textbook/pull/413) | Does Nora work as the hook, or should the new image idea open the chapter ([Still on the First Date](docs/chapter-anchors/ch14-still-on-the-first-date.md))? Settle that first. Should Concept 4 stay in your first person? Approve "Take the group seriously. Never mistake it for the person." as a Key Aphorism? About 27 practice questions need fixing once the wording is approved. |
 | 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
-| 12, close read | [#422](https://github.com/bpacini-alt/edcor-310-textbook/pull/422) with practice-engines [#297](https://github.com/bpacini-alt/practice-engines/pull/297) | The chapter is live. Should Mirror Neurons be a pill instead of a card? Keep both strategy boxes in Concept 5? |
 | 16–20 | [#430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430), [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–15. |
 
-**Before any of 12–15 goes live:** #422, #423, #424 and #416 were built before the whole book moved to the reader (#438), and each now conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. The chapter itself doesn't conflict.
+**Before any of 13–15 goes live:** #423, #424 and #416 were built before the whole book moved to the reader (#438), and each now conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. The chapter itself doesn't conflict.
 
 These items are paused on purpose. Each needs a careful read or a decision, not a quick merge. Leave the pull requests open. Don't close, rewrite, or work around them.
 
@@ -851,15 +850,14 @@ The revised Chapter 11 is built on Mayleigh's draft (#404) with two rounds of Be
 4. **More Research Side-Quests.** Benjamin loves them. Two that would fit here: whether kids learn more by discovering, and why the first example sticks.
 5. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
-### EDCOR 310: Chapter 12 follow-ups (recorded December 24, 2026)
+### EDCOR 310: Chapter 12 follow-ups (updated December 25, 2026)
 
-The revised Chapter 12, built on Mayleigh's draft (#409), is the live chapter. Benjamin approved it December 24, including the paragraph on suicide and self-harm, the reading of 3 Nephi 27:21, and the two strategy ratings (Worked Examples, Strong for math; Think-Alouds, Promising). Its practice changes went in with practice-engines #276.
+Chapter 12 is final. Benjamin approved Mayleigh's revision (#409) on December 24 and the second version, with his notes, on December 25 (#422, with practice-engines #297). The Week 6 Canvas items were checked against the final text.
 
-1. ~~Reader format and Mastery Tracker.~~ Done December 24 (#438). Mayleigh hasn't reviewed the 24 readiness questions yet.
-2. ~~Check the Week 6 Canvas items.~~ Done December 24, against the live chapter. Check again if #422 changes the wording.
-3. **Citations to confirm:** *r* = .33 for Rosenthal & Rubin (1978); AAP (2026), Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976). Most studies were checked only at the abstract or summary level.
-4. **Aphorism practice:** #422 and practice-engines [#297](https://github.com/bpacini-alt/practice-engines/pull/297) move it into Concept 1. Practice for the Baldwin and Vygotsky lines still needs writing.
-5. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text.
+1. **A TA should check the new practice** before students are assigned Chapter 12 (Week 6): 50 questions on games, heroes, "I do, we do, you do," think-alouds, and the Baldwin and Vygotsky lines. Claude wrote them, and no one else has checked them. Mayleigh hasn't reviewed the 24 readiness questions yet either.
+2. **Canvas item `e310-0487`** counts scaffolding as a key concept in Vygotsky's theory. The chapter credits the term to Wood, Bruner and Ross (1976). Benjamin wants it fixed the next time someone is in Canvas; the suggested wording is in practice-engines `docs/PRIORITIES.md`, under "Canvas banks: what's left."
+3. **Citations:** the studies on video games and heroes were checked mostly at the abstract or summary level. Still to confirm: Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976).
+4. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text. The table of four processes is gone, and there are new sections on video games and heroes.
 
 ### EDCOR 310: Chapter 13 follow-ups (recorded December 24, 2026)
 
@@ -920,6 +918,30 @@ Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replace
 - **Top Hat reading-check quizzes.** Check any Chapter 25–26 quizzes against the new text (process: `docs/READING-CHECK-QUIZ-QTI-WORKFLOW.md`; tools in `quizzes/top-hat/`).
 - **Class slides.** Benjamin's Google Slides, outside the repositories.
 - **Still open in the chapters:** the doctrine checks flagged in the review notes (James 1:22, D&C 88:118, Elder Maxwell's "hyphenated words" quote, *Teaching in the Savior's Way*, Luke 22:32, D&C 88:78 and 50:22), the Learn More videos (Chapter 25's are all Hattie; one Chapter 26 video is about teacher expectations), and the references marked "confirm" in the review notes.
+
+### EDCOR 310: Chapter 16 follow-ups (recorded December 25, 2026)
+
+**Status:** Postponed by Benjamin on December 25, 2026, until he goes through the whole chapter. Look at all of this together then. The recommendations are Claude's; Benjamin hasn't decided any of them.
+
+**Opening images**
+
+- **The pair no longer sits side by side.** In the reader, the mastery tracker opens the chapter and the 70% worksheet falls below it at half width. Final approval of the pair is still pending from November 24.
+- **Recommended opener: the 70% worksheet,** because its "Believe in Yourself" posters match the hook. Suggested caption: "**Believe in yourself.** What would actually help her believe it?"
+- **Recommended for the tracker: move it to Concept 5,** beside the paragraph on making each student's own progress visible. That paragraph cuts against using a public chart as the chapter's answer. Suggested caption: "**Whose progress?** She can see how far she has come. What does the same chart tell the student with one dot?"
+- **Fix the worksheet art either way.** It says 70%, but only 20 of the 100 answers are circled. One circled answer is right (9 × 9 = 81), and several wrong ones aren't circled (such as 3 × 3 = 12). The alt text says "roughly thirty." It may be possible to re-letter it without new art; this hasn't been tried.
+
+**Mayleigh's revision draft ([PR #430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430))**
+
+- **Errors on the live page that the draft fixes:** the closing says that in Burger's 2009 study one person "quietly hesitated," but that person refused to go on; and Concept 6 paraphrases 2 Nephi 2:13 as "no meaningful choice."
+- **Benjamin's calls:**
+  - Rate Austin's Butterfly "Promising"? (Recommended: yes.)
+  - Take out the "Chapter X" mentions? (Recommended: yes; the ideas are restated in place.)
+  - Cut the Milgram paragraph from the closing? (Recommended: yes.)
+  - Cut "line upon line" (2 Nephi 28:30) from Concept 6? (No recommendation.)
+  - Read the new Final Reasoning Task, "The Confidence Wall." It's the largest addition.
+  - Draft the Readiness Check questions. The page doesn't show the check yet.
+- **Before it goes live:** the draft was built on the old page format, so move it into the reader format and fold its Retrieval Practice boxes into the practice. Carry over any image changes made above.
+- **Still open in the draft:** a citation for the link between an internal locus of control and persistence.
 
 ### EDCOR 310: Chapter 16 rewrite (recorded October 30, 2026)
 
