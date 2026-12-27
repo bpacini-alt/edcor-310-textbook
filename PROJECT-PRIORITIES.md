@@ -190,7 +190,7 @@ Readiness checks and final reasoning tasks: live for Chapters 1–8 (3–4 on De
 - Concept 5 (Building Resilience): “A struggling student needs us to lower the bar.” Fact: warmth and challenge are two dials, not a trade-off. Rule of thumb: “I believe you, I am staying with you, and we are still taking the next step.”
 Each chosen callout got a Blunder or Fact? set and a Tier 2 fix-it case, as in Chapters 1–2.
 
-**Leave alone for now:** the empty branch `aphorisms/approved-dec14-cards`. Benjamin said to keep it for now.
+**OK to delete (Benjamin, December 27, 2026):** the branch `aphorisms/approved-dec14-cards` in both books, and `aphorisms/econ-2-and-16` in Econ 150 (from closed Econ #407). Claude checked that the first has nothing `main` lacks, but its session wasn't allowed to delete branches. Next action: delete all three on GitHub's Branches page during the next cleanup.
 
 #### Homework guide in the Progress drawer (December 8, 2026)
 
@@ -733,12 +733,18 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 | Chapter | Pull request | What to decide |
 |---|---|---|
-| 15 | [#416](https://github.com/bpacini-alt/edcor-310-textbook/pull/416) (Claude's version, built on Mayleigh's draft) | Is the tone right in "About That Subtitle"? Should "Feeling seen is not the same as being measured" be a second Key Aphorism (Claude says yes)? Approve? **The live page still says conscientiousness is "stronger than IQ"; this version corrects it.** Three Week 8 quiz questions (0019, 0045, 0047) would need to match. |
-| 14 | [#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423), built on [#413](https://github.com/bpacini-alt/edcor-310-textbook/pull/413) | Does Nora work as the hook, or should the new image idea open the chapter ([Still on the First Date](docs/chapter-anchors/ch14-still-on-the-first-date.md))? Settle that first. Should Concept 4 stay in your first person? Approve "Take the group seriously. Never mistake it for the person." as a Key Aphorism? About 27 practice questions need fixing once the wording is approved. |
+| 15 | [#416](https://github.com/bpacini-alt/edcor-310-textbook/pull/416) (Claude's version, built on Mayleigh's draft) | **Ready to publish (December 27): merging it puts the chapter live.** Is the tone right in "About That Subtitle"? The pencil card settled the second Key Aphorism. **The live page still says conscientiousness is "stronger than IQ"; this version corrects it.** Afterward, fix Week 8 Canvas items 0045 (says research shows warmth alone doesn't work) and 0047 (says change is most likely in adolescence). |
+| 14 | [#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423). It contains all of Mayleigh's draft, #413, which is now closed | Does Nora work as the hook? The first-date image already opens the page. Should Concept 4 stay in your first person? Approve "Take the group seriously. Never mistake it for the person." as a Key Aphorism? About 27 practice questions need fixing once the wording is approved. |
 | 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
 | 16–20 | [#430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430), [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–15. |
 
-**Before any of 13–15 goes live:** #423, #424 and #416 were built before the whole book moved to the reader (#438), and each now conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. The chapter itself doesn't conflict.
+**Added December 27, 2026 (Claude, aphorisms and opening images close-out chat):**
+
+- **Chapter 14's image question is settled.** Still on the First Date opens the live chapter. What's left is where Nora's story goes. As of later that morning, #423 and #416 both have their opening images.
+- **Aphorisms are finished in both books** (62 cards here, 54 in Econ 150), and the open revision drafts for Chapters 14–26 already carry the live cards. One check is left: confirm the *Make It Stick* page number (p. 3) on the Chapter 22 card against the book.
+- **Chapter 16's opening pair** is the one image decision left in this book. It waits for the full read of the chapter; see "Chapter 16 follow-ups" below.
+
+**Before 13 goes live:** #424 was built before the whole book moved to the reader (#438) and conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. (#416 and #423 were brought up to date on December 27.)
 
 These items are paused on purpose. Each needs a careful read or a decision, not a quick merge. Leave the pull requests open. Don't close, rewrite, or work around them.
 
@@ -794,7 +800,7 @@ Benjamin will do one more pass on Chapters 13 and 14 later; it isn't scheduled y
 
 The revised Chapter 9, built on Mayleigh's draft (#401) with Benjamin's notes, has five concepts instead of six. Its practice was matched to the new text in practice-engines.
 
-1. **Opening image.** Chapter 9 has never had one. The Jim twins idea is selected, with details to check first. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
+1. **Opening image: done December 25, 2026.** Two Men Named Jim is live ([#447](https://github.com/bpacini-alt/edcor-310-textbook/pull/447)). *Earlier note:* Chapter 9 has never had one. The Jim twins idea is selected, with details to check first. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
 2. **Blunder or Fact? sets** for the two Misconception callouts (attachment styles and involved families). Until then, "Practice this" opens the concept's practice.
 3. **Tier 2 and Tier 3 practice:** rewritten December 24 and waiting for Benjamin (practice-engines [#308](https://github.com/bpacini-alt/practice-engines/pull/308), then [#435](https://github.com/bpacini-alt/edcor-310-textbook/pull/435)). It still needs a sharpening round.
 4. **Check Benjamin's Chapter 9 slides, Top Hat quiz and workbook page** against the new text. Epstein's six types and Lorenz are gone.
@@ -851,7 +857,7 @@ The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These 
 - **PR #119.** Its accuracy fixes are superseded by the rewrite and can be closed once Benjamin merges it.
 - **Video links.** Confirm the six Learn More videos in Chapters 17 and 18 still match their titles. Their addresses are unchanged from the earlier versions.
 - **Record for later.** Chapter 18's interdependence advice leans on Robbers Cave and the contact research. Classroom evidence on the jigsaw method could strengthen it.
-- **Worth Remembering line needs approval.** Benjamin isn't sure one of the Chapter 17–18 aphorisms has enough power yet. He will say which one.
+- **Worth Remembering line needs approval. Archived December 27, 2026 (Benjamin, close-out):** aphorisms are finished in both books, so nothing is pending. *Earlier note:* Benjamin isn't sure one of the Chapter 17–18 aphorisms has enough power yet. He will say which one.
 - **Chapter 17 recap line.** The end-of-chapter recap still reads "Sometimes. Examine it, then keep the good ones on purpose." The same line in Concept 1 now uses Benjamin's newer wording. Decide whether the recap should match.
 - **Retrieval practice.** Settled for both books on December 5, 2026. See "Retrieval practice and misconception cards" above.
 - **Add practice.** Chapters 17 and 18 still need practice.
