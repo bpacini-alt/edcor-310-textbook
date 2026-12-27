@@ -308,6 +308,16 @@ Benjamin's design, worked out with Claude. **This replaces the ladder table and 
 - **Chapter Review, Mastery Challenge, pre-quiz, and Legendary runs** fill the screen everywhere. Leaving keeps the round, and the page offers to go back to it.
 - **Tried and dropped:** opening big graphs and tables expanded. They fit the side panel.
 
+**Parked December 27, so the practice, mastery, and panini work can wrap up first (Benjamin):**
+
+- Merge the sharpened questions for Learning Chapters 1–5 (`practice-engines` pull requests #306, #307, #310, #316, #317), then rebuild them into the book. Needs Benjamin's yes.
+- Benjamin reads the tour for voice, and writes Learning's foreword.
+- Someone reviews the 17 Unit 1 Legendary cases.
+- The tier check on Tier 2 and Tier 3 questions.
+- Side quests and Legendary cases for Units 2–4.
+
+**Still open in the practice, mastery, and panini work:** Benjamin confirms the pre-quiz's place and the optional written question, and whether Minis get a small moment of their own. Then the two whole-chapter tests (one phone, one laptop), and it's ready to go live.
+
 **Before Week 1: Learning Chapters 1–5 get the sharpened questions** (see the Winter 2027 punchlist), so questions don't change partway through the pilot. **Learning still needs its own foreword,** written by Benjamin, like Econ's introduction.
 
 **Decided December 26:** nothing here goes live until the ladder, Legendary, the panini, and the end of the chapter all work together.
@@ -790,6 +800,12 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 | 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
 | 16–20 | [#430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430), [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–15. |
 
+**Added December 27, 2026 (Claude, aphorisms and opening images close-out chat):**
+
+- **Chapter 14's image question is settled.** Still on the First Date opens the live chapter. What's left is where Nora's story goes. Neither #423 nor #416 has its chapter's opening image yet, so carry the image and its styles into the new page before it goes live. The steps are in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
+- **Aphorisms are finished in both books** (62 cards here, 54 in Econ 150), and the open revision drafts for Chapters 14–26 already carry the live cards. One check is left: confirm the *Make It Stick* page number (p. 3) on the Chapter 22 card against the book.
+- **Chapter 16's opening pair** is the one image decision left in this book. It waits for the full read of the chapter; see "Chapter 16 follow-ups" below.
+
 **Before any of 13–15 goes live:** #423, #424 and #416 were built before the whole book moved to the reader (#438), and each now conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. The chapter itself doesn't conflict.
 
 These items are paused on purpose. Each needs a careful read or a decision, not a quick merge. Leave the pull requests open. Don't close, rewrite, or work around them.
@@ -846,7 +862,7 @@ Benjamin will do one more pass on Chapters 13 and 14 later; it isn't scheduled y
 
 The revised Chapter 9, built on Mayleigh's draft (#401) with Benjamin's notes, has five concepts instead of six. Its practice was matched to the new text in practice-engines.
 
-1. **Opening image.** Chapter 9 has never had one. The Jim twins idea is selected, with details to check first. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
+1. **Opening image: done December 25, 2026.** Two Men Named Jim is live ([#447](https://github.com/bpacini-alt/edcor-310-textbook/pull/447)). *Earlier note:* Chapter 9 has never had one. The Jim twins idea is selected, with details to check first. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
 2. **Blunder or Fact? sets** for the two Misconception callouts (attachment styles and involved families). Until then, "Practice this" opens the concept's practice.
 3. **Tier 2 and Tier 3 practice:** rewritten December 24 and waiting for Benjamin (practice-engines [#308](https://github.com/bpacini-alt/practice-engines/pull/308), then [#435](https://github.com/bpacini-alt/edcor-310-textbook/pull/435)). It still needs a sharpening round.
 4. **Check Benjamin's Chapter 9 slides, Top Hat quiz and workbook page** against the new text. Epstein's six types and Lorenz are gone.
