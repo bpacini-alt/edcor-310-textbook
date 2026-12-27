@@ -190,7 +190,7 @@ Readiness checks and final reasoning tasks: live for Chapters 1–8 (3–4 on De
 - Concept 5 (Building Resilience): “A struggling student needs us to lower the bar.” Fact: warmth and challenge are two dials, not a trade-off. Rule of thumb: “I believe you, I am staying with you, and we are still taking the next step.”
 Each chosen callout got a Blunder or Fact? set and a Tier 2 fix-it case, as in Chapters 1–2.
 
-**Leave alone for now:** the empty branch `aphorisms/approved-dec14-cards`. Benjamin said to keep it for now.
+**Done December 27, 2026:** the empty branch `aphorisms/approved-dec14-cards` was deleted in both books, with Benjamin's approval.
 
 #### Homework guide in the Progress drawer (December 8, 2026)
 
@@ -857,7 +857,7 @@ The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These 
 - **PR #119.** Its accuracy fixes are superseded by the rewrite and can be closed once Benjamin merges it.
 - **Video links.** Confirm the six Learn More videos in Chapters 17 and 18 still match their titles. Their addresses are unchanged from the earlier versions.
 - **Record for later.** Chapter 18's interdependence advice leans on Robbers Cave and the contact research. Classroom evidence on the jigsaw method could strengthen it.
-- **Worth Remembering line needs approval.** Benjamin isn't sure one of the Chapter 17–18 aphorisms has enough power yet. He will say which one.
+- **Worth Remembering line needs approval. Archived December 27, 2026 (Benjamin, close-out):** aphorisms are finished in both books, so nothing is pending. *Earlier note:* Benjamin isn't sure one of the Chapter 17–18 aphorisms has enough power yet. He will say which one.
 - **Chapter 17 recap line.** The end-of-chapter recap still reads "Sometimes. Examine it, then keep the good ones on purpose." The same line in Concept 1 now uses Benjamin's newer wording. Decide whether the recap should match.
 - **Retrieval practice.** Settled for both books on December 5, 2026. See "Retrieval practice and misconception cards" above.
 - **Add practice.** Chapters 17 and 18 still need practice.
