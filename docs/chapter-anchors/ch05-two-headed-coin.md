@@ -70,3 +70,9 @@ The approved revision was saved as `ch05-two-headed-coin-preview.gif` (Library `
 ## December 17, 2026 revision
 
 Benjamin approved two changes. The board's middle column now reads **Chance if fair** instead of "Odds if fair", because "1 in 2" is a probability, not odds. The new label is set in DejaVu Sans at the original size and color over board texture from the same frame, in all 13 frames and the still (script: `ch05-relabel-board.py`). The page now uses WebP files: `ch05-two-headed-coin.webp` (animated, 658 KB, frame timings unchanged) and `ch05-two-headed-coin-still.webp` (105 KB). The approved GIF and PNG stay in the repository as the archived originals.
+
+## Unit 1 colored-pencil revision
+
+The author approved using the current eight-frame colored-pencil animation (8.33 seconds) with its timed two-headed reveal. The board probabilities and 5% line are rendered separately from the pencil drawing.
+
+**Follow-up:** After ten heads, have the teacher glance down and turn the coin slightly between her fingers. Keep the pose and hand scale natural, with the board held at 0.098% and the reverse face revealed only at the end. Preserve the existing animation until that revision is approved.
