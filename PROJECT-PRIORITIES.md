@@ -190,7 +190,7 @@ Readiness checks and final reasoning tasks: live for Chapters 1–8 (3–4 on De
 - Concept 5 (Building Resilience): “A struggling student needs us to lower the bar.” Fact: warmth and challenge are two dials, not a trade-off. Rule of thumb: “I believe you, I am staying with you, and we are still taking the next step.”
 Each chosen callout got a Blunder or Fact? set and a Tier 2 fix-it case, as in Chapters 1–2.
 
-**Done December 27, 2026:** the empty branch `aphorisms/approved-dec14-cards` was deleted in both books, with Benjamin's approval.
+**OK to delete (Benjamin, December 27, 2026):** the branch `aphorisms/approved-dec14-cards` in both books, and `aphorisms/econ-2-and-16` in Econ 150 (from closed Econ #407). Claude checked that the first has nothing `main` lacks, but its session wasn't allowed to delete branches. Next action: delete all three on GitHub's Branches page during the next cleanup.
 
 #### Homework guide in the Progress drawer (December 8, 2026)
 
