@@ -21,6 +21,20 @@ Benjamin's direction: every card has a short explanation and a **Learn more**, "
 
 Each card has an id (`aph-learningNN-name`), and its Learn more has the same id plus `-about`. This replaces older notes below that say a card needs no Learn more. Econ 150 hasn't been changed to match.
 
+## Chapters 9, 11, and 22: main-point cards, December 26, 2026
+
+Benjamin approved these lines after a check of every chapter's main points against its cards.
+
+| Chapter | Line | Where it goes | Source | What it replaces |
+|---|---|---|---|---|
+| 9 | “All parents are environmentalists until they have their second child.” | Concept 1, after the paragraph on Harris and Plomin | Marvin Zuckerman, title of a 1987 commentary, *Behavioral and Brain Sciences*, 10(1), 42–44 | Nothing; the chapter's other two cards were both about nurture |
+| 11 | “Nobody picks up algebra on the playground.” | Concept 5, after Geary's distinction | Written for this book, from David Geary's idea | “We build our understanding,” now a plain sentence in Concept 1 |
+| 22 | “Learning that’s easy is like writing in sand, here today and gone tomorrow.” | Concept 2, after the first paragraph | Brown, Roediger, and McDaniel, *Make It Stick* (2014), p. 3. Seen in secondary sources that agree; not yet checked against the book | Willingham's “The brain is not designed for thinking…,” now quoted in the Concept 3 prose |
+
+- **Practice:** the Chapter 11 and 22 practice banks still ask about the two replaced lines, so both lines stay in the chapter text. **To do in `practice-engines`:** write items for the new lines, then retire the old ones.
+- **Rewrite drafts:** the Chapter 22 card is also in draft #454, and the Chapter 15 pencil card is in draft #416, at the end of “When a Label Sets Like Concrete.”
+- **Chapter 23** still needs a line about what a school should do with a score. Benjamin turned down “A score can tell you where to start. It can’t tell you where to stop.”
+
 ## Chapter 15: “Describe your students in pencil,” December 26, 2026
 
 Approved by Benjamin December 26, 2026, and placed in Concept 6 of the live chapter, before the trait table. Written for this book. It covers the chapter's other main point, that traits can change and a label shouldn't be permanent; the Forer card covers weak tests. **Before the Chapter 15 revision draft (#416) goes live, copy this card into it.** It fits the draft's section “When a Label Sets Like Concrete.”
@@ -89,7 +103,7 @@ When a good aphorism does not fit the current chapter, keep it here with a note 
 
 ## Current Chapter 11 aphorisms
 
-1. **We build our understanding.**
+1. **We build our understanding.** (Card replaced December 26, 2026; see above.)
 
    Constructivism’s central idea: learners actively build understanding as they connect and revise ideas.
 
