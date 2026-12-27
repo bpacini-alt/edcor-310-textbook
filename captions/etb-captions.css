@@ -1,10 +1,12 @@
-/* Captions and source lines: the one place to style them.
+/* Captions, source lines, and set-apart quotations: the one place to style them.
    The build copies this file into the published assets folder and links it from every page.
    Chapters shouldn't set their own caption styles; if a caption needs a different look, change it here.
 
    Two tiers:
    1. Captions under images and figures: small sans-serif, dark enough to read easily, bold lead sentence.
-   2. Source lines and credits (stat-card sources, chart sources): smaller, still readable. */
+   2. Source lines and credits (stat-card sources, chart sources): smaller, still readable.
+   3. Quotations set apart from the prose (blockquote.etb-quote): a blue rule on the left, then the
+      speaker in bold and the source in a <cite>. Approved by Benjamin, December 24, 2026. */
 
 /* 1. Captions */
 .etb figure figcaption,
@@ -38,4 +40,29 @@
   font-style: normal;
   line-height: 1.5;
   color: #666;
+}
+
+/* 3. Quotations set apart from the prose */
+.etb blockquote.etb-quote {
+  margin: 1.6rem 0;
+  padding: .2rem 0 .2rem 1.2rem;
+  border: 0;
+  border-left: 4px solid #316f86;
+  background: none;
+  font-size: 1.15em;
+  font-style: normal;
+  line-height: 1.55;
+  color: #1a3a5c;
+}
+.etb blockquote.etb-quote p {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+.etb blockquote.etb-quote cite {
+  display: block;
+  margin-top: .5rem;
+  font-size: .75em;
+  font-style: normal;
+  color: #40576a;
 }
