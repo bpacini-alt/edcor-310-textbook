@@ -21,6 +21,10 @@ Benjamin's direction: every card has a short explanation and a **Learn more**, "
 
 Each card has an id (`aph-learningNN-name`), and its Learn more has the same id plus `-about`. This replaces older notes below that say a card needs no Learn more. Econ 150 hasn't been changed to match.
 
+## Chapter 15: “Describe your students in pencil,” December 26, 2026
+
+Approved by Benjamin December 26, 2026, and placed in Concept 6 of the live chapter, before the trait table. Written for this book. It covers the chapter's other main point, that traits can change and a label shouldn't be permanent; the Forer card covers weak tests. **Before the Chapter 15 revision draft (#416) goes live, copy this card into it.** It fits the draft's section “When a Label Sets Like Concrete.”
+
 ## Chapters 9, 10, 12 and 13: seven new cards, December 24, 2026
 
 Approved by Benjamin December 24, 2026, and placed in the live chapters in the pull request that updates this note. Every chapter now has at least one card. Published in [#407](https://github.com/bpacini-alt/edcor-310-textbook/pull/407); the Maxwell, Vygotsky and Aristotle cards were revised in [#415](https://github.com/bpacini-alt/edcor-310-textbook/pull/415). The cross-book record in Econ 150 was updated the same day.
