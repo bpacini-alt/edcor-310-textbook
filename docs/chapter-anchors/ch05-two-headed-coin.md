@@ -76,3 +76,5 @@ Benjamin approved two changes. The board's middle column now reads **Chance if f
 The author approved using the current eight-frame colored-pencil animation (8.33 seconds) with its timed two-headed reveal. The board probabilities and 5% line are rendered separately from the pencil drawing.
 
 **Follow-up:** After ten heads, have the teacher glance down and turn the coin slightly between her fingers. Keep the pose and hand scale natural, with the board held at 0.098% and the reverse face revealed only at the end. Preserve the existing animation until that revision is approved.
+
+**Placement (December 27, 2026, PR #468):** The page uses `ch05-two-headed-coin-colored-pencil.webp` and, for reduced motion, `ch05-two-headed-coin-still-colored-pencil.webp`. Because the teacher doesn’t turn the coin yet, the caption now says “Keep watching to see both sides of the coin.” Revisit that line when the coin-turn motion is added.
