@@ -900,7 +900,7 @@ Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replace
 
 **Chapter 15** went live December 27 (#416). Still to do:
 
-- The gospel lens on the subtitle was held back. Benjamin is rewording it so it sounds like him. It goes in Concept 1, just before "Personality and Character," with its source (Church Topics and Questions, "Patriarchal Blessings").
+- **Done December 27, 2026:** the box "About That Subtitle" is in Concept 1 of Chapter 15, in Benjamin's own words (#469).
 - Fix two Week 8 Canvas items: `e310-0045` says research shows warmth alone doesn't work, and `e310-0047` says change is most likely in adolescence.
 
 **Chapter 16** (#430): Benjamin approved these on December 27: the 70% worksheet as the opening image, the mastery tracker moved to Concept 5, Austin's Butterfly (Promising), "The Confidence Wall," and cutting the Milgram paragraph. "Line upon line" (2 Nephi 28:30) stays. Still to do:
