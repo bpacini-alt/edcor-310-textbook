@@ -10,3 +10,7 @@ The teacher and child appear twice with the same book. One prompt directs attent
 ## December 17, 2026 revision
 
 At Benjamin's request, the caption's explanation of the two prompts moved into the hook, in a new paragraph after "It just isn't in the room." The caption keeps only the bold label and the closing question. The page now uses `ch04-reading-lesson-at-the-fork.webp` (316 KB, down from 2.7 MB, no visible change); the PNG stays as the archived original.
+
+## Colored-pencil version (December 27, 2026)
+
+The page now uses `ch04-reading-lesson-at-the-fork-colored-pencil.webp`; `ch04-reading-lesson-at-the-fork-colored-pencil.png` is the full-size original. The approval is recorded in the handoff comment on [PR #467](https://github.com/bpacini-alt/edcor-310-textbook/pull/467). Both readers are seen from behind so the word is upright for them and for the viewer. The teacher points to the picture on the left and the printed f on the right. The caption is unchanged. The earlier image stays in the repository.
