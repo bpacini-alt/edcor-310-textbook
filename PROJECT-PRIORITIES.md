@@ -733,7 +733,6 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 | Chapter | Pull request | What to decide |
 |---|---|---|
-| 15 | [#416](https://github.com/bpacini-alt/edcor-310-textbook/pull/416) (Claude's version, built on Mayleigh's draft) | **Ready to publish (December 27): merging it puts the chapter live.** Is the tone right in "About That Subtitle"? The pencil card settled the second Key Aphorism. **The live page still says conscientiousness is "stronger than IQ"; this version corrects it.** Afterward, fix Week 8 Canvas items 0045 (says research shows warmth alone doesn't work) and 0047 (says change is most likely in adolescence). |
 | 14 | [#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423). It contains all of Mayleigh's draft, #413, which is now closed | Does Nora work as the hook? The first-date image already opens the page. Should Concept 4 stay in your first person? Approve "Take the group seriously. Never mistake it for the person." as a Key Aphorism? About 27 practice questions need fixing once the wording is approved. |
 | 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
 | 16–20 | [#430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430), [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–15. |
@@ -897,29 +896,17 @@ Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replace
 - **Class slides.** Benjamin's Google Slides, outside the repositories.
 - **Still open in the chapters:** the doctrine checks flagged in the review notes (James 1:22, D&C 88:118, Elder Maxwell's "hyphenated words" quote, *Teaching in the Savior's Way*, Luke 22:32, D&C 88:78 and 50:22), the Learn More videos (Chapter 25's are all Hattie; one Chapter 26 video is about teacher expectations), and the references marked "confirm" in the review notes.
 
-### EDCOR 310: Chapter 16 follow-ups (recorded December 25, 2026)
+### EDCOR 310: Chapters 15 and 16 after their rewrites (December 27, 2026)
 
-**Status:** Postponed by Benjamin on December 25, 2026, until he goes through the whole chapter. Look at all of this together then. The recommendations are Claude's; Benjamin hasn't decided any of them.
+**Chapter 15** went live December 27 (#416). Still to do:
 
-**Opening images**
+- The gospel lens on the subtitle was held back. Benjamin is rewording it so it sounds like him. It goes in Concept 1, just before "Personality and Character," with its source (Church Topics and Questions, "Patriarchal Blessings").
+- Fix two Week 8 Canvas items: `e310-0045` says research shows warmth alone doesn't work, and `e310-0047` says change is most likely in adolescence.
 
-- **The pair no longer sits side by side.** In the reader, the mastery tracker opens the chapter and the 70% worksheet falls below it at half width. Final approval of the pair is still pending from November 24.
-- **Recommended opener: the 70% worksheet,** because its "Believe in Yourself" posters match the hook. Suggested caption: "**Believe in yourself.** What would actually help her believe it?"
-- **Recommended for the tracker: move it to Concept 5,** beside the paragraph on making each student's own progress visible. That paragraph cuts against using a public chart as the chapter's answer. Suggested caption: "**Whose progress?** She can see how far she has come. What does the same chart tell the student with one dot?"
-- **Fix the worksheet art either way.** It says 70%, but only 20 of the 100 answers are circled. One circled answer is right (9 × 9 = 81), and several wrong ones aren't circled (such as 3 × 3 = 12). The alt text says "roughly thirty." It may be possible to re-letter it without new art; this hasn't been tried.
+**Chapter 16** (#430): Benjamin approved these on December 27: the 70% worksheet as the opening image, the mastery tracker moved to Concept 5, Austin's Butterfly (Promising), "The Confidence Wall," and cutting the Milgram paragraph. "Line upon line" (2 Nephi 28:30) stays. Still to do:
 
-**Mayleigh's revision draft ([PR #430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430))**
-
-- **Errors on the live page that the draft fixes:** the closing says that in Burger's 2009 study one person "quietly hesitated," but that person refused to go on; and Concept 6 paraphrases 2 Nephi 2:13 as "no meaningful choice."
-- **Benjamin's calls:**
-  - Rate Austin's Butterfly "Promising"? (Recommended: yes.)
-  - Take out the "Chapter X" mentions? (Recommended: yes; the ideas are restated in place.)
-  - Cut the Milgram paragraph from the closing? (Recommended: yes.)
-  - Cut "line upon line" (2 Nephi 28:30) from Concept 6? (No recommendation.)
-  - Read the new Final Reasoning Task, "The Confidence Wall." It's the largest addition.
-  - Draft the Readiness Check questions. The page doesn't show the check yet.
-- **Before it goes live:** the draft was built on the old page format, so move it into the reader format and fold its Retrieval Practice boxes into the practice. Carry over any image changes made above.
-- **Still open in the draft:** a citation for the link between an internal locus of control and persistence.
+- **Worksheet art:** it says 70% but only about 20 of the 100 answers are circled, and one of those is right. Benjamin is having it redone with 30 circled answers, all wrong. Then update the alt text.
+- Find a citation for the link between an internal locus of control and persistence.
 
 ### EDCOR 310: Chapter 16 rewrite (recorded October 30, 2026)
 
