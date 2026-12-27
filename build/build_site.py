@@ -268,21 +268,15 @@ def page_rating_html(title, source_path):
 
 # Reader chapters on the mastery model, with their practice banks. Keep in step with `chapters` in
 # reader/chapter-mastery.js.
-MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in (*range(1, 11), 14)}
+LAST_READER_CHAPTER = 26
+MASTERY_BANKS = {n: f"edcor-310-ch{n:02d}" for n in range(1, LAST_READER_CHAPTER + 1)}
 READER_PILOT = {
-    "chapter1.html": (1, "", "/chapter2.html"),
-    "chapter2.html": (2, "/chapter1.html", "/chapter3.html"),
-    "chapter3.html": (3, "/chapter2.html", "/chapter4.html"),
-    "chapter4.html": (4, "/chapter3.html", "/chapter5.html"),
-    "chapter5.html": (5, "/chapter4.html", "/chapter6.html"),
-    "chapter6.html": (6, "/chapter5.html", "/chapter7.html"),
-    "chapter7.html": (7, "/chapter6.html", "/chapter8.html"),
-    "chapter8.html": (8, "/chapter7.html", "/chapter9.html"),
-    "chapter9.html": (9, "/chapter8.html", "/chapter10.html"),
-    "chapter10.html": (10, "/chapter9.html", "/chapter11.html"),
-    # Review draft, shown in the format it would go live in. Rename to chapter14.html on approval.
-    "chapter14a.html": (14, "/chapter13.html", "/chapter15.html"),
+    f"chapter{n}.html": (n, f"/chapter{n - 1}.html" if n > 1 else "",
+                         f"/chapter{n + 1}.html" if n < LAST_READER_CHAPTER else "")
+    for n in range(1, LAST_READER_CHAPTER + 1)
 }
+# Review draft of Chapter 14, shown in the reader like the live chapter. Remove with its DRAFTS entry.
+READER_PILOT["chapter14a.html"] = (14, "/chapter13.html", "/chapter15.html")
 # Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
 # whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.
 DARK_OPENING = {1, 2}
