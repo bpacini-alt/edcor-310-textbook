@@ -2,6 +2,10 @@
 
 *Complete draft, approved by Mayleigh Dec 24, 2026. The review page is `etb-live/chapter15a.html`. Built from the live `etb-live/chapter15.html` at `b4f0331`. The full audit is in `claude/chapter15-revision-plan.md`.*
 
+## Ready to publish (December 27, 2026)
+
+The rewrite now sits in `etb-live/chapter15.html` on this branch, so merging the pull request publishes it. The old review page is gone. Benjamin's Forer opening image is in, with a caption that doesn't give away the hook, and so is his pencil card, at the end of "When a Label Sets Like Concrete." The practice bank was searched for the claims this version corrects, and none of its questions make them.
+
 ## Second pass (December 24, 2026)
 
 The review page `etb-live/chapter15a.html` now goes past this source. Built on Mayleigh's draft, checked against the live chapter and `docs/REWRITTEN-CHAPTER-REVIEW.md`. Where the two differ, the page is current.
