@@ -2,6 +2,33 @@
 
 Use this when a revised chapter comes in as a pull request, before it replaces the live one. Rewrites usually bring better structure, better evidence, and easier reading. This list is about keeping what a rewrite can lose without anyone noticing. Read the live chapter and the draft side by side, all the way through, before editing either one.
 
+## Each time a draft comes in: the comparison
+
+Benjamin asked for this on December 28, 2026: read the draft for its strengths, keep the best of both versions, and show him what is being cut and whether each cut helps or hurts. Do it for every draft Mayleigh sends, before asking him to publish.
+
+1. **Confirm which draft is newest.** Check open and closed pull requests and the draft branch. Say its number and date.
+2. **Read all of the live chapter and all of the draft.** Write down what the draft does better and what it loses.
+3. **Build the combined version** on its own branch. Start from the stronger structure, which has usually been the draft's, and put the live chapter's best lines and ideas back in.
+4. **Compare in both directions.** List every sentence in the live chapter that is missing from the combined version, then every sentence in the draft that is missing. The second list is easy to forget, and it's where a contributor's good lines disappear. A sentence match only finds candidates. Read each one to see whether the idea survives in other words.
+5. **Fill in the scorecard,** measuring all three versions the same way:
+
+   | | Live | Draft | Combined |
+   |---|---:|---:|---:|
+   | Reading level (Flesch-Kincaid grade, prose only) | | | |
+   | Words | | | |
+   | Reading time (from the build; most chapters run 25 to 50 minutes) | | | |
+   | Sources cited | | | |
+
+   Reading level is only one goal. If a line Benjamin wrote raises the grade a little and is clear and memorable, keep it and say so.
+6. **Sort the cuts** into a short table with the line, why it was cut, and whether the cut helps or hurts:
+   - **Cut because it was wrong or unsupported.** Quote it anyway. He may want a corrected version of the line.
+   - **Cut for length, clutter, or level.** Say what the chapter gains.
+   - **Good writing that was lost.** Put it back if it is true and it fits. If it can't go back, say why.
+7. **Show Benjamin** the strengths, the weaknesses, the scorecard, and the cuts that matter, with a preview link. Ten lines he should look at are more useful than a full list. Keep the full list in the pull request.
+8. **Fix the practice** the new text contradicts, then ask to publish.
+
+**Worked example, Chapter 14 (#413 is the draft, #423 is the combined version).** The draft brought the grade from about 10 to 7 and added more than 20 sources, and it corrected claims about stereotype threat and foreclosure. It also dropped Benjamin's first-person passage and several of his best lines. A second comparison found four more lines worth restoring, including "a professional lexicon, not a creed" from the live chapter and "Holding a conviction never excuses withholding kindness" from the draft.
+
 ## What must survive
 
 1. **The author's voice.** List the live chapter's best lines, jokes, and first-person stories, and check each one. A simpler sentence isn't better if the memorable one was already clear. First-person stories stay in the author's own words.
