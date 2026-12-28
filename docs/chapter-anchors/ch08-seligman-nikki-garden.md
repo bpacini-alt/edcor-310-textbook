@@ -18,3 +18,7 @@ No edit prompt was used. Preserve this exact approved image unless Benjamin requ
 ## Review changes (December 17, 2026)
 
 Benjamin approved these on review: the caption is now one sentence pointing to the chapter question (“What would change if we looked for strengths as carefully as we look for mistakes?”); the hook’s 1998 paragraph restores the −8 to +8 scale that the chapter’s Seligman Key Thinker card uses; the source link points to the journal DOI rather than a hosted PDF copy.
+
+## Colored-pencil version (December 27, 2026)
+
+The page now uses `ch08-seligman-nikki-garden-colored-pencil.webp`; `ch08-seligman-nikki-garden-colored-pencil.png` is the full-size original. The approval is recorded in the handoff comment on [PR #468](https://github.com/bpacini-alt/edcor-310-textbook/pull/468). Same scene and size. The alt text and caption are unchanged. The earlier image stays in the repository.

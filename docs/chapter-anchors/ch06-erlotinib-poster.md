@@ -22,3 +22,7 @@ The generated lettering was inspected in the approved image. Keep the original P
 ## December 17, 2026 revision
 
 The page now uses `ch06-erlotinib-poster.webp` (232 KB, down from 2.2 MB; the poster's fine print was checked at 2× and reads the same). The PNG stays as the archived original.
+
+## Colored-pencil version (December 27, 2026)
+
+The page now uses `ch06-erlotinib-poster-colored-pencil.webp`; `ch06-erlotinib-poster-colored-pencil.png` is the full-size original. The approval is recorded in the handoff comment on [PR #468](https://github.com/bpacini-alt/edcor-310-textbook/pull/468). The poster is now a simple sign, “Ask about erlotinib,” at Benjamin’s direction. The caption, approved December 28, 2026, gives the statistically significant result and asks what else the student would want to know. The hook answers with the ten-day median gain, side effects, and cost that used to be on the poster. The earlier image stays in the repository.
