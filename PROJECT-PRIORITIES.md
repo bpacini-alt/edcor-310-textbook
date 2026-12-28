@@ -733,13 +733,13 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 | Chapter | Pull request | What to decide |
 |---|---|---|
-| 14 | [#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423). It contains all of Mayleigh's draft, #413, which is now closed | Does Nora work as the hook? The first-date image already opens the page. Should Concept 4 stay in your first person? Approve "Take the group seriously. Never mistake it for the person." as a Key Aphorism? About 27 practice questions need fixing once the wording is approved. |
+| 14 | Live December 28, 2026 (#423) | Benjamin is doing a careful pass on the live chapter in another thread. |
 | 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
-| 16–20 | [#430](https://github.com/bpacini-alt/edcor-310-textbook/pull/430), [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–15. |
+| 17–20 | [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–16, following `docs/REWRITTEN-CHAPTER-REVIEW.md`. |
 
 **Added December 27, 2026 (Claude, aphorisms and opening images close-out chat):**
 
-- **Chapter 14's image question is settled.** Still on the First Date opens the live chapter. What's left is where Nora's story goes. As of later that morning, #423 and #416 both have their opening images.
+- **Chapter 14's image question is settled.** Still on the First Date opens the live chapter. Nora's story follows the "Who am I?" paragraph.
 - **Aphorisms are finished in both books** (62 cards here, 54 in Econ 150), and the open revision drafts for Chapters 14–26 already carry the live cards. One check is left: confirm the *Make It Stick* page number (p. 3) on the Chapter 22 card against the book.
 - **Chapter 16's opening pair** is the one image decision left in this book. It waits for the full read of the chapter; see "Chapter 16 follow-ups" below.
 
@@ -793,7 +793,7 @@ Benjamin will do one more pass on Chapters 13 and 14 later; it isn't scheduled y
 3. **Reuse from the closed drafts, if wanted.** #34's readable red/green comment shows every proposed Chapter 13–14 edit (separating empirical findings from interpretive frameworks, labeling the author's faith perspective, trimming about 1,500 words). #53 held provisional practice questions for both chapters. Both branches still exist; start from current `main` and copy what's useful.
 4. **Settle the Chapters 13–14 title-card labels** (see "Remaining unit-label decisions" under Known problems).
 
-**Status (December 24, 2026):** mostly overtaken. Chapter 13's revision is live, and Chapter 14's new version ([#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423)) answers items 1 and 2: it opens with one student and keeps the Church citations and "where I teach." The title-card labels (item 4) were settled December 22. What's left is Benjamin's decision on the Chapter 14 hook. Archive this section once Chapter 14 goes live.
+**Status (December 24, 2026):** mostly overtaken. Chapter 13's revision is live, and Chapter 14's new version ([#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423)) answers items 1 and 2: it opens with one student and keeps the Church citations and "where I teach." The title-card labels (item 4) were settled December 22. **Finished December 27, 2026:** Benjamin handed Chapter 14 to Claude ("You can tackle 14 for me"). The new version opens with Nora and her index card, keeps Concept 4 in his first person, and adds the card "Take the group seriously. Never mistake it for the person." The practice was matched to it in practice-engines #328. **Still to do for Chapter 14:** match the slides, Top Hat quiz, and workbook page, and fix the Week 7 Canvas questions on stereotype threat (`e310-1309`, `e310-1321`, `e310-1645`; see practice-engines `docs/PRIORITIES.md`).
 
 ### EDCOR 310: Chapter 9 follow-ups (recorded December 24, 2026)
 

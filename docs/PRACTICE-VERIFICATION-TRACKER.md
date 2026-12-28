@@ -23,7 +23,7 @@ Started December 12, 2026. Chapters 3–10 and 17–26 added December 13, when t
 | 11. Constructivism | Dec 13, 2026 (practice-engines #209, Learning #285). Dec 24: Best Example First, Blunder or Fact? and 24 readiness questions added for the revised chapter (practice-engines #285, Learning #439) | ChatGPT (Codex), Dec 13 (audit only; its browser test couldn’t run). Claude browser test, Dec 16: 2,002 checks passed, 0 failed (skips staged and case-grading activities) | Not started | 0 | — |
 | 12. Social Learning Theory | Dec 13, 2026 (practice-engines #209, Learning #285). Dec 24: 24 readiness questions and updated self-efficacy terms (practice-engines #276) | ChatGPT (Codex), Dec 13 (audit only; its browser test couldn’t run). Claude browser test, Dec 16: 1,694 checks passed, 0 failed (skips staged and case-grading activities) | Not started | 0 | — |
 | 13. Adolescent Development and Moral Foundations | Dec 14, 2026 (practice-engines #210, Learning companion PR) | Claude, Dec 14. Dec 24: three readiness questions fixed (practice-engines #293). The full rewrite is waiting for Benjamin (practice-engines #298 and #309, Learning #424 and #436). **Wait to check this chapter** | Not started | 0 | — |
-| 14. Identity and Identity Formation | Dec 14, 2026 (practice-engines #210, Learning companion PR) | Claude, Dec 14 | Not started | 0 | — |
+| 14. Identity and Belonging | Dec 14, 2026 (practice-engines #210, Learning companion PR) | Claude, Dec 14 | Not started | 0 | — |
 | 15. Personality Theory | Dec 13, 2026 (practice-engines #211, Learning #286) | ChatGPT (Codex), Dec 13 (audit only; its browser test couldn’t run). Claude browser test, Dec 16: 1,852 checks passed, 0 failed (skips staged and case-grading activities) | Not started | 0 | — |
 | 16. Agency and Self-Belief | Dec 13, 2026 (practice-engines #211, Learning #286) | ChatGPT (Codex), Dec 13 (audit only; its browser test couldn’t run). Claude browser test, Dec 16: 2,002 checks passed, 0 failed (skips staged and case-grading activities) | Not started | 0 | — |
 | 17. Anthropology & Culture | Dec 13, 2026 (practice-engines #205, Learning #280; drafted in practice-engines #200) | ChatGPT (Codex), Dec 13. Claude audit and browser test, Dec 13 (the browser test skips staged and case-grading activities) | Not started | 0 | — |
@@ -583,7 +583,7 @@ Flag an item if:
 | 5. The Judgment–Action Gap | Use the idea | 2 | 12 | Not checked | |
 | 5. The Judgment–Action Gap | Weigh the case and decide | 3 | 16 | Not checked | |
 
-### Chapter 14: Identity and Identity Formation
+### Chapter 14: Identity and Belonging
 
 | Section | Activity | Tier | Items | Checked by, date | Flags |
 |---|---|---:|---:|---|---|
