@@ -1041,6 +1041,7 @@
       const next = element('button', 'I’m done writing', {type: 'button', class: 'dialog-done'});
       const grade = element('div', '', {class: 'written-grade'});
       box.append(element('label', 'Your answer', {for: response.id}), response, tally, next, note, grade);
+      if (/\b(graph|diagram|draw)\b/i.test(question.replace(/no graph/gi, ''))) tally.before(element('p', 'If the question asks for a graph, draw it on paper and describe it here: what’s on each axis, what shifts, and where things end up.'));
       if (rubric) rubric.replaceWith(box); else task.append(box);
       [...others].reverse().forEach(other => box.after(other));
 
@@ -1164,6 +1165,7 @@
         if (item.tagName === 'LI') line = item.parentElement.tagName === 'OL' ? `${[...item.parentElement.children].indexOf(item) + 1}. ` : '- ';
         if (item.tagName === 'TD' || item.tagName === 'TH') line += ' | ';
         item.childNodes.forEach(walk);
+        if (item.matches('.pt, .tag')) line += ' ';
         if (block) flush();
       };
       node.childNodes.forEach(walk);
