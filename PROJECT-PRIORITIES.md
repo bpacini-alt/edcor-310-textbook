@@ -733,9 +733,10 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 | Chapter | Pull request | What to decide |
 |---|---|---|
-| 14 | Live December 28, 2026 (#423) | Benjamin is doing a careful pass on the live chapter in another thread. |
+| 14 | Live December 28, 2026 (#423) | Benjamin is doing a careful pass on the live chapter in another thread. One line to decide: put back "engagement stops being a problem you have to solve separately"? It was cut because it promises more than the evidence shows. If a claim changes, check the Chapter 14 practice against it. |
 | 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
 | 17–20 | [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–16, following `docs/REWRITTEN-CHAPTER-REVIEW.md`. |
+| 21–26 | [#453](https://github.com/bpacini-alt/edcor-310-textbook/pull/453), [#454](https://github.com/bpacini-alt/edcor-310-textbook/pull/454), [#455](https://github.com/bpacini-alt/edcor-310-textbook/pull/455), [#456](https://github.com/bpacini-alt/edcor-310-textbook/pull/456), [#457](https://github.com/bpacini-alt/edcor-310-textbook/pull/457), [#458](https://github.com/bpacini-alt/edcor-310-textbook/pull/458) | Mayleigh's drafts, sent December 26. Not reviewed yet. Next action: compare each one with the live chapter, following `docs/REWRITTEN-CHAPTER-REVIEW.md`. #454 (Chapter 22) and #455 (Chapter 23) already carry the approved aphorism cards. |
 
 **Added December 27, 2026 (Claude, aphorisms and opening images close-out chat):**
 
