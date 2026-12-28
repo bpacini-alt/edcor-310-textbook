@@ -1,5 +1,14 @@
 # Learning 14: Still on the First Date
 
+## Crocheted animation approved December 28, 2026
+
+- **Placement:** Opening figure in Chapter 14, Identity and Belonging. The approved caption stays with the figure.
+- **Source:** Benjamin approved the exact ChatGPT-generated `ch14-crochet-dating-paths.gif` from the December 28 crochet revision. The original GIF is preserved at 896 × 504. The WebP display copy has the same three beats and 2.5, 2.5, and 4 second holds. The dessert frame is the reduced-motion still.
+- **Generation brief:** Photograph two neighboring café tables as crocheted miniatures with visible stitches and warm lighting. Keep the man in green and the pair in yellow and blue consistent. Give the women meeting the man in green distinct skin tones, hair colors, and hairstyles. End on the couple in yellow and blue leaning in over a shared slice of cake.
+- **Mapping:** The repeated first dates represent ongoing exploration. The right table represents commitment after exploration, illustrated by the same pair growing closer.
+
+## Earlier illustrated animation
+
 **Status, December 24, 2026, 11 PM:** Benjamin supplied the finished animation and asked to put the image in by itself. This PR places it at the opening of the **live** Chapter 14. He approved merging it with his caption. No chapter text changes.
 
 - **What was made:** five frames, not the four planned below. The left table has someone new every time. The right table has a first date, then meets a second man in frame 2 and stays with him, sharing dessert in frame 5. The friends in the plan were left out.
