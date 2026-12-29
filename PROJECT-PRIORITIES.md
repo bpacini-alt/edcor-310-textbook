@@ -893,6 +893,7 @@ The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benj
 4. **Chapter 11 has the other half of one change.** Piaget's "Every time we teach a child something" line moved to its discovery learning section, which is now live.
 5. ~~Copy the `learning:10` line to Econ 150.~~ Done December 24.
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
+7. **Unit 2 essay (Item 2.5, Gender Development and Socialization) doesn't match the chapter** (recorded December 29, 2026). Petra's "gender agnosticism" should become "post-genderism," which the chapter now defines. The essay also asks for gender complementarity and Carol Gilligan's androgyny, and no chapter teaches either one. Benjamin decides whether to teach them or drop them. The live copy is in the course study guide (Google Doc); practice-engines keeps a snapshot in `canvas-banks/edcor-310/OPEN-RESPONSE-ASSESSMENTS.md`.
 
 ### EDCOR 310: Chapter 11 follow-ups (recorded December 24, 2026)
 
