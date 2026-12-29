@@ -70,3 +70,13 @@ The approved revision was saved as `ch05-two-headed-coin-preview.gif` (Library `
 ## December 17, 2026 revision
 
 Benjamin approved two changes. The board's middle column now reads **Chance if fair** instead of "Odds if fair", because "1 in 2" is a probability, not odds. The new label is set in DejaVu Sans at the original size and color over board texture from the same frame, in all 13 frames and the still (script: `ch05-relabel-board.py`). The page now uses WebP files: `ch05-two-headed-coin.webp` (animated, 658 KB, frame timings unchanged) and `ch05-two-headed-coin-still.webp` (105 KB). The approved GIF and PNG stay in the repository as the archived originals.
+
+## Unit 1 colored-pencil revision
+
+The author approved using the current eight-frame colored-pencil animation (8.33 seconds) with its timed two-headed reveal. The board probabilities and 5% line are rendered separately from the pencil drawing.
+
+**Follow-up:** After ten heads, have the teacher glance down and turn the coin slightly between her fingers. Keep the pose and hand scale natural, with the board held at 0.098% and the reverse face revealed only at the end. Preserve the existing animation until that revision is approved.
+
+**Placement (December 27, 2026, PR #468):** The page uses `ch05-two-headed-coin-colored-pencil.webp` and, for reduced motion, `ch05-two-headed-coin-still-colored-pencil.webp`. Because the teacher doesn’t turn the coin yet, the caption now says “Keep watching to see both sides of the coin.” Revisit that line when the coin-turn motion is added.
+
+**Coin turn (approved by Benjamin December 28, 2026, PR #474):** Claude animated the turn from the existing drawing, with no new generated art. After ten heads, the coin spins between her thumb and finger while a matching coin on the board turns from Side 1 to Side 2. The dashed 5% line now runs to its label, and the stray dash after it is gone. The loop is 23 frames and 10.95 seconds. The caption goes back to “Watch what happens when she turns the coin over.” Her face and pose don’t change; a glance down or a surprised look would need new drawings from an image generator. The colored-pencil GIF is the earlier version without the turn.

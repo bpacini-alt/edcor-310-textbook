@@ -1,5 +1,7 @@
 # The Third Spray
 
+**Replaced as the opener on December 28, 2026** by [Yellow Light, Friends Watching](ch13-yellow-light-friends-watching.md). The image files are kept.
+
 - **Book and chapter** — *Joy of Learning*, Chapter 13, “Adolescent Development & Moral Foundations.”
 - **Core idea** — The imaginary audience is the sense that peers are watching and evaluating you even in an ordinary moment.
 - **Chapter source** — [Chapter 13](../../etb-live/chapter13.html), especially “The Joys of Axe Body Spray” and “Adolescent Egocentrism,” reviewed on Learning main `830c69786b1499f890f2de6761f144ddb1f8dd5f`.
