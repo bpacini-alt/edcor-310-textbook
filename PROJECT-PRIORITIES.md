@@ -895,7 +895,8 @@ The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benj
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
 7. **Unit 2 essay (Item 2.5, Gender Development and Socialization)** (recorded December 29, 2026).
    - ~~Change Petra's "gender agnosticism" to "post-genderism" in the study guide Google Doc.~~ Done December 29. **Canvas still has to be changed by hand;** it's on the Winter 2027 launch list in `course-team`.
-   - **Benjamin decides:** the essay also asks for gender complementarity and Carol Gilligan's "androgyny," and no chapter teaches either one. Androgyny in psychology is Sandra Bem's term (1974). Gilligan's idea is the ethic of care, which Chapter 13 covers. Claude recommends dropping both questions from the essay and asking about roots and room instead, which Chapter 10 already teaches from the evidence.
+   - ~~Decide what to do with the essay's questions on gender complementarity and Gilligan's androgyny.~~ Decided December 29: both are out of the essay, which now asks about roots and room (done in the Google Doc). Androgyny in psychology is Sandra Bem's term (1974), and it isn't being added to the book.
+   - **Benjamin reviews:** the Chapter 10 refinements that go with it ([#486](https://github.com/bpacini-alt/edcor-310-textbook/pull/486)).
 
 ### EDCOR 310: Chapter 11 follow-ups (recorded December 24, 2026)
 
