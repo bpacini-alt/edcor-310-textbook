@@ -607,7 +607,7 @@ The immediate goal is not to standardize every chapter. It is to learn from a fe
 
 Every chapter's practice should bring back its core ideas, Key Aphorisms, hook, thinkers, main stories, and teaching or analytic move. Each aphorism needs a Tier 1 question that recalls it and a Tier 2 question that uses it in a new situation. The list, the rules and the status by chapter are in the [practice-engines priorities](https://github.com/bpacini-alt/practice-engines/blob/main/docs/PRIORITIES.md#cover-whats-worth-remembering-in-every-chapter-benjamin-december-28-2026).
 
-- **Status:** Chapters 5–8 are live and are the model, except for two hooks (Chapters 6 and 7). Chapters 1–3 have drafts waiting (practice-engines #329, #330, #331). Chapter 4 and Chapters 9–26 haven't been started.
+- **Status:** Chapters 5–8 are live and are the model, except for two hooks (Chapters 6 and 7). Chapters 1–4 have drafts waiting (practice-engines #329, #330, #331). Chapters 9–26 haven't been started.
 - **People need to try it in Winter 2027.** AI wrote and checked nearly all of the practice, and no chapter has been signed off by a person. Start with Chapters 5–8, and record checks in `docs/PRACTICE-VERIFICATION-TRACKER.md`. Benjamin decides who tests (TAs, students or both), when, and how.
 
 ### Priority 2 companion — Key Thinker cards (both books, December 12, 2026)
