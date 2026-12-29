@@ -603,6 +603,13 @@ The immediate goal is not to standardize every chapter. It is to learn from a fe
 2. **Rebuild the misconception boxes as slim callouts** (revised December 10, 2026): the prose names and refutes the mistake; a three-line, always-open callout follows with **Misconception** (red), **Fact** (blue, heavier type), and a **Rule of thumb**, about 30–40 words, at most one per concept, with a "Practice this" link; the practice takes the mistake through Tier 1 (tap the mistake, built as **Blunder or Fact?**, practice-engines #177), Tier 2 (fix it in a case), and Tier 3 (catch it unlabeled in a realistic case). Mistake first, because the old idea needs to be active when the correction arrives; tested head to head, correction order mattered little, and the one difference found favored myth-first.
 3. **Roll out chapter by chapter, as chapters are revised.** Learning Chapters 1–2 converted December 14, 2026 (Learning #303, #304). Econ Chapters 1–2 are in progress (started December 22, 2026). Per-chapter status is in the master chapter tracker.
 
+#### Cover what's worth remembering in every chapter (both books, Benjamin, December 28, 2026)
+
+Every chapter's practice should bring back its core ideas, Key Aphorisms, hook, thinkers, main stories, and teaching or analytic move. Each aphorism needs a Tier 1 question that recalls it and a Tier 2 question that uses it in a new situation. The list, the rules and the status by chapter are in the [practice-engines priorities](https://github.com/bpacini-alt/practice-engines/blob/main/docs/PRIORITIES.md#cover-whats-worth-remembering-in-every-chapter-benjamin-december-28-2026).
+
+- **Status:** Chapters 5–8 are live and are the model, except for two hooks (Chapters 6 and 7). Chapters 1–3 have drafts waiting (practice-engines #329, #330, #331). Chapter 4 and Chapters 9–26 haven't been started.
+- **People need to try it in Winter 2027.** AI wrote and checked nearly all of the practice, and no chapter has been signed off by a person. Start with Chapters 5–8, and record checks in `docs/PRACTICE-VERIFICATION-TRACKER.md`. Benjamin decides who tests (TAs, students or both), when, and how.
+
 ### Priority 2 companion — Key Thinker cards (both books, December 12, 2026)
 
 - A new callout that teaches a name the first time a chapter leans on it: a pencil-sketch portrait, the big idea in one sentence, any Nobel and what it was for, a few facts, the terms, and a "How to remember" mental anchor. Econ cards add a small pro-market to market-critical map.
@@ -1244,6 +1251,7 @@ The goal is not to build the most technologically elaborate textbook. The goal i
 
 ## Small follow-ups (recorded October 30, 2026)
 
+- **EDCOR 310 Chapter 6: Figure 6.2 shows the wrong graphic (found December 28, 2026).** The caption is about Pearson's *r*, and the picture is a repeat of the Cohen's *d* curves from Figure 6.1. **Next action:** put the right graphic there, or redraw it.
 - **EDCOR 310 Chapter 16: *Doonesbury* permission (optional).** The February 17, 1987 strip in the hook is used under fair use for educational commentary, with a caption saying it isn't covered by the book's Creative Commons license. For extra safety, ask Andrews McMeel Syndication, which handles *Doonesbury* licensing, for permission.
 - **EDCOR 310 Chapter 16: two citations to complete.** Finn, Miele & Wigfield (2024, *Journal of Educational Psychology*) and Patall et al. (2024, *Educational Psychologist*, 59(1)) are cited by DOI because their final volume and page numbers couldn't be confirmed. Add the volume, issue, and pages when they're available.
 - **EDCOR 310 Chapters 9 and 19: PCIT research placement (recorded December 21, 2026; from this chat, “PCIT research → textbook placement”).** Draft [PR #385](https://github.com/bpacini-alt/edcor-310-textbook/pull/385) contains the Chapter 9 Research Study and Chapter 19 callback. **Next action:** run `python3 build/build_site.py` in a local checkout; reconcile any generated-file changes, then mark PR #385 ready for Benjamin’s review.
