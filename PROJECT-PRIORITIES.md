@@ -930,6 +930,8 @@ The revised Chapter 13, built on Mayleigh's draft (#410), is the live chapter. B
 4. **Citations to confirm** are marked in `docs/drafts/chapter13-draft-source.md`. The statement that empathy comes more easily for people like us has no citation yet. The strategy tracker's 24% to 64% for wise feedback should be 27% to 64%, for the 22 African American students only.
 5. **Add practice for the two aphorism lines,** in Concept 5.
 6. **Check Benjamin's Chapter 13 slides, Top Hat quiz and workbook page** against the new text.
+7. **Should Chapter 13 be split? (Benjamin, December 29, 2026; for another day.)** He isn't convinced that adolescent development and moral development belong in one chapter. The likely line falls after Concept 1 (Adolescent Egocentrism) or after Concept 2 (Id, Ego, and Superego). A split would affect chapter numbers and links, the practice banks, the Canvas banks and quiz pairs, the weekly schedule, the workbook, the audio, and the opening image.
+8. **New classroom box in the older chapters.** Chapters 4–8 and 16–26 still have the old green box. This is a TA project in `course-team` (`projects/classroom-boxes.md`, once Benjamin approves it).
 
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
 
