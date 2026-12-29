@@ -11,10 +11,10 @@
 - **Images:** ch16-learned-helplessness-dogs.png and ch16-math-drill-shutdown.png (each 1672 × 941).
 
 
-## Opening pair candidate (preview)
+## Approved opening question and later return image (December 29, 2026)
 
-- **Placement:** Side by side immediately after the title card and before the opening hook. On narrow screens, the figures stack.
-- **Assets:** `ch16-public-mastery-tracker.webp` and `ch16-100-item-drill.webp` (each 1000 × 563, lossless WebP display copies; original PNGs remain in the Library). The same student appears in both scenes.
-- **Mapping:** The public tracker shows specific multiplication-fact mastery accumulating; the companion shows a 70% score alongside general motivational messages.
-- **Status:** Benjamin requested this exact pair be placed for an in-chapter preview on November 24, 2026; final approval is pending. On December 25, 2026, he postponed the decision until he goes through the whole chapter. The open questions and recommendations are in `PROJECT-PRIORITIES.md`, under “EDCOR 310: Chapter 16 follow-ups.”
+- **Placement:** The 70% worksheet follows the title card and precedes the opening hook, asking “Believe in yourself. What would actually help her believe it?” The mastery tracker returns in Concept 5, after the big-fish-little-pond explanation.
+- **Assets:** `ch16-100-item-drill.webp` and `ch16-public-mastery-tracker.webp` (each 1000 × 563, lossless WebP display copies; original PNGs remain in the Library). The same student appears in both scenes.
+- **Mapping:** The worksheet pairs a 70% score with general motivational messages; the tracker shows multiplication-fact mastery accumulating through stickers.
+- **Status:** Benjamin approved this exact opening-and-return pair on December 29, 2026. The worksheet leads; the tracker is the later callback. Benjamin plans to review the full chapter soon.
 - **Note:** Tiny generated arithmetic in the worksheet is illustrative and should not be treated as an answer key.

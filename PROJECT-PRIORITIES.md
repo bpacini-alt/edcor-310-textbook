@@ -818,7 +818,7 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 - **Chapter 14's image question is settled.** Still on the First Date opens the live chapter. Nora's story follows the "Who am I?" paragraph.
 - **Aphorisms are finished in both books** (62 cards here, 54 in Econ 150), and the open revision drafts for Chapters 14–26 already carry the live cards. One check is left: confirm the *Make It Stick* page number (p. 3) on the Chapter 22 card against the book.
-- **Chapter 16's opening pair** is the one image decision left in this book. It waits for the full read of the chapter; see "Chapter 16 follow-ups" below.
+- **Chapter 16's opening question and return image are approved (December 29, 2026).** The 70% worksheet opens after the title card; the mastery tracker returns in Concept 5. Benjamin plans a full review of the chapter soon.
 
 **Before 13 goes live:** #424 was built before the whole book moved to the reader (#438) and conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. (#416 and #423 were brought up to date on December 27.)
 
@@ -982,7 +982,7 @@ Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replace
 
 **Chapter 16** (#430): Benjamin approved these on December 27: the 70% worksheet as the opening image, the mastery tracker moved to Concept 5, Austin's Butterfly (Promising), "The Confidence Wall," and cutting the Milgram paragraph. "Line upon line" (2 Nephi 28:30) stays. Still to do:
 
-- **Worksheet art:** it says 70% but only about 20 of the 100 answers are circled, and one of those is right. Benjamin is having it redone with 30 circled answers, all wrong. Then update the alt text.
+- **Opening worksheet art:** the approved 70% worksheet is live. Its existing alt text describes the score and red-circled answers. The opening pair is approved; no image revision remains.
 - Find a citation for the link between an internal locus of control and persistence.
 
 ### EDCOR 310: Chapter 16 rewrite (recorded October 30, 2026)
