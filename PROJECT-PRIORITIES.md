@@ -896,7 +896,10 @@ The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benj
 7. **Unit 2 essay (Item 2.5, Gender Development and Socialization)** (recorded December 29, 2026).
    - ~~Change Petra's "gender agnosticism" to "post-genderism" in the study guide Google Doc.~~ Done December 29. **Canvas still has to be changed by hand;** it's on the Winter 2027 launch list in `course-team`.
    - ~~Decide what to do with the essay's questions on gender complementarity and Gilligan's androgyny.~~ Decided December 29: both are out of the essay, which now asks about roots and room (done in the Google Doc). Androgyny in psychology is Sandra Bem's term (1974), and it isn't being added to the book.
-   - **Benjamin reviews:** the Chapter 10 refinements that go with it ([#486](https://github.com/bpacini-alt/edcor-310-textbook/pull/486)).
+   - The chapter refinements that go with it are live ([#486](https://github.com/bpacini-alt/edcor-310-textbook/pull/486), merged December 29).
+8. **Benjamin reviews later, when he has time: the gender complementarity paragraph** (flagged December 29, 2026). It's live, in Concept 4 under "What You Believe and How You Treat People." No deadline, and nothing is waiting on it. Two things to check:
+   - [ ] **The wording of the belief,** in the sentence and in its hover definition: "men and women differ in ways that fit together, and each has something to give the other," and "equal in worth and different in ways that fit together."
+   - [ ] **The two sources.** Jeynes (2016) finds fathers have a small effect of their own. Biblarz and Stacey (2010) find parents' gender matters little for children's adjustment, and their review draws partly on studies of same-sex parents. Claude read only the abstracts, so someone should read both papers. To drop the research, cut from "Research can't settle" to the end of the paragraph, and the two references.
 
 ### EDCOR 310: Chapter 11 follow-ups (recorded December 24, 2026)
 
@@ -927,6 +930,8 @@ The revised Chapter 13, built on Mayleigh's draft (#410), is the live chapter. B
 4. **Citations to confirm** are marked in `docs/drafts/chapter13-draft-source.md`. The statement that empathy comes more easily for people like us has no citation yet. The strategy tracker's 24% to 64% for wise feedback should be 27% to 64%, for the 22 African American students only.
 5. **Add practice for the two aphorism lines,** in Concept 5.
 6. **Check Benjamin's Chapter 13 slides, Top Hat quiz and workbook page** against the new text.
+7. **Should Chapter 13 be split? (Benjamin, December 29, 2026; for another day.)** He isn't convinced that adolescent development and moral development belong in one chapter. The likely line falls after Concept 1 (Adolescent Egocentrism) or after Concept 2 (Id, Ego, and Superego). A split would affect chapter numbers and links, the practice banks, the Canvas banks and quiz pairs, the weekly schedule, the workbook, the audio, and the opening image.
+8. **New classroom box in the older chapters.** Chapters 4–8 and 16–26 still have the old green box. This is a TA project in `course-team` (`projects/classroom-boxes.md`, once Benjamin approves it).
 
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
 
