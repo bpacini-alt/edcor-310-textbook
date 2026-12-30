@@ -508,7 +508,7 @@ Benjamin: the purple research box is fine, but it could look more up to date, an
 - **Build it once:** one shared stylesheet used by both books, as the Key aphorism boxes and Key Thinker cards do, so chapters stop carrying their own copies.
 - **First step:** mock up two or three versions using Learning Chapter 8's "Does Money Buy Happiness?" box. Benjamin picks one before any chapter changes. Record the choice in the [textbook box master tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/TEXTBOOK-BOX-TYPES-TRACKER.md).
 
-#### Small text fixes for Chapters 3–5 (recorded December 24, 2026, from the close-out of the chat that checked Mayleigh's practice work)
+#### Small text fixes for Chapters 1 and 3–5 (recorded December 24, 2026; Chapter 1 added December 30, from the close-out of the chat that checked Mayleigh's practice work)
 
 The practice quality review found these. None is made yet. **Next action:** Benjamin approves the wording (and settles the Chapter 4 question with Mayleigh), then Claude makes them in one pull request.
 
@@ -517,6 +517,8 @@ The practice quality review found these. None is made yet. **Next action:** Benj
 - **Chapter 5, two loose sentences.** Bigger samples "are the one way to reduce both at once" (a bigger sample cuts misses; alpha sets the false alarms). Suggested: "A bigger sample lets researchers use a stricter alpha without missing more real effects." And the test "decides which one the evidence supports." Suggested: "It decides whether the evidence is strong enough to reject the null."
 - **Chapter 5, missing pieces.** Define *preregistration* and *registered reports* in the text, not only in tooltips. Say in Concept 3 that a result that barely clears alpha is less likely to hold up. Mention that stopping when p drops below .05 is a kind of p-hacking.
 - **Chapter 3, Meta-Analysis.** Add: "It's only as strong as the studies it combines."
+- **Chapter 1, Mastery Learning (from practice-engines #306).** The strategy box says that each student moves on as soon as they've mastered a skill. In Bloom's whole-class version, students who finish early usually do enrichment while the others get more help, and then the class goes on together (Guskey, 2010; confirm the source first). Add a sentence that says so.
+- **Chapter 1, percentile.** The text says "from the 50th to about the 70th percentile" without explaining the word. Suggested: add "higher than about 70 out of 100 students in regular classes."
 
 #### Deferred workstream — Develop a references and citation strategy
 
