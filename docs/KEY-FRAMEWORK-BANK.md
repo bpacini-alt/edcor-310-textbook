@@ -17,7 +17,7 @@ Every box asks the same three questions, in this order: **What it helps you see*
 
 Benjamin's own Bloom box (Chapter 1, December 29, 2026) is the model.
 
-1. **Say what it is first.** Open with the framework's name and its place in the field, before what it shows.
+1. **Say what it is first.** Name the framework and say what it does, or what its author was after, before what it shows. Save "best-known" for when it matters (only Bloom uses it).
 2. **Tie it to the chapter.** Say in a sentence what the chapter's main point is and how the framework serves it.
 3. **Name the neighbors.** "What it leaves out" includes other frameworks that do a similar job, as well as the gaps.
 4. **Say what it's worth.** Tell students plainly that it's a good starting point, or that they need to know it.
