@@ -8,10 +8,21 @@ Benjamin's idea, December 29, 2026. Status: he approved the design (in berry) an
 
 Every box asks the same three questions, in this order: **What it helps you see**, **What it leaves out**, and **What the research can say**.
 
-- Two or three plain sentences for each question, at most. Cite at least one study in the last one when the chapter has one.
+- Three to six full sentences for each question. Cite at least one study in the last one when the chapter has one.
 - Copy an existing box (Chapter 14 has Erikson). The class is `etb-box etb-box--framework`, and the id is `fw-<name>`. Styles are in `boxes/etb-boxes.css`, which is shared with Econ 150.
 - Put it after the chapter has explained the framework. No more than two in a chapter.
 - If a paragraph already says the same thing, move it into the box instead of repeating it.
+
+## How to write one
+
+Benjamin's own Bloom box (Chapter 1, December 29, 2026) is the model.
+
+1. **Say what it is first.** Open with the framework's name and its place in the field, before what it shows.
+2. **Tie it to the chapter.** Say in a sentence what the chapter's main point is and how the framework serves it.
+3. **Name the neighbors.** "What it leaves out" includes other frameworks that do a similar job, as well as the gaps.
+4. **Say what it's worth.** Tell students plainly that it's a good starting point, or that they need to know it.
+5. **Start the research with what's solid.** Give the broad evidence, then the complication, then what a teacher can do about it.
+6. **Write in full sentences.** Every sentence has a subject. Avoid clipped fragments such as "How learning happens, and in what order."
 
 A single study's finding goes in a Research Study box. A person goes on a Key Thinker card.
 
