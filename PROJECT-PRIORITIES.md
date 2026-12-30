@@ -935,9 +935,8 @@ The revised Chapter 13, built on Mayleigh's draft (#410), went live December 24,
 7. ~~**Regroup Chapters 13 and 14.**~~ Live December 30, 2026 ([#511](https://github.com/bpacini-alt/edcor-310-textbook/pull/511), [#514](https://github.com/bpacini-alt/edcor-310-textbook/pull/514), [#515](https://github.com/bpacini-alt/edcor-310-textbook/pull/515)). **Chapter 13 is Adolescence and Identity, and Chapter 14 is Moral Development.** Sex and gender, with "Conviction and Dignity," is in Chapter 10.
    - **Winter semester 2027: improve the quality of the questions** (Benjamin, December 30). For Chapter 14, start with Concepts 4 and 5, which are still easy to guess. The list is in practice-engines, `docs/ta-projects/practice-quality/chapters/ch14.md`. No person has reviewed the new questions in Chapters 10, 13, or 14.
    - **Before Week 7:** check Canvas items `e310-0543`, `e310-0551`, and `e310-1312`, and the stereotype threat items `e310-1309`, `e310-1321`, and `e310-1645`, against the new chapters. Then check the slides, Top Hat quizzes, and workbook pages, which still follow the old split.
-   - **Audio** for both chapters was made for the old text, if any exists.
    - **Opening image for Chapter 14:** the capuchin monkeys, on the TA art list in `course-team`.
-   - **Superseded pull requests, for Benjamin to close:** #428, #436, and #509 here; #298, #301, #309, and #353 in practice-engines.
+   - **Superseded pull requests, for Benjamin to close:** #428, #436, and #509.
 8. **New classroom box in the older chapters.** Chapters 1–16 have it (4–8 and 16 merged December 29 in #497). Chapters 17–26 still have the old green box and get the new one when their revisions merge. The TA project is `projects/classroom-boxes.md` in `course-team`.
 
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
