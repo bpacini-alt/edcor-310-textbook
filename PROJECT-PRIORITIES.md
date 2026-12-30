@@ -883,7 +883,7 @@ The revised Chapter 9, built on Mayleigh's draft (#401) with Benjamin's notes, h
 1. **Opening image: done December 25, 2026.** Two Men Named Jim is live ([#447](https://github.com/bpacini-alt/edcor-310-textbook/pull/447)). *Earlier note:* Chapter 9 has never had one. The Jim twins idea is selected, with details to check first. It's "not started" on the chapter-anchor list in Econ 150's `docs/CHAPTER-ANCHOR-HANDOFF.md`.
 2. **Blunder or Fact? sets** for the two Misconception callouts (attachment styles and involved families). Until then, "Practice this" opens the concept's practice.
 3. **Tier 2 and Tier 3 practice:** rewritten December 24 and waiting for Benjamin (practice-engines [#308](https://github.com/bpacini-alt/practice-engines/pull/308), then [#435](https://github.com/bpacini-alt/edcor-310-textbook/pull/435)). It still needs a sharpening round.
-4. **Check Benjamin's Chapter 9 slides, Top Hat quiz and workbook page** against the new text. Epstein's six types and Lorenz are gone.
+4. **Check Benjamin's Chapter 9 slides and Top Hat quiz** against the new text. Epstein's six types and Lorenz are gone.
 5. ~~Copy the `learning:9` line to Econ 150.~~ Done December 24; the shared reader files are identical in both books.
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
 
@@ -893,7 +893,7 @@ The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benj
 
 1. **Practice: rewritten December 24, waiting for Benjamin** (practice-engines [#301](https://github.com/bpacini-alt/practice-engines/pull/301), then [#428](https://github.com/bpacini-alt/edcor-310-textbook/pull/428)). **Until both merge, about 30 questions on the live page contradict the chapter. Merge before students are assigned Chapter 10 (Week 5).** It still needs a sharpening round. One wording question for Benjamin: the practice uses "guided play," and the chapter never defines it. Claude recommends adding a sentence.
 2. ~~Two Week 5 quiz items with the old roots line.~~ Done December 24; both now quote Elder Maxwell.
-3. **Check Benjamin's Chapter 10 slides, Top Hat quiz and workbook page** against the new text.
+3. **Check Benjamin's Chapter 10 slides and Top Hat quiz** against the new text.
 4. **Chapter 11 has the other half of one change.** Piaget's "Every time we teach a child something" line moved to its discovery learning section, which is now live.
 5. ~~Copy the `learning:10` line to Econ 150.~~ Done December 24.
 6. **The dark opening is off** until Benjamin says the chapter is ready for it.
@@ -908,7 +908,7 @@ The revised Chapter 10, built on Mayleigh's draft (#403) with two rounds of Benj
 The revised Chapter 11 is built on Mayleigh's draft (#404) with two rounds of Benjamin's notes. Its practice has Best Example First, Blunder or Fact? and readiness questions (practice-engines #285).
 
 1. **Judge the older Tier 2 and Tier 3 questions** one by one: practice-engines, `docs/ta-projects/practice-quality/chapters/ch11.md`. The new questions need a person's review too.
-2. **Check Benjamin's Chapter 11 slides, Top Hat quiz and workbook page** against the new text.
+2. **Check Benjamin's Chapter 11 slides and Top Hat quiz** against the new text.
 3. **Recheck the Week 6 quiz items** against the live chapter before students take them. They went into Canvas on December 24, shortly before the revised Chapter 11 went live, so they were checked against the older text. A quick search found the key terms still match. Next action: ask Claude to read them one by one.
 4. **More Research Side-Quests.** Benjamin loves them. Two that would fit here: whether kids learn more by discovering, and why the first example sticks.
 5. **The dark opening is off** until Benjamin says the chapter is ready for it.
@@ -920,7 +920,7 @@ Chapter 12 is final. Benjamin approved Mayleigh's revision (#409) on December 24
 1. **A TA should check the new practice** before students are assigned Chapter 12 (Week 6): 50 questions on games, heroes, "I do, we do, you do," think-alouds, and the Baldwin and Vygotsky lines. Claude wrote them, and no one else has checked them. Mayleigh hasn't reviewed the 24 readiness questions yet either.
 2. **Canvas item `e310-0487`** counts scaffolding as a key concept in Vygotsky's theory. The chapter credits the term to Wood, Bruner and Ross (1976). Benjamin wants it fixed the next time someone is in Canvas; the suggested wording is in practice-engines `docs/PRIORITIES.md`, under "Canvas banks: what's left."
 3. **Citations:** the studies on video games and heroes were checked mostly at the abstract or summary level. Still to confirm: Hamilton (2013), Tudge et al. (2009), and Wood et al. (1976).
-4. **Check Benjamin's Chapter 12 slides, Top Hat quiz and workbook page** against the new text. The table of four processes is gone, and there are new sections on video games and heroes.
+4. **Check Benjamin's Chapter 12 slides and Top Hat quiz** against the new text. The table of four processes is gone, and there are new sections on video games and heroes.
 
 ### EDCOR 310: Chapter 13 follow-ups (recorded December 24, 2026)
 
@@ -931,12 +931,12 @@ The revised Chapter 13, built on Mayleigh's draft (#410), went live December 24,
 3. ~~Reader format and Mastery Tracker.~~ Done December 24 (#438).
 4. **Citations to confirm** are marked in `docs/drafts/chapter13-draft-source.md`. The statement that empathy comes more easily for people like us has no citation yet. The strategy tracker's 24% to 64% for wise feedback should be 27% to 64%, for the 22 African American students only.
 5. **Add practice for the two aphorism lines,** now in Chapter 14, Concept 5.
-6. **Check Benjamin's Chapter 13 slides, Top Hat quiz and workbook page** against the new text.
+6. **Check Benjamin's Chapter 13 slides and Top Hat quiz** against the new text.
 7. ~~**Regroup Chapters 13 and 14.**~~ Live December 30, 2026 ([#511](https://github.com/bpacini-alt/edcor-310-textbook/pull/511), [#514](https://github.com/bpacini-alt/edcor-310-textbook/pull/514), [#515](https://github.com/bpacini-alt/edcor-310-textbook/pull/515)). **Chapter 13 is Adolescence and Identity, and Chapter 14 is Moral Development.** Sex and gender, with "Conviction and Dignity," is in Chapter 10.
    - **Winter semester 2027: improve the quality of the questions** (Benjamin, December 30). For Chapter 14, start with Concepts 4 and 5, which are still easy to guess. The list is in practice-engines, `docs/ta-projects/practice-quality/chapters/ch14.md`. No person has reviewed the new questions in Chapters 10, 13, or 14.
-   - **Before Week 7:** check Canvas items `e310-0543`, `e310-0551`, and `e310-1312`, and the stereotype threat items `e310-1309`, `e310-1321`, and `e310-1645`, against the new chapters. Then check the slides, Top Hat quizzes, and workbook pages, which still follow the old split.
+   - **Before Week 7:** check Canvas items `e310-0543`, `e310-0551`, and `e310-1312`, and the stereotype threat items `e310-1309`, `e310-1321`, and `e310-1645`, against the new chapters. Then check the slides and Top Hat quizzes; no one has opened them since the split changed. The printed workbook needs nothing: its pages are blank organizers labeled by week and unit, with no chapter topics (checked December 30).
    - **Opening image for Chapter 14:** the capuchin monkeys, on the TA art list in `course-team`.
-   - **Superseded pull requests, for Benjamin to close:** #428, #436, and #509.
+   - ~~Close #428, #436, and #509.~~ Closed December 30, after checking that nothing good was lost.
 8. **New classroom box in the older chapters.** Chapters 1–16 have it (4–8 and 16 merged December 29 in #497). Chapters 17–26 still have the old green box and get the new one when their revisions merge. The TA project is `projects/classroom-boxes.md` in `course-team`.
 
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
