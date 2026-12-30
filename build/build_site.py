@@ -400,7 +400,6 @@ body {{ margin: 0; }}
 # Share the link directly. When a draft is approved, it replaces its chapter's file and
 # its entry here is removed.
 DRAFTS = {
-    "chapter10a.html": ("Chapter 10 draft: Child Development", "chapter10.html"),
     "chapter13a.html": ("Chapter 13 draft: Adolescence and Identity", "chapter13.html"),
     "chapter14a.html": ("Chapter 14 draft: Moral Development", "chapter14.html"),
 }
