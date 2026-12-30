@@ -929,8 +929,8 @@ The revised Chapter 13, built on Mayleigh's draft (#410), went live December 24,
 1. **Practice that contradicts the new text:** rewritten December 24 for the second-pass chapter, and live December 30 with the regrouped chapters (#515).
 2. ~~Canvas item `e310-0549`.~~ Fixed in Canvas December 24.
 3. ~~Reader format and Mastery Tracker.~~ Done December 24 (#438).
-4. **Citations to confirm** are marked in `docs/drafts/chapter13-draft-source.md`. The statement that empathy comes more easily for people like us has no citation yet. The strategy tracker's 24% to 64% for wise feedback should be 27% to 64%, for the 22 African American students only.
-5. **Add practice for the two aphorism lines,** now in Chapter 14, Concept 5.
+4. **Citations to confirm** are marked in `docs/drafts/chapter13-draft-source.md`. The statement that empathy comes more easily for people like us now cites Cikara et al. (2011). The strategy tracker's 24% to 64% for wise feedback should be 27% to 64%, for the 22 African American students only.
+5. ~~**Add practice for the two aphorism lines,** now in Chapter 14, Concept 5.~~ Done December 30.
 6. **Check Benjamin's Chapter 13 slides and Top Hat quiz** against the new text.
 7. ~~**Regroup Chapters 13 and 14.**~~ Live December 30, 2026 ([#511](https://github.com/bpacini-alt/edcor-310-textbook/pull/511), [#514](https://github.com/bpacini-alt/edcor-310-textbook/pull/514), [#515](https://github.com/bpacini-alt/edcor-310-textbook/pull/515)). **Chapter 13 is Adolescence and Identity, and Chapter 14 is Moral Development.** Sex and gender, with "Conviction and Dignity," is in Chapter 10.
    - **Winter semester 2027: improve the quality of the questions** (Benjamin, December 30). For Chapter 14, start with Concepts 4 and 5, which are still easy to guess. The list is in practice-engines, `docs/ta-projects/practice-quality/chapters/ch14.md`. No person has reviewed the new questions in Chapters 10, 13, or 14.
