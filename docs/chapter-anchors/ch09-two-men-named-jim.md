@@ -1,5 +1,15 @@
 # Learning 9: Two Men Named Jim
 
+## Crocheted version, December 28, 2026
+
+- **Status:** Benjamin supplied the Gemini image and asked for it to be placed in Chapter 9. The existing caption is retained.
+- **What it shows:** the same scene as the earlier drawing, in crochet: Jim Springer (blue shirt, bangs) and Jim Lewis (tan shirt, hair combed straight back).
+- **Files:** `ch09-two-men-named-jim-crochet.png` is the image as supplied (1344 × 756), with no edits. `ch09-two-men-named-jim-crochet.webp` is the display copy (same size, quality 90).
+- **Prompt:** the Gemini prompt was not supplied.
+- The cautions below about unsourced details and about the story not being proof still apply.
+
+## Earlier illustrated version
+
 **Status:** image, caption and merge approved by Benjamin, December 25, 2026.
 
 - **What it shows:** the Jim twins, Jim Springer (blue shirt, bangs) and Jim Lewis (tan shirt, hair combed straight back). It opens the chapter's story of identical twins raised apart who met at 39, in February 1979.
