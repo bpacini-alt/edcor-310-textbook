@@ -1,6 +1,6 @@
 # Key Frameworks
 
-Benjamin's idea, December 29, 2026. Status: first set drafted, waiting for his review.
+Benjamin's idea, December 29, 2026. Status: he approved the design (in berry) and the first ten boxes, and they went live the same day.
 
 **A key framework** is a way of seeing that experts have proposed. It's usually too big to prove or disprove all at once, but research can often test parts of it. "Framework" is never an excuse for a claim that failed a test. When research can speak, the box says what it says.
 
@@ -15,7 +15,7 @@ Every box asks the same three questions, in this order: **What it helps you see*
 
 A single study's finding goes in a Research Study box. A person goes on a Key Thinker card.
 
-## In the book
+## Live in the book
 
 | Chapter | Framework |
 |---|---|
@@ -29,10 +29,20 @@ A single study's finding goes in a Research Study box. A person goes on a Key Th
 | 13 | Freud's Model of the Psyche; Moral Foundations Theory |
 | 14 | Erikson's Psychosocial Stages |
 
-## Next, as Chapters 17–26 are reviewed
+## Not built yet
 
-- **Chapter 20:** Maslow's Hierarchy of Needs; Self-Determination Theory
-- **Chapter 24:** Multiple Intelligences, as a framework whose main claims haven't held up; perhaps Universal Design for Learning
+These are suggestions, and Benjamin hasn't approved the list. Each one goes into that chapter's open revision draft, so he can review the box with the chapter.
+
+| Chapter | Framework | Revision draft |
+|---|---|---|
+| 20 | Maslow's Hierarchy of Needs | #434 |
+| 20 | Self-Determination Theory | #434 |
+| 21 | Cognitive Load Theory | #453 |
+| 24 | Multiple Intelligences, as a framework whose main claims haven't held up | #456 |
+
+**Maybe:** Universal Design for Learning (24, #456) and Lickona's three dimensions of character (26, #458).
+
+**Steps for each:** write the box in the draft, Benjamin approves the chapter, the draft replaces the live chapter.
 
 ## Considered and left out
 
