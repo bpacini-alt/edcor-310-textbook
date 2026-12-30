@@ -928,8 +928,11 @@ The revised Chapter 13, built on Mayleigh's draft (#410), is the live chapter. B
 4. **Citations to confirm** are marked in `docs/drafts/chapter13-draft-source.md`. The statement that empathy comes more easily for people like us has no citation yet. The strategy tracker's 24% to 64% for wise feedback should be 27% to 64%, for the 22 African American students only.
 5. **Add practice for the two aphorism lines,** in Concept 5.
 6. **Check Benjamin's Chapter 13 slides, Top Hat quiz and workbook page** against the new text.
-7. **Should Chapter 13 be split? (Benjamin, December 29, 2026; for another day.)** He isn't convinced that adolescent development and moral development belong in one chapter. The likely line falls after Concept 1 (Adolescent Egocentrism) or after Concept 2 (Id, Ego, and Superego). A split would affect chapter numbers and links, the practice banks, the Canvas banks and quiz pairs, the weekly schedule, the workbook, the audio, and the opening image.
-8. **New classroom box in the older chapters.** Chapters 4–8 and 16–26 still have the old green box. This is a TA project in `course-team` (`projects/classroom-boxes.md`, once Benjamin approves it).
+7. **Regroup Chapters 13 and 14 (on hold; Benjamin, December 29, 2026).** Adolescent development and moral development don't belong together by nature, and the course can't go past 26 chapters. The proposal keeps 26: **Chapter 13, Adolescence and Identity** (egocentrism, Erikson, identity formation, social identity, sex and gender, altruistic belonging; Nora opens it) and **Chapter 14, Moral Development** (id, ego, and superego; Kohlberg and Gilligan; Haidt; the judgment–action gap; the driver opens it). The two chapters share Week 7 and a quiz, so the schedule holds. **Don't start until Benjamin says so.**
+   - **To settle:** Chapter 13 would run about 10,000 words and Chapter 14 about 6,000. Altruistic belonging overlaps with Chapter 18, so trim there first, or move it.
+   - **It touches:** practice and Canvas banks for both chapters, slides, the workbook page, audio, the opening images, and a few mentions of the driver in the egocentrism section.
+   - **Timing:** it's cheapest before Unit 2's Legendary cases are built, and saved student progress is tied to chapter and concept numbers, so don't do it while students are working in these chapters (Week 7).
+8. **New classroom box in the older chapters.** Chapters 4–8 and 16 are ready for Benjamin in #497. Chapters 17–26 still have the old green box and get the new one when their revisions merge. This is a TA project in `course-team` (`projects/classroom-boxes.md`, once Benjamin approves it).
 
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
 
