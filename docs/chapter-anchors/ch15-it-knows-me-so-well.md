@@ -26,3 +26,9 @@ The first version opened on a close-up of one student, then cut to a full class 
 - A cut to the full room replaces the zoom, where classmates faded in half-transparent.
 - All speech bubbles were redrawn, and two were added.
 - She now sits behind a solid desk. In the original, the desk faded out under her and she seemed to float.
+
+## Unit 3 paper cut revision (December 29, 2026)
+
+- **Approved original** — [`ch15-it-knows-me-so-well-paper-cut.gif`](../../etb-live/images/chapter-anchors/ch15-it-knows-me-so-well-paper-cut.gif), 1280 × 720. SHA-256 `b68817f0639a8cf39c21f9a621a87f92e226e9f427abc999e77026320d21564b`.
+- **Display and reduced motion** — The animated WebP preserves all nine GIF frames and delays. The sequence runs 11.78 seconds, with three seconds before the bubbles appear and five seconds on the last frame. The last frame is also the reduced-motion still.
+- **Visual brief and production** — Rebuild the eight-student classroom in matte cardstock like the Hercules and Robbers Cave studies. Keep the exact chalkboard title, separate desks, simple faces, and paper reports. Add eight legible “It knows me so well!” bubbles in sequence to the fixed classroom scene. The hook carries the reveal that everyone received the same report.

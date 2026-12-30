@@ -40,3 +40,13 @@ Read [the shared workflow](../CHAPTER-ANCHOR-WORKFLOW.md), the [cross-book hando
 The source assets live in `etb-live/images/chapter-anchors/`; the build copies them unchanged to `site/images/chapter-anchors/`. This is an inventory of published anchor assets, not approval of every visual or draft elsewhere in the repository. The study-guide and Chapter 2 notes preserve their original and revision prompts; earlier records may instead reside in their merged PRs and chapter figures.
 
 Chapter 8's earlier garden, Above Zero, and barn-raising proposals remain in the [cross-book tracker](https://github.com/bpacini-alt/Econ-150-textbook/blob/main/docs/CHAPTER-MENTAL-ANCHOR-TRACKER.md) as history; the approved Nikki scene supersedes them.
+
+## Current Unit 3 paper cut anchors
+
+Chapters 17–19 were placed in [PR #478](https://github.com/bpacini-alt/edcor-310-textbook/pull/478). The following replacements complete the unit. The earlier rows above retain the placement history.
+
+| Chapter | Current image | Source note |
+| --- | --- | --- |
+| 15 | [Forer classroom animation](../../etb-live/images/chapter-anchors/ch15-it-knows-me-so-well-paper-cut.webp) | [Timing, source, and still](ch15-it-knows-me-so-well.md) |
+| 16 | [Opening worksheet](../../etb-live/images/chapter-anchors/ch16-100-item-drill-paper-cut.webp) · [Mastery tracker in Concept 5](../../etb-live/images/chapter-anchors/ch16-public-mastery-tracker-paper-cut.webp) | [Matched pair and placement](ch16-worksheet-tracker-paper-cut.md) |
+| 20 | [Candle puzzle](../../etb-live/images/chapter-anchors/ch20-candle-problem-unsolved-paper-cut.webp) · [Solution](../../etb-live/images/chapter-anchors/ch20-candle-problem-solution-paper-cut.webp) | [Matched pair and puzzle order](ch20-candle-problem-paper-cut.md) |
