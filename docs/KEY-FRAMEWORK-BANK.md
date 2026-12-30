@@ -8,7 +8,7 @@ Benjamin's idea, December 29, 2026. Status: he approved the design (in berry) an
 
 Every box asks the same three questions, in this order: **What it helps you see**, **What it leaves out**, and **What the research can say**.
 
-- Three to six full sentences for each question. Cite at least one study in the last one when the chapter has one.
+- Three or four full sentences for each question, about 50 to 70 words. Cite at least one study in the last one when the chapter has one.
 - Copy an existing box (Chapter 14 has Erikson). The class is `etb-box etb-box--framework`, and the id is `fw-<name>`. Styles are in `boxes/etb-boxes.css`, which is shared with Econ 150.
 - Put it after the chapter has explained the framework. No more than two in a chapter.
 - If a paragraph already says the same thing, move it into the box instead of repeating it.
