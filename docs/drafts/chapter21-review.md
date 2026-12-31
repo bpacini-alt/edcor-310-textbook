@@ -39,7 +39,7 @@
 1. **Publish the combined version?** Recommended.
 2. **The strategy's rating, Moderate.** Recommended.
 3. **Three boxes still open on a tap:** phones, classroom walls, and too much choice. Folding them in would make the chapter longer. I left them.
-4. **Caleb again.** The student in this final task shares a name with the student in Chapter 17's. Rename one? Recommended.
+4. ~~**Caleb again.**~~ Done December 31, 2026. Mayleigh chose to rename the student in this chapter, so he is now Silas. Caleb stays in Chapter 17.
 
 ## Sources checked
 
