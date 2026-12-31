@@ -6,6 +6,14 @@
 
 **Recommendation:** use the combined version. It starts from the live page, because #431 was built before the newest page design, and adds nearly everything Mayleigh wrote.
 
+## Update, December 31, 2026
+
+Benjamin is reading. `chapter17.html` on this branch is now the clean version to publish, and `/chapter17b.html` is the same text with changes marked (yellow new, struck through cut, blue restored from the October 20 original).
+
+- **Decided:** add his idea that people who say they aren't conforming are conforming to something else ("Choose Who You Conform To," Concept 2, built from Canvas item `e310-0615`). Keep the fish joke under fair use; the source entry says so.
+- **Proposed:** the Big Picture map below, and four lines from the original chapter: "All cultures have magic," "the lens you are looking through," "They are born into one," and the line on treating every preference as identity.
+- **Three kinds of questions:** the table first appears in a chapter draft from a May 13, 2026 chat with Claude. No outside source has been found.
+
 ## Scorecard
 
 | | Live | Draft | Combined |
