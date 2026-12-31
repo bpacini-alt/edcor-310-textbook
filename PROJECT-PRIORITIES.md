@@ -151,6 +151,8 @@ What the standard includes:
 
 **Update December 24, 2026: every chapter, 1–26, is in the reader with the Mastery Tracker** (#438; Econ #396). Only Chapters 1 and 2 have the dark opening. The other chapters get it after Benjamin reads the whole chapter. Old Retrieval Practice and misconception boxes in Chapters 14–26 moved into practice December 25 ([#442](https://github.com/bpacini-alt/edcor-310-textbook/pull/442)). The new versions of Chapters 14–20 replace the same pages, so check their practice and callouts against the new text when each one is approved. To undo the conversion, revert #438 or lower `LAST_READER_CHAPTER` in `build/build_site.py`. The rest of this section is history.
 
+**Dark opening plan (Benjamin, December 30, 2026):** he has finished Chapters 1–15. Leave the dark opening off for now, finish the remaining chapters, and then turn it on for all of them at once (`DARK_OPENING` in `build/build_site.py`). This replaces turning it on one chapter at a time.
+
 **Status: done except Benjamin's read-throughs (updated December 16, 2026).** Chapters 1–8 are all in the reader format and mastery model; Chapters 5–8 joined December 15 (practice-engines #229, Learning #310, Econ #321). Chapter 8's three Misconception callouts are merged and live (practice-engines #242, Learning #314). On December 16 Claude checked the live Chapters 5–8: each has the reader with no fade, the Big Picture banner, the Mastery Tracker (Week 3 Quiz link for 5–6, Week 4 for 7–8), and the final reasoning task, plus the callouts (Ch 5: 1, Ch 6: 2, Ch 8: 3). Still open: Benjamin's own read-through of Chapters 3–8, after which each one joins `DARK_OPENING`. Earlier: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
 
 **The goal.** Learning Chapters 1–8 should match Chapters 1–2 in every way **except the dark-opening fade**: the new reader format, the Mastery Tracker and progress dashboard, the new Misconception callouts (with "Blunder or Fact?" practice behind each one), and the old Retrieval Practice and misconception boxes folded into the chapter practice and removed from the page. A chapter gets the fade only after Benjamin has personally reviewed the whole chapter. Chapters 1–2 keep theirs.
@@ -992,8 +994,11 @@ Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replace
 
 **Chapter 15** went live December 27 (#416). Still to do:
 
+- **Text: done.** Benjamin read the live chapter December 30, 2026, and has no notes.
+- **Canvas, before the Week 8 quiz:** `e310-0047` keys adolescence as when building conscientiousness works best, which the chapter no longer says. `e310-0045` says research shows warmth alone doesn't work; the chapter calls that a reasonable argument. `e310-0019` calls oxytocin the "cuddle hormone."
+- **Practice, before students are assigned the chapter:** five recall terms aren't named in the chapter (rank-order stability, mean-level change, person–environment fit, flexible grouping, multi-source observation). Mayleigh would rather change the questions than add terms.
+- **Source:** Pittenger (2005) still needs a library copy. It supports the five-week retest claim about Myers-Briggs types.
 - **Done December 27, 2026:** the box "About That Subtitle" is in Concept 1 of Chapter 15, in Benjamin's own words (#469).
-- Fix two Week 8 Canvas items: `e310-0045` says research shows warmth alone doesn't work, and `e310-0047` says change is most likely in adolescence.
 
 **Chapter 16** (#430): Benjamin approved these on December 27: the 70% worksheet as the opening image, the mastery tracker moved to Concept 5, Austin's Butterfly (Promising), "The Confidence Wall," and cutting the Milgram paragraph. "Line upon line" (2 Nephi 28:30) stays. Still to do:
 
