@@ -1,0 +1,50 @@
+# Chapter 21 review: live chapter and Mayleigh's draft
+
+**Status:** Finished and waiting for Benjamin (December 30, 2026). Nothing is live.
+**Compared:** the live chapter, Mayleigh's draft (#453, December 30, the newest), and the combined version at `/chapter21b.html`.
+
+**Recommendation:** use the combined version. This is the smallest revision of the ten. The November restructure is untouched.
+
+## Scorecard
+
+| | Live | Draft | Combined |
+|---|---:|---:|---:|
+| Reading level (Flesch-Kincaid grade, prose only) | 7.1 | 7.0 | 6.9 |
+| Words | 5,311 | 5,666 | 5,605 |
+| Reading time | 30 min | 30 min | 30 min |
+| Entries in the source list | 21 | 38 | 38 |
+
+## Mayleigh's best work (kept)
+
+1. **Seventeen missing sources** are now in the list. The chapter cited them without listing them.
+2. **George Miller is introduced again.** The live page mentions "Miller's paper" without saying who he was.
+3. **"Say It in Your Own Words,"** a strategy box for the platypus-teaching section.
+4. **"The Report Nobody Could Start."** This is Benjamin's task with a strong added criterion: "Lead with care. Ms. Okoye worked hard on this unit."
+5. **The hook ends on a question** about what has to be in place first.
+
+## What was cut, and whether it helps
+
+| Line | Why | Helps or hurts |
+|---|---|---|
+| "The mental skills that turn a goal into steps are called executive function, and they are the subject of this chapter." | Concept 1 opens with it | Helps |
+| Two sentences of evidence in the platypus and partner-teaching items | The strategy box just below gives the same studies | Helps |
+
+## What the combined version puts back or adds
+
+- **Links to Chapters 1, 2, 11 and 24.**
+- **The cocktail party effect** is part of the chapter instead of a box that opens, since the quizzes test it. "Line upon Line" is a gospel lens box.
+
+## For Benjamin to decide
+
+1. **Publish the combined version?** Recommended.
+2. **The strategy's rating, Moderate.** Recommended.
+3. **Three boxes still open on a tap:** phones, classroom walls, and too much choice. Folding them in would make the chapter longer. I left them.
+
+## Sources checked
+
+None were rechecked for this chapter. The draft says three page ranges still need confirming: Sweller and Cooper (1985), Rosenshine and Meister (1994), and Sundararajan and Adesope (2020).
+
+## After approval
+
+- Publish Chapters 21 and 22 together.
+- The unit's new opening art (#505) is still a draft and would replace this chapter's image.
