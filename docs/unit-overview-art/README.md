@@ -1,18 +1,27 @@
-# Learning unit overview art
+# Learning unit overview pages and Hercules art
 
-The four approved images depict **Hercules returning with the lion's pelt**. Each unit overview opens with the younger Hercules setting out and closes with the return. Use the departure in Chapter 1 as the composition reference for the opening images.
+**Decision recorded December 31, 2026.** The four *Joy of Learning* units will each have an overview page. Keep the existing menu rows, labels, order and nested chapters. Selecting a unit row, such as **Unit 2**, opens that unit’s overview.
 
-| Unit | Treatment | Approved return |
+## Page pattern
+
+1. **Open with the Hercules transition.** Show the same traveler across the two materials at the boundary. Use a short student-facing caption to explain what the new material makes visible and how it builds on the last unit. Keep the recognizable pose, road, and visual world when it helps the two images read as a pair.
+2. **Look back.** Recap the previous unit with the few ideas and stories students should retrieve. Unit 1 uses this spot to orient students to the book and how to approach a unit.
+3. **Review and practice.** Give the prior unit’s cumulative review a home here. Reuse the existing review bank and progress identity, keeping the existing review links usable. This is where practice is hard and mixes concepts from across the book. Keep the current Mastered unlock and the perfect run with a Tier 4 case. Legendary is earned through the unit review, with the existing locked treatment until students qualify. Keep the final Unit 4 review reachable after Chapter 26.
+4. **Look forward.** Introduce the question the new unit will answer, the main ideas students will meet, and what they will be able to do with them. Link the first chapter.
+
+## Materials and existing art
+
+| Overview | Opening transition | Reference artwork |
 | --- | --- | --- |
-| 1 | Colored pencil | [Return](hercules-return-colored-pencil.webp) |
-| 2 | Crochet | [Return](hercules-return-crochet.webp) |
-| 3 | Paper cut | [Return](hercules-return-paper-cut.webp) |
-| 4 | Sculpture | [Return](hercules-return-sculpture.webp) |
+| Unit 1 | Set out in soft clay | [Hercules departure and return, Learning #499](https://github.com/bpacini-alt/edcor-310-textbook/pull/499) |
+| Unit 2 | Soft clay → crochet | [Crochet return study](hercules-return-crochet.webp) |
+| Unit 3 | Crochet → layered paper cut | [Paper-cut return study](hercules-return-paper-cut.webp) |
+| Unit 4 | Layered paper cut → carved stone | [Sculpture return study](hercules-return-sculpture.webp) · [Chapter 26 relief, Learning #505](https://github.com/bpacini-alt/edcor-310-textbook/pull/505) |
 
-The return holds the same pose and recognizable composition while adding depth, realism, and a more luminous atmosphere. Keep the early pencil version sparse. In the later versions, readers can discover references to the labors in the landscape. The final sculpture uses Renaissance-inspired anatomy, carved drapery, and a red sunset. Its landscape includes a Hydra relief and a distant stable.
+The progression moves from a soft form the artist can still shape, to interlocking strands, to layers that reveal depth, to a form worked out of stone. Explain that logic in the unit introductions in the book’s voice. The [colored-pencil return](hercules-return-colored-pencil.webp) records the earlier Unit 1 study. The [elephant and rider study](chapter-02-elephant-and-rider.webp) is retained with the visual references. The overview return studies above are approved source assets. Match any new departure panels to the approved Chapter 1 scene before placing them.
 
-Use each overview to introduce the unit's subject and visually connect its chapters. The asset set here is for overview development. The Chapter 26 closing portrait is a separate image to design later, with Hercules' eyes and a sunrise.
+## Pilot and checks
 
-The [Chapter 2 colored-pencil study](chapter-02-elephant-and-rider.webp) is the visual reference for the Unit 1 chapter pass. The elephant takes the right fork while the rider points left. Chapter placement is a separate review.
+Start with Unit 2. It has the first full visual transition and an existing Unit 1 review to connect. Verify that picking the unit row opens its overview, chapter rows still open their chapters, the existing review URLs and saved progress work, Legendary remains hidden until the existing unlock, and both Hercules images read well on a phone. Then carry the same page pattern across the other three units.
 
-The WebP files are working display copies at the original dimensions. Original artwork is retained in the author's Library.
+This is the implementation brief. See [Legendary and unit review decisions](../../PROJECT-PRIORITIES.md) for the existing practice logic.
