@@ -1003,7 +1003,8 @@ Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replace
 **Chapter 16** (#430): Benjamin approved these on December 27: the 70% worksheet as the opening image, the mastery tracker moved to Concept 5, Austin's Butterfly (Promising), "The Confidence Wall," and cutting the Milgram paragraph. "Line upon line" (2 Nephi 28:30) stays. Still to do:
 
 - **Opening worksheet and mastery tracker:** Both paper-cut images are approved and live. The worksheet opens the chapter; the tracker returns in Concept 5.
-- Find a citation for the link between an internal locus of control and persistence.
+- **Locus of control and persistence: resolved.** A search found no strong source, so the final pass takes the persistence and passivity claims out. The achievement claim stays (Findley & Cooper, 1983).
+- **Canvas, before the Week 8 quiz:** `e310-0022` still treats praising innate qualities as the wrong choice, and `e310-0030` says there is significant evidence that a growth mindset helps. Concept 4 is more careful about both.
 
 ### EDCOR 310: Chapter 16 rewrite (recorded October 30, 2026)
 
