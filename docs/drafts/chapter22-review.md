@@ -10,7 +10,7 @@
 | | Live | Draft | Combined |
 |---|---:|---:|---:|
 | Reading level (Flesch-Kincaid grade, prose only) | 7.2 | 7.1 | 7.1 |
-| Words | 8,598 | 8,930 | 8,959 |
+| Words | 8,598 | 8,930 | 8,977 |
 | Reading time | 50 min | 50 min | 50 min |
 | Entries in the source list | 29 | 45 | 45 |
 
@@ -40,7 +40,7 @@
 
 1. **Publish the combined version?** Recommended.
 2. **The strategy's rating, Strong.** Recommended for spacing. Mixing alone would be closer to Moderate, because of the Nigeria result.
-3. **Length.** At 50 minutes, it's one of the longest chapters. The two Side-Quest videos repeat studies the text covers. I kept both, since Benjamin wants more of them.
+3. **Length.** At 50 minutes, it's one of the longest chapters. The two Side-Quest videos repeat studies the text covers. I kept both.
 
 ## Sources checked
 
