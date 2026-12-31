@@ -824,7 +824,7 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 - **Chapter 14's image question is settled.** Still on the First Date opens the live chapter. Nora's story follows the "Who am I?" paragraph.
 - **Aphorisms are finished in both books** (62 cards here, 54 in Econ 150), and the open revision drafts for Chapters 14–26 already carry the live cards. One check is left: confirm the *Make It Stick* page number (p. 3) on the Chapter 22 card against the book.
-- **Chapter 16’s paper-cut worksheet and mastery tracker are approved and live.** The 70% worksheet opens the chapter; the mastery tracker appears in Concept 5. The paper-cut Three Dogs and math-drill figures are approved and staged in [PR #533](https://github.com/bpacini-alt/edcor-310-textbook/pull/533).
+- **Chapter 16’s paper-cut worksheet and mastery tracker are approved and live.** The 70% worksheet opens the chapter; the mastery tracker appears in Concept 5. The paper-cut Three Dogs and math-drill figures are live too, merged December 31, 2026, in [PR #533](https://github.com/bpacini-alt/edcor-310-textbook/pull/533).
 
 **Before 13 goes live:** #424 was built before the whole book moved to the reader (#438) and conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. (#416 and #423 were brought up to date on December 27.)
 
