@@ -22,3 +22,9 @@ The prompt asked for two springs. The approved image shows one continuous spring
 ## Colored-pencil version (December 27, 2026)
 
 The page now uses `ch03-slinky-demonstration-colored-pencil.webp`; `ch03-slinky-demonstration-colored-pencil.png` is the full-size original. The approval is recorded in the handoff comment on [PR #467](https://github.com/bpacini-alt/edcor-310-textbook/pull/467). Dr. Dibble now stands beside the stretched Slinky, under the constructive interference diagram, with three students in the foreground. On December 28, 2026, at Benjamin’s request, Claude added “Assume no friction” to the board, built from the drawing’s own lettering. Nothing else in the drawing changed. The caption and hook are unchanged. The earlier image stays in the repository.
+
+## Unit 1 soft clay revision (December 30, 2026)
+
+Benjamin approved this version for [Learning PR #499](https://github.com/bpacini-alt/edcor-310-textbook/pull/499). Gemini's soft clay classroom was the composition reference. ChatGPT used the approved colored-pencil illustration for Dr. Dibble’s likeness. The edit replaces his head with a clean-shaven face and frizzled silver hair, and retains his gesture, the single stretched Slinky, and the board’s two small pulses, one taller pulse, and exact wording.
+
+The approved original is [ch03-slinky-demonstration-soft-clay.png](../../etb-live/images/chapter-anchors/ch03-slinky-demonstration-soft-clay.png), 1672 × 941. SHA-256 `cc2f4b7110e67da2be3f63ca0d50dc2070cdc2c443d07cb2dd6e1698a3d47975`. The chapter serves the quality-90 WebP [ch03-slinky-demonstration-soft-clay.webp](../../etb-live/images/chapter-anchors/ch03-slinky-demonstration-soft-clay.webp).
