@@ -275,6 +275,8 @@ READER_PILOT = {
                          f"/chapter{n + 1}.html" if n < LAST_READER_CHAPTER else "")
     for n in range(1, LAST_READER_CHAPTER + 1)
 }
+# Combined draft for review, in the reader like the chapter it would replace.
+READER_PILOT["chapter24b.html"] = READER_PILOT["chapter24.html"]
 # Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
 # whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.
 DARK_OPENING = {1, 2}
