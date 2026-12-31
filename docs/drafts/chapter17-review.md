@@ -13,6 +13,8 @@ Benjamin is reading. `chapter17.html` on this branch is now the clean version to
 - **Decided:** add his idea that people who say they aren't conforming are conforming to something else ("Choose Who You Conform To," Concept 2, built from Canvas item `e310-0615`). Keep the fish joke under fair use; the source entry says so.
 - **Proposed:** the Big Picture map below, and four lines from the original chapter: "All cultures have magic," "the lens you are looking through," "They are born into one," and the line on treating every preference as identity.
 - **Group rituals line restored at his request** (chant, drill, fight songs), in Concept 2. Reworded and placed after the finding that people feel closer, because the original tied it to the cooperation boost that Rennung & Göritz (2016) call into question.
+- **Synchrony condensed at his request:** say plainly that the effects are small and not in every study, then why rituals still earn their place (a sense of "we," and less mental effort, which Chapter 21 explains). The history of the research is out of the chapter.
+- **Aphorism practice** is now inside Concepts 1 and 2, like Chapter 16. The separate Key Aphorisms panel is gone.
 - **Three kinds of questions:** Benjamin confirmed the table is the book's own. No outside source needed.
 
 ## Scorecard
