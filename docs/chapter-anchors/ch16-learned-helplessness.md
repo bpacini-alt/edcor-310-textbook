@@ -32,6 +32,8 @@ ChatGPT used the existing illustration for composition and the Chapter 19 hallwa
 
 ## Math-drill shutdown in paper cut
 
+**Off the page December 31, 2026 (Benjamin).** It repeated the opening image, and it separated the attribution table from the paragraph that explains it. The image files are kept in case it finds another use.
+
 Benjamin approved this revision on December 31, 2026, for [Learning PR #533](https://github.com/bpacini-alt/edcor-310-textbook/pull/533). It stays with the Attribution section. The student pauses over her worksheet, where the handwritten line “I am not a math person.” shows how a difficult task becomes a judgment about ability.
 
 ChatGPT used the existing illustration for the over-the-shoulder framing and the Chapter 16 worksheet and Chapter 19 hallway illustrations for the layered cardstock and cast shadows. The [approved PNG](../../etb-live/images/chapter-anchors/ch16-math-drill-shutdown-paper-cut.png) is 1672 × 941. SHA-256 `a112d4b84d08ea3c32d0550f0d5c76de1637957a18235c90f9782b1d947bca9a`. The section uses the [quality-90 WebP](../../etb-live/images/chapter-anchors/ch16-math-drill-shutdown-paper-cut.webp).
