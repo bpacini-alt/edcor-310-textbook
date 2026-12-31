@@ -44,7 +44,7 @@
 
 ## Sources checked
 
-The accommodations trial (Fabiano et al., 2026: abstract and news coverage), the Nigeria trial (Kremer et al., 2026: abstract), and the seventh-grade trial (Rohrer et al., 2020: abstract). All three match the text. **Not checked:** the Education Endowment Foundation figure, page numbers for Bjork and Bjork (2011), and the chapter's older sources.
+The accommodations trial (Fabiano et al., 2026: abstract and news coverage), the Nigeria trial (Kremer et al., 2026: abstract), and the seventh-grade trial (Rohrer et al., 2020: abstract). All three match the text. The Education Endowment Foundation page confirms about eight months. **Not checked:** page numbers for Bjork and Bjork (2011), and the chapter's older sources.
 
 ## After approval
 
