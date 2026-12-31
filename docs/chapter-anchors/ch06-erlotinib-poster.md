@@ -26,3 +26,9 @@ The page now uses `ch06-erlotinib-poster.webp` (232 KB, down from 2.2 MB; the po
 ## Colored-pencil version (December 27, 2026)
 
 The page now uses `ch06-erlotinib-poster-colored-pencil.webp`; `ch06-erlotinib-poster-colored-pencil.png` is the full-size original. The approval is recorded in the handoff comment on [PR #468](https://github.com/bpacini-alt/edcor-310-textbook/pull/468). The poster is now a simple sign, “Ask about erlotinib,” at Benjamin’s direction. The caption, chosen by Benjamin on December 28, 2026, now carries what used to be on the poster: the statistically significant result, the ten-day median gain, the side effects, and the $15,200 estimated cost per patient. The earlier image stays in the repository.
+
+## Unit 1 soft clay revision (December 30, 2026)
+
+Benjamin approved this draft for [Learning PR #499](https://github.com/bpacini-alt/edcor-310-textbook/pull/499). ChatGPT used the approved colored-pencil opener for composition and the soft clay elephant and rider for material and lighting. The pharmacist offers one amber bottle, and the customer keeps one hand at his chin and his other hand open below the bottle. The wall sign reads “Ask about erlotinib”. The direction called for simple puppet faces, rounded matte forms, hand-shaped texture, and warm contact shadows. The existing caption carries the practical significance question.
+
+The approved original is [the 1672 × 941 PNG](../../etb-live/images/chapter-anchors/ch06-erlotinib-poster-soft-clay.png), SHA-256 `1a5e1bcff3ced20f89131140abb20a9f1e75d770519a30b3a3fa00d5b1c63fa4`. The chapter serves the [quality-90 WebP](../../etb-live/images/chapter-anchors/ch06-erlotinib-poster-soft-clay.webp).
