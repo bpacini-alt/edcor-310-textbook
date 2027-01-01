@@ -5,6 +5,20 @@
 
 **Recommendation:** use the combined version. It's a light revision that fixes one factual error.
 
+## Update, January 1, 2027
+
+`chapter23.html` on this branch is the clean version to publish, and `/chapter23b.html` is the same text with changes marked.
+
+- **Brought up to date:** the live Vivian Dobbs opening, the doorframe picture, and the text that goes with them are kept. Nothing about the farm boy or the recruits comes back.
+- **Big Picture:** new lead, "IQ is real, and it isn't destiny," and a map that says what each part is good for.
+- **New aphorism card (proposed):** "IQ predicts, but it doesn't decide." It makes four cards. Practice for it gets written if Benjamin approves it.
+- **Binet and Vivian (proposed):** the history note says the first test was made to help, then connects *Buck v. Bell* to the opening.
+- **College tests (proposed):** one paragraph with both findings. Friedman et al. (2025) was read in its abstract and summary; Allensworth and Clark (2020) in the publisher's press release.
+- **Direct Instruction is rated Moderate, not Strong.** The box now says that in 2013 the What Works Clearinghouse found no studies of the beginning reading program that met its standards. A new sentence connects the box to the concept.
+- **Restored from the October original (proposed):** "the environment is the part you can actually do something about" (Concept 3) and "Only one of them is being accurate" (Concept 5).
+- **Gospel lens:** two caveats cut, as Benjamin asked on December 22.
+- **Aphorism practice** is inside Concepts 1 and 2. "If IQ isn't real, nothing in psychology is" still has no questions.
+
 ## Scorecard
 
 | | Live | Draft | Combined |
