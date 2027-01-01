@@ -1,5 +1,7 @@
 # Learning 14: Still on the First Date
 
+[Current placement](../../etb-live/chapter13.html#anchor-first-date) is the Identity Formation section of Chapter 13, *Adolescence and Identity*. [PR #515](https://github.com/bpacini-alt/edcor-310-textbook/pull/515) moved the figure and its reduced-motion version from the former Chapter 14. The notes below record its original placement and production.
+
 ## Crocheted animation approved December 28, 2026
 
 - **Placement:** Opening figure in Chapter 14, Identity and Belonging. The approved caption stays with the figure.

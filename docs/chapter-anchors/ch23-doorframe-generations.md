@@ -1,0 +1,8 @@
+# Learning Chapter 23 · Three Generations at Ten
+
+- **Source** — [Chapter 23, Concept 3, “The Flynn Effect”](../../etb-live/chapter23.html#ch23-doorframe-generations). Place the supporting figure immediately after the list on what heritability can explain. The [Vivian opener](ch23-vivian-at-her-desk.md) is a separate figure.
+- **Teaching idea** — The grandfather, father and daughter were each measured at age ten. The marks are an analogy for changes in a population average across generations. The illustration itself makes no claim about how one family's height or IQ developed.
+- **Approval** — Benjamin approved the 1930s wardrobe revision on December 31, 2026. The composition shows a family measuring a barefoot girl against one doorframe. The three labels read “Me, 10,” “Dad, 10,” and “Grandpa, 10.”
+- **Files** — [Approved PNG](../../etb-live/images/chapter-anchors/ch23-doorframe-generations-carved-relief.png) and [display WebP](../../etb-live/images/chapter-anchors/ch23-doorframe-generations-carved-relief.webp), 1672 × 941. The WebP uses quality 90. SHA-256 of PNG `d794e96065db738ef16061c9553761d151283abb1c09e6da745d89aee68187c0`.
+- **Generation** — Warm, hand-chiseled limestone relief with three visible height marks. The first doorframe draft supplied the composition. The Vivian opener supplied the 1931 wardrobe reference for the accepted revision.
+- **Brief** — [Chapter art project and doorframe instructions](https://github.com/bpacini-alt/course-team/blob/main/projects/learning-chapter-art.md#new-image-the-doorframe-chapter-23) and [Learning PR #536](https://github.com/bpacini-alt/edcor-310-textbook/pull/536).
