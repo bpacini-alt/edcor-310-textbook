@@ -12,6 +12,7 @@
 - **Two Key Framework boxes (proposed):** Maslow's Hierarchy of Needs, which replaces the paragraph of criticism, and Self-Determination Theory, which takes in the "connection, not cause" bullet. Sources checked January 1, 2027: Tay and Diener (2011, abstract and the university's summary), Bureau et al. (2022, abstract), and Gambrel and Cianci (2003, abstract). The Maslow box adds the culture critique that Canvas items e310-0691 and e310-0694 test.
 - **Big Picture** now opens with the main idea.
 - **Restored from the October original (proposed):** "three hours past bedtime" (Concept 1), and "I used to love science until we started doing it for grades," "students spot manipulation quickly," and "one of the most important and least discussed skills in teaching" (Concept 5).
+- **Big Picture title** shortened, after Benjamin's note on Chapter 18 (January 1).
 - **Aphorism practice** is inside Concept 5, which teaches both lines.
 - **Still to come:** a Key Thinker card for Maslow (the portrait isn't in either book yet).
 
