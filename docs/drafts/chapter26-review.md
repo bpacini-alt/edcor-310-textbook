@@ -5,6 +5,17 @@
 
 **Recommendation:** use the combined version. It leaves the ending of the book as Benjamin wrote it.
 
+## Update, January 1, 2027
+
+`chapter26.html` on this branch is the clean version to publish, and `/chapter26b.html` is the same text with changes marked.
+
+- **Brought up to date:** the live Hercules pictures are kept. The closing pair now sits after the final task, right before the close.
+- **"Plan, Check, Look Back" moved** to the end of Concept 2, so it no longer interrupts the Hercules story. The earlier recommendation was Chapter 22, which is on hold and already has many boxes.
+- **Restored from the October original (proposed):** "whether this place is worth the investment" and "the part you are actually responsible for" (Concept 1), and "practiced, expected, noticed, and honored" (Concept 3).
+- **Gospel passages:** two caveats cut (*Teaching in the Savior's Way* and Luke 22:32).
+- **Aphorism practice** is inside Concepts 2 and 4.
+- The Big Picture and the ending of the book are as they were.
+
 ## Scorecard
 
 | | Live | Draft | Combined |
