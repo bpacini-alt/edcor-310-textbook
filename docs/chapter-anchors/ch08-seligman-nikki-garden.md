@@ -22,3 +22,9 @@ Benjamin approved these on review: the caption is now one sentence pointing to t
 ## Colored-pencil version (December 27, 2026)
 
 The page now uses `ch08-seligman-nikki-garden-colored-pencil.webp`; `ch08-seligman-nikki-garden-colored-pencil.png` is the full-size original. The approval is recorded in the handoff comment on [PR #468](https://github.com/bpacini-alt/edcor-310-textbook/pull/468). Same scene and size. The alt text and caption are unchanged. The earlier image stays in the repository.
+
+## Unit 1 soft clay revision (December 30, 2026)
+
+Benjamin approved this draft for [Learning PR #499](https://github.com/bpacini-alt/edcor-310-textbook/pull/499). The current colored-pencil scene supplied the framing and the characters' poses. The Chapter 6 pharmacy scene supplied the simple clay faces, and the playground draft supplied the outdoor clay treatment. Nikki holds weeds with visible roots and speaks. Seligman pauses with his tool in the soil and turns to listen.
+
+The approved original is [the 1672 × 941 PNG](../../etb-live/images/chapter-anchors/ch08-seligman-nikki-garden-soft-clay.png), SHA-256 `5a9401bbe47763a77d38f7ad3e47c2076f40fcac72599537bde3cbaf5e9ce891`. The chapter serves the [quality-90 WebP](../../etb-live/images/chapter-anchors/ch08-seligman-nikki-garden-soft-clay.webp).
