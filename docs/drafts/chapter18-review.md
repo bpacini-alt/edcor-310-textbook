@@ -7,7 +7,7 @@
 
 ## Update, January 1, 2027
 
-`chapter18.html` on this branch is the clean version to publish, and `/chapter18b.html` is the same text with changes marked.
+Benjamin approved the chapter and it was published January 1, 2027. The marked review page was taken down at the same time.
 
 - **Restored from the October original (proposed):** the waiting-room line and "one norm at a time" (Concept 2), the last name that starts with W (Concept 2), "Silence isn't evidence of belonging," and "optional presence isn't belonging" (Concept 5).
 - **Benjamin's notes, January 1:** a shorter Big Picture title; the rejection-and-physical-pain passage and its misconception card cut to a brief mention, so the chapter doesn't draw attention to the myth; his wording for the waiting room, norms, and the tradeoff. He likes the "Keep in mind" lines in the research boxes.
@@ -19,7 +19,7 @@
 
 ## Update, January 1, 2027
 
-`chapter18.html` on this branch is the clean version to publish, and `/chapter18b.html` is the same text with changes marked.
+Benjamin approved the chapter and it was published January 1, 2027. The marked review page was taken down at the same time.
 
 - **Restored from the October original (proposed):** the waiting-room line and "one norm at a time" (Concept 2), the last name that starts with W (Concept 2), "Silence isn't evidence of belonging," and "optional presence isn't belonging" (Concept 5).
 - **Economy chart:** cut, as this sheet recommends. Mayleigh left the choice to Benjamin.
