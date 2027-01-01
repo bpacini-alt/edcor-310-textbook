@@ -14,7 +14,7 @@
 - **Restored from the October original (proposed):** "is this a motivation problem, or is the scaffolding not there yet?", "a difference between seeing and perceiving," the firehose, "does this need to be visible right now?", and "Exposure is not learning."
 - **Pictures:** the draft had the older art. The live carved-relief pictures are back.
 - **Aphorism practice** is inside Concepts 3 and 4, which teach the lines.
-- **Page ranges confirmed:** Sundararajan and Adesope (2020), Rosenshine and Meister (1994). Sweller and Cooper (1985) is still unconfirmed.
+- **Page ranges confirmed:** Sundararajan and Adesope (2020), Rosenshine and Meister (1994), Sweller and Cooper (1985), and the added Sweller (1988).
 
 ## Scorecard
 
