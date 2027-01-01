@@ -10,3 +10,9 @@
 - **Approved image:** `ch21-fryer-rewards-the-steps.png` (1838 × 856 pixels), copied unchanged from the approved Library PNG.
 - **Approval:** Benjamin approved this exact final revision on November 22, 2026. The figure caption uses an explicitly pro-behaviorism frame: clear, frequent reinforcement can teach actionable steps, while retaining the chapter’s outcome data.
 - **Prompt record:** The verbatim generation prompt was not retained. The approved iteration brief specified Fryer at a chalkboard, simple visual cues for grades versus task steps, standard-size reward envelopes for students on the inputs side, natural expressions and hands, and a clear book/checklist representation. No further image edits are authorized by this note.
+
+## Unit 4 carved relief
+
+Fryer and the students remain beside the split board. The grades represent outputs and the checklist represents the learning steps that can be rewarded. The approved WebP is served as supplied. The supplied artwork was accepted for placement on December 30, 2026, and is staged in [Learning PR #505](https://github.com/bpacini-alt/edcor-310-textbook/pull/505).
+
+[Supplied original](../../etb-live/images/chapter-anchors/ch21-fryer-rewards-the-steps-carved-relief.webp). SHA-256 `d71471e0b17b68491b572e6d1221bd048e7a4d4d6796b7b18b113b226761f69f`.
