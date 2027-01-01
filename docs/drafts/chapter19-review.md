@@ -15,6 +15,22 @@
 - **Learned helplessness** practice items now use Chapter 16's definition.
 - **Still to come:** practice on stimulus discrimination and generalization, and a Key Thinker card for Skinner (the portrait isn't in either book yet).
 
+## Benjamin's notes applied, January 1, 2027
+
+The marked copy now compares with the version he read, so yellow is only what changed after his notes.
+
+- **Hook:** now the 1968 "ruin a good class" study (Thomas, Becker, & Armstrong; details from the reprinted paper in ERIC ED104859 and the authors' 1969 guide, ED034570). The Johnny scene moved to the shame section.
+- **Three ideas of behaviorism** are bullets.
+- **ABA** moved from Concept 1 to the end of Concept 6, after operant conditioning and behavior plans, and is rewritten: what it looks like, why some people object, why it's still best practice. Draft for Benjamin to shape.
+- **"Falling apart by Thanksgiving"** uses his wording.
+- **Rewards as training wheels:** new bullet, with Cooke et al. (2011). The potty-training evidence itself is thin (Kiddoo, 2012), so it's only an example.
+- **Learned helplessness misconception box** added to Concept 4. It matches the one in Chapter 16. No practice link yet.
+- **Green boxes:** the older tap-to-open style was used only here and in Chapter 22. Seven tools are now in the standard green box, in one place. Two are new: precorrection and quiet correction. Token systems and PBIS became prose.
+- **"Is There a Place for Shame?"** replaces "Back to Johnny." Leach and Cidam (2015) was read only in its abstract.
+- **ADHD research box** now says what hasn't worked (from the table in Evans et al., 2014, and Graziano et al., 2018).
+- **Removed from the sources:** Travers and Tincani (2025) and Sandbank et al. (2020), which are no longer cited.
+- **Not checked against the book itself:** Canter (2006).
+
 ## Scorecard
 
 | | Live | Draft | Combined |
