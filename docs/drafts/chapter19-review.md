@@ -7,7 +7,7 @@
 
 ## Update, January 1, 2027
 
-`chapter19.html` on this branch is the clean version to publish, and `/chapter19b.html` is the same text with changes marked.
+Benjamin approved the chapter and it was published January 1, 2027. The marked review page was taken down at the same time.
 
 - **Restored from the October original (proposed):** the teacher who objects to sticker charts but rewards misbehavior with private attention, and "how to understand another person" (Concept 1); "praise, attention, and affirmation. Would we even want to change that?" and "fall apart by Thanksgiving" (Concept 4); praise as "wallpaper" (Concept 5).
 - **Big Picture title** shortened, after Benjamin's note on Chapter 18 (January 1).
