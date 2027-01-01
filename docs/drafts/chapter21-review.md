@@ -16,6 +16,18 @@
 - **Aphorism practice** is inside Concepts 3 and 4, which teach the lines.
 - **Page ranges confirmed:** Sundararajan and Adesope (2020), Rosenshine and Meister (1994), Sweller and Cooper (1985), and the added Sweller (1988).
 
+## Benjamin's notes applied, January 1, 2027 (second round)
+
+- **Hook:** "Which group do you think did better?" is in the caption and at the end of the first paragraph. The caption no longer opens with "Reward the steps," which gave away the answer.
+- **Vocabulary:** six cards (the Student Engagement Trap is new) and eleven pills, including Germane Processing and Worked Example Effect.
+- **The map** has its own section before Concept 1, with a walk-through. Executive function now frames every step instead of pointing at the middle one. A small "you are here" strip opens each concept.
+- **Information processing** is named as the chapter's framework, in a short paragraph and a Key Framework box. That makes two boxes in the chapter, the most the framework bank allows.
+- **Seminary story** is in Concept 3, in his name. He should check the wording.
+- **Phone box:** the title says "small, positive effects" and the costs are in the box. Figlio and Ozek (2025) is new, from its abstract. The national study's average for test scores was near zero, and the box says so.
+- **Barry Schwartz** is back under Principle 1. Chapter 16 covers the evidence, so this chapter points there.
+- **Miller stays here.** Practice for this chapter tests him. Chapter 22 needs a new opening.
+- **Read as abstracts or summaries:** Sfard (1998), Kalyuga (2011), Malmberg et al. (2019), Figlio and Ozek (2025).
+
 ## Scorecard
 
 | | Live | Draft | Combined |
