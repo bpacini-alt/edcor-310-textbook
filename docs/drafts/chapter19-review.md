@@ -31,6 +31,14 @@ The marked copy now compares with the version he read, so yellow is only what ch
 - **Removed from the sources:** Travers and Tincani (2025) and Sandbank et al. (2020), which are no longer cited.
 - **Not checked against the book itself:** Canter (2006).
 
+## Benjamin's last three tweaks, January 1, 2027
+
+He approved everything else. Two lines differ from the wording he sent, and need his yes:
+
+- **Aphorism card:** "Behaviorism runs through the very fabric of our relationships…" and "You'll use it even when you don't intend to."
+- **Learned helplessness fact:** he sent "about avoiding failure, not work." The draft says "about expecting failure, not avoiding work," because the students have stopped trying, not started dodging failure, and that is how Chapter 16 defines it.
+- **Shame section:** his text. The clip chart line says almost no one has studied whether charts improve behavior (he sent "studies show little improvement"), to match Concept 4. "And here research can help" is added before Leach and Cidam. Billy is cut, since the new opening doesn't introduce him.
+
 ## Scorecard
 
 | | Live | Draft | Combined |
