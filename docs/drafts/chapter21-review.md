@@ -5,6 +5,17 @@
 
 **Recommendation:** use the combined version. This is the smallest revision of the ten. The November restructure is untouched.
 
+## Update, January 1, 2027
+
+`chapter21.html` on this branch is the clean version to publish, and `/chapter21b.html` is the same text with changes marked.
+
+- **Key Framework box (proposed):** Cognitive Load Theory, at the end of Concept 3. Checked January 1, 2027: de Jong (2010, article page) on how hard it is to measure load or tell the kinds apart.
+- **The three tap-to-open boxes are folded into the page.** Phones and classroom walls are now standard research boxes with a "Keep in mind" note, and "too much choice" is a short paragraph.
+- **Restored from the October original (proposed):** "is this a motivation problem, or is the scaffolding not there yet?", "a difference between seeing and perceiving," the firehose, "does this need to be visible right now?", and "Exposure is not learning."
+- **Pictures:** the draft had the older art. The live carved-relief pictures are back.
+- **Aphorism practice** is inside Concepts 3 and 4, which teach the lines.
+- **Page ranges confirmed:** Sundararajan and Adesope (2020), Rosenshine and Meister (1994). Sweller and Cooper (1985) is still unconfirmed.
+
 ## Scorecard
 
 | | Live | Draft | Combined |
