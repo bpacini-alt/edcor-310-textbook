@@ -10,6 +10,18 @@
 `chapter18.html` on this branch is the clean version to publish, and `/chapter18b.html` is the same text with changes marked.
 
 - **Restored from the October original (proposed):** the waiting-room line and "one norm at a time" (Concept 2), the last name that starts with W (Concept 2), "Silence isn't evidence of belonging," and "optional presence isn't belonging" (Concept 5).
+- **Benjamin's notes, January 1:** a shorter Big Picture title; the rejection-and-physical-pain passage and its misconception card cut to a brief mention, so the chapter doesn't draw attention to the myth; his wording for the waiting room, norms, and the tradeoff. He likes the "Keep in mind" lines in the research boxes.
+- **Practice:** nine items that existed only to debunk that myth are retired (`L18-C1-BF-01` to `08`, `L18-C1-FX-01`). Two proposed Canvas items on it (`e310-1371`, `e310-1378`) aren't in Canvas and probably shouldn't be added.
+- **Economy chart:** cut, as this sheet recommends. Mayleigh left the choice to Benjamin.
+- **Tribalism** has a vocabulary pill again.
+- **Aphorism practice** is inside Concepts 3 and 5. The separate Key Aphorisms panel is gone.
+- **Left out on purpose:** the October opening about the 1997 exclusion experiments, which compared the effect of exclusion to "mild brain damage."
+
+## Update, January 1, 2027
+
+`chapter18.html` on this branch is the clean version to publish, and `/chapter18b.html` is the same text with changes marked.
+
+- **Restored from the October original (proposed):** the waiting-room line and "one norm at a time" (Concept 2), the last name that starts with W (Concept 2), "Silence isn't evidence of belonging," and "optional presence isn't belonging" (Concept 5).
 - **Economy chart:** cut, as this sheet recommends. Mayleigh left the choice to Benjamin.
 - **Tribalism** has a vocabulary pill again.
 - **Aphorism practice** is inside Concepts 3 and 5. The separate Key Aphorisms panel is gone.
