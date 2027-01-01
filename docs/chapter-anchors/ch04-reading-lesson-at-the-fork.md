@@ -14,3 +14,9 @@ At Benjamin's request, the caption's explanation of the two prompts moved into t
 ## Colored-pencil version (December 27, 2026)
 
 The page now uses `ch04-reading-lesson-at-the-fork-colored-pencil.webp`; `ch04-reading-lesson-at-the-fork-colored-pencil.png` is the full-size original. The approval is recorded in the handoff comment on [PR #467](https://github.com/bpacini-alt/edcor-310-textbook/pull/467). Both readers are seen from behind so the word is upright for them and for the viewer. The teacher points to the picture on the left and the printed f on the right. The caption is unchanged. The earlier image stays in the repository.
+
+## Unit 1 soft clay revision (December 30, 2026)
+
+Benjamin approved this version for [Learning PR #499](https://github.com/bpacini-alt/edcor-310-textbook/pull/499). Benjamin supplied the Gemini image and approved the exact bytes. Both panels retain the over-the-shoulder view and upright word. The teacher points to the picture on the left and the underlined lowercase f on the right.
+
+The approved original is [ch04-reading-lesson-at-the-fork-soft-clay.webp](../../etb-live/images/chapter-anchors/ch04-reading-lesson-at-the-fork-soft-clay.webp), 1344 × 756. SHA-256 `534879de31101e57cb17b7813847dcdccd48627f198cc7af6086909d5faecd12`. The supplied WebP is also the display asset.
