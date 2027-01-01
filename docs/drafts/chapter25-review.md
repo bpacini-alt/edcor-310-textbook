@@ -5,6 +5,18 @@
 
 **Recommendation:** use the combined version. It fixes a history error and gives the hook a stronger ending.
 
+## Update, January 1, 2027
+
+`chapter25.html` on this branch is the clean version to publish, and `/chapter25b.html` is the same text with changes marked.
+
+- **Brought up to date:** the live carved-relief Semmelweis is kept.
+- **Hook:** "This chapter is about the harder problem: what happens next" stays, followed by the new question.
+- **Big Picture:** new lead, "Knowing the evidence isn't enough," and a map that says what each part is good for. Benjamin's "key idea" paragraph is untouched.
+- **Restored from the October original (proposed):** the "I know learning styles aren't real…" example of a soft-adjust (Concept 4), and "not something you earn once and carry" (the closing box).
+- **Gospel lens:** the caveat is cut.
+- **Aphorism practice** is inside Concepts 1 and 4.
+- **Still open:** all three Learn More videos are John Hattie.
+
 ## Scorecard
 
 | | Live | Draft | Combined |
