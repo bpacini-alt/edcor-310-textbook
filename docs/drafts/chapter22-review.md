@@ -14,6 +14,7 @@
 - **Restored from the October original (proposed):** the CEO whose building is on fire ("Every Tuesday"), "One rough afternoon is not executive dysfunction," "Every skill that reaches automaticity…," and "It isn't cheating."
 - **Pictures:** the live carved-relief Rubik's Cube replaces the older one in the draft.
 - **Aphorism practice** is inside Concepts 2, 4 and 5. "Writing in sand" had no questions, so it has four new ones and eight sort cards.
+- **Green boxes:** the six tap-to-open strategy boxes now use the book's standard green box, as in Chapter 19. No wording was cut.
 
 ## Scorecard
 
