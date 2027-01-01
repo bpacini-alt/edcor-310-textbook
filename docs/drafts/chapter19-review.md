@@ -5,6 +5,15 @@
 
 **Recommendation:** use the combined version. The live chapter was already strong. The draft adds a good final task, a fuller strategy box, and the ABA debate.
 
+## Update, January 1, 2027
+
+`chapter19.html` on this branch is the clean version to publish, and `/chapter19b.html` is the same text with changes marked.
+
+- **Restored from the October original (proposed):** the teacher who objects to sticker charts but rewards misbehavior with private attention, and "how to understand another person" (Concept 1); "praise, attention, and affirmation. Would we even want to change that?" and "fall apart by Thanksgiving" (Concept 4); praise as "wallpaper" (Concept 5).
+- **Aphorism practice** is inside Concepts 1 and 5. "Students who choose well" is practiced in Concept 1, where the chapter says what behaviorism misses.
+- **Learned helplessness** practice items now use Chapter 16's definition.
+- **Still to come:** practice on stimulus discrimination and generalization, and a Key Thinker card for Skinner (the portrait isn't in either book yet).
+
 ## Scorecard
 
 | | Live | Draft | Combined |
