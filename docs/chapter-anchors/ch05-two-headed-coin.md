@@ -80,3 +80,10 @@ The author approved using the current eight-frame colored-pencil animation (8.33
 **Placement (December 27, 2026, PR #468):** The page uses `ch05-two-headed-coin-colored-pencil.webp` and, for reduced motion, `ch05-two-headed-coin-still-colored-pencil.webp`. Because the teacher doesn’t turn the coin yet, the caption now says “Keep watching to see both sides of the coin.” Revisit that line when the coin-turn motion is added.
 
 **Coin turn (approved by Benjamin December 28, 2026, PR #474):** Claude animated the turn from the existing drawing, with no new generated art. After ten heads, the coin spins between her thumb and finger while a matching coin on the board turns from Side 1 to Side 2. The dashed 5% line now runs to its label, and the stray dash after it is gone. The loop is 23 frames and 10.95 seconds. The caption goes back to “Watch what happens when she turns the coin over.” Her face and pose don’t change; a glance down or a surprised look would need new drawings from an image generator. The colored-pencil GIF is the earlier version without the turn.
+
+## Unit 1 soft clay revision (December 29, 2026)
+
+- **Approval** — Benjamin approved staging this exact animation with the Chapter 2 soft clay opener in a draft PR.
+- **Approved original** — [`ch05-two-headed-coin-soft-clay.gif`](../../etb-live/images/chapter-anchors/ch05-two-headed-coin-soft-clay.gif), 1200 × 675. SHA-256 `03b1ac50e385f1af3c762f55703be2ea18abc7ff48f9e899695c76b10a9afa91`.
+- **Display and reduced motion** — The animated WebP preserves all 23 frames and their delays from the approved GIF, totaling 10.95 seconds. The final frame is the reduced-motion still.
+- **Visual brief and production** — Rebuild the current scene as matte soft clay, with the teacher on the left and the broad chalkboard on the right. Generate a blank board and composite the exact existing column headings, tally, probabilities, and dashed cutoff. After ten heads, turn the small coin in the teacher's hand and the larger board coin together. Hold the final frame on both heads.
