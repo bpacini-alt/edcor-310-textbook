@@ -16,6 +16,21 @@
 - **Aphorism practice** is inside Concept 5, which teaches both lines.
 - **Still to come:** a Key Thinker card for Maslow (the portrait isn't in either book yet).
 
+## Benjamin's notes applied, January 1, 2027
+
+The marked copy now compares with the version he read, so yellow is only what changed after his notes.
+
+- **Hook:** the candle puzzle, unsolved. Marcus moved to Concept 1 and stays as the student example.
+- **The arc:** "Why did you try it?" is asked in the hook and answered with Self-Determination Theory in Concept 4. Harlow's monkeys (1950) join Concept 2.
+- **The second picture** is now in the text of Concept 4, under "Back to the Candle," not in a box. Glucksberg's own explanation was drive theory, so the chapter no longer implies overjustification.
+- **Big Picture:** his title, his opening line, and "do no harm."
+- **Vocabulary:** six cards and twelve pills.
+- **"When Will I Ever Use This?"** is new: Macaulay and Flexner (from EconTalk, September 7, 2026), then two answers. His "mental pushups" line is not used, because the transfer research and Chapter 22 point the other way. Flexner's dead-sticks story is from the podcast's account; only part of his 1917 essay could be opened.
+- **"Which Role Are You In?"** is new, with his sticker line and Miller et al. (1975, abstract).
+- **Gospel lens:** one box now holds Elder Renlund (official video) and Elder Bednar (official video linked; it isn't on the Church's YouTube channel in a form that fits).
+- **Boxes:** the candle and relevance research boxes became prose.
+- **Chapter 19 gets one new paragraph** near its end about the teacher's role and the student's role. It publishes with this chapter.
+
 ## Scorecard
 
 | | Live | Draft | Combined |
