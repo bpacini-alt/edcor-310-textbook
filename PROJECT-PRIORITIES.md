@@ -5,6 +5,8 @@
 
 **Time-bound work for the start of Winter 2027** (for both courses) is on the [Winter 2027 launch list](https://github.com/bpacini-alt/course-team/blob/main/projects/winter-2027-launch.md) in the private `course-team` repository, not here.
 
+- [x] **Finish the Learning chapter-art pass across all 26 chapters.** Live and verified December 31, 2026. The [art index](docs/chapter-anchors/anchor-index.md) records the four unit styles and completed placements. The final changes are in [PR #542](https://github.com/bpacini-alt/edcor-310-textbook/pull/542) and [#543](https://github.com/bpacini-alt/edcor-310-textbook/pull/543).
+
 ## The governing question
 
 Whenever a new idea, task, or request appears, ask:
@@ -150,6 +152,8 @@ What the standard includes:
 #### Done — Convert Learning to the reader format (recorded December 14, 2026; finished December 24)
 
 **Update December 24, 2026: every chapter, 1–26, is in the reader with the Mastery Tracker** (#438; Econ #396). Only Chapters 1 and 2 have the dark opening. The other chapters get it after Benjamin reads the whole chapter. Old Retrieval Practice and misconception boxes in Chapters 14–26 moved into practice December 25 ([#442](https://github.com/bpacini-alt/edcor-310-textbook/pull/442)). The new versions of Chapters 14–20 replace the same pages, so check their practice and callouts against the new text when each one is approved. To undo the conversion, revert #438 or lower `LAST_READER_CHAPTER` in `build/build_site.py`. The rest of this section is history.
+
+**Dark opening plan (Benjamin, December 30, 2026):** he has finished Chapters 1–15. Leave the dark opening off for now, finish the remaining chapters, and then turn it on for all of them at once (`DARK_OPENING` in `build/build_site.py`). This replaces turning it on one chapter at a time.
 
 **Status: done except Benjamin's read-throughs (updated December 16, 2026).** Chapters 1–8 are all in the reader format and mastery model; Chapters 5–8 joined December 15 (practice-engines #229, Learning #310, Econ #321). Chapter 8's three Misconception callouts are merged and live (practice-engines #242, Learning #314). On December 16 Claude checked the live Chapters 5–8: each has the reader with no fade, the Big Picture banner, the Mastery Tracker (Week 3 Quiz link for 5–6, Week 4 for 7–8), and the final reasoning task, plus the callouts (Ch 5: 1, Ch 6: 2, Ch 8: 3). Still open: Benjamin's own read-through of Chapters 3–8, after which each one joins `DARK_OPENING`. Earlier: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
 
@@ -813,16 +817,22 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 | Chapter | Pull request | What to decide |
 |---|---|---|
-| 14 | Live December 28, 2026 (#423) | Benjamin is doing a careful pass on the live chapter in another thread. One line to decide: put back "engagement stops being a problem you have to solve separately"? It was cut because it promises more than the evidence shows. If a claim changes, check the Chapter 14 practice against it. |
+| 14 | Settled December 30, 2026 | Nothing. The identity chapter (#423) became Chapter 13 in the regroup (#515), after Benjamin's own pass. The "engagement stops being a problem" line stayed out. What's left is under "Chapter 13 follow-ups," item 7. |
 | 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
 | 17–20 | [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–16, following `docs/REWRITTEN-CHAPTER-REVIEW.md`. |
 | 21–26 | [#453](https://github.com/bpacini-alt/edcor-310-textbook/pull/453), [#454](https://github.com/bpacini-alt/edcor-310-textbook/pull/454), [#455](https://github.com/bpacini-alt/edcor-310-textbook/pull/455), [#456](https://github.com/bpacini-alt/edcor-310-textbook/pull/456), [#457](https://github.com/bpacini-alt/edcor-310-textbook/pull/457), [#458](https://github.com/bpacini-alt/edcor-310-textbook/pull/458) | Mayleigh's drafts, sent December 26. Not reviewed yet. Next action: compare each one with the live chapter, following `docs/REWRITTEN-CHAPTER-REVIEW.md`. #454 (Chapter 22) and #455 (Chapter 23) already carry the approved aphorism cards. |
+
+**Added January 1, 2027 (Claude, chapter-art merge close-out chat):**
+
+- **Before publishing any revised chapter from 21 to 26, keep the live art.** The combined review drafts ([#524](https://github.com/bpacini-alt/edcor-310-textbook/pull/524)–[#529](https://github.com/bpacini-alt/edcor-310-textbook/pull/529)) were built before the carved-stone art went live, so each still points to the older pictures. Publishing one as it stands would bring them back. Next action: when a chapter’s draft is approved, use the live chapter’s images, captions, and alt text. Chapters 18–20 (#521–#523) already match.
+- **Chapter 23 needs extra care.** #526 still opens with the 1917 recruits and the farm boy. Keep the live Vivian Dobbs opening and the changes that go with it.
+- **Chapter 23 ideas to decide on when #526 is reviewed:** (1) make "IQ predicts, but it doesn’t decide" an aphorism card, since the three current cards don’t say that IQ isn’t destiny; (2) add a sentence on Binet, whose 1905 test was made to find Paris schoolchildren who needed extra help; (3) add a short note in Concept 2 on college admission tests, giving both the Ivy-Plus finding (scores predicted first-year grades better than high school GPA; Friedman et al., 2025) and the Chicago one (GPA predicted graduation better than ACT scores; Allensworth & Clark, 2020). Two unused image ideas, the lantern and one birthday apart, are saved in the [art notes](https://github.com/bpacini-alt/course-team/blob/main/projects/learning-chapter-art.md).
 
 **Added December 27, 2026 (Claude, aphorisms and opening images close-out chat):**
 
 - **Chapter 14's image question is settled.** Still on the First Date opens the live chapter. Nora's story follows the "Who am I?" paragraph.
 - **Aphorisms are finished in both books** (62 cards here, 54 in Econ 150), and the open revision drafts for Chapters 14–26 already carry the live cards. One check is left: confirm the *Make It Stick* page number (p. 3) on the Chapter 22 card against the book.
-- **Chapter 16's opening pair** is the one image decision left in this book. It waits for the full read of the chapter; see "Chapter 16 follow-ups" below.
+- **Chapter 16’s paper-cut worksheet and mastery tracker are approved and live.** The 70% worksheet opens the chapter; the mastery tracker appears in Concept 5. The paper-cut Three Dogs and math-drill figures are live too, merged December 31, 2026, in [PR #533](https://github.com/bpacini-alt/edcor-310-textbook/pull/533).
 
 **Before 13 goes live:** #424 was built before the whole book moved to the reader (#438) and conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. (#416 and #423 were brought up to date on December 27.)
 
@@ -874,7 +884,7 @@ Benjamin will do one more pass on Chapters 13 and 14 later; it isn't scheduled y
 3. **Reuse from the closed drafts, if wanted.** #34's readable red/green comment shows every proposed Chapter 13–14 edit (separating empirical findings from interpretive frameworks, labeling the author's faith perspective, trimming about 1,500 words). #53 held provisional practice questions for both chapters. Both branches still exist; start from current `main` and copy what's useful.
 4. **Settle the Chapters 13–14 title-card labels** (see "Remaining unit-label decisions" under Known problems).
 
-**Status (December 24, 2026):** mostly overtaken. Chapter 13's revision is live, and Chapter 14's new version ([#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423)) answers items 1 and 2: it opens with one student and keeps the Church citations and "where I teach." The title-card labels (item 4) were settled December 22. **Finished December 27, 2026:** Benjamin handed Chapter 14 to Claude ("You can tackle 14 for me"). The new version opens with Nora and her index card, keeps Concept 4 in his first person, and adds the card "Take the group seriously. Never mistake it for the person." The practice was matched to it in practice-engines #328. **Still to do for Chapter 14:** match the slides, Top Hat quiz, and workbook page, and fix the Week 7 Canvas questions on stereotype threat (`e310-1309`, `e310-1321`, `e310-1645`; see practice-engines `docs/PRIORITIES.md`).
+**Status (December 24, 2026):** mostly overtaken. Chapter 13's revision is live, and Chapter 14's new version ([#423](https://github.com/bpacini-alt/edcor-310-textbook/pull/423)) answers items 1 and 2: it opens with one student and keeps the Church citations and "where I teach." The title-card labels (item 4) were settled December 22. **Finished December 27, 2026:** Benjamin handed Chapter 14 to Claude ("You can tackle 14 for me"). The new version opens with Nora and her index card, keeps Concept 4 in his first person, and adds the card "Take the group seriously. Never mistake it for the person." The practice was matched to it in practice-engines #328. **Superseded December 30, 2026:** this chapter became Chapter 13. In the regroup, Nora's story and the "Take the group seriously" card came out in Benjamin's second pass, and Concept 4 moved to Chapter 10. What's left (Week 7 Canvas questions, slides, Top Hat) is under "Chapter 13 follow-ups," item 7.
 
 ### EDCOR 310: Chapter 9 follow-ups (recorded December 24, 2026)
 
@@ -934,8 +944,8 @@ The revised Chapter 13, built on Mayleigh's draft (#410), went live December 24,
 6. **Check Benjamin's Chapter 13 slides and Top Hat quiz** against the new text.
 7. ~~**Regroup Chapters 13 and 14.**~~ Live December 30, 2026 ([#511](https://github.com/bpacini-alt/edcor-310-textbook/pull/511), [#514](https://github.com/bpacini-alt/edcor-310-textbook/pull/514), [#515](https://github.com/bpacini-alt/edcor-310-textbook/pull/515)). **Chapter 13 is Adolescence and Identity, and Chapter 14 is Moral Development.** Sex and gender, with "Conviction and Dignity," is in Chapter 10.
    - **Winter semester 2027: improve the quality of the questions** (Benjamin, December 30). For Chapter 14, start with Concepts 4 and 5, which are still easy to guess. The list is in practice-engines, `docs/ta-projects/practice-quality/chapters/ch14.md`. No person has reviewed the new questions in Chapters 10, 13, or 14.
-   - **Before Week 7:** check Canvas items `e310-0543`, `e310-0551`, and `e310-1312`, and the stereotype threat items `e310-1309`, `e310-1321`, and `e310-1645`, against the new chapters. Then check the slides and Top Hat quizzes; no one has opened them since the split changed. The printed workbook needs nothing: its pages are blank organizers labeled by week and unit, with no chapter topics (checked December 30).
-   - **Opening image for Chapter 14:** the capuchin monkeys, on the TA art list in `course-team`.
+   - **Before Week 7:** check Canvas items `e310-0543`, `e310-0551`, and `e310-1312`, and the stereotype threat items `e310-1309`, `e310-1321`, and `e310-1645`, against the new chapters. The first three ask about sex, gender, and orientation, which Chapter 10 now teaches, so they probably belong in Week 5's banks (Benjamin decides). `e310-1309` marks an outdated claim as correct, and its replacement wording is in its review note. Then check the slides and Top Hat quizzes; no one has opened them since the split changed. The printed workbook needs nothing: its pages are blank organizers labeled by week and unit, with no chapter topics (checked December 30).
+   - [x] **Opening image for Chapter 14:** the crochet capuchins are live in [PR #533](https://github.com/bpacini-alt/edcor-310-textbook/pull/533).
    - ~~Close #428, #436, and #509.~~ Closed December 30, after checking that nothing good was lost.
 8. **New classroom box in the older chapters.** Chapters 1–16 have it (4–8 and 16 merged December 29 in #497). Chapters 17–26 still have the old green box and get the new one when their revisions merge. The TA project is `projects/classroom-boxes.md` in `course-team`.
 
@@ -943,7 +953,7 @@ The revised Chapter 13, built on Mayleigh's draft (#410), went live December 24,
 
 The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These items are still open:
 
-- **Egoistic and altruistic belonging (Chapters 14 and 18).** Benjamin wants a deeper look. Chapter 14 names no source for these terms, a search found no established use of the pair, and Durkheim used "egoistic" and "altruistic" differently. The closest published idea is Prilleltensky's mattering ("feeling valued" and "adding value"). Chapter 14's claim that being needed is sturdier than being seen also has no citation.
+- **Egoistic and altruistic belonging (Chapters 13 and 18).** Benjamin wants a deeper look. *Updated December 30, 2026: the chapter is now 13. It calls these "this book's term," cites Prilleltensky (2020), and says no study has tested which kind is sturdier, so what's left is whether to keep the two names.* Earlier note: Chapter 14 names no source for these terms, a search found no established use of the pair, and Durkheim used "egoistic" and "altruistic" differently. The closest published idea is Prilleltensky's mattering ("feeling valued" and "adding value"). Chapter 14's claim that being needed is sturdier than being seen also has no citation.
 - **Chapter 20 matching edit.** Soften "the devastating effects of social exclusion" in the Maslow table once PR #122 is settled. Both change the same line of the file.
 - **PR #119.** Its accuracy fixes are superseded by the rewrite and can be closed once Benjamin merges it.
 - **Video links.** Confirm the six Learn More videos in Chapters 17 and 18 still match their titles. Their addresses are unchanged from the earlier versions.
@@ -974,7 +984,7 @@ Quizzes pair Chapters 21 and 22, so the moves between the two chapters don't cha
 - **Chapter 22 hook: done November 27, 2026.** Miller stays, now with his idea of chunks and a Rubik’s Cube paragraph that sets up long-term memory. The old “Four slots isn’t much room…” paragraph was cut because cognitive load now lives in Chapter 21.
 - **Course materials keyed to concept numbers:** Canvas item-bank concept labels and slides for both chapters.
 - **Aphorism bank (Econ 150 repository): merged November 27, 2026 in [Econ #240](https://github.com/bpacini-alt/Econ-150-textbook/pull/240).** Chapter 21 now holds "Clear their path, but make them climb." (Concept 3) and "Memory is the residue of thought." (Concept 4). Chapter 22 holds "The brain is not designed for thinking…" (Concept 3), "Kids do well if they can." (Concept 4), and "Lend them your systems until they can run their own." (Concept 5). "Practice until you are perfect…" is in Chapter 21, Concept 3, Principle 2.
-- **Cross-book anchor ledger (Econ 150 repository):** the selective-attention images stay in Chapter 21, Concept 2. Chapter 22's new anchor is the animated Rubik's Cube solve (`ch22-rubiks-cube-solve.gif`, with a still for reduced motion). Its generation prompt still needs to be recorded in `docs/chapter-anchors/ch22-rubiks-cube-solve.md`.
+- [x] **Chapters 21 and 22 art:** the carved-relief pass-counting and gorilla figures are live in Chapter 21, Concept 2 ([PR #542](https://github.com/bpacini-alt/edcor-310-textbook/pull/542)). The carved Rubik’s Cube animation and solved still are live in Chapter 22 ([PR #505](https://github.com/bpacini-alt/edcor-310-textbook/pull/505)). [Placement records](docs/chapter-anchors/anchor-index.md)
 - **Chapter 22 recorded audio** (`audio/ch22/`, a preview only, not live) was made from the old text. Regenerate it when narration reaches Chapter 22.
 - **Practice sort** (intrinsic vs. extraneous load) for Chapter 21, Concept 3, during the practice-items work.
 - **References:** the material that came from the old Chapter 22 (memory, cognitive load, encoding, desirable difficulties, metacognition) still has no reference entries in either chapter (see the references workstream above).
@@ -992,13 +1002,19 @@ Mayleigh's drafts, revised with Benjamin's feedback and a research pass, replace
 
 **Chapter 15** went live December 27 (#416). Still to do:
 
+- **Text: done.** Benjamin read the live chapter December 30, 2026, and has no notes.
+- **Canvas, before the Week 8 quiz:** `e310-0047` keys adolescence as when building conscientiousness works best, which the chapter no longer says. `e310-0045` says research shows warmth alone doesn't work; the chapter calls that a reasonable argument. `e310-0019` calls oxytocin the "cuddle hormone."
+- **Practice, before students are assigned the chapter:** five recall terms aren't named in the chapter (rank-order stability, mean-level change, person–environment fit, flexible grouping, multi-source observation). Mayleigh would rather change the questions than add terms.
+- **Source:** Pittenger (2005) still needs a library copy. It supports the five-week retest claim about Myers-Briggs types.
 - **Done December 27, 2026:** the box "About That Subtitle" is in Concept 1 of Chapter 15, in Benjamin's own words (#469).
-- Fix two Week 8 Canvas items: `e310-0045` says research shows warmth alone doesn't work, and `e310-0047` says change is most likely in adolescence.
 
 **Chapter 16** (#430): Benjamin approved these on December 27: the 70% worksheet as the opening image, the mastery tracker moved to Concept 5, Austin's Butterfly (Promising), "The Confidence Wall," and cutting the Milgram paragraph. "Line upon line" (2 Nephi 28:30) stays. Still to do:
 
-- **Worksheet art:** it says 70% but only about 20 of the 100 answers are circled, and one of those is right. Benjamin is having it redone with 30 circled answers, all wrong. Then update the alt text.
-- Find a citation for the link between an internal locus of control and persistence.
+- **Opening worksheet and mastery tracker:** Both paper-cut images are approved and live. The worksheet opens the chapter; the tracker returns in Concept 5.
+- **Final pass: done December 31, 2026 (#538).** Benjamin has read the whole chapter and approved it.
+- [x] **Great Plateau illustration for Concept 5:** the [published paper-cut figure](https://learning.benjaminpacini.com/chapter16#ch16-plateau-mastery-experiences) and the approved *Breath of the Wild* caption are live in [PR #543](https://github.com/bpacini-alt/edcor-310-textbook/pull/543).
+- **Locus of control and persistence: resolved.** A search found no strong source, so the final pass takes the persistence and passivity claims out. The achievement claim stays (Findley & Cooper, 1983).
+- **Canvas, before the Week 8 quiz:** `e310-0022` still treats praising innate qualities as the wrong choice, and `e310-0030` says there is significant evidence that a growth mindset helps. Concept 4 is more careful about both.
 
 ### EDCOR 310: Chapter 16 rewrite (recorded October 30, 2026)
 
@@ -1179,7 +1195,7 @@ These are promising possibilities, but they are intentionally near the bottom of
 
 ### Unit opener art (recorded October 26, 2026)
 
-A consistent opener image for each unit in both books (8 in all). Benjamin wants it eventually, as a lower priority. Neither book has unit images now.
+The [Learning unit overview plan](docs/unit-overview-art/README.md) records the approved Hercules transition studies and the Unit 2 pilot. Unit overview pages are a future project. The four-style chapter art pass is complete.
 
 ### Found October 24, 2026
 

@@ -15,3 +15,9 @@
 ## Image prompt
 
 Not yet recorded. Benjamin generated the image outside this repository; add the prompt here when it's available.
+
+## Unit 4 carved relief
+
+The supplied limestone clip shows a scrambled cube becoming solved. The approved MP4 is retained. The smaller square animated WebP keeps the supplied 5.95-second sequence and 20-fps timing with holds for repeated frames, and the final solved frame is the reduced-motion still. The supplied artwork was accepted for placement on December 30, 2026, and is live through [Learning PR #505](https://github.com/bpacini-alt/edcor-310-textbook/pull/505).
+
+[Supplied original](../../etb-live/images/chapter-anchors/ch22-rubiks-cube-solve-carved-relief.mp4). SHA-256 `0d3cf319089d08f52eae92c7cb009ec6252e4a6468ebf3eba9f11beaab51b749`. The [display copy](../../etb-live/images/chapter-anchors/ch22-rubiks-cube-solve-carved-relief.webp) is paired with the [reduced-motion still](../../etb-live/images/chapter-anchors/ch22-rubiks-cube-solve-carved-relief-still.webp).
