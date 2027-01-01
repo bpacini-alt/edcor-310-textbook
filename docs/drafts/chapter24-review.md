@@ -5,6 +5,20 @@
 
 **Recommendation:** use the combined version. The special education corrections alone are worth publishing.
 
+## Update, January 1, 2027
+
+`chapter24.html` on this branch is the clean version to publish, and `/chapter24b.html` is the same text with changes marked.
+
+- **Brought up to date:** the live carved-relief curb cut replaces the older picture.
+- **Big Picture:** new lead, "Start with teaching that helps everyone," and a map that says what each part is good for.
+- **Key Framework box (proposed):** Multiple Intelligences, from the list in `docs/KEY-FRAMEWORK-BANK.md`. It replaces two paragraphs. Visser et al. (2006) was already cited. Ferrero et al. (2021) was read in its abstract.
+- **Evidence for UDL (proposed):** the chapter never said how strong it is. King-Sears et al. (2023) was read in its abstract and two summaries.
+- **Six vocabulary cards, down from seven.** "Readiness Gap" is now a pill.
+- **Restored from the October original (proposed):** "The vast majority of students learn the vast majority of things in the same way" (the original said "the exact same way"), and "a person, not a profile."
+- **Gospel lens:** the caveat is cut.
+- **Aphorism practice** is inside Concepts 1 and 3.
+- **Still needed:** Mayleigh should check the 504 line in the IEP and 504 table and on the vocabulary card.
+
 ## Scorecard
 
 | | Live | Draft | Combined |
