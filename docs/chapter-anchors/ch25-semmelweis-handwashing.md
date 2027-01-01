@@ -10,3 +10,9 @@
 - **Approved image:** `ch25-semmelweis-handwashing.png` (1672 × 941 pixels), copied unchanged from the approved Library PNG.
 - **Approval:** Benjamin approved this exact image on November 22, 2026.
 - **Prompt record:** The verbatim generation prompt was not retained. The approved scene brief called for a plausible 1847 hospital, a plain basin, a physician washing before entering the maternity ward, a skeptical colleague, and a calm mother/newborn; no modern soap, text, gore, or watermark.
+
+## Unit 4 carved relief
+
+The physician washes at a basin, with a skeptical colleague on the left and the maternity ward visible on the right. Benjamin approved the supplied relief for placement. The approved WebP is served as supplied. The supplied artwork was accepted for placement on December 30, 2026, and is staged in [Learning PR #505](https://github.com/bpacini-alt/edcor-310-textbook/pull/505).
+
+[Supplied original](../../etb-live/images/chapter-anchors/ch25-semmelweis-handwashing-carved-relief.webp). SHA-256 `f420fe311151b3b6945fa8a7b961cff5746660af5231d9f090bc5d98bd886455`.
