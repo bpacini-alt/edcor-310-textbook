@@ -53,7 +53,7 @@ Times, by the book's own rule (180 words a minute):
 
 ## What the check turned up
 
-- **Final tasks:** both chapters' final reasoning tasks are about a student who can't get started. Both fit the new 21. Chapter 22 would need its own.
+- **Final tasks:** both can be reused, and they mostly swap. "The Report Nobody Could Start" (now in 21) is mainly about cognitive load and encoding, so it fits the new 22. "The Student Who Never Starts" (now in 22) is half about Jonah, which fits the new 21, and half about rereading and homework, which can join the task in 22.
 - **Transfer:** the map points to Chapter 24 for transfer, but Chapter 24 never uses the word (it says "generalization and adaptation"). Chapter 22 defines it in one sentence.
 - **Schwartz:** Chapter 16 already tells the jam study, the paradox of choice, the 50 experiments, and the "know little about the options" condition. It doesn't name him.
 - **"From the classroom" box:** its styles are copied into seven chapter files (16 to 22) instead of the shared stylesheet, and only Chapter 16 uses it live.
@@ -70,4 +70,4 @@ Times, by the book's own rule (180 words a minute):
 1. **The map.** Which concept goes where, and the subtitle of 22.
 2. **Move the pieces.** Renumber, swap the openings, fix cross-references and the mini-map. Practice moves with its concept.
 3. **Wording.** The notes above that don't depend on the map, plus Willingham, elaboration, Schwartz, and the gospel lens.
-4. **New pieces.** Transfer, the final task for 22, and practice for the two new concepts.
+4. **New pieces.** Transfer, the split of the final tasks, and practice for the two new concepts.
