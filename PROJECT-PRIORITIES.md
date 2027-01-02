@@ -154,7 +154,7 @@ What the standard includes:
 
 **Update December 24, 2026: every chapter, 1–26, is in the reader with the Mastery Tracker** (#438; Econ #396). Only Chapters 1 and 2 have the dark opening. The other chapters get it after Benjamin reads the whole chapter. Old Retrieval Practice and misconception boxes in Chapters 14–26 moved into practice December 25 ([#442](https://github.com/bpacini-alt/edcor-310-textbook/pull/442)). The new versions of Chapters 14–20 replace the same pages, so check their practice and callouts against the new text when each one is approved. To undo the conversion, revert #438 or lower `LAST_READER_CHAPTER` in `build/build_site.py`. The rest of this section is history.
 
-**Dark opening plan (Benjamin, December 30, 2026):** he has finished Chapters 1–15. Leave the dark opening off for now, finish the remaining chapters, and then turn it on for all of them at once (`DARK_OPENING` in `build/build_site.py`). This replaces turning it on one chapter at a time.
+**Dark opening plan (Benjamin, December 30, 2026):** he has finished Chapters 1–15. Leave the dark opening off for now, finish the remaining chapters, and then turn it on for all of them at once (`DARK_OPENING` in `build/build_site.py`). This replaces turning it on one chapter at a time. **Ready now (January 2, 2027): all 26 chapters are finished and live.** Next action: turn it on for Chapters 3–26 on a preview, check every opening on a phone and a computer, and give Benjamin the link.
 
 **Status: done except Benjamin's read-throughs (updated December 16, 2026).** Chapters 1–8 are all in the reader format and mastery model; Chapters 5–8 joined December 15 (practice-engines #229, Learning #310, Econ #321). Chapter 8's three Misconception callouts are merged and live (practice-engines #242, Learning #314). On December 16 Claude checked the live Chapters 5–8: each has the reader with no fade, the Big Picture banner, the Mastery Tracker (Week 3 Quiz link for 5–6, Week 4 for 7–8), and the final reasoning task, plus the callouts (Ch 5: 1, Ch 6: 2, Ch 8: 3). Still open: Benjamin's own read-through of Chapters 3–8, after which each one joins `DARK_OPENING`. Earlier: the no-fade switch (`DARK_OPENING` in `build/build_site.py`; a chapter joins it only after Benjamin reviews the whole chapter), and Chapters 3–4 in the reader format and mastery model with their readiness checks, final tasks, and the Week 2 Quiz link (practice-engines #221, Learning #301, Econ #318). Canvas links for later: Week 3 Quiz is module item 45051568, Week 4 Quiz is 45051594. Recheck this section against `main` before picking it up, since it is a snapshot.
 
@@ -979,8 +979,18 @@ Quizzes pair the two chapters, so the moves between them don't change which quiz
 - **Course materials keyed to concept numbers:** Canvas item-bank concept labels, Top Hat quizzes, and slides for both chapters.
 - **New practice needs a second reader:** the sets for the map, Working Memory, and Transfer, and nine questions that filled gaps (IDs `L21-C6`, `L21-C7`, `L22-C7`).
 - **Chapter 26's "Plan, Check, Look Back" box** could move to Metacognition in Chapter 22. Mayleigh left that to Benjamin.
+- **Key Thinker:** John Sweller was approved for Chapter 21. Cognitive load theory is now in Chapter 22, Concept 1, so his card goes there. It isn't built yet.
 - **Two sources to check against the originals:** the page number for the *Make It Stick* line (p. 3), and the recall numbers in Bransford and Johnson (1972).
 - **Chapter 22 recorded audio** (`audio/ch22/`, a preview only, not live) was made from old text. Regenerate it when narration reaches Chapter 22.
+
+### EDCOR 310: Left over from the Chapters 16–26 revisions (close-out, January 2, 2027)
+
+None of these holds up a chapter. All of them are live.
+
+- **Written questions:** Chapters 17–26 have none, so a student can reach Mastered without writing. Next action: decide on the Chapter 19 draft (#383) first, then use it as the model.
+- **Learn More videos:** all three in Chapter 25 are John Hattie. Next action: pick one or two to replace.
+- **Sources not rechecked:** the older sources in Chapters 17–26, plus Canter (2006), Travers and Tincani (2025), Goyer et al. (2019), and three page ranges in Chapter 22 (Sweller and Cooper, 1985; Rosenshine and Meister, 1994; Sundararajan and Adesope, 2020). Each review sheet in `docs/drafts/` lists its own. Next action: one source-checking pass, chapter by chapter.
+- **Old branches:** the `draft/ch17`–`ch22` revision and combined branches belong to closed pull requests. Next action: Benjamin says yes, and they can be deleted on a Friday cleanup.
 
 ### EDCOR 310: Chapters 25–26 revision follow-ups (recorded November 29, 2026)
 
