@@ -9,18 +9,17 @@ This section replaces the December 31 plan below wherever they differ. Nothing h
 - **Names.** The pages are called **Unit 1 Review**, **Unit 2 Review**, and **Unit 3 Review**. Each one still carries students into the next unit, but a student looking for a unit's review finds it under that unit.
 - **Objectives.** Every look back includes the objectives of the unit just finished.
 - **Hercules.** The transition images show him *setting out*, in the same pose each time, crossing from one unit's material to the next. He starts eager and young and looks more real and stronger each time. The triumphant return is saved for the end of the book (Chapter 26).
+- **The fade to black** appears only on the unit pages. The chapters open on a white page instead (live January 2, 2027, in [#565](https://github.com/bpacini-alt/edcor-310-textbook/pull/565)).
 - **Order.** *Learning* comes first. Econ waits until it's wrapped up.
 
 **Leaning, not final**
 
-- **The fade to black** would appear only on the unit pages and not in the chapters. **Don't turn it on for Chapters 3–26 until Benjamin settles this.**
 - **Look forward** may also list the next unit's objectives.
 - **The start of Unit 1.** Benjamin raised using the book's introduction as an intro, and isn't leaning that way yet.
 
 **What this changes in the plan below**
 
 - **Art.** The only approved image of Hercules setting out in a unit material is the soft clay one in Chapter 1. Crochet, paper cut, and carved relief versions still have to be made. The return studies in the table aren't the transition images.
-- **Images in the chapters.** Without the fade, the title card hides the bottom of the opening image in 18 chapters on a computer (1–4, 6–8, 14, 16–19, and 21–26). Chapters 5, 9–13, 15, and 20 already show the whole image, with the title card below it.
 
 ## The December 31 plan
 

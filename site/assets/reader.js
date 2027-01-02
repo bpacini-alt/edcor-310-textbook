@@ -512,8 +512,8 @@
      4. The "Returning" image comes up and holds, still on black.
      5. The page lightens back to white during that hold; the chapter fades back in.
      The light opening (January 2, 2027) never darkens. The title card lifts off and leaves the
-     whole picture on its own, the hook reads normally, and then the Big Picture holds alone in
-     the middle of the screen before the rest of the chapter comes back. */
+     whole picture on its own, the hook reads normally, and then the Big Picture's headline holds
+     alone in the middle of the screen. Its text and the rest of the chapter come back together. */
   const hook = chapter.querySelector('.etb-hook');
   const opening = chapter.querySelector('.reader-banner:not(.chapter-return)');
   const banner = opening?.querySelector('.chapter-banner');
@@ -600,7 +600,7 @@
       const top = tall && lightOpening ? innerHeight - bigPin.offsetHeight - 24 : Math.max(header.offsetHeight + 16, (innerHeight - bigPin.offsetHeight) / 2);
       bigStage.style.setProperty('--big-top', `${top}px`);
       // The headline sits a little above the middle, where a title reads as centered.
-      if (headline) bigStage.style.setProperty('--head-top', `${Math.max(top, (innerHeight - headline.offsetHeight) * 0.45)}px`);
+      if (headline) bigStage.style.setProperty('--head-top', `${(innerHeight - headline.offsetHeight) * 0.45}px`);
     };
     new ResizeObserver(settle).observe(bigPin);
     if (lightOpening) addEventListener('resize', settle);
@@ -608,7 +608,7 @@
   const bigPast = vh => {
     // How far the Big Picture has travelled since it settled in the middle of the screen.
     const top = parseFloat(getComputedStyle(bigStage).getPropertyValue('--big-top')) || vh * 0.25;
-    return top - bigStage.getBoundingClientRect().top - (headHold?.offsetHeight || 0);
+    return top - bigStage.getBoundingClientRect().top;
   };
 
   const clamp = value => Math.min(1, Math.max(0, value));
@@ -641,11 +641,14 @@
       const resting = Math.max(header.offsetHeight + 16, place(headline ? '--head-top' : '--big-top'));
       const away = bigStage.getBoundingClientRect().top - resting;
       root.style.setProperty('--big', ease(clamp((0.3 * vh - away) / (0.26 * vh))).toFixed(3));
-      // The text under the headline comes up at the end of the headline's own hold.
+      // The text under the headline comes up at the end of the headline's hold, the rest of the page comes back
+      // with it, and from there everything scrolls normally.
       if (headline) root.style.setProperty('--big-text', ease(clamp((-away - 0.75 * headHold.offsetHeight) / (0.35 * headHold.offsetHeight))).toFixed(3));
       const before = (ret || hook).getBoundingClientRect().bottom;
       const quiet = ease(clamp((0.55 * vh - before) / (0.4 * vh)));
-      const back = ease(clamp((bigPast(vh) - 0.7 * hold) / (0.3 * hold + 0.2 * vh)));
+      const back = headline
+        ? ease(clamp((-away - 0.75 * headHold.offsetHeight) / (0.35 * headHold.offsetHeight)))
+        : ease(clamp((bigPast(vh) - 0.7 * hold) / (0.3 * hold + 0.2 * vh)));
       shown = 1 - quiet * (1 - back);
     }
     return shown;

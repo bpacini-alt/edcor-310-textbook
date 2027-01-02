@@ -574,7 +574,7 @@ a.chapter-arrow:hover { background: var(--tint); }
 
 /* ── The light opening (January 2, 2027) ─────────────────────────────
    The title card rests on the picture, then lifts off and leaves the whole picture alone.
-   After the hook, the Big Picture holds alone. The page stays white. reader.js sets --lift and --r. */
+   After the hook, the Big Picture's headline holds alone. The page stays white. reader.js sets --lift and --r. */
 :root.reader-enabled[data-whole-picture] .reader .reader-banner:not(.chapter-return) .chapter-banner .chapter-banner-art {
   aspect-ratio: var(--art-shape, 16 / 9);
 }
@@ -606,11 +606,11 @@ a.chapter-arrow:hover { background: var(--tint); }
 :root.reader-enabled[data-hook="light"] .reader .big-stage { opacity: var(--big, 1); }
 :root.reader-enabled[data-hook="light"] .reader .big-pin { position: sticky; top: var(--big-top, 25vh); }
 :root.reader-enabled[data-hook="light"] .reader .big-hold { display: block; height: 70vh; }
-/* The headline first: it holds at --head-top, then the box scrolls on to its own place and holds there. */
+/* The headline first: it holds alone at --head-top, then its text comes in and the page scrolls normally. */
 :root.reader-enabled[data-hook="light"] .reader .headline-first { --head-hold: 50vh; }
-:root.reader-enabled[data-hook="light"] .reader .headline-first .big-roll { position: sticky; top: calc(var(--big-top, 25vh) - var(--head-hold)); }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .big-hold { display: none; }
 :root.reader-enabled[data-hook="light"] .reader .headline-first .big-pin { top: var(--head-top, 40vh); }
-:root.reader-enabled[data-hook="light"] .reader .headline-first .big-pin > * { margin-block: 0; } /* a margin would push the box past its resting place */
+:root.reader-enabled[data-hook="light"] .reader .headline-first .big-pin > * { margin-top: 0; }
 :root.reader-enabled[data-hook="light"] .reader .chapter-return { margin-bottom: 42vh; }
 :root.reader-enabled[data-hook="light"] .reader .headline-first .head-hold { display: block; height: var(--head-hold); }
 :root.reader-enabled[data-hook="light"] .reader .headline-first .etb-bigidea { background-color: transparent; border-color: color-mix(in srgb, var(--line) calc(var(--big-text, 1) * 100%), transparent); box-shadow: none; }
