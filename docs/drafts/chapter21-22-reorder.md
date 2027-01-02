@@ -104,6 +104,15 @@ Times, by the book's own rule (180 words a minute):
 - **Pointers fixed:** Chapter 12 now sends readers to 22 for worked examples, and Chapter 19 sends them to 21 for ADHD supports. Chapters 2, 10, and 17 were already right.
 - **Noticed:** Tier 3 practice is labeled "AP-style" in every Learning chapter. That label was made for Econ.
 
+## Wave 5: Benjamin's notes, January 2 (morning)
+
+- **21:** the Big Picture is now "Wanting it isn't enough" (the steps line moved to 22, with the cube). The model is "the information processing model of learning." The mini-map is gone from Concepts 5 and 6. The five tool boxes are one box whose rows open (`.etb-fold`).
+- **22:** opens with Miller and the puzzle, then the cube. The Big Picture has habit, ritual, routine, and effort. Fluency uses Benjamin's sentence, with "automaticity" as a tooltip. Encoding has the washing-clothes experiment. Interleaving has "Block first, then mix." Transfer points ahead to generalization and adaptation in Chapter 24, and its last section is shorter and gives two implications.
+- **Cards in 22:** Cognitive Load Theory, Student Engagement Trap, Retrieval Practice, Spaced Practice, Interleaved Practice, Metacognition. Claude's pick; Benjamin hasn't confirmed it.
+- **Story box:** design C, which opens with who is talking. It shows initials until we have photos of Benjamin and Mayleigh. Two boxes in the book so far (16 and 21).
+- **Sources:** Hwang (2025) and Mielicki and Wiley (2022) were read as abstracts. Bransford and Johnson's (1972) numbers (5.8, 2.8, and 2.6 of 18 ideas) come from several study guides that agree, not from the paper itself. On blocking first, the evidence is mixed: a 2025 preprint with third graders (Scheitz and colleagues) found no added benefit in math.
+- **Open:** whether Executive Dysfunction and the supports should follow Executive Function directly, which would put Perception, Attention, and Working Memory last.
+
 ## Waves
 
 1. **The map.** Done January 2, 2027.

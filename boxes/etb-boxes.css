@@ -5,7 +5,7 @@
    Kinds: --research (purple, one study: the finding is the title, the citation is the deck, the limit is the foot),
    --lens (navy, gospel lens), --note (navy, background worth setting apart), --classroom and --case (green),
    --example (teal, worked example), --framework (berry, a key framework and the three questions to ask of it), --story (gold, a true story told by one of
-   the authors: the foot is the author's name). Prefer prose; use a box only when it earns its place. */
+   the authors, opening with that author's photo and name). Any box can hold --fold rows (see Fold below). Prefer prose; use a box only when it earns its place. */
 .etb .etb-box{--b:#1a3a5c;--l:#c9d6e3;--f:#f5f8fc;--i:#22313f;background:var(--f);border:1px solid var(--l);border-top:4px solid var(--b);border-radius:8px;color:var(--i);font:0.9375rem/1.7 system-ui,sans-serif;margin:1.75rem 0;padding:1.25rem 1.4rem 1.3rem}
 .etb .etb-box--research{--b:#6a4c93;--l:#d8cde6;--f:#faf8fd;--i:#2e2838}
 .etb :is(.etb-box--lens,.etb-box--note){--b:#1a3a5c;--l:#c9d6e3;--f:#f6f9fc;--i:#22313f}
@@ -34,11 +34,27 @@
 .etb .etb-box .etb-box__asks dt{color:var(--b);font:700 .875rem/1.5 system-ui,sans-serif;margin:0;padding-top:.1rem;text-wrap:balance}
 .etb .etb-box .etb-box__asks dd{color:inherit;font:inherit;margin:0}
 @media (max-width:560px){.etb .etb-box .etb-box__asks>div{grid-template-columns:1fr}}
-/* Classroom story: one of the authors talking, so the body is in the book's serif type. */
-.etb .etb-box--story{--b:#8a5d00;--l:#ecd9ad;--f:#fffaee;--i:#3a2f1a;border-top-color:#d99a1c}
+/* Classroom story: one of the authors talking. It opens with who is talking (a photo, or initials until there is one), and the body is in the book's serif type.
+   <div class="etb-box__teller"><span class="etb-box__face"> initials, or <img class="etb-box__face" alt="">, then __who and __when. */
+.etb .etb-box--story{--b:#8a5d00;--l:#ecd9ad;--f:#fff;--i:#3a2f1a;border-top:1px solid var(--l);border-radius:12px;overflow:hidden;padding-top:0}
+.etb .etb-box--story .etb-box__teller{align-items:center;background:#fbedc9;display:flex;gap:.9rem;margin:0 -1.4rem 1.1rem;padding:.85rem 1.4rem}
+.etb .etb-box--story .etb-box__face{align-items:center;background:#b8770a;border-radius:50%;color:#fff;display:flex;flex:none;font:700 1.0625rem/1 system-ui,sans-serif;height:58px;justify-content:center;margin:0;object-fit:cover;width:58px}
+.etb .etb-box--story .etb-box__who{font-size:1.0625rem;font-weight:700;line-height:1.35;margin:0}
+.etb .etb-box--story .etb-box__when{color:#6f4a00;font-size:.875rem;line-height:1.35;margin:0}
 .etb .etb-box--story>p:not([class]){font:1.0625rem/1.75 Georgia,"Times New Roman",serif}
-.etb .etb-box--story .etb-box__foot{border-top:0;color:var(--b);font:italic 1rem/1.4 Georgia,"Times New Roman",serif;margin-top:.9rem;padding-top:0;text-align:right}
-.etb .etb-box--story .etb-box__foot::before{content:"— "}
+/* Fold: several tools in one box, each a row that opens. Keep the name, the strength of the evidence, and one line visible, so nobody has to open a row to know what it is. */
+.etb .etb-box .etb-fold{border-top:1px solid var(--l);margin:0}
+.etb .etb-box .etb-fold>summary{cursor:pointer;display:grid;gap:.1rem .75rem;grid-template-columns:1fr auto;list-style:none;padding:.75rem 1.6rem .75rem 0;position:relative}
+.etb .etb-box .etb-fold>summary::-webkit-details-marker{display:none}
+.etb .etb-box .etb-fold>summary::after{border:solid var(--b);border-width:0 2px 2px 0;content:"";height:8px;position:absolute;right:.3rem;top:1.1rem;transform:rotate(45deg);transition:transform .15s;width:8px}
+.etb .etb-box .etb-fold[open]>summary::after{transform:translateY(4px) rotate(225deg)}
+.etb .etb-box .etb-fold>summary:focus-visible{border-radius:4px;outline:3px solid #19759b;outline-offset:2px}
+.etb .etb-box .etb-fold__name{font:700 1.0625rem/1.4 Georgia,"Times New Roman",serif}
+.etb .etb-box .etb-fold__tag{color:var(--b);font:italic .9375rem/1.5 Georgia,"Times New Roman",serif;text-align:right}
+.etb .etb-box .etb-fold__line{font-size:.9375rem;grid-column:1/-1;line-height:1.5}
+.etb .etb-box .etb-fold__body{padding:.2rem 0 1.1rem}
+@media (max-width:560px){.etb .etb-box .etb-fold>summary{grid-template-columns:1fr}.etb .etb-box .etb-fold__tag{text-align:left}}
+@media print{.etb .etb-box .etb-fold::details-content{content-visibility:visible;height:auto}}
 /* Tables (Learning Chapter 8 style) */
 .ch7-table-wrap{width:100%;overflow-x:auto;margin:1.25rem 0;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.06);}
 .ch7-table{width:100%;border-collapse:collapse;background:#fff;font-size:13px;text-align:left;}
