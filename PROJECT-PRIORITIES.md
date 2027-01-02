@@ -144,6 +144,7 @@ What the standard includes:
 **Full-book search (built December 8, 2026).** Search in the reader covers the whole book. It keeps two ideas from Tayleigh's prototype ([Econ issue #269](https://github.com/bpacini-alt/Econ-150-textbook/issues/269)): the search box, and opening a result with every match highlighted. Results point to sections, not whole chapters. This chapter's matches come first; a match in a section title counts most; "elastic" finds "elasticity" but "cost" doesn't find "costume"; and a phrase ("tragedy commons") finds "tragedy of the commons." A result opens at `/chapterN?search=…#concept-3`, with a small bar for stepping through the matches. That works on every page, including chapters not yet in the reader.
 
 - **How it's built:** each book's build (EDCOR 310 `build/build_site.py`, Econ 150 `build/build_front.py`) runs the shared `build/search_index.py`, which writes one `search-index.json` (about 320 KB compressed for Econ, 400 KB for Learning, loaded the first time a student searches). The search itself is the shared `search/book-search.js` and `search/book-search.css`. All three are identical in both books; change them in matching pull requests. It searches the text the reading time counts, so exam practice, free-response prompts, and "Learn more" toggles aren't searched, and manifest pages titled "(DRAFT)" are left out.
+- **Next: semantic search (Benjamin, January 2, 2027).** Let students search by meaning, so "why do kids forget" finds the forgetting curve. He wanted the text mostly done first, and it nearly is. Start with a small test in Learning once Chapters 21 and 22 are live: keep the word search, and add meaning-based matches under it.
 - **After editing chapter text,** run `python3 build/search_index.py --check`, like the reading-time check. Private editor saves skip the build, so the index catches up at the next build.
 - **If phones feel slow,** Pagefind is the off-the-shelf alternative (lighter on phones, better word endings), at the cost of an outside tool in every build.
 
@@ -971,6 +972,16 @@ Chapter 19 was rebuilt from Benjamin's draft in the Chapter 16–18 component se
 - **Chapter 20 rebuilt from Mayleigh's draft (pull request for Chapter 20, November 15).** The drawing study, the overjustification card, and the running-prizes question are back in Chapter 20; "Drive Theory" is gone; the candle problem reports the full result. Open decisions are listed in that pull request: concept titles, the second aphorism, where the Christofferson passage sits, and the first Learn More video.
 - **Retrieval practice in both chapters waits for the book-wide pass** (see the Chapters 17–18 item above).
 - **Audio skips the inside of collapsed boxes (both books).** The player reads only the title of a click-to-open box, then pauses. That now covers Chapter 19's strategy cards, as well as every Go Deeper and Common Misconception box in the books. Decide whether listeners should hear the inside of these boxes. If so, change the shared player (`audio/player/etb-audio.js`) in matching pull requests, not chapter by chapter.
+
+### EDCOR 310: Add classroom stories (Benjamin, January 2, 2027)
+
+Benjamin loves the classroom stories and wants more of them, from him and Mayleigh. The plan: find where a story would help, especially where a chapter runs thin, ask the two of them for stories that fit, and then put them in. A couple of rough sentences is enough to start from.
+
+- **First: photos.** The story box opens with the storyteller's photo. Benjamin is sending one of himself and one of Mayleigh, and asked to be reminded until he does. Until then it shows initials. When they arrive, put them in the shared assets and swap the initials for `<img class="etb-box__face" alt="">`.
+- **Story boxes now:** Chapter 16 (Mayleigh, "You're Just an NPC") and Chapter 21 (Benjamin, 2 Peter 2:5).
+- **Authors' stories already told in the prose:** the openings of Chapters 3, 7, and 24, and Mayleigh's short quotation in Chapter 10. Leave these as they are.
+- **Places to look first** (Claude's suggestions, not yet checked with Benjamin): 12, helping a student just enough; 17, a class routine that worked; 18, a student who didn't belong and then did; 19, a reward or consequence that backfired; 20, a student who got hooked on something; 22, learning the cube; 23, a student a test score got wrong; 25, a popular idea they believed and gave up.
+- **Rules:** true stories only, told by the person they happened to. Change names and details that would identify a student. One story does one job in the concept it sits in.
 
 ### EDCOR 310: Chapters 21–22 reorganization follow-ups (updated November 27, 2026)
 
