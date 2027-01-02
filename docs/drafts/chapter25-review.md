@@ -5,9 +5,14 @@
 
 **Recommendation:** use the combined version. It fixes a history error and gives the hook a stronger ending.
 
+## Benjamin's notes applied, January 1, 2027
+
+- **"Keep this handy" is now two sentences of prose** at the end of "What 'Settled' Means." The practice tests its second question ("What would change my mind?"), and the box was the only place the chapter taught it.
+- **Why exit tickets:** a short passage in "Coaching and Feedback" says that checking your own results is one of the best ways to stay close to the evidence, and ties it to Semmelweis's counting. It stays inside that section so the chapter still has four anchors, which the practice asks about.
+
 ## Update, January 1, 2027
 
-`chapter25.html` on this branch is the clean version to publish, and `/chapter25b.html` is the same text with changes marked.
+Benjamin approved the chapter and it was published January 1, 2027. The marked review page was taken down at the same time.
 
 - **Brought up to date:** the live carved-relief Semmelweis is kept.
 - **Hook:** "This chapter is about the harder problem: what happens next" stays, followed by the new question.
