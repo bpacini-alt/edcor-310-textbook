@@ -970,7 +970,7 @@ Revised versions of both chapters are live and approved (December 31, 2026, and 
 
 ### EDCOR 310: Shorten the longest Big Pictures (Benjamin, January 2, 2027; for later)
 
-Benjamin likes this as a goal but doesn’t want it worked on now. The [chapter standard](docs/REWRITTEN-CHAPTER-REVIEW.md) is one bold sentence, then about 100 words. Suggested limit: 130, which is about one phone screen. On January 2, 2027, these were over 130 words, not counting the headline: Chapters 2 (153), 3 (140), 7 (178), 8 (152), 12 (136), 16 (182), 17 (133), 18 (153), 19 (149), 20 (158), 21 (230), 22 (173), 23 (174), 24 (257), and 25 (227). Chapter 24 is being reworked separately: its curb-cut story moves to the hook.
+Benjamin likes this as a goal but doesn’t want it worked on now. The [chapter standard](docs/REWRITTEN-CHAPTER-REVIEW.md) is one bold sentence, then about 100 words. Suggested limit: 130, which is about one phone screen. On January 2, 2027, these were over 130 words, not counting the headline: Chapters 2 (153), 3 (140), 7 (178), 8 (152), 12 (136), 16 (182), 17 (133), 18 (153), 19 (149), 20 (158), 21 (230), 22 (173), 23 (174), 24 (157), and 25 (227). Chapter 24’s curb-cut story moved to its hook the same day ([#568](https://github.com/bpacini-alt/edcor-310-textbook/pull/568)).
 
 ### EDCOR 310: Add classroom stories (Benjamin, January 2, 2027)
 
