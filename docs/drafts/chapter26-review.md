@@ -15,7 +15,7 @@ Benjamin read the chapter and loves it. His one request was to bring in BYU-Idah
 
 ## Update, January 1, 2027
 
-`chapter26.html` on this branch is the clean version to publish, and `/chapter26b.html` is the same text with changes marked.
+Benjamin approved the chapter and it was published January 1, 2027. The marked review page was taken down at the same time.
 
 - **Brought up to date:** the live Hercules pictures are kept. The closing pair now sits after the final task, right before the close.
 - **"Plan, Check, Look Back" moved** to the end of Concept 2, so it no longer interrupts the Hercules story. The earlier recommendation was Chapter 22, which is on hold and already has many boxes.
