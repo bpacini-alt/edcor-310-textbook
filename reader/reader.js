@@ -572,6 +572,8 @@
   const bigPicture = chapter.querySelector('.etb-bigidea.after-hook');
   const bigLabel = bigPicture?.previousElementSibling?.matches('.etb-slbl') ? bigPicture.previousElementSibling : null;
   let bigStage = null;
+  let headline = null;
+  let headHold = null;
   let bigHold = null;
   if (bigPicture) {
     bigStage = el('div', {class: 'big-stage after-hook big-picture'});
@@ -580,6 +582,15 @@
     (bigLabel || bigPicture).before(bigStage);
     for (const node of [bigLabel, bigPicture]) if (node) { node.classList.remove('after-hook'); bigPin.append(node); }
     bigStage.append(bigPin, bigHold);
+    // With the light opening, the headline holds alone in the middle of the screen first, and its text follows.
+    headline = lightOpening ? bigPicture.querySelector(':scope > header') : null;
+    if (headline) {
+      bigStage.classList.add('headline-first');
+      const roll = el('div', {class: 'big-roll'});
+      headHold = el('div', {class: 'hold-spacer head-hold', 'aria-hidden': 'true'});
+      bigPin.before(roll);
+      roll.append(bigPin, headHold);
+    }
     endHold?.classList.add('short');
     const settle = () => {
       const room = innerHeight - header.offsetHeight - 32;
@@ -588,6 +599,8 @@
       // With the light opening, a Big Picture taller than the screen scrolls by as usual and holds at its last lines.
       const top = tall && lightOpening ? innerHeight - bigPin.offsetHeight - 24 : Math.max(header.offsetHeight + 16, (innerHeight - bigPin.offsetHeight) / 2);
       bigStage.style.setProperty('--big-top', `${top}px`);
+      // The headline sits a little above the middle, where a title reads as centered.
+      if (headline) bigStage.style.setProperty('--head-top', `${Math.max(top, (innerHeight - headline.offsetHeight) * 0.45)}px`);
     };
     new ResizeObserver(settle).observe(bigPin);
     if (lightOpening) addEventListener('resize', settle);
@@ -595,7 +608,7 @@
   const bigPast = vh => {
     // How far the Big Picture has travelled since it settled in the middle of the screen.
     const top = parseFloat(getComputedStyle(bigStage).getPropertyValue('--big-top')) || vh * 0.25;
-    return top - bigStage.getBoundingClientRect().top;
+    return top - bigStage.getBoundingClientRect().top - (headHold?.offsetHeight || 0);
   };
 
   const clamp = value => Math.min(1, Math.max(0, value));
@@ -624,9 +637,12 @@
     if (bigStage) {
       const hold = bigHold.offsetHeight;
       // The Big Picture comes up as it reaches its place, so it seems to appear there.
-      const resting = Math.max(header.offsetHeight + 16, parseFloat(getComputedStyle(bigStage).getPropertyValue('--big-top')) || 0);
+      const place = name => parseFloat(getComputedStyle(bigStage).getPropertyValue(name)) || 0;
+      const resting = Math.max(header.offsetHeight + 16, place(headline ? '--head-top' : '--big-top'));
       const away = bigStage.getBoundingClientRect().top - resting;
-      root.style.setProperty('--big', ease(clamp((0.34 * vh - away) / (0.3 * vh))).toFixed(3));
+      root.style.setProperty('--big', ease(clamp((0.3 * vh - away) / (0.26 * vh))).toFixed(3));
+      // The text under the headline comes up at the end of the headline's own hold.
+      if (headline) root.style.setProperty('--big-text', ease(clamp((-away - 0.75 * headHold.offsetHeight) / (0.35 * headHold.offsetHeight))).toFixed(3));
       const before = (ret || hook).getBoundingClientRect().bottom;
       const quiet = ease(clamp((0.55 * vh - before) / (0.4 * vh)));
       const back = ease(clamp((bigPast(vh) - 0.7 * hold) / (0.3 * hold + 0.2 * vh)));
@@ -667,7 +683,7 @@
       }
     }
     if (root.dataset.hook === 'light') rest = lightSequence();
-    else if (lightOpening) { root.style.removeProperty('--big'); root.style.removeProperty('--lift'); root.removeAttribute('data-lifted'); }
+    else if (lightOpening) { root.style.removeProperty('--big'); root.style.removeProperty('--big-text'); root.style.removeProperty('--lift'); root.removeAttribute('data-lifted'); }
     root.style.setProperty('--r', rest.toFixed(3));
     if (rest < 0.995) root.dataset.staged = ''; else delete root.dataset.staged;
     root.style.setProperty('--d', dark.toFixed(3));

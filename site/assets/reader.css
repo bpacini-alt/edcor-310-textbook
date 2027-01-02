@@ -605,7 +605,16 @@ a.chapter-arrow:hover { background: var(--tint); }
 :root.reader-enabled[data-hook="light"] .reader .end-hold { display: block; height: 42vh; }
 :root.reader-enabled[data-hook="light"] .reader .big-stage { opacity: var(--big, 1); }
 :root.reader-enabled[data-hook="light"] .reader .big-pin { position: sticky; top: var(--big-top, 25vh); }
-:root.reader-enabled[data-hook="light"] .reader .big-hold { display: block; height: 80vh; }
+:root.reader-enabled[data-hook="light"] .reader .big-hold { display: block; height: 70vh; }
+/* The headline first: it holds at --head-top, then the box scrolls on to its own place and holds there. */
+:root.reader-enabled[data-hook="light"] .reader .headline-first { --head-hold: 50vh; }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .big-roll { position: sticky; top: calc(var(--big-top, 25vh) - var(--head-hold)); }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .big-pin { top: var(--head-top, 40vh); }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .big-pin > * { margin-block: 0; } /* a margin would push the box past its resting place */
+:root.reader-enabled[data-hook="light"] .reader .chapter-return { margin-bottom: 42vh; }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .head-hold { display: block; height: var(--head-hold); }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .etb-bigidea { background-color: transparent; border-color: color-mix(in srgb, var(--line) calc(var(--big-text, 1) * 100%), transparent); box-shadow: none; }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .etb-bigidea > :not(header) { opacity: var(--big-text, 1); }
 :root.reader-enabled[data-hook="light"][data-staged] :is(.topbar > *, .outline > *, .after-hook:not(.big-picture)) {
   opacity: var(--r);
   pointer-events: none;
