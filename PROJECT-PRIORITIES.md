@@ -144,7 +144,7 @@ What the standard includes:
 **Full-book search (built December 8, 2026).** Search in the reader covers the whole book. It keeps two ideas from Tayleigh's prototype ([Econ issue #269](https://github.com/bpacini-alt/Econ-150-textbook/issues/269)): the search box, and opening a result with every match highlighted. Results point to sections, not whole chapters. This chapter's matches come first; a match in a section title counts most; "elastic" finds "elasticity" but "cost" doesn't find "costume"; and a phrase ("tragedy commons") finds "tragedy of the commons." A result opens at `/chapterN?search=…#concept-3`, with a small bar for stepping through the matches. That works on every page, including chapters not yet in the reader.
 
 - **How it's built:** each book's build (EDCOR 310 `build/build_site.py`, Econ 150 `build/build_front.py`) runs the shared `build/search_index.py`, which writes one `search-index.json` (about 320 KB compressed for Econ, 400 KB for Learning, loaded the first time a student searches). The search itself is the shared `search/book-search.js` and `search/book-search.css`. All three are identical in both books; change them in matching pull requests. It searches the text the reading time counts, so exam practice, free-response prompts, and "Learn more" toggles aren't searched, and manifest pages titled "(DRAFT)" are left out.
-- **Next: semantic search (Benjamin, January 2, 2027).** Let students search by meaning, so "why do kids forget" finds the forgetting curve. He wanted the text mostly done first, and it nearly is. Start with a small test in Learning once Chapters 21 and 22 are live: keep the word search, and add meaning-based matches under it.
+- **Next: semantic search (Benjamin, January 2, 2027).** Let students search by meaning, so "why do kids forget" finds the forgetting curve. He wanted the text mostly done first, and all 26 chapters are now live. Next action: a small test in Learning that keeps the word search and adds meaning-based matches under it.
 - **After editing chapter text,** run `python3 build/search_index.py --check`, like the reading-time check. Private editor saves skip the build, so the index catches up at the next build.
 - **If phones feel slow,** Pagefind is the off-the-shelf alternative (lighter on phones, better word endings), at the cost of an outside tool in every build.
 
@@ -814,28 +814,18 @@ These are broken now, so they count as Priority 0. Fix them in the GitHub copies
 
 ### Waiting on Benjamin's review (recorded October 29, 2026)
 
-**Learning chapters waiting for Benjamin (updated December 24, 2026, 10 PM).** Chapters 9, 10 and 11 are live and approved. Read these in this order; each has a preview link in its pull request.
-
-| Chapter | Pull request | What to decide |
-|---|---|---|
-| 14 | Settled December 30, 2026 | Nothing. The identity chapter (#423) became Chapter 13 in the regroup (#515), after Benjamin's own pass. The "engagement stops being a problem" line stayed out. What's left is under "Chapter 13 follow-ups," item 7. |
-| 13, second pass | [#424](https://github.com/bpacini-alt/edcor-310-textbook/pull/424) with practice-engines [#298](https://github.com/bpacini-alt/practice-engines/pull/298) and [#309](https://github.com/bpacini-alt/practice-engines/pull/309), and [#436](https://github.com/bpacini-alt/edcor-310-textbook/pull/436) | The chapter is live. This version brings back lines from the older one, including Axe. Approve? |
-| 17–20 | [#431](https://github.com/bpacini-alt/edcor-310-textbook/pull/431), [#432](https://github.com/bpacini-alt/edcor-310-textbook/pull/432), [#433](https://github.com/bpacini-alt/edcor-310-textbook/pull/433), [#434](https://github.com/bpacini-alt/edcor-310-textbook/pull/434) | Mayleigh's drafts, sent December 24. Claude hasn't reviewed them yet. Next action: ask Claude for a recommended version of each, as with 12–16, following `docs/REWRITTEN-CHAPTER-REVIEW.md`. |
-| 21–26 | [#453](https://github.com/bpacini-alt/edcor-310-textbook/pull/453), [#454](https://github.com/bpacini-alt/edcor-310-textbook/pull/454), [#455](https://github.com/bpacini-alt/edcor-310-textbook/pull/455), [#456](https://github.com/bpacini-alt/edcor-310-textbook/pull/456), [#457](https://github.com/bpacini-alt/edcor-310-textbook/pull/457), [#458](https://github.com/bpacini-alt/edcor-310-textbook/pull/458) | Mayleigh's drafts, sent December 26. Not reviewed yet. Next action: compare each one with the live chapter, following `docs/REWRITTEN-CHAPTER-REVIEW.md`. #454 (Chapter 22) and #455 (Chapter 23) already carry the approved aphorism cards. |
+**No Learning chapters are waiting (January 2, 2027).** All 26 revised chapters are live and approved. Chapters 21 and 22 were the last two ([#553](https://github.com/bpacini-alt/edcor-310-textbook/pull/553)). The review notes for Chapters 17–26 are in `docs/drafts/`. What's left for the book is elsewhere in this file: classroom stories, semantic search, written questions for Chapters 17–26, and a person's check of the practice.
 
 **Added January 1, 2027 (Claude, chapter-art merge close-out chat):**
 
-- **Before publishing any revised chapter from 21 to 26, keep the live art.** The combined review drafts ([#524](https://github.com/bpacini-alt/edcor-310-textbook/pull/524)–[#529](https://github.com/bpacini-alt/edcor-310-textbook/pull/529)) were built before the carved-stone art went live, so each still points to the older pictures. Publishing one as it stands would bring them back. Next action: when a chapter’s draft is approved, use the live chapter’s images, captions, and alt text. Chapters 18–20 (#521–#523) already match.
-- **Chapter 23 needs extra care.** #526 still opens with the 1917 recruits and the farm boy. Keep the live Vivian Dobbs opening and the changes that go with it.
-- **Chapter 23 ideas to decide on when #526 is reviewed:** (1) make "IQ predicts, but it doesn’t decide" an aphorism card, since the three current cards don’t say that IQ isn’t destiny; (2) add a sentence on Binet, whose 1905 test was made to find Paris schoolchildren who needed extra help; (3) add a short note in Concept 2 on college admission tests, giving both the Ivy-Plus finding (scores predicted first-year grades better than high school GPA; Friedman et al., 2025) and the Chicago one (GPA predicted graduation better than ACT scores; Allensworth & Clark, 2020). Two unused image ideas, the lantern and one birthday apart, are saved in the [art notes](https://github.com/bpacini-alt/course-team/blob/main/projects/learning-chapter-art.md).
+- **Keep the live art: done.** Chapters 21–26 were published January 1 and 2, 2027, with the carved-stone pictures in place.
+- **Chapter 23 ideas: settled when the chapter was published January 1, 2027** (#526 and #550). Binet and the admission-test research (Friedman et al., 2025) are in the chapter. "IQ predicts, but it doesn’t decide" did not become a card. Two unused image ideas, the lantern and one birthday apart, are saved in the [art notes](https://github.com/bpacini-alt/course-team/blob/main/projects/learning-chapter-art.md).
 
 **Added December 27, 2026 (Claude, aphorisms and opening images close-out chat):**
 
 - **Chapter 14's image question is settled.** Still on the First Date opens the live chapter. Nora's story follows the "Who am I?" paragraph.
 - **Aphorisms are finished in both books** (62 cards here, 54 in Econ 150), and the open revision drafts for Chapters 14–26 already carry the live cards. One check is left: confirm the *Make It Stick* page number (p. 3) on the Chapter 22 card against the book.
 - **Chapter 16’s paper-cut worksheet and mastery tracker are approved and live.** The 70% worksheet opens the chapter; the mastery tracker appears in Concept 5. The paper-cut Three Dogs and math-drill figures are live too, merged December 31, 2026, in [PR #533](https://github.com/bpacini-alt/edcor-310-textbook/pull/533).
-
-**Before 13 goes live:** #424 was built before the whole book moved to the reader (#438) and conflicts with `main` in `build/build_site.py` and `reader/chapter-mastery.js`. Keep `main`'s reader setup and take the draft's chapter text. (#416 and #423 were brought up to date on December 27.)
 
 These items are paused on purpose. Each needs a careful read or a decision, not a quick merge. Leave the pull requests open. Don't close, rewrite, or work around them.
 
@@ -948,57 +938,49 @@ The revised Chapter 13, built on Mayleigh's draft (#410), went live December 24,
    - **Before Week 7:** check Canvas items `e310-0543`, `e310-0551`, and `e310-1312`, and the stereotype threat items `e310-1309`, `e310-1321`, and `e310-1645`, against the new chapters. The first three ask about sex, gender, and orientation, which Chapter 10 now teaches, so they probably belong in Week 5's banks (Benjamin decides). `e310-1309` marks an outdated claim as correct, and its replacement wording is in its review note. Then check the slides and Top Hat quizzes; no one has opened them since the split changed. The printed workbook needs nothing: its pages are blank organizers labeled by week and unit, with no chapter topics (checked December 30).
    - [x] **Opening image for Chapter 14:** the crochet capuchins are live in [PR #533](https://github.com/bpacini-alt/edcor-310-textbook/pull/533).
    - ~~Close #428, #436, and #509.~~ Closed December 30, after checking that nothing good was lost.
-8. **New classroom box in the older chapters.** Chapters 1–16 have it (4–8 and 16 merged December 29 in #497). Chapters 17–26 still have the old green box and get the new one when their revisions merge. The TA project is `projects/classroom-boxes.md` in `course-team`.
+8. ~~**New classroom box in the older chapters.**~~ Done January 2, 2027. All 26 chapters have it.
 
 ### EDCOR 310: Chapters 17–18 rewrite follow-ups (recorded November 9, 2026)
 
-The co-author drafts of Chapters 17 and 18 replaced the earlier versions. These items are still open:
+Revised versions of both chapters went live at the end of December 2026. These items are still open:
 
 - **Egoistic and altruistic belonging (Chapters 13 and 18).** Benjamin wants a deeper look. *Updated December 30, 2026: the chapter is now 13. It calls these "this book's term," cites Prilleltensky (2020), and says no study has tested which kind is sturdier, so what's left is whether to keep the two names.* Earlier note: Chapter 14 names no source for these terms, a search found no established use of the pair, and Durkheim used "egoistic" and "altruistic" differently. The closest published idea is Prilleltensky's mattering ("feeling valued" and "adding value"). Chapter 14's claim that being needed is sturdier than being seen also has no citation.
-- **Chapter 20 matching edit.** Soften "the devastating effects of social exclusion" in the Maslow table once PR #122 is settled. Both change the same line of the file.
-- **PR #119.** Its accuracy fixes are superseded by the rewrite and can be closed once Benjamin merges it.
 - **Video links.** Confirm the six Learn More videos in Chapters 17 and 18 still match their titles. Their addresses are unchanged from the earlier versions.
 - **Record for later.** Chapter 18's interdependence advice leans on Robbers Cave and the contact research. Classroom evidence on the jigsaw method could strengthen it.
-- **Worth Remembering line needs approval. Archived December 27, 2026 (Benjamin, close-out):** aphorisms are finished in both books, so nothing is pending. *Earlier note:* Benjamin isn't sure one of the Chapter 17–18 aphorisms has enough power yet. He will say which one.
 - **Chapter 17 recap line.** The end-of-chapter recap still reads "Sometimes. Examine it, then keep the good ones on purpose." The same line in Concept 1 now uses Benjamin's newer wording. Decide whether the recap should match.
 - **Retrieval practice.** Settled for both books on December 5, 2026. See "Retrieval practice and misconception cards" above.
-- **Add practice.** Chapters 17 and 18 still need practice.
-- **Two phrasing issues in Chapter 18.** Benjamin has two minor wording fixes to come back to. He will say which.
+- **Two phrasing issues in Chapter 18.** Benjamin approved the revised chapter December 31, 2026. If the two fixes still matter to him, he will say which.
 
 ### EDCOR 310: Chapters 19–20 rewrite (recorded November 15, 2026)
 
-Chapter 19 was rebuilt from Benjamin's draft in the Chapter 16–18 component set. Benjamin's direction: Chapter 19 makes the case *for* behaviorism, and Chapter 20 gives the critics their full hearing. Chapter 20 is next, one chapter at a time.
+Revised versions of both chapters are live and approved (December 31, 2026, and January 1, 2027). Chapter 19 makes the case *for* behaviorism, and Chapter 20 gives the critics their full hearing.
 
-- **Chapter 20 rebuilt from Mayleigh's draft (pull request for Chapter 20, November 15).** The drawing study, the overjustification card, and the running-prizes question are back in Chapter 20; "Drive Theory" is gone; the candle problem reports the full result. Open decisions are listed in that pull request: concept titles, the second aphorism, where the Christofferson passage sits, and the first Learn More video.
-- **Retrieval practice in both chapters waits for the book-wide pass** (see the Chapters 17–18 item above).
 - **Audio skips the inside of collapsed boxes (both books).** The player reads only the title of a click-to-open box, then pauses. That now covers Chapter 19's strategy cards, as well as every Go Deeper and Common Misconception box in the books. Decide whether listeners should hear the inside of these boxes. If so, change the shared player (`audio/player/etb-audio.js`) in matching pull requests, not chapter by chapter.
 
 ### EDCOR 310: Add classroom stories (Benjamin, January 2, 2027)
 
 Benjamin loves the classroom stories and wants more of them, from him and Mayleigh. The plan: find where a story would help, especially where a chapter runs thin, ask the two of them for stories that fit, and then put them in. A couple of rough sentences is enough to start from.
 
-- **First: photos.** The story box opens with the storyteller's photo. Benjamin is sending one of himself and one of Mayleigh, and asked to be reminded until he does. Until then it shows initials. When they arrive, put them in the shared assets and swap the initials for `<img class="etb-box__face" alt="">`.
+- **Photos: done January 2, 2027.** Both are in `etb-live/images/authors/`. A new story box uses `<img class="etb-box__face" src="/images/authors/NAME.jpg" alt="" width="116" height="116">`.
 - **Story boxes now:** Chapter 16 (Mayleigh, "You're Just an NPC") and Chapter 21 (Benjamin, 2 Peter 2:5).
 - **Authors' stories already told in the prose:** the openings of Chapters 3, 7, and 24, and Mayleigh's short quotation in Chapter 10. Leave these as they are.
 - **Places to look first** (Claude's suggestions, not yet checked with Benjamin): 12, helping a student just enough; 17, a class routine that worked; 18, a student who didn't belong and then did; 19, a reward or consequence that backfired; 20, a student who got hooked on something; 22, learning the cube; 23, a student a test score got wrong; 25, a popular idea they believed and gave up.
 - **Rules:** true stories only, told by the person they happened to. Change names and details that would identify a student. One story does one job in the concept it sits in.
 
-### EDCOR 310: Chapters 21–22 reorganization follow-ups (updated November 27, 2026)
+### EDCOR 310: Chapters 21–22 follow-ups (updated January 2, 2027)
 
-PR #182 (November 26) split the chapters into attention and executive function, then memory. PR #185 (November 27) reorganized them again, in the order of the learning process, as **How the Brain Learns, Part I** (Chapter 21) and **Part II** (Chapter 22). Executive function opens Part I as the CEO over the process and returns at the end of Part II.
+Both chapters were reordered together and went live January 2, 2027 (#553, with practice-engines #410). The decisions are in `docs/drafts/chapter21-22-reorder.md`. This replaces the November 2026 order.
 
-- **Chapter 21, Part I · Clear Their Path, but Make Them Climb:** 1 Executive Function (with the learning map), 2 Perception and Attention, 3 Working Memory and Cognitive Load, 4 Encoding.
-- **Chapter 22, Part II · Lend Them Your Systems:** 1 Long-Term Memory (chunking, fluency, forgetting), 2 Desirable Difficulties (retrieval, spacing, interleaving), 3 Metacognition, 4 Executive Dysfunction and ADHD, 5 Building and Supporting Executive Function (one evidence table for every support).
+- **Chapter 21, Part I · Lend Them Your Systems:** 1 A Map of How We Learn, 2 Executive Function, 3 Executive Dysfunction and ADHD, 4 Building and Supporting Executive Function, 5 Perception and Attention, 6 Working Memory.
+- **Chapter 22, Part II · Clear Their Path, but Make Them Climb:** 1 Cognitive Load Theory, 2 Encoding, 3 Long-Term Memory, 4 Desirable Difficulties, 5 Metacognition, 6 Transfer.
 
-Quizzes pair Chapters 21 and 22, so the moves between the two chapters don't change which quiz covers what. Still to do:
+Quizzes pair the two chapters, so the moves between them don't change which quiz covers what. Still to do:
 
-- **Chapter 22 hook: done November 27, 2026.** Miller stays, now with his idea of chunks and a Rubik’s Cube paragraph that sets up long-term memory. The old “Four slots isn’t much room…” paragraph was cut because cognitive load now lives in Chapter 21.
-- **Course materials keyed to concept numbers:** Canvas item-bank concept labels and slides for both chapters.
-- **Aphorism bank (Econ 150 repository): merged November 27, 2026 in [Econ #240](https://github.com/bpacini-alt/Econ-150-textbook/pull/240).** Chapter 21 now holds "Clear their path, but make them climb." (Concept 3) and "Memory is the residue of thought." (Concept 4). Chapter 22 holds "The brain is not designed for thinking…" (Concept 3), "Kids do well if they can." (Concept 4), and "Lend them your systems until they can run their own." (Concept 5). "Practice until you are perfect…" is in Chapter 21, Concept 3, Principle 2.
-- [x] **Chapters 21 and 22 art:** the carved-relief pass-counting and gorilla figures are live in Chapter 21, Concept 2 ([PR #542](https://github.com/bpacini-alt/edcor-310-textbook/pull/542)). The carved Rubik’s Cube animation and solved still are live in Chapter 22 ([PR #505](https://github.com/bpacini-alt/edcor-310-textbook/pull/505)). [Placement records](docs/chapter-anchors/anchor-index.md)
-- **Chapter 22 recorded audio** (`audio/ch22/`, a preview only, not live) was made from the old text. Regenerate it when narration reaches Chapter 22.
-- **Practice sort** (intrinsic vs. extraneous load) for Chapter 21, Concept 3, during the practice-items work.
-- **References:** the material that came from the old Chapter 22 (memory, cognitive load, encoding, desirable difficulties, metacognition) still has no reference entries in either chapter (see the references workstream above).
+- **Course materials keyed to concept numbers:** Canvas item-bank concept labels, Top Hat quizzes, and slides for both chapters.
+- **New practice needs a second reader:** the sets for the map, Working Memory, and Transfer, and nine questions that filled gaps (IDs `L21-C6`, `L21-C7`, `L22-C7`).
+- **Chapter 26's "Plan, Check, Look Back" box** could move to Metacognition in Chapter 22. Mayleigh left that to Benjamin.
+- **Two sources to check against the originals:** the page number for the *Make It Stick* line (p. 3), and the recall numbers in Bransford and Johnson (1972).
+- **Chapter 22 recorded audio** (`audio/ch22/`, a preview only, not live) was made from old text. Regenerate it when narration reaches Chapter 22.
 
 ### EDCOR 310: Chapters 25–26 revision follow-ups (recorded November 29, 2026)
 

@@ -29,7 +29,7 @@ Benjamin approved these lines after a check of every chapter's main points again
 |---|---|---|---|---|
 | 9 | “All parents are environmentalists until they have their second child.” | Concept 1, after the paragraph on Harris and Plomin | Marvin Zuckerman, title of a 1987 commentary, *Behavioral and Brain Sciences*, 10(1), 42–44 | Nothing; the chapter's other two cards were both about nurture |
 | 11 | “Nobody picks up algebra on the playground.” | Concept 5, after Geary's distinction | Written for this book, from David Geary's idea | “We build our understanding,” now a plain sentence in Concept 1 |
-| 22 | “Learning that’s easy is like writing in sand, here today and gone tomorrow.” | Concept 2, after the first paragraph | Brown, Roediger, and McDaniel, *Make It Stick* (2014), p. 3. Seen in secondary sources that agree; not yet checked against the book | Willingham's “The brain is not designed for thinking…,” now quoted in the Concept 3 prose |
+| 22 | “Learning that’s easy is like writing in sand, here today and gone tomorrow.” | Concept 4, after the first paragraph | Brown, Roediger, and McDaniel, *Make It Stick* (2014), p. 3. Seen in secondary sources that agree; not yet checked against the book | Willingham's “The brain is not designed for thinking…,” now quoted in the Concept 2 prose |
 
 - **Practice:** the Chapter 11 and 22 practice banks still ask about the two replaced lines, so both stay in the chapter text. **To do in `practice-engines`:** write items for the new lines, then retire the old ones.
 - **Rewrite drafts:** the Chapter 22 card is also in draft #454, and the Chapter 15 pencil card is in draft #416, at the end of “When a Label Sets Like Concrete.”
