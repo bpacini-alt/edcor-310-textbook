@@ -1,6 +1,6 @@
 # Chapters 21 and 22: the reorder
 
-**Status (January 2, 2027):** Wave 2 is built on `draft/ch21-22-reorder`, with both chapters on one branch because they publish together. It's waiting for Benjamin to read the seams. It replaces #524 and #525. Practice is in practice-engines #410.
+**Status (January 2, 2027):** Waves 2 and 3 are built on `draft/ch21-22-reorder` (#553). Benjamin approved the Wave 2 seams. Wave 3 is waiting for him. This branch replaces #524 and #525. Practice is in practice-engines #410.
 
 These are the last two chapters of the combined-draft pass. The other 24 are live.
 
@@ -82,6 +82,16 @@ Times, by the book's own rule (180 words a minute):
 - Sources follow the text that cites them.
 - Metacognition in 22 already quotes Willingham's line about the brain not being designed for thinking. Wave 3 should use it once, either there or in Encoding.
 - Practice opens under the right concept, but it still runs from the old banks. The progress ring won't be right until the banks are rebuilt in Wave 4. Concept 1 (the map) and Concept 4 (Working Memory) in 21 have no practice yet. The old Concept 3 questions are all with Cognitive Load Theory, and the ones about the limit should move to Working Memory.
+
+## Wave 3: what was built
+
+- **21:** the map line, a smaller mini-map with executive function above the steps, the phone box (title, and costs under "Keep in mind"), one box for behavioral classroom management and the Daily Report Card, and the seminary story in the new story box.
+- **22:** the Cube once in each concept, Willingham at the start of Encoding (and out of Metacognition), Steve Faloon in place of Miller in Chunking, "Elaboration" as the name of the explaining section, the new gospel lens, and the choice paragraph cut to two sentences.
+- **16 (live, changes with this branch):** Mayleigh's story in the new box, and Barry Schwartz by name, with his source.
+- **Story box:** `.etb-box--story` in the shared `boxes/etb-boxes.css`. The design isn't final; Benjamin is choosing from three. Once he does, make the matching change in Econ 150 and describe the box in both `AGENTS.md` files.
+- **Fixed along the way:** "Memory is the residue of thought" is six words, not five.
+- **Read for this wave:** Ericsson, Chase, and Faloon (1980) and Willingham's 2009 article through a summary of the full text; Dunlosky et al. (2013) as an abstract.
+- **Open:** which six vocabulary cards 22 should have. Spaced and interleaved practice are pills for now.
 
 ## Waves
 
