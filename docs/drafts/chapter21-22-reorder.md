@@ -91,7 +91,7 @@ Times, by the book's own rule (180 words a minute):
 - **Story box:** `.etb-box--story` in the shared `boxes/etb-boxes.css`. The design isn't final; Benjamin is choosing from three. Once he does, make the matching change in Econ 150 and describe the box in both `AGENTS.md` files.
 - **Fixed along the way:** "Memory is the residue of thought" is six words, not five.
 - **Read for this wave:** Ericsson, Chase, and Faloon (1980) and Willingham's 2009 article through a summary of the full text; Dunlosky et al. (2013) as an abstract.
-- **Open:** which six vocabulary cards 22 should have. Spaced and interleaved practice are pills for now.
+- **Vocabulary cards in 22:** settled. Spaced and interleaved practice are cards, and Encoding and Desirable Difficulties are pills.
 
 ## Wave 4: transfer
 
@@ -102,13 +102,13 @@ Times, by the book's own rule (180 words a minute):
 - **Practice (practice-engines #410):** both banks now follow the new order, and every question kept its ID. New sets for the map and for Working Memory, each with the full 76 questions. Nine questions about the size of working memory moved from Cognitive Load Theory to Working Memory, and nine new ones took the places that opened up. One retired because it repeated another (`L22-C1-T3-05`). The progress ring follows the new banks.
 - **Practice still to write:** Transfer (22, Concept 6), after Benjamin approves the wording. When it's in, drop the `page_concept` lines in `tools/build_learning_ch21_26.py`.
 - **Pointers fixed:** Chapter 12 now sends readers to 22 for worked examples, and Chapter 19 sends them to 21 for ADHD supports. Chapters 2, 10, and 17 were already right.
-- **Noticed:** Tier 3 practice is labeled "AP-style" in every Learning chapter. That label was made for Econ.
+- **Tier 3 label:** now "Exam Prep" in the Learning book (#555). Econ keeps "AP-style."
 
 ## Wave 5: Benjamin's notes, January 2 (morning)
 
 - **21:** the Big Picture is now "Wanting it isn't enough" (the steps line moved to 22, with the cube). The model is "the information processing model of learning." The mini-map is gone from Concepts 5 and 6. The five tool boxes are one box whose rows open (`.etb-fold`).
 - **22:** opens with Miller and the puzzle, then the cube. The Big Picture has habit, ritual, routine, and effort. Fluency uses Benjamin's sentence, with "automaticity" as a tooltip. Encoding has the washing-clothes experiment. Interleaving has "Block first, then mix." Transfer points ahead to generalization and adaptation in Chapter 24, and its last section is shorter and gives two implications.
-- **Cards in 22:** Cognitive Load Theory, Student Engagement Trap, Retrieval Practice, Spaced Practice, Interleaved Practice, Metacognition. Claude's pick; Benjamin hasn't confirmed it.
+- **Cards in 22:** Cognitive Load Theory, Student Engagement Trap, Retrieval Practice, Spaced Practice, Interleaved Practice, Metacognition. Claude's pick, live with the chapter.
 - **Story box:** design C, which opens with who is talking. It shows initials until we have photos of Benjamin and Mayleigh. Two boxes in the book so far (16 and 21).
 - **Sources:** Hwang (2025) and Mielicki and Wiley (2022) were read as abstracts. Bransford and Johnson's (1972) numbers (5.8, 2.8, and 2.6 of 18 ideas) come from several study guides that agree, not from the paper itself. On blocking first, the evidence is mixed: a 2025 preprint with third graders (Scheitz and colleagues) found no added benefit in math.
 - **Final order of 21 (Benjamin, January 2):** A Map of How We Learn, Executive Function, Executive Dysfunction and ADHD, Building and Supporting Executive Function, Perception and Attention, Working Memory. The cards, the classroom list, and the synthesis follow the same order.
