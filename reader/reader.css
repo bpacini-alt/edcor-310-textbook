@@ -602,11 +602,10 @@ a.chapter-arrow:hover { background: var(--tint); }
   :root.reader-enabled[data-hook="light"] .reader .reader-banner:not(.chapter-return) .chapter-banner:has(.chapter-banner-art) .etb-title-card { margin-top: -3rem; }
   :root.reader-enabled[data-hook="light"] .reader .chapter-banner:has(.chapter-banner-art) .open-hold { height: 20vh; }
 }
-:root.reader-enabled[data-hook="light"] .reader .end-hold { display: block; height: 30vh; }
-:root.reader-enabled[data-hook="light"] .reader .end-hold:has(+ .big-stage.too-tall) { display: none; }
+:root.reader-enabled[data-hook="light"] .reader .end-hold { display: block; height: 42vh; }
+:root.reader-enabled[data-hook="light"] .reader .big-stage { opacity: var(--big, 1); }
 :root.reader-enabled[data-hook="light"] .reader .big-pin { position: sticky; top: var(--big-top, 25vh); }
-:root.reader-enabled[data-hook="light"] .reader .big-stage.too-tall .big-pin { position: static; }
-:root.reader-enabled[data-hook="light"] .reader .big-stage:not(.too-tall) .big-hold { display: block; height: 55vh; }
+:root.reader-enabled[data-hook="light"] .reader .big-hold { display: block; height: 80vh; }
 :root.reader-enabled[data-hook="light"][data-staged] :is(.topbar > *, .outline > *, .after-hook:not(.big-picture)) {
   opacity: var(--r);
   pointer-events: none;

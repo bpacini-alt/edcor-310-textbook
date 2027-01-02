@@ -581,11 +581,16 @@
     for (const node of [bigLabel, bigPicture]) if (node) { node.classList.remove('after-hook'); bigPin.append(node); }
     bigStage.append(bigPin, bigHold);
     endHold?.classList.add('short');
-    new ResizeObserver(() => {
+    const settle = () => {
       const room = innerHeight - header.offsetHeight - 32;
-      bigStage.classList.toggle('too-tall', bigPin.offsetHeight > room);
-      bigStage.style.setProperty('--big-top', `${Math.max(header.offsetHeight + 16, (innerHeight - bigPin.offsetHeight) / 2)}px`);
-    }).observe(bigPin);
+      const tall = bigPin.offsetHeight > room;
+      bigStage.classList.toggle('too-tall', tall && !lightOpening);
+      // With the light opening, a Big Picture taller than the screen scrolls by as usual and holds at its last lines.
+      const top = tall && lightOpening ? innerHeight - bigPin.offsetHeight - 24 : Math.max(header.offsetHeight + 16, (innerHeight - bigPin.offsetHeight) / 2);
+      bigStage.style.setProperty('--big-top', `${top}px`);
+    };
+    new ResizeObserver(settle).observe(bigPin);
+    if (lightOpening) addEventListener('resize', settle);
   }
   const bigPast = vh => {
     // How far the Big Picture has travelled since it settled in the middle of the screen.
@@ -616,11 +621,15 @@
     root.toggleAttribute('data-lifted', lift > 0.6);
     // Everything else steps back as the hook leaves, and returns as the Big Picture moves on.
     let shown = 1;
-    if (bigStage && !bigStage.classList.contains('too-tall')) {
+    if (bigStage) {
       const hold = bigHold.offsetHeight;
+      // The Big Picture comes up as it reaches its place, so it seems to appear there.
+      const resting = Math.max(header.offsetHeight + 16, parseFloat(getComputedStyle(bigStage).getPropertyValue('--big-top')) || 0);
+      const away = bigStage.getBoundingClientRect().top - resting;
+      root.style.setProperty('--big', ease(clamp((0.34 * vh - away) / (0.3 * vh))).toFixed(3));
       const before = (ret || hook).getBoundingClientRect().bottom;
       const quiet = ease(clamp((0.55 * vh - before) / (0.4 * vh)));
-      const back = ease(clamp((bigPast(vh) - 0.6 * hold) / (0.4 * hold + 0.2 * vh)));
+      const back = ease(clamp((bigPast(vh) - 0.7 * hold) / (0.3 * hold + 0.2 * vh)));
       shown = 1 - quiet * (1 - back);
     }
     return shown;
@@ -658,7 +667,7 @@
       }
     }
     if (root.dataset.hook === 'light') rest = lightSequence();
-    else if (lightOpening) { root.style.removeProperty('--lift'); root.removeAttribute('data-lifted'); }
+    else if (lightOpening) { root.style.removeProperty('--big'); root.style.removeProperty('--lift'); root.removeAttribute('data-lifted'); }
     root.style.setProperty('--r', rest.toFixed(3));
     if (rest < 0.995) root.dataset.staged = ''; else delete root.dataset.staged;
     root.style.setProperty('--d', dark.toFixed(3));
