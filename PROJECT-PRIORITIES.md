@@ -1091,6 +1091,7 @@ Benjamin and Claude rewrote Chapter 16 as **Agency and Self-Belief · What Actua
 **Priority:** Medium. It matters for students who study by listening, but the wording and timing are a design decision, and the change has to land in both books at once.
 
 **Status:** On hold (October 29, 2026). Benjamin likes the direction but wants to think the change through before approving the wording and pause lengths.
+**Archived January 2, 2027 (Benjamin, close-out).** No longer needed: the Retrieval Practice boxes were folded into the chapter practice, and neither book has Quick Checks left, so there are no boxes whose answers the narrator skips.
 
 **Update (December 5, 2026):** Retrieval Practice boxes are being folded into the chapter practice as chapters are revised (see "Retrieval practice and misconception cards" above), so this item will mostly apply to Quick Checks. The new misconception cards are always open; the player should read them in full.
 
@@ -1113,12 +1114,14 @@ The original numbering is retained for traceability. Completed migration items a
 
 
 2. **Switching students to the new sites (Benjamin).** Decide when students move over (a unit boundary or next semester), make the old-to-new address list for updating I-Learn links, and decide what happens to the EdTechBooks versions afterward.
+   **Archived January 2, 2027 (Benjamin, close-out).** Econ 150 students have read only on the new site since November. On January 2 Claude found no EdTechBooks links anywhere in either published site or in the GitHub copies of both Canvas courses (refreshed January 1). Benjamin is checking live Canvas with CES ChatGPT and handling the old EdTechBooks copies himself.
 
 
 5. **Leftover branches (Benjamin).** About 29 branches across both repositories belong to pull requests that are already merged or closed. Delete them once Benjamin approves. One of them, `docs/collaborator-coordination` (in both repositories), is the broken version that deleted nearly every file. It must never be merged.
    **Approved and checked October 20, 2026; deletion still to do (Benjamin).** Benjamin approved deleting every branch whose pull request is merged or closed. 26 qualify: 13 in each repository, listed in EDCOR 310 #16 and Econ 150 #15. Each one's last commit is already in `main` or belongs to a closed pull request. Claude's GitHub access in that session couldn't delete branches, so delete them from each repository's **Branches** page. Keep `main`, any branch with an open pull request, and `docs/collaborator-coordination-clean-20261021` (no pull request; ask Benjamin).
 6. **Econ 150 `site/` folder (Benjamin).** It holds an old placeholder page that Cloudflare does not serve. Keep or remove.
 7. **Protect `main` (Benjamin).** In each repository's Settings → Branches, add a rule for `main` that requires a pull request and blocks deletion and force-pushes.
+   **Archived January 2, 2027 (Benjamin, close-out).** Done: `main` rulesets were turned on November 2, 2026 (see "Completed priorities").
 
 9. **The professional website (Benjamin).** benjaminpacini.com is registered, and the old Google Site is archived in the `benjaminpacini-site` repository, but the new site isn't built or connected to Cloudflare yet. benpacini.com, the short version to redirect, is not registered yet.
 10. **Renew the report button's GitHub token (Benjamin), by October 2027.** See "Report a problem button" in `AGENTS.md`.
