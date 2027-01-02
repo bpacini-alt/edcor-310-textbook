@@ -471,6 +471,13 @@
   focusHint?.after(darkLabel);
   darkBox.checked = read(darkKey, true) !== false;
   darkBox.addEventListener('change', () => { write(darkKey, darkBox.checked); applyHook(); });
+  // The light opening (data-dark-opening="light"): the same picture-then-Big-Picture sequence on a white page.
+  const lightOpening = script?.dataset.darkOpening === 'light';
+  const stillPage = matchMedia('(prefers-reduced-motion: reduce)');
+  if (lightOpening) {
+    darkLabel.lastChild.textContent = ' Hold the opening picture and the Big Picture';
+    stillPage.addEventListener('change', () => applyHook());
+  }
 
   /* ── Sections: the same list the outline shows ───────────────────── */
   const links = [...outline.querySelectorAll('li a[href^="#"]')];
@@ -503,7 +510,10 @@
      2. The page darkens gradually, finishing before the hook reaches reading height.
      3. The hook is read on black. No image ever sits behind its text.
      4. The "Returning" image comes up and holds, still on black.
-     5. The page lightens back to white during that hold; the chapter fades back in. */
+     5. The page lightens back to white during that hold; the chapter fades back in.
+     The light opening (January 2, 2027) never darkens. The title card lifts off and leaves the
+     whole picture on its own, the hook reads normally, and then the Big Picture holds alone in
+     the middle of the screen before the rest of the chapter comes back. */
   const hook = chapter.querySelector('.etb-hook');
   const opening = chapter.querySelector('.reader-banner:not(.chapter-return)');
   const banner = opening?.querySelector('.chapter-banner');
@@ -514,7 +524,10 @@
   const chapterFade = script?.dataset.darkOpening !== 'off';
   darkLabel.hidden = !hook || !chapterFade;
   function applyHook() {
-    root.dataset.hook = hook && chapterFade && darkBox.checked ? 'dark' : 'plain';
+    const on = hook && chapterFade && darkBox.checked;
+    root.dataset.hook = !on ? 'plain' : !lightOpening ? 'dark' : stillPage.matches ? 'plain' : 'light';
+    // With the light opening switched off, the title card sits below the picture so nothing is hidden.
+    root.toggleAttribute('data-whole-picture', lightOpening);
     sizeHold();
     paint();
   }
@@ -582,6 +595,36 @@
 
   const clamp = value => Math.min(1, Math.max(0, value));
   const ease = value => value * value * (3 - 2 * value);
+  // The light opening frames each picture in its own shape, so none of it is cut off.
+  const openingArt = banner?.querySelector('.chapter-banner-art');
+  const openingImage = openingArt?.querySelector('img');
+  function frameOpening() {
+    const shape = openingImage.naturalWidth / openingImage.naturalHeight;
+    if (!shape) return;
+    openingArt.style.setProperty('--art-shape', Math.min(2, Math.max(1.5, shape)).toFixed(4));
+    openingArt.classList.toggle('narrow-art', shape < 1.4);
+  }
+  if (lightOpening && openingImage) {
+    if (openingImage.complete) frameOpening();
+    openingImage.addEventListener('load', frameOpening);
+  }
+  function lightSequence() {
+    const vh = innerHeight;
+    // The title card lifts and clears over the first part of the picture's hold.
+    const lift = hasImage ? ease(clamp((scrollY - 0.1 * vh) / (0.22 * vh))) : 0;
+    root.style.setProperty('--lift', lift.toFixed(3));
+    root.toggleAttribute('data-lifted', lift > 0.6);
+    // Everything else steps back as the hook leaves, and returns as the Big Picture moves on.
+    let shown = 1;
+    if (bigStage && !bigStage.classList.contains('too-tall')) {
+      const hold = bigHold.offsetHeight;
+      const before = (ret || hook).getBoundingClientRect().bottom;
+      const quiet = ease(clamp((0.55 * vh - before) / (0.4 * vh)));
+      const back = ease(clamp((bigPast(vh) - 0.6 * hold) / (0.4 * hold + 0.2 * vh)));
+      shown = 1 - quiet * (1 - back);
+    }
+    return shown;
+  }
   function sequence() {
     let dark = 0;
     let rest = 1;
@@ -614,6 +657,8 @@
         rest = ease(clamp((bigPast(vh) - 0.65 * hold) / (0.35 * hold + 0.25 * vh)));
       }
     }
+    if (root.dataset.hook === 'light') rest = lightSequence();
+    else if (lightOpening) { root.style.removeProperty('--lift'); root.removeAttribute('data-lifted'); }
     root.style.setProperty('--r', rest.toFixed(3));
     if (rest < 0.995) root.dataset.staged = ''; else delete root.dataset.staged;
     root.style.setProperty('--d', dark.toFixed(3));

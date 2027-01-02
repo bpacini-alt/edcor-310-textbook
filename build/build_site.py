@@ -275,9 +275,9 @@ READER_PILOT = {
                          f"/chapter{n + 1}.html" if n < LAST_READER_CHAPTER else "")
     for n in range(1, LAST_READER_CHAPTER + 1)
 }
-# Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
-# whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.
-DARK_OPENING = {1, 2}
+# Reader chapters that open on black for the hook. Every other chapter gets the light opening (January 2, 2027):
+# the title card lifts off the picture, and the Big Picture holds alone, on a page that stays white.
+DARK_OPENING = set()
 
 
 LEGENDARY_BANKS = {("learning", "1"): "edcor-310-unit1-legendary"}
@@ -318,7 +318,7 @@ def wrap_chapter_page(title, fragment, nav="", source_path="", reader_path=""):
         reader_script = (f'<script src="/assets/reader.js" defer data-book="learning" '
                          f'data-book-title="The Science of Learning" data-chapter="{number}" '
                          f'data-chapter-title="{short_title}" data-previous="{previous}" data-next="{next_page}"'
-                         + ('' if number in DARK_OPENING else ' data-dark-opening="off"') + '></script>\n')
+                         + ('' if number in DARK_OPENING else ' data-dark-opening="light"') + '></script>\n')
         # Chapters on the mastery model (reader/chapter-mastery.js lists them).
         if number in MASTERY_BANKS:
             reader_style += '<link rel="stylesheet" href="/assets/chapter-mastery.css">\n'
