@@ -5,6 +5,16 @@
 
 **Recommendation:** use the combined version. The special education corrections alone are worth publishing.
 
+## Benjamin's notes applied, January 1, 2027
+
+The marked copy now compares with the version he read, so yellow is only what changed after his notes.
+
+- **UDL evidence** is one sentence at the end of the section, in his wording.
+- **The strategy box is now "Build Core Knowledge,"** rated Moderate. Hwang et al. (2022) and Cabell et al. (2025) were read in their abstracts only.
+- **The Multiple Intelligences box is cut.** The prose that was there before is back.
+- **Spacing:** two places where a paragraph gap had collapsed are fixed.
+- **504 wording checked:** federal guidance says a 504 plan can include related aids and services, and Washington's state guidance counts school health services among them.
+
 ## Update, January 1, 2027
 
 `chapter24.html` on this branch is the clean version to publish, and `/chapter24b.html` is the same text with changes marked.
@@ -17,7 +27,6 @@
 - **Restored from the October original (proposed):** "The vast majority of students learn the vast majority of things in the same way" (the original said "the exact same way"), and "a person, not a profile."
 - **Gospel lens:** the caveat is cut.
 - **Aphorism practice** is inside Concepts 1 and 3.
-- **Still needed:** Mayleigh should check the 504 line in the IEP and 504 table and on the vocabulary card.
 
 ## Scorecard
 
