@@ -636,7 +636,7 @@ Every chapter's practice should bring back its core ideas, Key Aphorisms, hook, 
 - Status (December 15, 2026): EDCOR 310's Unit 1 cards are live: Bloom (Ch 1), Kahneman (Ch 2), Hattie (Ch 4), Seligman (Ch 8) ([Learning #316](https://github.com/bpacini-alt/edcor-310-textbook/pull/316), [Econ #323](https://github.com/bpacini-alt/Econ-150-textbook/pull/323)). Cards are split: the idea and the sketch show, the rest opens from **More about …**. The card's styles and script are the shared `thinker/` files. Next: the remaining Learning picks as their portraits arrive; Econ cards once its build links the shared files.
 - Status (December 16, 2026): eight more EDCOR 310 cards are live: Piaget (Ch 10), Bruner (Ch 11), Bandura and Vygotsky (Ch 12), Kohlberg and Haidt (Ch 13), Erikson (Ch 14), Dweck (Ch 16) ([Learning #319](https://github.com/bpacini-alt/edcor-310-textbook/pull/319)). The big-idea line now says who the person is and what they're known for (all 12 cards; [Learning #320](https://github.com/bpacini-alt/edcor-310-textbook/pull/320)). Remaining portraits come in through `thinker/PORTRAIT-QUEUE.md`.
 - **Learning next actions (December 23, 2026, from the close-out of the Key Thinker cards chat):**
-  - **Build (Claude):** the last four cards, Skinner (Ch 19), Maslow (Ch 20), Sweller (Ch 21), and Baumrind (Ch 9), once their portraits from [Econ #370](https://github.com/bpacini-alt/Econ-150-textbook/pull/370) are converted. Baumrind waits until the Chapter 9 revision ([#401](https://github.com/bpacini-alt/edcor-310-textbook/pull/401)) is settled, so her card goes into the new text.
+  - **Done January 2, 2027 (waiting on Benjamin to merge):** the last four cards, Baumrind (Ch 9), Skinner (Ch 19), Maslow (Ch 20), and Sweller (Ch 22), are built in [#561](https://github.com/bpacini-alt/edcor-310-textbook/pull/561). That completes all 16 planned Learning cards.
   - **When Chapters 10–16 move onto the reader:** turn their cards' plain term chips into links to `#concept-N` (Chapters 1–8 already link).
 
 ### Priority 2 — Make every chapter practice-rich
@@ -988,7 +988,7 @@ Quizzes pair the two chapters, so the moves between them don't change which quiz
 - **Course materials keyed to concept numbers:** Canvas item-bank concept labels, Top Hat quizzes, and slides for both chapters.
 - **New practice needs a second reader:** the sets for the map, Working Memory, and Transfer, and nine questions that filled gaps (IDs `L21-C6`, `L21-C7`, `L22-C7`).
 - **Chapter 26's "Plan, Check, Look Back" box** could move to Metacognition in Chapter 22. Mayleigh left that to Benjamin.
-- **Key Thinker:** John Sweller was approved for Chapter 21. Cognitive load theory is now in Chapter 22, Concept 1, so his card goes there. It isn't built yet.
+- **Key Thinker:** John Sweller's card is built in Concept 1 ([#561](https://github.com/bpacini-alt/edcor-310-textbook/pull/561)).
 - **Two sources to check against the originals:** the page number for the *Make It Stick* line (p. 3), and the recall numbers in Bransford and Johnson (1972).
 - **Chapter 22 recorded audio** (`audio/ch22/`, a preview only, not live) was made from old text. Regenerate it when narration reaches Chapter 22.
 
