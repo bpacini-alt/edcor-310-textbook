@@ -1,6 +1,6 @@
 # Chapters 21 and 22: the reorder
 
-**Status (January 2, 2027):** Waves 2 and 3 are built on `draft/ch21-22-reorder` (#553). Benjamin approved the Wave 2 seams. Wave 3 is waiting for him. This branch replaces #524 and #525. Practice is in practice-engines #410.
+**Status (January 2, 2027):** Waves 2, 3, and 4 are built on `draft/ch21-22-reorder` (#553), except practice for Transfer. Benjamin approved the Wave 2 seams. Waves 3 and 4 are waiting for him. This branch replaces #524 and #525. Practice is in practice-engines #410.
 
 These are the last two chapters of the combined-draft pass. The other 24 are live.
 
@@ -99,7 +99,10 @@ Times, by the book's own rule (180 words a minute):
 - It opens with the tumor problem and the general's story (Gick and Holyoak, 1983, Experiment 2: 29% used the story before a hint, 79% in all). Then near and far, the low and high roads, a four-step routine for comparing examples, and Bransford and Schwartz on learning the next thing.
 - **Correction to what Claude told Benjamin earlier:** one story did help some people. Spelling out the principle added nothing with one story, and it did help with two.
 - **Read through a summary of the full text:** Gick and Holyoak (1983), Perkins and Salomon (1992), Sala and Gobet (2017), Alfieri et al. (2013), Bransford and Schwartz (1999).
-- **Practice still to write:** the map (21, Concept 1), Working Memory (21, Concept 4), and Transfer (22, Concept 6, after Benjamin approves the wording).
+- **Practice (practice-engines #410):** both banks now follow the new order, and every question kept its ID. New sets for the map and for Working Memory, each with the full 76 questions. Nine questions about the size of working memory moved from Cognitive Load Theory to Working Memory, and nine new ones took the places that opened up. One retired because it repeated another (`L22-C1-T3-05`). The progress ring follows the new banks.
+- **Practice still to write:** Transfer (22, Concept 6), after Benjamin approves the wording. When it's in, drop the `page_concept` lines in `tools/build_learning_ch21_26.py`.
+- **Pointers fixed:** Chapter 12 now sends readers to 22 for worked examples, and Chapter 19 sends them to 21 for ADHD supports. Chapters 2, 10, and 17 were already right.
+- **Noticed:** Tier 3 practice is labeled "AP-style" in every Learning chapter. That label was made for Econ.
 
 ## Waves
 
