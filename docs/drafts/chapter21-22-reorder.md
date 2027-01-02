@@ -1,6 +1,6 @@
 # Chapters 21 and 22: the reorder
 
-**Status (January 2, 2027):** Waves 2, 3, and 4 are built on `draft/ch21-22-reorder` (#553), except practice for Transfer. Benjamin approved the Wave 2 seams. Waves 3 and 4 are waiting for him. This branch replaces #524 and #525. Practice is in practice-engines #410.
+**Status: published January 2, 2027** (#553, with practice-engines #410). Benjamin approved the order and the transfer wording and asked for both chapters to go live. This branch replaced #524 and #525.
 
 These are the last two chapters of the combined-draft pass. The other 24 are live.
 
@@ -111,7 +111,8 @@ Times, by the book's own rule (180 words a minute):
 - **Cards in 22:** Cognitive Load Theory, Student Engagement Trap, Retrieval Practice, Spaced Practice, Interleaved Practice, Metacognition. Claude's pick; Benjamin hasn't confirmed it.
 - **Story box:** design C, which opens with who is talking. It shows initials until we have photos of Benjamin and Mayleigh. Two boxes in the book so far (16 and 21).
 - **Sources:** Hwang (2025) and Mielicki and Wiley (2022) were read as abstracts. Bransford and Johnson's (1972) numbers (5.8, 2.8, and 2.6 of 18 ideas) come from several study guides that agree, not from the paper itself. On blocking first, the evidence is mixed: a 2025 preprint with third graders (Scheitz and colleagues) found no added benefit in math.
-- **Open:** whether Executive Dysfunction and the supports should follow Executive Function directly, which would put Perception, Attention, and Working Memory last.
+- **Final order of 21 (Benjamin, January 2):** A Map of How We Learn, Executive Function, Executive Dysfunction and ADHD, Building and Supporting Executive Function, Perception and Attention, Working Memory. The cards, the classroom list, and the synthesis follow the same order.
+- **Practice:** Transfer has its full set (`L22-C7`), so all twelve concepts have practice. The new questions (the map, Working Memory, Transfer, and nine that filled gaps) still need an independent review.
 
 ## Waves
 

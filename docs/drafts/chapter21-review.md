@@ -1,6 +1,6 @@
 # Chapter 21 review: live chapter and Mayleigh's draft
 
-**Status:** Finished and waiting for Benjamin (December 30, 2026). Nothing is live.
+**Status:** Published January 2, 2027, after the two chapters were reordered together. See `chapter21-22-reorder.md`, which replaces the plans below. The marked review page was taken down at the same time.
 **Compared:** the live chapter, Mayleigh's draft (#453, December 30, the newest), and the combined version at `/chapter21b.html`.
 
 **Recommendation:** use the combined version. This is the smallest revision of the ten. The November restructure is untouched.

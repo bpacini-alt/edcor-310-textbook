@@ -973,6 +973,16 @@ Chapter 19 was rebuilt from Benjamin's draft in the Chapter 16–18 component se
 - **Retrieval practice in both chapters waits for the book-wide pass** (see the Chapters 17–18 item above).
 - **Audio skips the inside of collapsed boxes (both books).** The player reads only the title of a click-to-open box, then pauses. That now covers Chapter 19's strategy cards, as well as every Go Deeper and Common Misconception box in the books. Decide whether listeners should hear the inside of these boxes. If so, change the shared player (`audio/player/etb-audio.js`) in matching pull requests, not chapter by chapter.
 
+### EDCOR 310: Add classroom stories (Benjamin, January 2, 2027)
+
+Benjamin loves the classroom stories and wants more of them, from him and Mayleigh. The plan: find where a story would help, especially where a chapter runs thin, ask the two of them for stories that fit, and then put them in. A couple of rough sentences is enough to start from.
+
+- **First: photos.** The story box opens with the storyteller's photo. Benjamin is sending one of himself and one of Mayleigh, and asked to be reminded until he does. Until then it shows initials. When they arrive, put them in the shared assets and swap the initials for `<img class="etb-box__face" alt="">`.
+- **Story boxes now:** Chapter 16 (Mayleigh, "You're Just an NPC") and Chapter 21 (Benjamin, 2 Peter 2:5).
+- **Authors' stories already told in the prose:** the openings of Chapters 3, 7, and 24, and Mayleigh's short quotation in Chapter 10. Leave these as they are.
+- **Places to look first** (Claude's suggestions, not yet checked with Benjamin): 12, helping a student just enough; 17, a class routine that worked; 18, a student who didn't belong and then did; 19, a reward or consequence that backfired; 20, a student who got hooked on something; 22, learning the cube; 23, a student a test score got wrong; 25, a popular idea they believed and gave up.
+- **Rules:** true stories only, told by the person they happened to. Change names and details that would identify a student. One story does one job in the concept it sits in.
+
 ### EDCOR 310: Chapters 21–22 reorganization follow-ups (updated November 27, 2026)
 
 PR #182 (November 26) split the chapters into attention and executive function, then memory. PR #185 (November 27) reorganized them again, in the order of the learning process, as **How the Brain Learns, Part I** (Chapter 21) and **Part II** (Chapter 22). Executive function opens Part I as the CEO over the process and returns at the end of Part II.
