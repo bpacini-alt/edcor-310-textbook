@@ -1,12 +1,12 @@
 # Chapters 21 and 22: the reorder
 
-**Status (January 2, 2027):** Wave 1, the map, is waiting for Benjamin. Nothing below is built yet. Both drafts are as he last read them: #524 (`draft/ch21-combined`) and #525 (`draft/ch22-combined`). Practice is in practice-engines #410.
+**Status (January 2, 2027):** Wave 1 is settled: Benjamin approved the map. Wave 2 is next and hasn't started. Both drafts are as he last read them: #524 (`draft/ch21-combined`) and #525 (`draft/ch22-combined`). Practice is in practice-engines #410.
 
 These are the last two chapters of the combined-draft pass. The other 24 are live.
 
 **The plan:** agree on the map, then work in waves. Keep the pieces intact where we can.
 
-## Proposed map
+## The map (approved January 2, 2027)
 
 | Chapter 21: the manager and the bottleneck | Chapter 22: from working memory to long-term memory |
 |---|---|
@@ -17,7 +17,7 @@ These are the last two chapters of the combined-draft pass. The other 24 are liv
 | 4. Working Memory: the limit only | 4. Desirable Difficulties |
 | 5. Executive Dysfunction and ADHD (from 22) | 5. Metacognition |
 | 6. Building and Supporting Executive Function (from 22) | 6. Transfer (new, about 500 words) |
-| Subtitle: Lend Them Your Systems | Subtitle: to decide |
+| Subtitle: Lend Them Your Systems | Subtitle: Benjamin is choosing (see Wave 1 decisions) |
 
 Times, by the book's own rule (180 words a minute):
 
@@ -26,6 +26,16 @@ Times, by the book's own rule (180 words a minute):
 | Now | 38 min | 50 min |
 | Reorder, cognitive load theory stays in 21 | 56 min | 31 min |
 | Reorder, cognitive load theory moves to 22 | 45 min | 42 min (45 with transfer) |
+
+## Wave 1 decisions, January 2, 2027
+
+- **Cognitive load theory moves to 22.** Chapter 22 keeps part of its current opening. The opening shifts from "here's the limit" to "we can get past that limit by moving things from working memory to long-term memory." The Rubik's Cube stays, and it leads straight into cognitive load theory. Miller's history stays in 21.
+- **Executive dysfunction and ADHD come after Working Memory.**
+- **Transfer gets its own short concept.** Still open: how deep to go (near and far, high road and low road).
+- **Subtitle of 22 is still open.** Benjamin likes Willingham ("Memory is the residue of thought," or a line about the brain not being built for thinking), and says "Clear their path, but make them climb" is strong now. Claude recommends keeping "Clear Their Path, but Make Them Climb": in the new order, cognitive load theory is the path and desirable difficulties are the climb. Willingham's line stays as the aphorism in Encoding.
+- **Schwartz:** name him in Chapter 16 and cut the passage in cognitive load theory to a sentence.
+- **"From the classroom" box:** make it a shared style, give it a color no other box uses, and do some design work on it. Navy, purple, green, teal, and berry are taken. The label is easy to confuse with the green "In the classroom" box.
+- **Everything else in the notes below is approved as described.**
 
 ## Benjamin's notes, January 2, 2027
 
@@ -67,7 +77,8 @@ Times, by the book's own rule (180 words a minute):
 
 ## Waves
 
-1. **The map.** Which concept goes where, and the subtitle of 22.
-2. **Move the pieces.** Renumber, swap the openings, fix cross-references and the mini-map. Practice moves with its concept.
-3. **Wording.** The notes above that don't depend on the map, plus Willingham, elaboration, Schwartz, and the gospel lens.
-4. **New pieces.** Transfer, the split of the final tasks, and practice for the two new concepts.
+1. **The map.** Done January 2, 2027.
+2. **Move the pieces.** Every concept goes to its new place with its wording unchanged. New writing is limited to both openings, both Big Pictures, and the sentences that connect one concept to the next. Renumber, move the vocabulary, sources, videos, and practice with their concepts, and split the final tasks. On the review pages, label each concept as moved or unmoved, and mark only new words in yellow.
+3. **Wording and design.** The approved notes: phone box, map line, mini-map, elaboration, Willingham, gospel lens, Schwartz (16 and 22), merged green boxes, the Cube in each concept, and the story box design.
+4. **New pieces.** The transfer concept, and practice for the map and transfer concepts. Check cross-references in Chapters 12, 17, 19, and 24.
+5. **Publish 21 and 22 together,** practice first.
