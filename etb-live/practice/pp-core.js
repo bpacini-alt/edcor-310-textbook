@@ -260,6 +260,8 @@
     tiles: "Build the statement from the tiles. Use only the tiles that belong; order doesn't matter unless the prompt says so."
   };
   const TIER_LABELS = { 1: "Foundations", 2: "Apply", 3: "AP-style", 4: "Review" };
+  /* "AP-style" fits Econ. Learning has no AP exam in view (Benjamin, January 2, 2027). */
+  const BOOK_TIER_LABELS = { "edcor-310": { 3: "Exam Prep" } };
 
   /* ---------- concept checkpoint ---------- */
   function mountCheckpoint(rootEl, bank, conceptIndex, store) {
@@ -268,7 +270,7 @@
     const goals = (bank.settings && bank.settings.goals) || { 1: 10, 2: 5, 3: 3 };
     /* A bank can rename a tier (settings.tier_labels). Tier 4 appears only in banks
        that have Tier 4 activities, such as a review bank's missed-exam twins. */
-    const tierLabel = (t) => (bank.settings && bank.settings.tier_labels && bank.settings.tier_labels[t]) || TIER_LABELS[t];
+    const tierLabel = (t) => (bank.settings && bank.settings.tier_labels && bank.settings.tier_labels[t]) || (BOOK_TIER_LABELS[bank.book] || {})[t] || TIER_LABELS[t];
     const S = store.data;
     S.concepts = S.concepts || {};
     const cs = S.concepts[concept.id] = S.concepts[concept.id] || { tier: null, style: {}, counts: {}, act: {} };
