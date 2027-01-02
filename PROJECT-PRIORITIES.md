@@ -163,7 +163,7 @@ What the standard includes:
 
 **Update December 24, 2026: every chapter, 1–26, is in the reader with the Mastery Tracker** (#438; Econ #396). Only Chapters 1 and 2 have the dark opening. The other chapters get it after Benjamin reads the whole chapter. Old Retrieval Practice and misconception boxes in Chapters 14–26 moved into practice December 25 ([#442](https://github.com/bpacini-alt/edcor-310-textbook/pull/442)). The new versions of Chapters 14–20 replace the same pages, so check their practice and callouts against the new text when each one is approved. To undo the conversion, revert #438 or lower `LAST_READER_CHAPTER` in `build/build_site.py`. The rest of this section is history.
 
-**On hold (January 2, 2027):** Benjamin is leaning toward using the dark opening only on the unit review pages and not in the chapters. **Don’t turn it on for Chapters 3–26 until he decides.** See the [unit review plan](docs/unit-overview-art/README.md). The plan below is what it would replace.
+**Light opening: live in all 26 chapters (approved January 2, 2027; [#565](https://github.com/bpacini-alt/edcor-310-textbook/pull/565)).** The title card rests on the picture, lifts off, and leaves the whole picture alone. After the hook, the Big Picture’s headline holds alone in the middle of the screen. Then its text and the rest of the chapter come back together, and everything scrolls normally. The page stays white. The fade to black is saved for the unit review pages, so **don’t turn the dark opening on for any chapter.** See the [unit review plan](docs/unit-overview-art/README.md). The plan below is what this replaced.
 
 **Dark opening plan (Benjamin, December 30, 2026):** he has finished Chapters 1–15. Leave the dark opening off for now, finish the remaining chapters, and then turn it on for all of them at once (`DARK_OPENING` in `build/build_site.py`). This replaces turning it on one chapter at a time. **Ready now (January 2, 2027): all 26 chapters are finished and live.** Next action: turn it on for Chapters 3–26 on a preview, check every opening on a phone and a computer, and give Benjamin the link.
 
@@ -967,6 +967,10 @@ Revised versions of both chapters went live at the end of December 2026. These i
 Revised versions of both chapters are live and approved (December 31, 2026, and January 1, 2027). Chapter 19 makes the case *for* behaviorism, and Chapter 20 gives the critics their full hearing.
 
 - **Audio skips the inside of collapsed boxes (both books).** The player reads only the title of a click-to-open box, then pauses. That now covers Chapter 19's strategy cards, as well as every Go Deeper and Common Misconception box in the books. Decide whether listeners should hear the inside of these boxes. If so, change the shared player (`audio/player/etb-audio.js`) in matching pull requests, not chapter by chapter.
+
+### EDCOR 310: Shorten the longest Big Pictures (Benjamin, January 2, 2027; for later)
+
+Benjamin likes this as a goal but doesn’t want it worked on now. The [chapter standard](docs/REWRITTEN-CHAPTER-REVIEW.md) is one bold sentence, then about 100 words. Suggested limit: 130, which is about one phone screen. On January 2, 2027, these were over 130 words, not counting the headline: Chapters 2 (153), 3 (140), 7 (178), 8 (152), 12 (136), 16 (182), 17 (133), 18 (153), 19 (149), 20 (158), 21 (230), 22 (173), 23 (174), 24 (257), and 25 (227). Chapter 24 is being reworked separately: its curb-cut story moves to the hook.
 
 ### EDCOR 310: Add classroom stories (Benjamin, January 2, 2027)
 

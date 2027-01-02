@@ -572,6 +572,54 @@ a.chapter-arrow:hover { background: var(--tint); }
 :root.reader-enabled[data-hook="dark"] .reader .big-stage.too-tall .big-pin { position: static; }
 :root.reader-enabled[data-hook="dark"] .reader .big-hold { display: block; height: 70vh; }
 
+/* ── The light opening (January 2, 2027) ─────────────────────────────
+   The title card rests on the picture, then lifts off and leaves the whole picture alone.
+   After the hook, the Big Picture's headline holds alone. The page stays white. reader.js sets --lift and --r. */
+:root.reader-enabled[data-whole-picture] .reader .reader-banner:not(.chapter-return) .chapter-banner .chapter-banner-art {
+  aspect-ratio: var(--art-shape, 16 / 9);
+}
+:root.reader-enabled[data-whole-picture] .reader .reader-banner:not(.chapter-return) .chapter-banner .chapter-banner-art img {
+  inset: 0;
+  height: 100%;
+  object-fit: cover;
+  translate: none;
+  animation: none;
+}
+:root.reader-enabled[data-whole-picture] .reader .reader-banner:not(.chapter-return) .chapter-banner .chapter-banner-art.narrow-art img { object-fit: contain; }
+:root.reader-enabled[data-whole-picture][data-hook="plain"] .reader .reader-banner:not(.chapter-return) .chapter-banner:has(.chapter-banner-art) .etb-title-card { margin-top: 0; }
+:root.reader-enabled[data-hook="light"] .reader .reader-banner:not(.chapter-return) .chapter-banner:has(.chapter-banner-art) .etb-title-card {
+  margin-top: -6rem;
+  opacity: calc(1 - var(--lift, 0));
+}
+:root.reader-enabled[data-hook="light"][data-lifted] .reader .reader-banner:not(.chapter-return) .etb-title-card { pointer-events: none; }
+:root.reader-enabled[data-hook="light"] .reader .chapter-banner-art {
+  position: sticky;
+  top: calc(var(--header-height) + 12px);
+  z-index: 0;
+}
+:root.reader-enabled[data-hook="light"] .reader .chapter-banner:has(.chapter-banner-art) .open-hold { display: block; height: 35vh; order: 2; }
+@media (width < 34rem) {
+  :root.reader-enabled[data-hook="light"] .reader .reader-banner:not(.chapter-return) .chapter-banner:has(.chapter-banner-art) .etb-title-card { margin-top: -3rem; }
+  :root.reader-enabled[data-hook="light"] .reader .chapter-banner:has(.chapter-banner-art) .open-hold { height: 20vh; }
+}
+:root.reader-enabled[data-hook="light"] .reader .end-hold { display: block; height: 42vh; }
+:root.reader-enabled[data-hook="light"] .reader .big-stage { opacity: var(--big, 1); }
+:root.reader-enabled[data-hook="light"] .reader .big-pin { position: sticky; top: var(--big-top, 25vh); }
+:root.reader-enabled[data-hook="light"] .reader .big-hold { display: block; height: 70vh; }
+/* The headline first: it holds alone at --head-top, then its text comes in and the page scrolls normally. */
+:root.reader-enabled[data-hook="light"] .reader .headline-first { --head-hold: 50vh; }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .big-hold { display: none; }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .big-pin { top: var(--head-top, 40vh); }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .big-pin > * { margin-top: 0; }
+:root.reader-enabled[data-hook="light"] .reader .chapter-return { margin-bottom: 42vh; }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .head-hold { display: block; height: var(--head-hold); }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .etb-bigidea { background-color: transparent; border-color: color-mix(in srgb, var(--line) calc(var(--big-text, 1) * 100%), transparent); box-shadow: none; }
+:root.reader-enabled[data-hook="light"] .reader .headline-first .etb-bigidea > :not(header) { opacity: var(--big-text, 1); }
+:root.reader-enabled[data-hook="light"][data-staged] :is(.topbar > *, .outline > *, .after-hook:not(.big-picture)) {
+  opacity: var(--r);
+  pointer-events: none;
+}
+
 /* ── Outline follows the reader ───────────────────────────────────── */
 :root.reader-enabled .outline li a { transition: background .2s, color .2s; }
 
