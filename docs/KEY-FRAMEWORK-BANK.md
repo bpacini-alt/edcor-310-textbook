@@ -49,7 +49,7 @@ These are suggestions, and Benjamin hasn't approved the list. Each one goes into
 | 20 | Maslow's Hierarchy of Needs | #434 |
 | 20 | Self-Determination Theory | #434 |
 | 21 | Cognitive Load Theory | #453 |
-| 24 | Multiple Intelligences, as a framework whose main claims haven't held up | #456 |
+| 24 | ~~Multiple Intelligences~~ **No box (Benjamin, January 1, 2027):** the evidence hasn't supported it, so it stays in the prose | — |
 
 **Maybe:** Universal Design for Learning (24, #456) and Lickona's three dimensions of character (26, #458).
 

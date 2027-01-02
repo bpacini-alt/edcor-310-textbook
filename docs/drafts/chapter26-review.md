@@ -5,6 +5,14 @@
 
 **Recommendation:** use the combined version. It leaves the ending of the book as Benjamin wrote it.
 
+## Benjamin's note applied, January 1, 2027
+
+Benjamin read the chapter and loves it. His one request was to bring in BYU-Idaho's mission statement. The marked copy now compares with the version he read, so yellow is only this change.
+
+- **The Return:** a new paragraph before the gospel lens quotes the mission statement and President Meredith (September 17, 2024). Both quotations were checked on byui.edu.
+- **The close:** "So can you" now names family, ward, community, and students.
+- **Spacing:** two collapsed paragraph gaps are fixed.
+
 ## Update, January 1, 2027
 
 `chapter26.html` on this branch is the clean version to publish, and `/chapter26b.html` is the same text with changes marked.
