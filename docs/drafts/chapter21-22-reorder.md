@@ -93,6 +93,14 @@ Times, by the book's own rule (180 words a minute):
 - **Read for this wave:** Ericsson, Chase, and Faloon (1980) and Willingham's 2009 article through a summary of the full text; Dunlosky et al. (2013) as an abstract.
 - **Open:** which six vocabulary cards 22 should have. Spaced and interleaved practice are pills for now.
 
+## Wave 4: transfer
+
+- Concept 6 in 22, about 1,000 words. Benjamin said to do it in full if that's healthier, since both chapters are well under 60 minutes. Chapter 22 is now about 50 minutes.
+- It opens with the tumor problem and the general's story (Gick and Holyoak, 1983, Experiment 2: 29% used the story before a hint, 79% in all). Then near and far, the low and high roads, a four-step routine for comparing examples, and Bransford and Schwartz on learning the next thing.
+- **Correction to what Claude told Benjamin earlier:** one story did help some people. Spelling out the principle added nothing with one story, and it did help with two.
+- **Read through a summary of the full text:** Gick and Holyoak (1983), Perkins and Salomon (1992), Sala and Gobet (2017), Alfieri et al. (2013), Bransford and Schwartz (1999).
+- **Practice still to write:** the map (21, Concept 1), Working Memory (21, Concept 4), and Transfer (22, Concept 6, after Benjamin approves the wording).
+
 ## Waves
 
 1. **The map.** Done January 2, 2027.
