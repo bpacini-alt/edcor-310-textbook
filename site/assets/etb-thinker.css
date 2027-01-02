@@ -48,7 +48,8 @@
 .etb-thinker-sketch { width:150px; height:150px; flex:none; }
 .etb-thinker-sketch svg { display:block; width:100%; height:100%; overflow:visible; }
 .etb-thinker-main { min-width:0; padding-top:.15rem; }
-.etb-thinker-name { margin:0; font:700 1.5rem/1.15 Georgia,"Times New Roman",serif; color:var(--th-deep); letter-spacing:-.01em; }
+/* Two classes, so a chapter's own h4 style can't shrink the name */
+.etb-thinker .etb-thinker-name { margin:0; font:700 1.5rem/1.15 Georgia,"Times New Roman",serif; color:var(--th-deep); letter-spacing:-.01em; }
 .etb-thinker-meta { margin:.2rem 0 0; font:400 .8rem/1.4 Arial,Helvetica,sans-serif; color:var(--th-muted); }
 .etb-thinker-idea {
   margin:.7rem 0 .75rem; padding:.05rem 0 .05rem .8rem;
@@ -171,7 +172,8 @@
   .etb-thinker.is-armed .etb-thinker-face { -webkit-mask-image:none; mask-image:none; filter:none; }
 }
 
-.etb-thinker-credit { margin:-.35rem 0 0; font:400 .62rem/1.3 Arial,Helvetica,sans-serif; color:#8a969d; text-align:center; }
+.etb-thinker-credit { margin:-.35rem 0 0; font:400 .62rem/1.3 Arial,Helvetica,sans-serif; color:#6b7780; text-align:center; }
+.etb-thinker .etb-thinker-credit a { color:inherit; border:0; font-weight:400; text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:.15em; text-decoration-color:#b9c1c6; }
 
 /* ---------- Split card: the idea and the sketch always show; the rest opens on request ---------- */
 .etb-thinker-catch { margin:-.2rem 0 .75rem; font:400 .86rem/1.5 Arial,Helvetica,sans-serif; color:#3f4d56; }
