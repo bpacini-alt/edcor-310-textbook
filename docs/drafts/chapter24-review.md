@@ -17,7 +17,7 @@ The marked copy now compares with the version he read, so yellow is only what ch
 
 ## Update, January 1, 2027
 
-`chapter24.html` on this branch is the clean version to publish, and `/chapter24b.html` is the same text with changes marked.
+Benjamin approved the chapter and it was published January 1, 2027. The marked review page was taken down at the same time.
 
 - **Brought up to date:** the live carved-relief curb cut replaces the older picture.
 - **Big Picture:** new lead, "Start with teaching that helps everyone," and a map that says what each part is good for.

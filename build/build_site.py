@@ -275,8 +275,6 @@ READER_PILOT = {
                          f"/chapter{n + 1}.html" if n < LAST_READER_CHAPTER else "")
     for n in range(1, LAST_READER_CHAPTER + 1)
 }
-# Combined draft for review, in the reader like the chapter it would replace.
-READER_PILOT["chapter24b.html"] = READER_PILOT["chapter24.html"]
 # Reader chapters that open on black for the hook. A chapter joins only after Benjamin has reviewed the
 # whole chapter (December 14, 2026); the others get the same reader with the dark opening left off.
 DARK_OPENING = {1, 2}
@@ -402,7 +400,6 @@ body {{ margin: 0; }}
 # Share the link directly. When a draft is approved, it replaces its chapter's file and
 # its entry here is removed.
 DRAFTS = {
-    "chapter24b.html": ("Learner Differences (changes highlighted)", "chapter24.html"),
 }
 
 DRAFT_BANNER = """<div style="background:#fff8e6;border-bottom:1px solid #e8c96a;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:13px;color:#5a3d00;">
