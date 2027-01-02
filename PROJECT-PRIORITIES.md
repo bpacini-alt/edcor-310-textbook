@@ -517,7 +517,7 @@ Benjamin: the purple research box is fine, but it could look more up to date, an
 
 The practice quality review found these. None is made yet. **Next action:** Benjamin approves the wording (and settles the Chapter 4 question with Mayleigh), then Claude makes them in one pull request.
 
-- **Chapter 4, phonemic awareness (Benjamin and Mayleigh decide).** The chapter says that a child who can't hear the sounds in "cat" "isn't ready for phonics." The National Reading Panel found that phonemic awareness lessons worked better with letters. Possible fix: say that the two can be taught together once a child starts to notice sounds.
+- ~~**Chapter 4, phonemic awareness.**~~ Done January 2, 2027, in Mayleigh’s wording (#541), approved by Benjamin.
 - **Chapter 4, learning styles.** Add: "A fair test gives both kinds of lessons to both kinds of learners."
 - **Chapter 5, two loose sentences.** Bigger samples "are the one way to reduce both at once" (a bigger sample cuts misses; alpha sets the false alarms). Suggested: "A bigger sample lets researchers use a stricter alpha without missing more real effects." And the test "decides which one the evidence supports." Suggested: "It decides whether the evidence is strong enough to reject the null."
 - **Chapter 5, missing pieces.** Define *preregistration* and *registered reports* in the text, not only in tooltips. Say in Concept 3 that a result that barely clears alpha is less likely to hold up. Mention that stopping when p drops below .05 is a kind of p-hacking.
