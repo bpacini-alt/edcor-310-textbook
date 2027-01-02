@@ -1,6 +1,6 @@
 # Chapters 21 and 22: the reorder
 
-**Status (January 2, 2027):** Wave 1 is settled: Benjamin approved the map. Wave 2 is next and hasn't started. Both drafts are as he last read them: #524 (`draft/ch21-combined`) and #525 (`draft/ch22-combined`). Practice is in practice-engines #410.
+**Status (January 2, 2027):** Wave 2 is built on `draft/ch21-22-reorder`, with both chapters on one branch because they publish together. It's waiting for Benjamin to read the seams. It replaces #524 and #525. Practice is in practice-engines #410.
 
 These are the last two chapters of the combined-draft pass. The other 24 are live.
 
@@ -17,7 +17,7 @@ These are the last two chapters of the combined-draft pass. The other 24 are liv
 | 4. Working Memory: the limit only | 4. Desirable Difficulties |
 | 5. Executive Dysfunction and ADHD (from 22) | 5. Metacognition |
 | 6. Building and Supporting Executive Function (from 22) | 6. Transfer (new, about 500 words) |
-| Subtitle: Lend Them Your Systems | Subtitle: Benjamin is choosing (see Wave 1 decisions) |
+| Subtitle: Lend Them Your Systems | Subtitle: Clear Their Path, but Make Them Climb |
 
 Times, by the book's own rule (180 words a minute):
 
@@ -31,8 +31,8 @@ Times, by the book's own rule (180 words a minute):
 
 - **Cognitive load theory moves to 22.** Chapter 22 keeps part of its current opening. The opening shifts from "here's the limit" to "we can get past that limit by moving things from working memory to long-term memory." The Rubik's Cube stays, and it leads straight into cognitive load theory. Miller's history stays in 21.
 - **Executive dysfunction and ADHD come after Working Memory.**
-- **Transfer gets its own short concept.** Still open: how deep to go (near and far, high road and low road).
-- **Subtitle of 22 is still open.** Benjamin likes Willingham ("Memory is the residue of thought," or a line about the brain not being built for thinking), and says "Clear their path, but make them climb" is strong now. Claude recommends keeping "Clear Their Path, but Make Them Climb": in the new order, cognitive load theory is the path and desirable difficulties are the climb. Willingham's line stays as the aphorism in Encoding.
+- **Transfer gets its own short concept,** about 550 words. Open with the two-stories experiment (Gick & Holyoak, 1983). Teach near and far as vocabulary: expect near, and don't count on far. Teach the two roads as two teaching moves (vary the practice, and compare examples out loud), and name low road and high road once, as pills. End with the Cube. Read the key papers in full before writing.
+- **Subtitle of 22:** "Clear Their Path, but Make Them Climb." Cognitive load theory is the path and desirable difficulties are the climb. Willingham's "Memory is the residue of thought" stays as the aphorism in Encoding.
 - **Schwartz:** name him in Chapter 16 and cut the passage in cognitive load theory to a sentence.
 - **"From the classroom" box:** make it a shared style, give it a color no other box uses, and do some design work on it. Navy, purple, green, teal, and berry are taken. The label is easy to confuse with the green "In the classroom" box.
 - **Everything else in the notes below is approved as described.**
@@ -75,10 +75,18 @@ Times, by the book's own rule (180 words a minute):
 - **Chapter 26's "Plan, Check, Look Back" box** could move to Metacognition in 22. Mayleigh left that choice to Benjamin.
 - **Practice:** questions move with their concept and keep their IDs. The map and transfer concepts need new practice.
 
+## Wave 2: what was built
+
+- Every sentence was compared before and after. The only lines that came out are pointers ("Chapter 22 explains"), the old opening of 22, one sentence and one criterion about wall displays in Ms. Okoye's task, and the parts of Mr. Benally's task about rereading and homework. The ideas behind those last parts moved to Ms. Okoye's task in 22.
+- New writing: the opening of 22, both Big Pictures, the sentences between concepts, and the edits to the two final tasks.
+- Sources follow the text that cites them.
+- Metacognition in 22 already quotes Willingham's line about the brain not being designed for thinking. Wave 3 should use it once, either there or in Encoding.
+- Practice opens under the right concept, but it still runs from the old banks. The progress ring won't be right until the banks are rebuilt in Wave 4. Concept 1 (the map) and Concept 4 (Working Memory) in 21 have no practice yet. The old Concept 3 questions are all with Cognitive Load Theory, and the ones about the limit should move to Working Memory.
+
 ## Waves
 
 1. **The map.** Done January 2, 2027.
-2. **Move the pieces.** Every concept goes to its new place with its wording unchanged. New writing is limited to both openings, both Big Pictures, and the sentences that connect one concept to the next. Renumber, move the vocabulary, sources, videos, and practice with their concepts, and split the final tasks. On the review pages, label each concept as moved or unmoved, and mark only new words in yellow.
+2. **Move the pieces.** Built January 2, 2027. Every concept goes to its new place with its wording unchanged. New writing is limited to both openings, both Big Pictures, and the sentences that connect one concept to the next. Renumber, move the vocabulary, sources, videos, and practice with their concepts, and split the final tasks. On the review pages, label each concept as moved or unmoved, and mark only new words in yellow.
 3. **Wording and design.** The approved notes: phone box, map line, mini-map, elaboration, Willingham, gospel lens, Schwartz (16 and 22), merged green boxes, the Cube in each concept, and the story box design.
 4. **New pieces.** The transfer concept, and practice for the map and transfer concepts. Check cross-references in Chapters 12, 17, 19, and 24.
 5. **Publish 21 and 22 together,** practice first.
